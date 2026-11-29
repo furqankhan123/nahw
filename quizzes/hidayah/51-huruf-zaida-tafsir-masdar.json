@@ -1,0 +1,129 @@
+{
+ "id": "51-huruf-zaida-tafsir-masdar",
+ "title": "الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "How many extra particles does the matn count?",
+   "choices": [
+    "Five",
+    "Six",
+    "Seven",
+    "Eight"
+   ],
+   "answer": 2,
+   "explanation": "The matn: «وَحُرُوفُ الزِّيَادَةِ سَبْعَةٌ: إِنْ وَأَنْ وَمَا وَلَا وَمِنْ وَالبَاءُ وَاللَّامُ».",
+   "ref": "HN p.118; Bu p.194; Bu p.195 (الخلاصة); Bu p.196 (question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.196), adapted: which particle is extra?",
+   "categories": [
+    "إِنْ",
+    "أَنْ",
+    "مَا",
+    "لَا"
+   ],
+   "items": [
+    {
+     "text": "مَتَى مَا جَلَسْتَ جَلَسْتُ",
+     "category": 2
+    },
+    {
+     "text": "مَا سَافَرَ سَعِيدٌ وَلَا خَالِدٌ",
+     "category": 3
+    },
+    {
+     "text": "لَمَّا أَنْ سَافَرْتَ سَافَرْتُ",
+     "category": 1
+    },
+    {
+     "text": "مَا إِنْ زَيْدٌ قَائِمٌ",
+     "category": 0
+    }
+   ],
+   "explanation": "The first three are exercise 1 (أ), (ب), (هـ); the last is the matn's example. My analysis for the sorting.",
+   "ref": "HN p.118-119; Bu p.194; Bu p.196 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 4(د) (p.197), adapted: «رَأَيْتُ أَنَّ العَمَلَ وَاجِبٌ». What verbal noun do أَنَّ and its sentence stand for?",
+   "choices": [
+    "وُجُوبَ العَمَلِ",
+    "العَمَلَ",
+    "وَاجِبًا",
+    "رُؤْيَةَ العَمَلِ"
+   ],
+   "answer": 0,
+   "explanation": "The matn's pattern is «عَلِمْتُ أَنَّكَ قَائِمٌ» أَيْ قِيَامُكَ; so here «وُجُوبَ العَمَلِ». My analysis; the book asks and prints no answer.",
+   "ref": "HN p.120; Bu p.195; Bu p.197 (التمارين 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 2 (p.196): when is أَنْ made extra? Give the matn's examples.",
+   "model_answer": "After لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that came before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ).",
+   "explanation": "The matn: «وَأَنْ تُزَادُ مَعَ لَمَّا ... وَبَيْنَ لَوْ وَالقَسَمِ المُتَقَدِّمِ عَلَيْهَا».",
+   "ref": "HN p.118-119; Bu p.194; Bu p.196 (question 2)"
+  },
+  {
+   "type": "truefalse",
+   "q": "One may say «قُلْتُ لَهُ: أَنِ اكْتُبْ», with أَنْ explaining the verb.",
+   "answer": false,
+   "explanation": "The matn: it is not said, because the verb is the word «saying» itself, the wording and not the meaning.",
+   "ref": "HN p.119; Bu p.195; Bu p.196 (the condition on أَنْ); Ḥ p.143 (note 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does أَيْ explain in ﴿وَاسْأَلِ القَرْيَةَ﴾?",
+   "choices": [
+    "القَرْيَةَ means أَهْلَ القَرْيَةِ",
+    "The verb means a saying",
+    "The oath",
+    "The negation"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «أَيْ أَهْلَ القَرْيَةِ، كَأَنَّكَ تُفَسِّرُهُ». The ḥāshiyah adds that أَيْ explains a vague word, a noun or a sentence.",
+   "ref": "HN p.119; Bu p.195; Ḥ p.143 (note 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which sentence type do مَا and أَنْ of the verbal noun enter?",
+   "choices": [
+    "The nominal sentence only",
+    "The verbal sentence",
+    "Both equally",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": "The matn: «فَالأُولَيَانِ لِلْجُمْلَةِ الفِعْلِيَّةِ»; أَنَّ is for the nominal sentence.",
+   "ref": "HN p.120; Bu p.195; Bu p.196 (questions 7 and 8)"
+  },
+  {
+   "type": "truefalse",
+   "q": "«Extra» means that the particle is extra in every use.",
+   "answer": false,
+   "explanation": "The ḥāshiyah: it means that dropping the particle does not change the original meaning; where it is extra it is, and elsewhere it is not.",
+   "ref": "HN p.118; Bu p.194; Ḥ p.142 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn gives أَنَّ for the nominal sentence, with the example «عَلِمْتُ أَنَّكَ قَائِمٌ».",
+   "answer": true,
+   "explanation": "The matn: «وَأَنَّ لِلْجُمْلَةِ الاسْمِيَّةِ، نَحْوُ: عَلِمْتُ أَنَّكَ قَائِمٌ أَيْ قِيَامُكَ».",
+   "ref": "HN p.120; Bu p.195"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 43): in «مَا جَاءَنِي مِنْ أَحَدٍ» what is مِنْ?",
+   "choices": [
+    "For the starting point",
+    "Partitive",
+    "Extra",
+    "For explaining"
+   ],
+   "answer": 2,
+   "explanation": "The matn of lesson 43: dropping it does not spoil the meaning, so it is extra; this is one of the three extra particles the matn sends the reader back to.",
+   "ref": "Review: lesson 43; Bu p.164; Bu p.195"
+  }
+ ]
+}

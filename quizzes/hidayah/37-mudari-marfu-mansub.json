@@ -1,0 +1,131 @@
+{
+ "id": "37-mudari-marfu-mansub",
+ "title": "المُضَارِع المَرْفُوع وَالمَنْصُوب",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 1 (p.142): what is the operator that puts the present verb in rafʿ?",
+   "choices": [
+    "A heard word before it",
+    "Its being free of any operator of naṣb or jazm",
+    "The letter of the present",
+    "The doer"
+   ],
+   "answer": 1,
+   "explanation": "The matn calls it an operator in meaning: the verb's being free of the operator of naṣb and of jazm.",
+   "ref": "HN p.86-87; Bu p.140; Bu p.142 (question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.143), adapted: is the present verb in naṣb or in jazm?",
+   "categories": [
+    "naṣb",
+    "jazm"
+   ],
+   "items": [
+    {
+     "text": "تَتَعَلَّمَ (أُحِبُّ أَنْ تَتَعَلَّمَ النَّحْوَ)",
+     "category": 0
+    },
+    {
+     "text": "يَدْرُسِ (لَمْ يَدْرُسِ الطَّالِبُ)",
+     "category": 1
+    },
+    {
+     "text": "يَفْهَمْ (قَرَأَ مَحْمُودٌ الدَّرْسَ وَلَمَّا يَفْهَمْ)",
+     "category": 1
+    },
+    {
+     "text": "أَتَعَلَّمَ (جِئْتُ لِلْمَدْرَسَةِ كَيْ أَتَعَلَّمَ)",
+     "category": 0
+    },
+    {
+     "text": "تَظْلِمْ (لَا تَظْلِمْ فَتُظْلَمَ)",
+     "category": 1
+    }
+   ],
+   "explanation": "أَنْ and كَيْ put naṣb; لَمْ، لَمَّا and لَا of prohibition put jazm. This is my analysis of the book's sentences.",
+   "ref": "HN p.87-89; Bu p.140-141; Bu p.143 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 2 (p.142): name the operators of naṣb of the present verb, with an example of one.",
+   "model_answer": "أَنْ، لَنْ، كَيْ، إِذَنْ and the understood أَنْ. For example: أُرِيدُ أَنْ تُحْسِنَ إِلَيَّ، أَنَا لَنْ أَضْرِبَكَ، أَسْلَمْتُ كَيْ أَدْخُلَ الجَنَّةَ، إِذَنْ يَغْفِرَ اللهُ لَكَ.",
+   "explanation": "The matn calls them five words (أَحْرُف) and gives one example for each.",
+   "ref": "HN p.87; Bu p.140; Bu p.142 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.142): when is it a must to pronounce أَنْ with the present verb?",
+   "choices": [
+    "After حَتَّى",
+    "After the lām of «so that» when it is joined to لَا (لِئَلَّا يَعْلَمَ)",
+    "After the joining wāw",
+    "After أَوْ"
+   ],
+   "answer": 1,
+   "explanation": "The matn says it is allowed to pronounce أَنْ with the lām of «so that» and the joining wāw, and a must when that lām is joined to the negative لَا.",
+   "ref": "HN p.88; Bu p.141; Bu p.142 (question 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu questions 5 and 6 (p.142): what is the rule of أَنْ after a verb of knowing and after a verb of thinking?",
+   "choices": [
+    "It puts naṣb in both",
+    "It does not put naṣb after knowing; both ways are allowed after thinking",
+    "It puts naṣb after knowing only",
+    "It puts jazm after both"
+   ],
+   "answer": 1,
+   "explanation": "After knowing it is the lightened form of the heavy أَنَّ (عَلِمَ أَنْ سَيَكُونُ); after thinking it may put naṣb or be treated like the one after knowing (ظَنَنْتُ أَنْ سَيَقُومُ).",
+   "ref": "HN p.88-89; Bu p.141; Bu p.142 (الخلاصة); Bu p.143 (questions 5 and 6)"
+  },
+  {
+   "type": "truefalse",
+   "q": "In the matn, the places where أَنْ is understood are seven, and they include after أَوْ when it means «until» or «unless».",
+   "answer": true,
+   "explanation": "This is the sixth place: «لَأَحْبِسَنَّكَ أَوْ تُعْطِيَنِي حَقِّي».",
+   "ref": "HN p.87-88; Bu p.140; Bu p.142 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 9 (p.143): what is the difference between لَمْ and لَمَّا?",
+   "choices": [
+    "لَمَّا puts naṣb",
+    "لَمَّا carries an expectation after it and continuity before it",
+    "لَمْ may be followed by a dropped verb",
+    "There is no difference"
+   ],
+   "answer": 1,
+   "explanation": "Both turn the present verb into a negated past, but only لَمَّا expects something after it (قَامَ الأَمِيرُ لَمَّا يَرْكَبْ), and only after لَمَّا may the verb be dropped.",
+   "ref": "HN p.89; Bu p.141; Bu p.142 (الخلاصة); Bu p.143 (questions 9 and 10)"
+  },
+  {
+   "type": "truefalse",
+   "q": "One may say نَدِمَ زَيْدٌ وَلَمْ, with the verb dropped after لَمْ.",
+   "answer": false,
+   "explanation": "The matn allows dropping the verb only after لَمَّا (نَدِمَ زَيْدٌ وَلَمَّا) and says: «وَلَا تَقُولُ: نَدِمَ زَيْدٌ وَلَمْ».",
+   "ref": "HN p.89; Bu p.141; Bu p.143 (question 10)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 36): what is the sign of naṣb of the verb in لَنْ يَفْعَلَا?",
+   "choices": [
+    "fatḥah",
+    "dropping the nūn",
+    "sukūn",
+    "an implied fatḥah"
+   ],
+   "answer": 1,
+   "explanation": "In the second class, rafʿ is by the staying of the nūn and naṣb and jazm are by dropping it.",
+   "ref": "HN p.86 (lesson 36); Bu p.136; Bu p.138 (question 8)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 36): the present verb is variable only because it resembles the noun.",
+   "answer": true,
+   "explanation": "The original state of the verb is building; the resemblance to the noun is the reason it is given iʿrāb.",
+   "ref": "HN p.85 (lesson 36); Bu p.136"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "53-huruf-tawaqqu-istifham",
+ "title": "حُرُوف التَّوَقُّع وَحَرْفَا الاسْتِفْهَام",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "What does قَدْ give when it enters a past verb, as in «قَدْ رَكِبَ الأَمِيرُ»?",
+   "choices": [
+    "Bringing the past near the present",
+    "Fewness",
+    "A question",
+    "Urging"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَهِيَ فِي المَاضِي لِتَقْرِيبِ المَاضِي إِلَى الحَالِ»; the example means «a little before now», and the book also calls it the particle of bringing near.",
+   "ref": "HN p.121-123; Bu p.201; Bu p.202 (الخلاصة and question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does قَدْ give in «إِنَّ الكَذُوبَ قَدْ يَصْدُقُ»?",
+   "choices": [
+    "Bringing near",
+    "Fewness",
+    "An oath",
+    "A reply that confirms"
+   ],
+   "answer": 1,
+   "explanation": "The matn: «وَفِي المُضَارِعِ لِلتَّقْلِيلِ»; the present verb يَصْدُقُ gives fewness.",
+   "ref": "HN p.121-123; Bu p.201; Bu p.202 (question 4)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.203), adapted: what does قَدْ show in each sentence?",
+   "categories": [
+    "Bringing near (past verb)",
+    "Fewness (present verb)",
+    "An oath between قَدْ and the verb"
+   ],
+   "items": [
+    {
+     "text": "قَدْ ذَهَبَ أَبُوكَ",
+     "category": 0
+    },
+    {
+     "text": "قَدْ يَنْقَطِعُ التَّيَّارُ الكَهْرَبَائِيُّ",
+     "category": 1
+    },
+    {
+     "text": "قَدْ وَاللهِ أَجَدْتَ",
+     "category": 2
+    },
+    {
+     "text": "جَاءَ سَعِيدٌ وَقَدْ يَجِيءُ حَسَنٌ",
+     "category": 1
+    }
+   ],
+   "explanation": "The sentences are exercise 1 (أ), (ج), (ب), (هـ). My analysis for the sorting; the book asks and prints no answer. In (ب) the verb is past, so it also has nearness; the item sorts by the feature that stands out.",
+   "ref": "Bu p.201; Bu p.203 (التمارين 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 2 (p.203), adapted: which question particle is in each sentence?",
+   "categories": [
+    "الهَمْزَة",
+    "هَلْ"
+   ],
+   "items": [
+    {
+     "text": "أَكْتُبُ الدَّرْسَ؟",
+     "category": 0
+    },
+    {
+     "text": "هَلْ سَعِيدٌ فِي الدَّارِ؟",
+     "category": 1
+    },
+    {
+     "text": "أَوَمَا عِنْدَكَ حَقٌّ؟",
+     "category": 0
+    },
+    {
+     "text": "هَلْ تَعَلَّمْتَ القِرَاءَةَ؟",
+     "category": 1
+    }
+   ],
+   "explanation": "The sentences are exercise 2 (أ), (ب), (د), (و). The particle is the first word; the book asks for the particle and the type of sentence.",
+   "ref": "Bu p.201; Bu p.203 (التمارين 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is one of the places where the matn allows the hamzah and not هَلْ?",
+   "choices": [
+    "أَزَيْدًا ضَرَبْتَ؟",
+    "هَلْ قَامَ زَيْدٌ؟",
+    "قَدْ قَامَ زَيْدٌ",
+    "إِنَّ الجَوَادَ قَدْ يَبْخَلُ"
+   ],
+   "answer": 0,
+   "explanation": "The matn lists «أَزَيْدًا ضَرَبْتَ؟» among the places where the hamzah may enter and هَلْ may not be used.",
+   "ref": "HN p.121-123; Bu p.202; Bu p.203 (question 8); Ḥ p.147 (note 2)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn says the question particles enter the nominal sentence more often than the verbal.",
+   "answer": false,
+   "explanation": "The matn: «وَدُخُولُهُمَا عَلَى الفِعْلِيَّةِ أَكْثَرُ؛ لِأَنَّ الاسْتِفْهَامَ بِالفِعْلِ أَوْلَى».",
+   "ref": "HN p.121-123; Bu p.202 (the matn and the الخلاصة)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.203): when may the verb after قَدْ be dropped? Give the matn's example.",
+   "model_answer": "When a clue shows it. The matn's verse ends «وَكَأَنْ قَدْ زَالَتْ», where the verb زَالَتْ is understood after قَدْ.",
+   "explanation": "The matn: «وَقَدْ يُحْذَفُ الفِعْلُ بَعْدَ قَدْ عِنْدَ القَرِينَةِ».",
+   "ref": "HN p.121-123; Bu p.201; Bu p.203 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the matn, why does قَدْ stay with the past verb?",
+   "choices": [
+    "So that the verb can fall as a حَال",
+    "So that the verb becomes present",
+    "So that a noun can follow",
+    "So that the verb is dropped"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَلِهَذَا تَلْزَمُ المَاضِيَ؛ لِيَصْلُحَ أَنْ يَقَعَ حَالًا». The ḥāshiyah adds that the past verb must be one that can fall as a state.",
+   "ref": "HN p.121-123; Bu p.201; Ḥ p.146 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The ḥāshiyah says that when a verb follows the hamzah, the noun after the hamzah is better taken as a doer of an implied verb than as a mubtadaʾ.",
+   "answer": true,
+   "explanation": "The note on the head of the speech adds this, with the example «أَزَيْدٌ قَائِمٌ».",
+   "ref": "HN p.121-123; Bu p.201; Ḥ p.146 (note 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 52): like the question particles, the urging particles take the head of the speech.",
+   "answer": true,
+   "explanation": "The matn of lesson 52: «وَلَهَا صَدْرُ الكَلَامِ»; the urging particles هَلَّا، أَلَّا، لَوْلَا، لَوْمَا take the first place in the sentence.",
+   "ref": "Review: lesson 52; Bu p.198; Bu p.201"
+  }
+ ]
+}

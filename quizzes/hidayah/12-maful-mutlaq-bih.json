@@ -1,0 +1,127 @@
+{
+ "id": "12-maful-mutlaq-bih",
+ "title": "المَفْعُول المُطْلَق وَالمَفْعُول بِهِ",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.46): define the المَفْعُول المُطْلَق and give its three purposes.",
+   "model_answer": "A maṣdar with the sense of a verb mentioned before it, mentioned for emphasis (ضَرَبْتُ ضَرْبًا), to show the kind (جَلَسْتُ جِلْسَةَ القَارِي) or to show the number (جَلَسْتُ جَلْسَتَيْنِ).",
+   "explanation": "The matn: وَهُوَ مَصْدَرٌ بِمَعْنَى فِعْلٍ مَذْكُورٍ قَبْلَهُ، وَيُذْكَرُ لِلتَّأْكِيدِ... أَوْ لِبَيَانِ النَّوْعِ... أَوْ لِبَيَانِ العَدَدِ.",
+   "ref": "Bu p.44; Bu p.46 (question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.47): classify the noun named in each example:",
+   "categories": [
+    "Absolute object (مَفْعُول مُطْلَق)",
+    "Direct object (مَفْعُول بِهِ)"
+   ],
+   "items": [
+    {
+     "text": "تَرْتِيلًا in وَرَتِّلِ القُرْآنَ تَرْتِيلًا",
+     "category": 0
+    },
+    {
+     "text": "حُبًّا in وَتُحِبُّونَ المَالَ حُبًّا جَمًّا",
+     "category": 0
+    },
+    {
+     "text": "الصَّلَاةَ in تَعَلَّمَ الطِّفْلُ الصَّلَاةَ",
+     "category": 1
+    },
+    {
+     "text": "القُرْآنَ in وَرَتِّلِ القُرْآنَ تَرْتِيلًا",
+     "category": 1
+    }
+   ],
+   "explanation": "A maṣdar repeating the verb's sense is the absolute object; the noun on which the act falls is the direct object. (My analysis of the book's examples.)",
+   "ref": "Bu p.44-45; Bu p.47 (exercise 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.46): in which case may the verb of the absolute object be dropped without necessity?",
+   "choices": [
+    "When a clue shows it, as in خَيْرَ مَقْدَمٍ said to an arriver",
+    "Never",
+    "Only in سَقْيًا and شُكْرًا",
+    "Only before a transitive verb"
+   ],
+   "answer": 0,
+   "explanation": "The matn gives خَيْرَ مَقْدَمٍ as the case of dropping with a clue (جَوَازًا); سَقْيًا، شُكْرًا، حَمْدًا، رَعْيًا are the heard cases where it is necessary.",
+   "ref": "Bu p.44; Bu p.46 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.46): what is the status of زَيْدًا in the answer to «مَنْ أَضْرِبُ؟»",
+   "choices": [
+    "Direct object whose verb is dropped with a clue",
+    "Doer",
+    "Absolute object",
+    "Khabar"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَقَدْ يُحْذَفُ فِعْلُهُ لِقِيَامِ قَرِينَةٍ جَوَازًا، نَحْوُ «زَيْدًا» فِي جَوَابِ مَنْ قَالَ «مَنْ أَضْرِبُ؟».",
+   "ref": "Bu p.45; Bu p.46 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 7 (p.46): what is التَّحْذِير? Give the two forms in the matn.",
+   "model_answer": "A direct object whose verb «اتَّقِ» is hidden: either with the person warned and the thing feared (إِيَّاكَ وَالأَسَدَ), or with the feared thing repeated (الطَّرِيقَ الطَّرِيقَ).",
+   "explanation": "The matn: التَّحْذِيرُ، وَهُوَ مَعْمُولٌ بِتَقْدِيرِ «اتَّقِ»... أَوْ ذُكِرَ المُحَذَّرُ مِنْهُ مُكَرَّرًا.",
+   "ref": "Bu p.45; Bu p.46 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.46): why is زَيْدًا in naṣb in زَيْدًا ضَرَبْتُهُ?",
+   "choices": [
+    "A hidden verb «ضَرَبْتُ», explained by the visible one, governs it",
+    "ضَرَبْتُهُ governs it directly",
+    "It is the doer",
+    "It is in naṣb by the ibtidāʾ"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «زَيْدًا» مَنْصُوبٌ بِفِعْلٍ مَحْذُوفٍ مُضْمَرٍ وَهُوَ «ضَرَبْتُ» يُفَسِّرُهُ الفِعْلُ المَذْكُورُ بَعْدَهُ.",
+   "ref": "Bu p.45; Bu p.46 (question 8)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu p.45 prints all four places of necessary deletion of the direct object's verb.",
+   "answer": false,
+   "explanation": "It prints three (the heard, taḥdhīr, and the explained operator); the fourth is the vocative, which opens dars 13 (Bu p.48).",
+   "ref": "Bu p.45; Bu p.48"
+  },
+  {
+   "type": "short",
+   "q": "Bu exercise 3(هـ) (p.47): parse قَعَدْتُ جُلُوسًا.",
+   "model_answer": "جُلُوسًا is an absolute object in naṣb, for emphasis, from a word other than the verb's own.",
+   "explanation": "The matn: وَقَدْ يَكُونُ مِنْ غَيْرِ لَفْظِ الفِعْلِ المَذْكُورِ، نَحْوُ «قَعَدْتُ جُلُوسًا». (My analysis of its purpose.)",
+   "ref": "Bu p.44; Bu p.47 (exercise 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 8): in ضَرَبَ الزَّيْدَانِ, what form does the verb take?",
+   "choices": [
+    "Dual, to match the doer",
+    "Singular, because the doer is an overt noun",
+    "Plural",
+    "It may not take a doer"
+   ],
+   "answer": 1,
+   "explanation": "With an overt doer the verb stays singular always; only a pronoun doer makes it dual or plural.",
+   "ref": "HN p.22-25; Bu p.27-28 (dars 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 10): when may an indefinite noun be a mubtadaʾ?",
+   "choices": [
+    "Never",
+    "When described or otherwise specified",
+    "Only after a verb",
+    "Only when it is plural"
+   ],
+   "answer": 1,
+   "explanation": "The matn: an indefinite noun may be a mubtadaʾ when described (وَلَعَبْدٌ مُؤْمِنٌ...) or specified another way (فِي الدَّارِ رَجُلٌ).",
+   "ref": "Bu p.37; Bu p.39 (question 4)"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+# 19. المَجْرُورَات: the nouns in jarr and the annexation
+
+**Objective:** Learn that the only noun in jarr is the المُضَاف إِلَيْهِ, the two kinds of annexation (in meaning and in wording), what the annexed noun must lose, and what happens to a noun annexed to the speaker's yāʾ.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| المَجْرُورَات | al-majrūrāt | the nouns in jarr: the muḍāf ilayhi only |
+| المُضَاف إِلَيْهِ | al-muḍāf ilayhi | the noun in jarr: every noun to which something is ascribed by a preposition pronounced, or understood |
+| جَارّ وَمَجْرُور | jārr wa-majrūr | the preposition and the noun in jarr (مَرَرْتُ بِزَيْدٍ) |
+| المُضَاف | al-muḍāf | the first noun of an annexation |
+| الإِضَافَة | al-iḍāfah | annexation (noun joined to a following noun) |
+| الإِضَافَة المَعْنَوِيَّة | al-iḍāfah al-maʿnawiyyah | annexation in meaning: the first noun is not an adjective annexed to what it governs; it gives definiteness or specification |
+| الإِضَافَة اللَّفْظِيَّة | al-iḍāfah al-lafẓiyyah | annexation in wording: the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lightness in the wording |
+| التَّعْرِيف | at-taʿrīf | making definite |
+| التَّخْصِيص | at-takhṣīṣ | specification (reducing the commonness of an indefinite) |
+| التَّخْفِيف | at-takhfīf | lightness (in the wording) |
+| التَّنْوِين | at-tanwīn | nunation |
+| نُون التَّثْنِيَة | nūn at-tathniyah | the nūn of the dual |
+| نُون جَمْع السَّلَامَة | nūn jamʿ as-salāmah | the nūn of the sound plural |
+| الاسْم المُفْرَد الصَّحِيح | al-ism al-mufrad aṣ-ṣaḥīḥ | the sound singular noun: a noun with no weak letter at its end |
+| الجَارِي مَجْرَى الصَّحِيح | al-jārī majrā aṣ-ṣaḥīḥ | the noun treated as sound: ending in wāw or yāʾ preceded by a silent letter |
+| يَاء المُتَكَلِّم | yāʾ al-mutakallim | the speaker's yāʾ (my, ـِي) |
+| المَقْصُور | al-maqṣūr | the noun ending in a fixed alif (عَصًا) |
+| المَنْقُوص | al-manqūṣ | the noun ending in a yāʾ preceded by a kasrah (القَاضِي) |
+| الأَسْمَاء السِّتَّة | al-asmāʾ as-sittah | the six nouns (أَخُوكَ، أَبُوكَ ...) that take letters as case endings |
+| الجَرّ | al-jarr | the genitive case (kasrah ending) |
+| النَّكِرَة | an-nakirah | the indefinite |
+| المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
+
+## Matn
+**المَقْصِدُ الثَّالِثُ: فِي المَجْرُورَاتِ:** الأَسْمَاءُ المَجْرُورَةُ هِيَ: المُضَافُ إِلَيْهِ فَقَطْ، وَهُوَ كُلُّ اسْمٍ نُسِبَ إِلَيْهِ شَيْءٌ بِوَاسِطَةِ حَرْفِ الجَرِّ لَفْظًا، نَحْوُ: «مَرَرْتُ بِزَيْدٍ» وَيُعَبَّرُ عَنْ هَذَا التَّرْكِيبِ فِي الاصْطِلَاحِ بِأَنَّهُ جَارٌّ وَمَجْرُورٌ. أَوْ تَقْدِيرًا، نَحْوُ: «غُلَامُ زَيْدٍ» تَقْدِيرُهُ: غُلَامٌ لِزَيْدٍ، وَيُعَبَّرُ عَنْهُ فِي الاصْطِلَاحِ بِأَنَّهُ مُضَافٌ وَمُضَافٌ إِلَيْهِ.
+
+وَيَجِبُ تَجْرِيدُ المُضَافِ عَنِ التَّنْوِينِ أَوْ مَا يَقُومُ مَقَامَهُ، وَهُوَ نُونُ التَّثْنِيَةِ وَالجَمْعِ، نَحْوُ: «جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ».
+
+وَاعْلَمْ: أَنَّ الإِضَافَةَ عَلَى قِسْمَيْنِ: مَعْنَوِيَّةٌ وَلَفْظِيَّةٌ: أَمَّا المَعْنَوِيَّةُ: فَهِيَ أَنْ يَكُونَ المُضَافُ غَيْرَ صِفَةٍ، مُضَافَةٍ إِلَى مَعْمُولِهَا. وَهِيَ إِمَّا بِمَعْنَى اللَّامِ، نَحْوُ: «غُلَامُ زَيْدٍ» أَوْ بِمَعْنَى «مِنْ» نَحْوُ: «خَاتَمُ فِضَّةٍ» أَوْ بِمَعْنَى «فِي» نَحْوُ: «صَلَاةُ اللَّيْلِ». وَفَائِدَةُ هَذِهِ الإِضَافَةِ: تَعْرِيفُ المُضَافِ إِنْ أُضِيفَ إِلَى مَعْرِفَةٍ، كَمَا مَرَّ، أَوْ تَخْصِيصُهُ إِنْ أُضِيفَ إِلَى نَكِرَةٍ، نَحْوُ: «غُلَامُ رَجُلٍ». وَأَمَّا اللَّفْظِيَّةُ: فَهِيَ أَنْ يَكُونَ المُضَافُ صِفَةً، مُضَافَةً إِلَى مَعْمُولِهَا، وَهِيَ فِي تَقْدِيرِ الِانْفِصَالِ، نَحْوُ: «ضَارِبُ زَيْدٍ» وَ«حَسَنُ الوَجْهِ» وَفَائِدَتُهَا: تَخْفِيفٌ فِي اللَّفْظِ فَقَطْ.
+
+وَاعْلَمْ: أَنَّكَ إِذَا أَضَفْتَ الاسْمَ الصَّحِيحَ أَوِ الجَارِيَ مَجْرَى الصَّحِيحِ إِلَى يَاءِ المُتَكَلِّمِ، كَسَرْتَ آخِرَهُ وَأَسْكَنْتَ اليَاءَ أَوْ فَتَحْتَهَا، كَـ«غُلَامِي وَدَلْوِي وَظَبْيِي». وَإِنْ كَانَ آخِرُ الاسْمِ أَلِفًا، ثَبَتَتْ، كَـ«عَصَايَ وَرَحَايَ» خِلَافًا لِلهُذَيْلِ، كَـ«عَصَيَّ وَرَحَيَّ». وَإِنْ كَانَ آخِرُ الاسْمِ يَاءً مَكْسُورًا مَا قَبْلَهَا، أُدْغِمَتِ اليَاءُ فِي اليَاءِ، وَفُتِحَتِ اليَاءُ الثَّانِيَةُ؛ لِئَلَّا يَلْتَقِيَ السَّاكِنَانِ، تَقُولُ فِي قَاضِي: «قَاضِيَّ». وَإِنْ كَانَ آخِرُهُ وَاوًا مَضْمُومًا مَا قَبْلَهَا، قَلَبْتَهَا يَاءً، وَعَمِلْتَ كَمَا عَمِلْتَ الآنَ، تَقُولُ: «جَاءَنِي مُسْلِمِيَّ».
+
+وَفِي الأَسْمَاءِ السِّتَّةِ مُضَافَةً إِلَى يَاءِ المُتَكَلِّمِ، تَقُولُ: «أَخِي وَأَبِي وَحَمِي وَهَنِي» وَ«فِيَّ» عِنْدَ الأَكْثَرِ وَ«فَمِي» عِنْدَ قَوْمٍ، وَ«ذُو» لَا يُضَافُ إِلَى مُضْمَرٍ أَصْلًا (بَلْ يُضَافُ إِلَى اسْمِ الجِنْسِ). وَقَوْلُ القَائِلِ: «إِنَّمَا يَعْرِفُ ذَا الفَضْلِ مِنَ النَّاسِ ذَوُوهُ» شَاذٌّ. وَإِذَا قَطَعْتَ هَذِهِ الأَسْمَاءَ عَنِ الإِضَافَةِ، قُلْتَ: «أَخٌ وَأَبٌ وَحَمٌ وَهَنٌ وَفَمٌ»، وَ«ذُو» لَا يُقْطَعُ عَنِ الإِضَافَةِ البَتَّةَ. هَذَا كُلُّهُ بِتَقْدِيرِ حَرْفِ الجَرِّ، أَمَّا مَا يُذْكَرُ فِيهِ حَرْفُ الجَرِّ لَفْظًا، فَسَيَأْتِيكَ فِي القِسْمِ الثَّالِثِ، إِنْ شَاءَ اللَّهُ تَعَالَى.
+
+**Flags (image against digest).** (1) The yāʾ examples (Bu p.70): the digest prints «غلاميٌ ودلويُ وظبيِ» with a ⚑; the image shows kasrah on the last letter of each noun, before the yāʾ: «غُلَامِي وَدَلْوِي وَظَبْيِي». (2) In the six nouns the image reads «أخيْ وأبيْ وحميْ وهنيْ وفيَّ عند الأكثر وفميْ عند قوم»; the digest has «وفيْ» for the fifth. I follow the image and write فِيَّ, as the form from فُو/فَم that merges with the speaker's yāʾ; the digest's «فيْ» is not confirmed. (3) The line «ذَوُوهُ» is printed with its shadhdh remark as a separate line (Bu p.70); I vowel it as printed. (4) Asʾilah numbering: the printed list on Bu p.71-72 runs 1 to 8 and then 10, with no 9; this is as printed, confirmed on the scan, and I cite the printed numbers.
+
+## Explanation
+**The only noun in jarr.** The nouns in jarr are the مُضَاف إِلَيْهِ only: every noun to which something is ascribed by means of a preposition. If the preposition is pronounced, as in مَرَرْتُ بِزَيْدٍ, the pair is called جَارّ وَمَجْرُور. If it is only understood, as in غُلَامُ زَيْدٍ (meaning غُلَامٌ لِزَيْدٍ), it is called مُضَاف وَمُضَاف إِلَيْهِ. The khulāṣah sums up: the noun in jarr is of two kinds, in jarr by a preposition, or in jarr by annexation.
+
+**What the annexed noun must lose.** The مُضَاف must be stripped of tanwīn or of what stands in its place, the nūn of the dual and of the plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ.
+
+**Two kinds of annexation.** مَعْنَوِيَّة is when the first noun is not an adjective annexed to what it governs. It carries the sense of لِ (غُلَامُ زَيْدٍ), of مِنْ (خَاتَمُ فِضَّةٍ) or of فِي (صَلَاةُ اللَّيْلِ). Its benefit is to make the first noun definite when annexed to a definite noun, or to specify it when annexed to an indefinite (غُلَامُ رَجُلٍ). لَفْظِيَّة is when the first noun is an adjective annexed to what it governs, as in ضَارِبُ زَيْدٍ and حَسَنُ الوَجْهِ; it is in the sense of separation, and its benefit is lightness in the wording only.
+
+**Annexation to the speaker's yāʾ.** For a sound noun or one treated as sound, the last letter takes kasrah and the yāʾ is either silent or has fatḥah: غُلَامِي، دَلْوِي، ظَبْيِي. A noun ending in alif keeps it: عَصَايَ، رَحَايَ (Hudhayl say عَصَيَّ، رَحَيَّ). A noun ending in a yāʾ with kasrah before it (المَنْقُوص) merges the two yāʾs and the second takes fatḥah, so that two silent letters do not meet: قَاضِيَّ. A noun ending in a wāw with ḍammah before it becomes yāʾ and is treated the same: مُسْلِمِيَّ.
+
+**The six nouns.** Annexed to the speaker's yāʾ they are أَخِي، أَبِي، حَمِي، هَنِي، and فِيَّ (according to most) or فَمِي (according to some); ذُو is never annexed to a pronoun, only to a class noun. When cut off from annexation: أَخٌ، أَبٌ، حَمٌ، هَنٌ، فَمٌ, and ذُو is never cut off.
+
+**Scope.** All of this is jarr with the preposition understood; the pronounced preposition comes in the third part of the book.
+
+## Worked examples
+- مَرَرْتُ بِزَيْدٍ: زَيْدٍ is in jarr by the pronounced preposition (a جَارّ وَمَجْرُور) (Bu p.69).
+- غُلَامُ زَيْدٍ: غُلَامُ is the مُضَاف, زَيْدٍ the مُضَاف إِلَيْهِ in jarr; the sense is لِ (Bu p.69).
+- خَاتَمُ فِضَّةٍ: annexation in meaning with the sense of مِنْ (Bu p.69). صَلَاةُ اللَّيْلِ: with the sense of فِي (Bu p.69).
+- ضَارِبُ زَيْدٍ: annexation in wording; the first noun is an adjective annexed to what it governs (Bu p.69).
+- Bu exercise 1(أ) (p.72): جَاءَ حَاصِدُ الزَّرْعِ الآنَ. حَاصِدُ is an adjective (a doer noun) annexed to its object, so the annexation is in wording. (My analysis.)
+- Bu exercise 1(ج) (p.72): مُحَمَّدٌ رَسُولُ اللَّهِ. رَسُولُ is annexed to the name of Allah; the first noun is not an adjective annexed to what it governs, so the annexation is in meaning. (My analysis.)
+- Bu exercise 3(د) (p.72): هَذَا سِوَارُ ذَهَبٍ. سِوَارُ is the مُضَاف, ذَهَبٍ the مُضَاف إِلَيْهِ in jarr, the sense of مِنْ (compare خَاتَمُ فِضَّةٍ). (My analysis.)
+- Bu exercise 3(هـ) (p.72): أَكْرِمْ عَالِمَ البَلَدِ. عَالِمَ is the object in naṣb and the مُضَاف; البَلَدِ is the مُضَاف إِلَيْهِ in jarr; if عَالِمَ is read as a doer noun (an adjective) governing البَلَدِ, the annexation is in wording; if read as the noun «scholar», it is in meaning. (My analysis.)
+
+## Common confusions
+- **Jarr by a preposition is not annexation.** The preposition is pronounced; in annexation it is understood (غُلَامٌ لِزَيْدٍ).
+- **Annexation in wording does not define.** It gives only lightness; annexation in meaning gives definiteness or specification.
+- **The annexed noun loses its tanwīn and its dual and plural nūn.** غُلَامَا زَيْدٍ, not غُلَامَانِ زَيْدٍ.
+- **The yāʾ rules differ by ending.** Sound or treated as sound: kasrah; alif: kept; manqūṣ and wāw with ḍammah: merged into yāʾ with shaddah (My analysis, summarising the matn).
+
+## From the ḥāshiyah
+- **Why tanwīn cannot stay.** Tanwīn marks the completeness of the word, and annexation marks the same completeness through the second noun, so the two cannot be together; the same reason covers the nūn of the dual and plural (Ḥ p.63, note 3).
+- **Why it is called "in meaning".** It gives the first noun a meaning (definiteness or specification), and its jarr is by an understood preposition (Ḥ p.63, note 6).
+- **Annexation to an indefinite.** It reduces commonness (تَقْلِيل الشُّيُوع), as in غُلَامُ رَجُلٍ; compare غُلَامُ امْرَأَةٍ, which gives specification (Ḥ p.64, note 1).
+- **The Hudhayl form.** Hudhayl change the alif to yāʾ and merge it with the speaker's yāʾ, giving عَصَيَّ وَرَحَيَّ, where the matn keeps the alif in عَصَايَ وَرَحَايَ (Ḥ p.65, note 1).
+
+## Khulāṣah
+الِاسْمُ المَجْرُورُ نَوْعَانِ: ١- المَجْرُورُ بِحَرْفِ الجَرِّ. ٢- المَجْرُورُ بِالإِضَافَةِ. الإِضَافَةُ قِسْمَانِ: ١- مَعْنَوِيَّةٌ: وَهِيَ تُفِيدُ تَعْرِيفَ المُضَافِ أَوْ تَخْصِيصَهُ. ٢- لَفْظِيَّةٌ: وَهِيَ لَا تُفِيدُ تَعْرِيفَ المُضَافِ وَلَا تَخْصِيصَهُ، وَفَائِدَتُهَا تَخْفِيفُ اللَّفْظِ فَقَطْ. وَالِاسْمُ الصَّحِيحُ وَشِبْهُهُ إِذَا أُضِيفَ إِلَى يَاءِ المُتَكَلِّمِ، يُكْسَرُ آخِرُهُمَا، وَتُسَكَّنُ اليَاءُ أَوْ تُفْتَحُ. وَإِنْ كَانَتْ فِي آخِرِ الِاسْمِ وَاوٌ أَوْ مَضْمُومٌ مَا قَبْلَهَا، قُلِبَتِ الوَاوُ يَاءً، وَكُسِرَ مَا قَبْلَهَا، وَأُدْغِمَتِ اليَاءُ فِي اليَاءِ. (Bu p.71)
+
+## Check yourself
+:::question
+What are the two kinds of annexation, and what does each give? (Bu p.71, question 4)
+
+In meaning (مَعْنَوِيَّة): it gives definiteness or specification to the first noun (غُلَامُ زَيْدٍ، غُلَامُ رَجُلٍ). In wording (لَفْظِيَّة): the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lightness in the wording.
+:::
+
+:::question
+What must be true of the annexed noun, and what is the example? (Bu p.71, question 3)
+
+It must be stripped of tanwīn or of the nūn of the dual and plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ.
+:::
+
+## Sources
+- HN p.48-50 (matn: المجرورات)
+- Bu p.69-72 (dars 19: matn p.69-70, الخلاصة p.71, الأسئلة p.71-72, التمارين p.72)
+- Ḥ p.62-66

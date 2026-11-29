@@ -1,0 +1,126 @@
+{
+ "id": "01-kalimah",
+ "title": "الكَلِمَة وَأَقْسَامُهَا",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "What is the aim (الغَرَض) of النَّحْو?",
+   "choices": [
+    "Knowing the meanings of all words",
+    "Guarding the mind against verbal error in Arabic speech",
+    "Memorising poetry",
+    "Writing in correct script"
+   ],
+   "answer": 1,
+   "explanation": "The matn: صِيَانَةُ الذِّهْنِ عَنِ الخَطَأِ اللَّفْظِيِّ فِي كَلَامِ العَرَبِ.",
+   "ref": "HN p.7; Bu p.6"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the subject matter (مَوْضُوع) of النَّحْو?",
+   "choices": [
+    "الاسْم وَالفِعْل",
+    "الكَلِمَة وَالكَلَام",
+    "الإِعْرَاب وَالبِنَاء",
+    "الحَرْف وَالجُمْلَة"
+   ],
+   "answer": 1,
+   "explanation": "The matn: وَمَوْضُوعُهُ: الكَلِمَةُ وَالكَلَامُ.",
+   "ref": "HN p.7; Bu p.6"
+  },
+  {
+   "type": "truefalse",
+   "q": "النَّحْو studies the final states of words in respect of الإِعْرَاب وَالبِنَاء and how words are combined.",
+   "answer": true,
+   "explanation": "This is the definition in the matn.",
+   "ref": "HN p.7; Bu p.6"
+  },
+  {
+   "type": "mcq",
+   "q": "Define الكَلِمَة.",
+   "choices": [
+    "A complete sentence",
+    "An utterance set for a single meaning",
+    "A letter of the alphabet",
+    "Any sound"
+   ],
+   "answer": 1,
+   "explanation": "لَفْظٌ وُضِعَ لِمَعْنًى مُفْرَدٍ.",
+   "ref": "HN p.7; Bu p.6"
+  },
+  {
+   "type": "short",
+   "q": "Why are the kinds of الكَلِمَة exactly three?",
+   "model_answer": "A word either has no meaning in itself (حَرْف), or has a meaning in itself tied to a time (فِعْل), or has one not tied to a time (اسْم).",
+   "explanation": "The matn divides by two questions: independent meaning, then tense.",
+   "ref": "HN p.8; Bu p.6"
+  },
+  {
+   "type": "classify",
+   "q": "Classify by kind:",
+   "categories": [
+    "اسْم",
+    "فِعْل",
+    "حَرْف"
+   ],
+   "items": [
+    {
+     "text": "رَجُل",
+     "category": 0
+    },
+    {
+     "text": "ضَرَبَ",
+     "category": 1
+    },
+    {
+     "text": "مِنْ",
+     "category": 2
+    },
+    {
+     "text": "عَلَم",
+     "category": 0
+    },
+    {
+     "text": "يَضْرِبُ",
+     "category": 1
+    }
+   ],
+   "explanation": "رَجُل and عَلَم: independent meaning, no tense. ضَرَبَ and يَضْرِبُ: meaning plus tense. مِنْ: no independent meaning (examples from the matn of lessons 2-3).",
+   "ref": "HN p.8-10; Bu p.8-10"
+  },
+  {
+   "type": "mcq",
+   "q": "A word has an independent meaning and its meaning is tied to a time. It is a:",
+   "choices": [
+    "اسْم",
+    "فِعْل",
+    "حَرْف",
+    "كَلَام"
+   ],
+   "answer": 1,
+   "explanation": "Independent meaning with tense is the definition of the فِعْل.",
+   "ref": "HN p.8; Bu p.6"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn says the مُقَدِّمَة contains three فُصُول.",
+   "answer": true,
+   "explanation": "The matn: وَفِيهَا فُصُولٌ ثَلَاثَةٌ (the ḥāshiyah explains the term as borrowed from the army's vanguard).",
+   "ref": "HN p.7; Ḥ p.7"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 3: mention the benefit (فَائِدَة) of علم النحو.",
+   "model_answer": "Guarding the mind against error in speech (الخَطَأ فِي الكَلَام).",
+   "explanation": "From the Bu خلاصة.",
+   "ref": "Bu p.7 (question 3); Bu p.6"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 4: define الكَلِمَة and state its kinds.",
+   "model_answer": "An utterance set for one meaning; it has three kinds: اسْم، فِعْل، حَرْف.",
+   "explanation": "Combine the definition with the division.",
+   "ref": "Bu p.7 (question 4)"
+  }
+ ]
+}

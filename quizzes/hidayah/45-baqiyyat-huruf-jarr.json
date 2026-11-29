@@ -1,0 +1,127 @@
+{
+ "id": "45-baqiyyat-huruf-jarr",
+ "title": "بَقِيَّة حُرُوف الجَرّ",
+ "items": [
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (pp.175-176), adapted: which particle or use is it?",
+   "categories": [
+    "oath-wāw",
+    "oath-tāʾ",
+    "oath-bāʾ",
+    "عَنْ for passing beyond",
+    "comparison with الكَاف"
+   ],
+   "items": [
+    {
+     "text": "﴿وَالتِّينِ وَالزَّيْتُونِ﴾",
+     "category": 0
+    },
+    {
+     "text": "تَاللهِ لَأَنْصُرَنَّكَ",
+     "category": 1
+    },
+    {
+     "text": "بِأَخِيكَ لَسْتُ بِنَادِمٍ",
+     "category": 2
+    },
+    {
+     "text": "أَبْعَدْتُ الشَّرَّ عَنِ الرَّجُلِ",
+     "category": 3
+    },
+    {
+     "text": "سَعِيدٌ كَالأَسَدِ",
+     "category": 4
+    }
+   ],
+   "explanation": "The wāw enters the apparent noun, the tāʾ the name of God, the bāʾ the apparent noun or the pronoun; عَنْ is for passing beyond (رَمَيْتُ السَّهْمَ عَنِ القَوْسِ); the كَاف compares (زَيْدٌ كَعَمْرٍو). My analysis.",
+   "ref": "HN p.108-109; Bu p.172-173; Bu p.175-176 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.174): the oath-tāʾ is confined to what?",
+   "choices": [
+    "Any apparent noun",
+    "The name of God alone",
+    "The pronoun only",
+    "A noun of time"
+   ],
+   "answer": 1,
+   "explanation": "«وَتَاءُ القَسَمِ، وَهِيَ تَخْتَصُّ بِاللهِ وَحْدَهُ، فَلَا يُقَالُ: تَالرَّحْمَنِ»; «تَرَبِّ الكَعْبَةِ» is odd.",
+   "ref": "HN p.108; Bu p.172; Bu p.174 (الخلاصة, question 3); Ḥ p.131 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 2 (p.174): the oath-wāw may enter a pronoun, so one may say «وَكَ».",
+   "answer": false,
+   "explanation": "The wāw is confined to the apparent noun, so «وَكَ» is not said; the oath-bāʾ is the one that enters the pronoun (بِكَ).",
+   "ref": "HN p.108; Bu p.172; Bu p.174 (الخلاصة, question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 7 (p.174): what must enter a negative answer to the oath?",
+   "choices": [
+    "The lām",
+    "مَا or لَا",
+    "إِنَّ",
+    "قَدْ"
+   ],
+   "answer": 1,
+   "explanation": "«وَإِنْ كَانَتْ مَنْفِيَّةً، وَجَبَ دُخُولُ مَا وَلَا»; the positive answer needs the lām (and إِنَّ in a noun-sentence).",
+   "ref": "HN p.108; Bu p.172; Bu p.174 (question 7)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 11 (p.175): when are عَنْ and عَلَى nouns? Give the matn's meanings and examples.",
+   "model_answer": "When مِنْ enters them. Then عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ).",
+   "explanation": "The matn: «وَقَدْ يَكُونُ عَنْ وَعَلَى اسْمَيْنِ إِذَا دَخَلَ عَلَيْهِمَا مِنْ»; the khulāṣah repeats it.",
+   "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة); Bu p.175 (question 11)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 13 (p.175): for what are مُذْ and مُنْذُ used, according to the khulāṣah?",
+   "choices": [
+    "The start of time in the past",
+    "Exception",
+    "Oaths",
+    "Comparison"
+   ],
+   "answer": 0,
+   "explanation": "The khulāṣah: «وَمُذْ وَمُنْذُ تُسْتَعْمَلَانِ لِابْتِدَاءِ الزَّمَانِ فِي المَاضِي»; the matn also gives them containment in the present (مُذْ شَهْرِنَا).",
+   "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة); Bu p.175 (question 13)"
+  },
+  {
+   "type": "truefalse",
+   "q": "In the matn the three words of exception are given as «خَلَا وَعَدَا وَحَاشَا», and the khulāṣah lists them in the same order.",
+   "answer": false,
+   "explanation": "The khulāṣah lists them as «حَاشَا وَعَدَا وَخَلَا», the reverse order.",
+   "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 17): which word is the excepted noun in «جَاءَ القَوْمُ إِلَّا زَيْدًا»?",
+   "choices": [
+    "القَوْمُ",
+    "زَيْدًا",
+    "جَاءَ",
+    "إِلَّا"
+   ],
+   "answer": 1,
+   "explanation": "The excepted noun is the word mentioned after إِلَّا or its sisters; القَوْمُ is the noun that the exception is taken from.",
+   "ref": "Review: lesson 17; HN p.109; Bu p.173"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 19): in «وَاللهِ» how is اللهِ related to the oath-wāw?",
+   "choices": [
+    "It is in jarr after the wāw, which is a preposition here",
+    "It is in rafʿ as the doer",
+    "It is in naṣb as the object",
+    "It is joined to the word before it"
+   ],
+   "answer": 0,
+   "explanation": "The oath-wāw is one of the prepositions and the noun after any pronounced preposition is in jarr.",
+   "ref": "Review: lesson 19 (Bu p.69); HN p.108; Bu p.172"
+  }
+ ]
+}

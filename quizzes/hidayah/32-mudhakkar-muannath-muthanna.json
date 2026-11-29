@@ -1,0 +1,126 @@
+{
+ "id": "32-mudhakkar-muannath-muthanna",
+ "title": "المُذَكَّر وَالمُؤَنَّث وَالمُثَنَّى",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 2 (p.121): define the feminine noun and name its kinds with an example.",
+   "model_answer": "What has the sign of the feminine in wording or in thought. Real: it has a male counterpart among animals (امْرَأَة، نَاقَة). In wording only: the rest (ظُلْمَة، عَيْن).",
+   "explanation": "The matn: فَالمُؤَنَّثُ: مَا فِيهِ عَلَامَةُ التَّأْنِيثِ لَفْظًا أَوْ تَقْدِيرًا ... حَقِيقِيٌّ ... وَلَفْظِيٌّ.",
+   "ref": "HN p.73; Bu p.119; Bu p.121 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "How many signs of the feminine does the book give?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": "The tāʾ, the short alif and the long alif.",
+   "ref": "HN p.73; Bu p.119"
+  },
+  {
+   "type": "mcq",
+   "q": "Which sign of the feminine can be only understood, not written?",
+   "choices": [
+    "The tāʾ",
+    "The short alif",
+    "The long alif",
+    "Any of the three"
+   ],
+   "answer": 0,
+   "explanation": "Only the tāʾ is understood (أَرْض، دَار), proved by the diminutives أُرَيْضَة and دُوَيْرَة.",
+   "ref": "HN p.73; Bu p.119; Ḥ p.96 (note 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.121): how is the three-radical maqṣūr whose alif comes from a wāw made dual?",
+   "choices": [
+    "The alif turns to yāʾ",
+    "It returns to its origin: عَصًا becomes عَصَوَانِ",
+    "The alif is dropped",
+    "A hamzah is added"
+   ],
+   "answer": 1,
+   "explanation": "The three-radical maqṣūr with a wāw alif returns to its origin; otherwise the alif turns to yāʾ.",
+   "ref": "HN p.74; Bu p.119; Bu p.121 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 5 (p.121): when does the hamzah stay in the dual of a mamdūd?",
+   "model_answer": "When it is original, as in قُرَّاءٌ becoming قُرَّاءَانِ.",
+   "explanation": "The matn: فَإِنْ كَانَتْ هَمْزَتُهُ أَصْلِيَّةً، تَثْبُتُ.",
+   "ref": "HN p.74; Bu p.120; Bu p.121 (question 5)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 2 (p.121), adapted: what happens to the last letter in the dual?",
+   "categories": [
+    "Becomes wāw (the hamzah of the feminine)",
+    "Becomes yāʾ",
+    "Returns to its origin"
+   ],
+   "items": [
+    {
+     "text": "حَمْرَاء ← حَمْرَاوَانِ",
+     "category": 0
+    },
+    {
+     "text": "خَضْرَاء ← خَضْرَاوَانِ",
+     "category": 0
+    },
+    {
+     "text": "مُصْطَفَى ← مُصْطَفَيَانِ",
+     "category": 1
+    },
+    {
+     "text": "حُبْلَى ← حُبْلَيَانِ",
+     "category": 1
+    },
+    {
+     "text": "عَصًا ← عَصَوَانِ",
+     "category": 2
+    }
+   ],
+   "explanation": "A feminine hamzah becomes wāw; a maqṣūr of more than three letters takes yāʾ; the three-radical maqṣūr from a wāw returns to its origin.",
+   "ref": "HN p.74; Bu p.119-120; Bu p.121 (التمارين 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 3(هـ) (p.121), adapted: why does يَوْمَاهُ in مَنْ تَسَاوَى يَوْمَاهُ have no nūn?",
+   "choices": [
+    "The nūn is dropped because the dual is annexed",
+    "It is a plural",
+    "It is a verb",
+    "The nūn is silent in rafʿ"
+   ],
+   "answer": 0,
+   "explanation": "The dual nūn must be dropped in annexation (here annexed to the pronoun).",
+   "ref": "HN p.74-75; Bu p.120; Bu p.121 (التمارين 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "When one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾.",
+   "answer": true,
+   "explanation": "This avoids two duals together where the link between them is strong.",
+   "ref": "HN p.75; Bu p.120"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 5): the dual nūn has the kasrah and drops in annexation.",
+   "answer": true,
+   "explanation": "The dual nūn is always with kasrah, and it drops in annexation.",
+   "ref": "HN p.15; Bu p.17-19 (lesson 5)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 8): the real feminine is what has a male counterpart among animals.",
+   "answer": true,
+   "explanation": "This is the same definition as the book's feminine in the real sense in lesson 8.",
+   "ref": "HN p.22-25; Bu p.27-29 (lesson 8)"
+  }
+ ]
+}

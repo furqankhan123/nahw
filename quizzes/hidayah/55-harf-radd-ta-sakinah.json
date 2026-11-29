@@ -1,0 +1,133 @@
+{
+ "id": "55-harf-radd-ta-sakinah",
+ "title": "حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "What is كَلَّا set for, according to the matn?",
+   "choices": [
+    "To rebuke the speaker and turn him back from what he said",
+    "To ask a question",
+    "To make the past near the present",
+    "To join two sentences"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «كَلَّا، وُضِعَتْ لِزَجْرِ المُتَكَلِّمِ وَرَدْعِهِ عَمَّا تَكَلَّمَ بِهِ».",
+   "ref": "HN p.126-128; Bu p.209; Bu p.210 (الخلاصة and question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.210): someone says «اضْرِبْ زَيْدًا» and you answer «كَلَّا». What do you mean?",
+   "choices": [
+    "I will never do this",
+    "Truly",
+    "I have done it",
+    "Who is زَيْدٌ?"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَقَدْ تَجِيءُ بَعْدَ الأَمْرِ أَيْضًا ... أَيْ لَا أَفْعَلُ هَذَا قَطُّ».",
+   "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "When كَلَّا means «truly» (﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾), the matn calls it a particle.",
+   "answer": false,
+   "explanation": "The matn: then it is a noun that is built, because it resembles the particle كَلَّا.",
+   "ref": "HN p.126-128; Bu p.209; Bu p.210 (الخلاصة and question 3); Ḥ p.150 (note 6)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 3 (p.211), adapted: is the silent tā' moved with kasrah or left silent?",
+   "categories": [
+    "Left silent",
+    "Moved with kasrah"
+   ],
+   "items": [
+    {
+     "text": "قَامَتِ البِنْتُ بِأَدَاءِ وَاجِبِهَا",
+     "category": 1
+    },
+    {
+     "text": "أَدَّتْ حَفْصَةُ مَا عَلَيْهَا",
+     "category": 0
+    },
+    {
+     "text": "خَرَجَتِ الطِّفْلَةُ مِنَ البَيْتِ",
+     "category": 1
+    },
+    {
+     "text": "ظَلَّتِ المُعَلِّمَةُ وَاقِفَةً",
+     "category": 1
+    }
+   ],
+   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a silent letter after the tā' makes it move with kasrah; in (ج) a vowelled letter follows, so it stays silent. My analysis for the sorting and the vowels; the book prints no answer.",
+   "ref": "HN p.126-128; Bu p.209; Bu p.211 (التمارين 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 7 (p.210): why can one not say «رَمَاتِ المَرْأَةُ»?",
+   "choices": [
+    "The movement of the tā' is accidental and does not bring back the dropped letter",
+    "The tā' is a pronoun",
+    "The verb is present",
+    "The doer is masculine"
+   ],
+   "answer": 0,
+   "explanation": "The matn: its movement is accidental, not original, to avoid two silent letters, so it does not bring back what was dropped. The ḥāshiyah gives the same reason.",
+   "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 7); Ḥ p.151 (note 6)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.210): what happens to the silent tā' when a silent letter meets it after it? Give the matn's example and reason.",
+   "model_answer": "It must be moved with a kasrah, because a silent letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
+   "explanation": "The matn: «وَإِذَا لَقِيَهَا سَاكِنٌ بَعْدَهَا، وَجَبَ تَحْرِيكُهَا بِالكَسْرِ؛ لِأَنَّ السَّاكِنَ إِذَا حُرِّكَ، حُرِّكَ بِالكَسْرِ».",
+   "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 6)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn allows «قَامَا الزَّيْدَانِ» as a good form.",
+   "answer": false,
+   "explanation": "The matn calls the adding of the sign of the dual or plural to the verb weak, and gives «قَامَا الزَّيْدَانِ» among what is not said.",
+   "ref": "HN p.126-128; Bu p.210"
+  },
+  {
+   "type": "mcq",
+   "q": "Why is adding the dual or plural sign to the verb weak, according to the ḥāshiyah?",
+   "choices": [
+    "It repeats the form of the doer",
+    "It changes the verb to the present",
+    "It makes the tā' a pronoun",
+    "It drops the doer"
+   ],
+   "answer": 0,
+   "explanation": "The note: adding the sign repeats the form of the doer; the tā' is not a pronoun like the one in ضَرَبْتُ but a letter that shows the doer is feminine.",
+   "ref": "HN p.126-128; Bu p.210; Ḥ p.151 (note 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1 (ب) (p.211), adapted: in «هَلْ ذَهَبْتَ إِلَى المَلْعَبِ؟ كَلَّا», what does كَلَّا give?",
+   "choices": [
+    "A reply of denial, «no»",
+    "The sense of «truly»",
+    "A command",
+    "An oath"
+   ],
+   "answer": 0,
+   "explanation": "كَلَّا here answers a question by turning it back. My analysis; the matn names its use after a statement and after a command, and the book prints no answer to the exercise.",
+   "ref": "Bu p.209; Bu p.211 (التمارين 1 ب)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 8): in «أَدَّتْ زَيْنَبُ الصَّلَاةَ» what does the tā' on the verb show?",
+   "choices": [
+    "That the doer is feminine",
+    "That the verb is present",
+    "That the object is feminine",
+    "That the verb is passive"
+   ],
+   "answer": 0,
+   "explanation": "In lesson 8, زَيْنَبُ is the doer and the verb is feminine; this lesson names the tā' as the silent feminine tā' that shows it.",
+   "ref": "Review: lesson 8; Bu p.30; Bu p.209"
+  }
+ ]
+}

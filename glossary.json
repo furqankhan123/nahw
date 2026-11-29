@@ -1,0 +1,2510 @@
+{
+ "النَّحْو": {
+  "arabic": "النَّحْو",
+  "translit": "an-naḥw",
+  "meaning": "the science of the rules by which the final states of words are known",
+  "lesson": "01-kalimah"
+ },
+ "الإِعْرَاب": {
+  "arabic": "الإِعْرَاب",
+  "translit": "al-iʿrāb",
+  "meaning": "variable word endings (case)",
+  "lesson": "01-kalimah"
+ },
+ "البِنَاء": {
+  "arabic": "البِنَاء",
+  "translit": "al-bināʾ",
+  "meaning": "fixed word endings",
+  "lesson": "01-kalimah"
+ },
+ "الكَلِمَة": {
+  "arabic": "الكَلِمَة",
+  "translit": "al-kalimah",
+  "meaning": "the word: an utterance set for one single meaning",
+  "lesson": "01-kalimah"
+ },
+ "الكَلَام": {
+  "arabic": "الكَلَام",
+  "translit": "al-kalām",
+  "meaning": "the sentence: a complete utterance",
+  "lesson": "01-kalimah"
+ },
+ "اسْم": {
+  "arabic": "اسْم",
+  "translit": "ism",
+  "meaning": "noun: a word with an independent meaning, not tied to a tense",
+  "lesson": "01-kalimah"
+ },
+ "فِعْل": {
+  "arabic": "فِعْل",
+  "translit": "fiʿl",
+  "meaning": "verb: a word with an independent meaning, tied to a tense",
+  "lesson": "01-kalimah"
+ },
+ "حَرْف": {
+  "arabic": "حَرْف",
+  "translit": "ḥarf",
+  "meaning": "particle: a word with no independent meaning",
+  "lesson": "01-kalimah"
+ },
+ "الخَطَأ اللَّفْظِيّ": {
+  "arabic": "الخَطَأ اللَّفْظِيّ",
+  "translit": "al-khaṭaʾ al-lafẓī",
+  "meaning": "verbal error",
+  "lesson": "01-kalimah"
+ },
+ "المَوْضُوع": {
+  "arabic": "المَوْضُوع",
+  "translit": "al-mawḍūʿ",
+  "meaning": "the subject matter of a science",
+  "lesson": "01-kalimah"
+ },
+ "الحَدّ": {
+  "arabic": "الحَدّ",
+  "translit": "al-ḥadd",
+  "meaning": "definition",
+  "lesson": "02-ism-fil"
+ },
+ "العَلَامَة": {
+  "arabic": "العَلَامَة",
+  "translit": "al-ʿalāmah",
+  "meaning": "mark by which a word's kind is recognised",
+  "lesson": "02-ism-fil"
+ },
+ "الإِخْبَار عَنْهُ": {
+  "arabic": "الإِخْبَار عَنْهُ",
+  "translit": "al-ikhbār ʿanhu",
+  "meaning": "being predicated about (being the subject of a statement)",
+  "lesson": "02-ism-fil"
+ },
+ "الإِخْبَار بِهِ": {
+  "arabic": "الإِخْبَار بِهِ",
+  "translit": "al-ikhbār bihi",
+  "meaning": "being used as the predicate",
+  "lesson": "02-ism-fil"
+ },
+ "الإِضَافَة": {
+  "arabic": "الإِضَافَة",
+  "translit": "al-iḍāfah",
+  "meaning": "annexation (noun joined to a following noun)",
+  "lesson": "02-ism-fil"
+ },
+ "لَام التَّعْرِيف": {
+  "arabic": "لَام التَّعْرِيف",
+  "translit": "lām at-taʿrīf",
+  "meaning": "the definite article الـ",
+  "lesson": "02-ism-fil"
+ },
+ "الجَرّ": {
+  "arabic": "الجَرّ",
+  "translit": "al-jarr",
+  "meaning": "the genitive case (kasrah ending)",
+  "lesson": "02-ism-fil"
+ },
+ "التَّنْوِين": {
+  "arabic": "التَّنْوِين",
+  "translit": "at-tanwīn",
+  "meaning": "nunation",
+  "lesson": "02-ism-fil"
+ },
+ "الزَّمَان": {
+  "arabic": "الزَّمَان",
+  "translit": "az-zamān",
+  "meaning": "time (past, present, future)",
+  "lesson": "02-ism-fil"
+ },
+ "الماضِي": {
+  "arabic": "الماضِي",
+  "translit": "al-māḍī",
+  "meaning": "the past",
+  "lesson": "02-ism-fil"
+ },
+ "المُضَارِع": {
+  "arabic": "المُضَارِع",
+  "translit": "al-muḍāriʿ",
+  "meaning": "the present/future imperfect verb",
+  "lesson": "02-ism-fil"
+ },
+ "الأَمْر": {
+  "arabic": "الأَمْر",
+  "translit": "al-amr",
+  "meaning": "the command",
+  "lesson": "02-ism-fil"
+ },
+ "تَاء التَّأْنِيث السَّاكِنَة": {
+  "arabic": "تَاء التَّأْنِيث السَّاكِنَة",
+  "translit": "tāʾ at-taʾnīth as-sākinah",
+  "meaning": "the silent feminine tā (ـتْ)",
+  "lesson": "02-ism-fil"
+ },
+ "خَوَاصّ": {
+  "arabic": "خَوَاصّ",
+  "translit": "khawāṣṣ",
+  "meaning": "distinguishing features",
+  "lesson": "02-ism-fil"
+ },
+ "الحَرْف": {
+  "arabic": "الحَرْف",
+  "translit": "al-ḥarf",
+  "meaning": "particle: a word with no independent meaning",
+  "lesson": "03-harf-kalam"
+ },
+ "الإِسْنَاد": {
+  "arabic": "الإِسْنَاد",
+  "translit": "al-isnād",
+  "meaning": "predication: attributing one word to another",
+  "lesson": "03-harf-kalam"
+ },
+ "المُسْنَد": {
+  "arabic": "المُسْنَد",
+  "translit": "al-musnad",
+  "meaning": "the predicate (what is attributed)",
+  "lesson": "03-harf-kalam"
+ },
+ "المُسْنَد إِلَيْهِ": {
+  "arabic": "المُسْنَد إِلَيْهِ",
+  "translit": "al-musnad ilayhi",
+  "meaning": "the subject (what it is attributed to)",
+  "lesson": "03-harf-kalam"
+ },
+ "الجُمْلَة": {
+  "arabic": "الجُمْلَة",
+  "translit": "al-jumlah",
+  "meaning": "clause/sentence",
+  "lesson": "03-harf-kalam"
+ },
+ "جُمْلَة اسْمِيَّة": {
+  "arabic": "جُمْلَة اسْمِيَّة",
+  "translit": "jumlah ismiyyah",
+  "meaning": "nominal sentence (noun + noun)",
+  "lesson": "03-harf-kalam"
+ },
+ "جُمْلَة فِعْلِيَّة": {
+  "arabic": "جُمْلَة فِعْلِيَّة",
+  "translit": "jumlah fiʿliyyah",
+  "meaning": "verbal sentence (verb + noun)",
+  "lesson": "03-harf-kalam"
+ },
+ "فَائِدَة تَامَّة": {
+  "arabic": "فَائِدَة تَامَّة",
+  "translit": "fāʾidah tāmmah",
+  "meaning": "complete benefit",
+  "lesson": "03-harf-kalam"
+ },
+ "السُّكُوت": {
+  "arabic": "السُّكُوت",
+  "translit": "as-sukūt",
+  "meaning": "silence (by the speaker)",
+  "lesson": "03-harf-kalam"
+ },
+ "الاسْم المُعْرَب": {
+  "arabic": "الاسْم المُعْرَب",
+  "translit": "al-ism al-muʿrab",
+  "meaning": "the variable noun: a noun compounded with another word that does not resemble a primary fixed word",
+  "lesson": "04-ism-murab"
+ },
+ "المَبْنِيّ": {
+  "arabic": "المَبْنِيّ",
+  "translit": "al-mabnī",
+  "meaning": "the fixed word (its ending does not vary)",
+  "lesson": "04-ism-murab"
+ },
+ "مَبْنِيّ الأَصْل": {
+  "arabic": "مَبْنِيّ الأَصْل",
+  "translit": "mabnī al-aṣl",
+  "meaning": "primary fixed words: the particle, the imperative addressed to a present person, the past verb",
+  "lesson": "04-ism-murab"
+ },
+ "المُتَمَكِّن": {
+  "arabic": "المُتَمَكِّن",
+  "translit": "al-mutamakkin",
+  "meaning": "the firmly established noun (another name for the variable noun)",
+  "lesson": "04-ism-murab"
+ },
+ "الرَّفْع": {
+  "arabic": "الرَّفْع",
+  "translit": "ar-rafʿ",
+  "meaning": "the nominative case (ḍammah ending)",
+  "lesson": "04-ism-murab"
+ },
+ "النَّصْب": {
+  "arabic": "النَّصْب",
+  "translit": "an-naṣb",
+  "meaning": "the accusative case (fatḥah ending)",
+  "lesson": "04-ism-murab"
+ },
+ "العَامِل": {
+  "arabic": "العَامِل",
+  "translit": "al-ʿāmil",
+  "meaning": "the operator: what produces rafʿ, naṣb or jarr",
+  "lesson": "04-ism-murab"
+ },
+ "مَحَلّ الإِعْرَاب": {
+  "arabic": "مَحَلّ الإِعْرَاب",
+  "translit": "maḥall al-iʿrāb",
+  "meaning": "the place of the case ending: the last letter of the noun",
+  "lesson": "04-ism-murab"
+ },
+ "لَفْظِيّ": {
+  "arabic": "لَفْظِيّ",
+  "translit": "lafẓī",
+  "meaning": "overt (the ending is pronounced)",
+  "lesson": "04-ism-murab"
+ },
+ "تَقْدِيرِيّ": {
+  "arabic": "تَقْدِيرِيّ",
+  "translit": "taqdīrī",
+  "meaning": "implied (the ending is understood, not pronounced)",
+  "lesson": "04-ism-murab"
+ },
+ "الاسْم المُفْرَد الصَّحِيح": {
+  "arabic": "الاسْم المُفْرَد الصَّحِيح",
+  "translit": "al-ism al-mufrad aṣ-ṣaḥīḥ",
+  "meaning": "the sound singular noun: a noun with no weak letter at its end",
+  "lesson": "04-ism-murab"
+ },
+ "الجَارِي مَجْرَى الصَّحِيح": {
+  "arabic": "الجَارِي مَجْرَى الصَّحِيح",
+  "translit": "al-jārī majrā aṣ-ṣaḥīḥ",
+  "meaning": "the noun treated as sound: ending in wāw or yāʾ preceded by a silent letter",
+  "lesson": "04-ism-murab"
+ },
+ "الجَمْع المُكَسَّر": {
+  "arabic": "الجَمْع المُكَسَّر",
+  "translit": "al-jamʿ al-mukassar",
+  "meaning": "the broken plural",
+  "lesson": "04-ism-murab"
+ },
+ "جَمْع المُؤَنَّث السَّالِم": {
+  "arabic": "جَمْع المُؤَنَّث السَّالِم",
+  "translit": "jamʿ al-muʾannath as-sālim",
+  "meaning": "the sound feminine plural (ending ـات)",
+  "lesson": "04-ism-murab"
+ },
+ "غَيْر المُنْصَرِف": {
+  "arabic": "غَيْر المُنْصَرِف",
+  "translit": "ghayr al-munṣarif",
+  "meaning": "the diptote (a noun that takes no kasrah and no tanwīn)",
+  "lesson": "04-ism-murab"
+ },
+ "الأَسْمَاء السِّتَّة": {
+  "arabic": "الأَسْمَاء السِّتَّة",
+  "translit": "al-asmāʾ as-sittah",
+  "meaning": "the six nouns (أَخُوكَ، أَبُوكَ ...) that take letters as case endings",
+  "lesson": "04-ism-murab"
+ },
+ "المُثَنَّى": {
+  "arabic": "المُثَنَّى",
+  "translit": "al-muthanná",
+  "meaning": "the dual",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "جَمْع المُذَكَّر السَّالِم": {
+  "arabic": "جَمْع المُذَكَّر السَّالِم",
+  "translit": "jamʿ al-mudhakkar as-sālim",
+  "meaning": "the sound masculine plural (ـُونَ / ـِينَ)",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "نُون التَّثْنِيَة": {
+  "arabic": "نُون التَّثْنِيَة",
+  "translit": "nūn at-tathniyah",
+  "meaning": "the nūn of the dual",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "نُون جَمْع السَّلَامَة": {
+  "arabic": "نُون جَمْع السَّلَامَة",
+  "translit": "nūn jamʿ as-salāmah",
+  "meaning": "the nūn of the sound plural",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "المَقْصُور": {
+  "arabic": "المَقْصُور",
+  "translit": "al-maqṣūr",
+  "meaning": "the noun ending in a fixed alif (عَصًا)",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "المَنْقُوص": {
+  "arabic": "المَنْقُوص",
+  "translit": "al-manqūṣ",
+  "meaning": "the noun ending in a yāʾ preceded by a kasrah (القَاضِي)",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "يَاء المُتَكَلِّم": {
+  "arabic": "يَاء المُتَكَلِّم",
+  "translit": "yāʾ al-mutakallim",
+  "meaning": "the speaker's yāʾ (my, ـِي)",
+  "lesson": "05-iarab-baqiyyah"
+ },
+ "المُنْصَرِف": {
+  "arabic": "المُنْصَرِف",
+  "translit": "al-munṣarif",
+  "meaning": "the triptote (a noun that takes all three vowels with tanwīn)",
+  "lesson": "06-munsarif"
+ },
+ "الأَسْبَاب التِّسْعَة": {
+  "arabic": "الأَسْبَاب التِّسْعَة",
+  "translit": "al-asbāb at-tisʿah",
+  "meaning": "the nine causes that block ṣarf",
+  "lesson": "06-munsarif"
+ },
+ "العَدْل": {
+  "arabic": "العَدْل",
+  "translit": "al-ʿadl",
+  "meaning": "deviation: change of a word from its original form to another",
+  "lesson": "06-munsarif"
+ },
+ "الوَصْف": {
+  "arabic": "الوَصْف",
+  "translit": "al-waṣf",
+  "meaning": "the adjective (attribute)",
+  "lesson": "06-munsarif"
+ },
+ "التَّأْنِيث": {
+  "arabic": "التَّأْنِيث",
+  "translit": "at-taʾnīth",
+  "meaning": "the feminine",
+  "lesson": "06-munsarif"
+ },
+ "المَعْرِفَة": {
+  "arabic": "المَعْرِفَة",
+  "translit": "al-maʿrifah",
+  "meaning": "the definite: a noun set for one particular thing; the proper name is one kind",
+  "lesson": "06-munsarif"
+ },
+ "العَلَمِيَّة": {
+  "arabic": "العَلَمِيَّة",
+  "translit": "al-ʿalamiyyah",
+  "meaning": "being a proper name",
+  "lesson": "06-munsarif"
+ },
+ "الأَلِف المَقْصُورَة": {
+  "arabic": "الأَلِف المَقْصُورَة",
+  "translit": "al-alif al-maqṣūrah",
+  "meaning": "the short feminine alif (ـى)",
+  "lesson": "06-munsarif"
+ },
+ "الأَلِف المَمْدُودَة": {
+  "arabic": "الأَلِف المَمْدُودَة",
+  "translit": "al-alif al-mamdūdah",
+  "meaning": "the long feminine alif (ـاء)",
+  "lesson": "06-munsarif"
+ },
+ "الاسْم المُتَمَكِّن": {
+  "arabic": "الاسْم المُتَمَكِّن",
+  "translit": "al-ism al-mutamakkin",
+  "meaning": "the firmly established noun (another name for the variable noun)",
+  "lesson": "06-munsarif"
+ },
+ "العُجْمَة": {
+  "arabic": "العُجْمَة",
+  "translit": "al-ʿujmah",
+  "meaning": "the foreign origin (a non-Arabic name)",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "الجَمْع": {
+  "arabic": "الجَمْع",
+  "translit": "al-jamʿ",
+  "meaning": "the plural (as a cause: the pattern of the furthest plurals)",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "صِيغَة مُنْتَهَى الجُمُوع": {
+  "arabic": "صِيغَة مُنْتَهَى الجُمُوع",
+  "translit": "ṣīghat muntahā al-jumūʿ",
+  "meaning": "the pattern of the furthest plurals (مَسَاجِد، مَصَابِيح)",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "التَّرْكِيب": {
+  "arabic": "التَّرْكِيب",
+  "translit": "at-tarkīb",
+  "meaning": "compounding of two words into a single name",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "الأَلِف وَالنُّون الزَّائِدَتَان": {
+  "arabic": "الأَلِف وَالنُّون الزَّائِدَتَان",
+  "translit": "al-alif wa-n-nūn az-zāʾidatān",
+  "meaning": "the added alif and nūn",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "وَزْن الفِعْل": {
+  "arabic": "وَزْن الفِعْل",
+  "translit": "wazn al-fiʿl",
+  "meaning": "the verb's weight (a noun pattern specific to the verb)",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "نُكِّرَ": {
+  "arabic": "نُكِّرَ",
+  "translit": "nukkira",
+  "meaning": "made indefinite",
+  "lesson": "07-tatimmat-asbab"
+ },
+ "المَرْفُوعَات": {
+  "arabic": "المَرْفُوعَات",
+  "translit": "al-marfūʿāt",
+  "meaning": "the nouns in rafʿ (eight kinds)",
+  "lesson": "08-fail-naib"
+ },
+ "الفَاعِل": {
+  "arabic": "الفَاعِل",
+  "translit": "al-fāʿil",
+  "meaning": "the doer: a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it",
+  "lesson": "08-fail-naib"
+ },
+ "نَائِب الفَاعِل": {
+  "arabic": "نَائِب الفَاعِل",
+  "translit": "nāʾib al-fāʿil",
+  "meaning": "the deputy of the doer: an object whose doer is deleted and which stands in its place",
+  "lesson": "08-fail-naib"
+ },
+ "مَفْعُولُ مَا لَمْ يُسَمَّ فَاعِلُهُ": {
+  "arabic": "مَفْعُولُ مَا لَمْ يُسَمَّ فَاعِلُهُ",
+  "translit": "mafʿūl mā lam yusamma fāʿiluh",
+  "meaning": "the book's full name for the deputy: the object whose doer is not named",
+  "lesson": "08-fail-naib"
+ },
+ "المَفْعُول بِهِ": {
+  "arabic": "المَفْعُول بِهِ",
+  "translit": "al-mafʿūl bihi",
+  "meaning": "the direct object",
+  "lesson": "08-fail-naib"
+ },
+ "مُظْهَر": {
+  "arabic": "مُظْهَر",
+  "translit": "muẓhar",
+  "meaning": "overt (a noun that is written out)",
+  "lesson": "08-fail-naib"
+ },
+ "ضَمِير بَارِز": {
+  "arabic": "ضَمِير بَارِز",
+  "translit": "ḍamīr bāriz",
+  "meaning": "a pronoun that shows in the word (ضَرَبْتُ)",
+  "lesson": "08-fail-naib"
+ },
+ "ضَمِير مُسْتَتِر": {
+  "arabic": "ضَمِير مُسْتَتِر",
+  "translit": "ḍamīr mustatir",
+  "meaning": "a pronoun hidden in the verb (زَيْدٌ ذَهَبَ)",
+  "lesson": "08-fail-naib"
+ },
+ "المُؤَنَّث الحَقِيقِيّ": {
+  "arabic": "المُؤَنَّث الحَقِيقِيّ",
+  "translit": "al-muʾannath al-ḥaqīqī",
+  "meaning": "the real feminine: what has a male counterpart among animals",
+  "lesson": "08-fail-naib"
+ },
+ "المُؤَنَّث غَيْر الحَقِيقِيّ": {
+  "arabic": "المُؤَنَّث غَيْر الحَقِيقِيّ",
+  "translit": "al-muʾannath ghayr al-ḥaqīqī",
+  "meaning": "the non-real feminine (such as الشَّمْس)",
+  "lesson": "08-fail-naib"
+ },
+ "القَرِينَة": {
+  "arabic": "القَرِينَة",
+  "translit": "al-qarīnah",
+  "meaning": "the contextual clue that removes doubt",
+  "lesson": "08-fail-naib"
+ },
+ "اللَّبْس": {
+  "arabic": "اللَّبْس",
+  "translit": "al-labs",
+  "meaning": "confusion between doer and object",
+  "lesson": "08-fail-naib"
+ },
+ "الفِعْل المَجْهُول": {
+  "arabic": "الفِعْل المَجْهُول",
+  "translit": "al-fiʿl al-majhūl",
+  "meaning": "the passive verb",
+  "lesson": "08-fail-naib"
+ },
+ "التَّنَازُع": {
+  "arabic": "التَّنَازُع",
+  "translit": "at-tanāzuʿ",
+  "meaning": "conflict: two verbs each wanting to govern the same noun",
+  "lesson": "09-tanazu"
+ },
+ "تَنَازُع الفِعْلَيْنِ": {
+  "arabic": "تَنَازُع الفِعْلَيْنِ",
+  "translit": "tanāzuʿ al-fiʿlayn",
+  "meaning": "the conflict of two verbs over one overt noun after them",
+  "lesson": "09-tanazu"
+ },
+ "إِعْمَال الفِعْل الأَوَّل": {
+  "arabic": "إِعْمَال الفِعْل الأَوَّل",
+  "translit": "iʿmāl al-fiʿl al-awwal",
+  "meaning": "letting the first verb govern the noun (the Kufan choice)",
+  "lesson": "09-tanazu"
+ },
+ "إِعْمَال الفِعْل الثَّانِي": {
+  "arabic": "إِعْمَال الفِعْل الثَّانِي",
+  "translit": "iʿmāl al-fiʿl ath-thānī",
+  "meaning": "letting the second verb govern the noun (the Basran choice)",
+  "lesson": "09-tanazu"
+ },
+ "المُتَوَافِقَان": {
+  "arabic": "المُتَوَافِقَان",
+  "translit": "al-mutawāfiqān",
+  "meaning": "the two verbs that agree: both ask for the same role",
+  "lesson": "09-tanazu"
+ },
+ "المُتَخَالِفَان": {
+  "arabic": "المُتَخَالِفَان",
+  "translit": "al-mutakhālifān",
+  "meaning": "the two verbs that differ: they ask for different roles",
+  "lesson": "09-tanazu"
+ },
+ "الإِضْمَار قَبْلَ الذِّكْر": {
+  "arabic": "الإِضْمَار قَبْلَ الذِّكْر",
+  "translit": "al-iḍmār qabla adh-dhikr",
+  "meaning": "a pronoun before its noun is mentioned",
+  "lesson": "09-tanazu"
+ },
+ "أَفْعَال القُلُوب": {
+  "arabic": "أَفْعَال القُلُوب",
+  "translit": "afʿāl al-qulūb",
+  "meaning": "verbs of the heart (such as حَسِبَ, to suppose)",
+  "lesson": "09-tanazu"
+ },
+ "المُبْتَدَأ": {
+  "arabic": "المُبْتَدَأ",
+  "translit": "al-mubtadaʾ",
+  "meaning": "the subject of the nominal sentence: the noun attributed to",
+  "lesson": "10-mubtada-khabar"
+ },
+ "الخَبَر": {
+  "arabic": "الخَبَر",
+  "translit": "al-khabar",
+  "meaning": "the predicate of the nominal sentence: what is attributed to the mubtadaʾ",
+  "lesson": "10-mubtada-khabar"
+ },
+ "الابْتِدَاء": {
+  "arabic": "الابْتِدَاء",
+  "translit": "al-ibtidāʾ",
+  "meaning": "the abstract operator that raises mubtadaʾ and khabar: their being free of verbal operators",
+  "lesson": "10-mubtada-khabar"
+ },
+ "العَوَامِل اللَّفْظِيَّة": {
+  "arabic": "العَوَامِل اللَّفْظِيَّة",
+  "translit": "al-ʿawāmil al-lafẓiyyah",
+  "meaning": "the verbal operators (heard words that govern, such as verbs and particles)",
+  "lesson": "10-mubtada-khabar"
+ },
+ "النَّكِرَة": {
+  "arabic": "النَّكِرَة",
+  "translit": "an-nakirah",
+  "meaning": "the indefinite",
+  "lesson": "10-mubtada-khabar"
+ },
+ "الظَّرْف": {
+  "arabic": "الظَّرْف",
+  "translit": "aẓ-ẓarf",
+  "meaning": "the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ)",
+  "lesson": "10-mubtada-khabar"
+ },
+ "الضَّمِير العَائِد": {
+  "arabic": "الضَّمِير العَائِد",
+  "translit": "aḍ-ḍamīr al-ʿāʾid",
+  "meaning": "the pronoun that returns to the mubtadaʾ from a clause that is its khabar",
+  "lesson": "10-mubtada-khabar"
+ },
+ "خَبَر إِنَّ": {
+  "arabic": "خَبَر إِنَّ",
+  "translit": "khabar inna",
+  "meaning": "the predicate left in rafʿ after إِنَّ or one of its sisters",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "الحُرُوف المُشَبَّهَة بِالفِعْل": {
+  "arabic": "الحُرُوف المُشَبَّهَة بِالفِعْل",
+  "translit": "al-ḥurūf al-mushabbahah bil-fiʿl",
+  "meaning": "the particles resembling verbs (إِنَّ and its sisters)",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "اسْم إِنَّ": {
+  "arabic": "اسْم إِنَّ",
+  "translit": "ism inna",
+  "meaning": "the subject after إِنَّ, now in naṣb",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "اسْم كَانَ": {
+  "arabic": "اسْم كَانَ",
+  "translit": "ism kāna",
+  "meaning": "the subject after كَانَ or its sisters, now in rafʿ",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "خَبَر كَانَ": {
+  "arabic": "خَبَر كَانَ",
+  "translit": "khabar kāna",
+  "meaning": "the predicate after كَانَ or its sisters, now in naṣb",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "الأَفْعَال النَّاقِصَة": {
+  "arabic": "الأَفْعَال النَّاقِصَة",
+  "translit": "al-afʿāl an-nāqiṣah",
+  "meaning": "the defective verbs (كَانَ and its sisters): they take a subject and a predicate",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "اسْم مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ": {
+  "arabic": "اسْم مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ",
+  "translit": "ism mā wa lā al-mushabbahatayn bi-laysa",
+  "meaning": "the subject after مَا and لَا when they resemble لَيْسَ",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "خَبَر لَا لِنَفْيِ الجِنْس": {
+  "arabic": "خَبَر لَا لِنَفْيِ الجِنْس",
+  "translit": "khabar lā li-nafy al-jins",
+  "meaning": "the predicate after لَا that denies the whole class",
+  "lesson": "11-baqiyyat-marfuat"
+ },
+ "المَنْصُوبَات": {
+  "arabic": "المَنْصُوبَات",
+  "translit": "al-manṣūbāt",
+  "meaning": "the nouns in naṣb (twelve kinds)",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "المَفْعُول المُطْلَق": {
+  "arabic": "المَفْعُول المُطْلَق",
+  "translit": "al-mafʿūl al-muṭlaq",
+  "meaning": "the absolute object: a verbal noun with the sense of a verb mentioned before it",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "المَصْدَر": {
+  "arabic": "المَصْدَر",
+  "translit": "al-maṣdar",
+  "meaning": "the verbal noun (ضَرْبًا, جُلُوسًا)",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "التَّأْكِيد": {
+  "arabic": "التَّأْكِيد",
+  "translit": "at-taʾkīd",
+  "meaning": "emphasis: confirming a meaning (the first purpose of the absolute object; also the follower of lesson 22)",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "بَيَان النَّوْع": {
+  "arabic": "بَيَان النَّوْع",
+  "translit": "bayān an-nawʿ",
+  "meaning": "showing the kind of the act",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "بَيَان العَدَد": {
+  "arabic": "بَيَان العَدَد",
+  "translit": "bayān al-ʿadad",
+  "meaning": "showing the number of times",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "السَّمَاعِيّ": {
+  "arabic": "السَّمَاعِيّ",
+  "translit": "as-samāʿī",
+  "meaning": "restricted to what is heard from the Arabs (Ḥ p.48)",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "القِيَاسِيّ": {
+  "arabic": "القِيَاسِيّ",
+  "translit": "al-qiyāsī",
+  "meaning": "following a rule",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "التَّحْذِير": {
+  "arabic": "التَّحْذِير",
+  "translit": "at-taḥdhīr",
+  "meaning": "warning: the second place where the object's verb is dropped (إِيَّاكَ وَالأَسَدَ)",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "الاشْتِغَال": {
+  "arabic": "الاشْتِغَال",
+  "translit": "al-ishtighāl",
+  "meaning": "the verb's being busy with the noun's pronoun instead of the noun itself (Bu question 8)",
+  "lesson": "12-maful-mutlaq-bih"
+ },
+ "المُنَادَى": {
+  "arabic": "المُنَادَى",
+  "translit": "al-munādā",
+  "meaning": "the vocative: a noun called by a particle of calling that is pronounced",
+  "lesson": "13-munada"
+ },
+ "حَرْف النِّدَاء": {
+  "arabic": "حَرْف النِّدَاء",
+  "translit": "ḥarf an-nidāʾ",
+  "meaning": "the particle of calling (يَا، أَيَا، هَيَا، أَيْ، الهَمْزَة المَفْتُوحَة)",
+  "lesson": "13-munada"
+ },
+ "المُفْرَد المَعْرِفَة": {
+  "arabic": "المُفْرَد المَعْرِفَة",
+  "translit": "al-mufrad al-maʿrifah",
+  "meaning": "the single definite noun (not annexed): it is built on the sign of rafʿ",
+  "lesson": "13-munada"
+ },
+ "المُضَاف": {
+  "arabic": "المُضَاف",
+  "translit": "al-muḍāf",
+  "meaning": "the first noun of an annexation",
+  "lesson": "13-munada"
+ },
+ "المُشَابِه لِلمُضَاف": {
+  "arabic": "المُشَابِه لِلمُضَاف",
+  "translit": "al-mushābih lil-muḍāf",
+  "meaning": "the noun resembling the annexed (يَا طَالِعًا جَبَلًا)",
+  "lesson": "13-munada"
+ },
+ "النَّكِرَة غَيْر المَقْصُودَة": {
+  "arabic": "النَّكِرَة غَيْر المَقْصُودَة",
+  "translit": "an-nakirah ghayr al-maqṣūdah",
+  "meaning": "the indefinite not aimed at a particular person",
+  "lesson": "13-munada"
+ },
+ "لَام الاسْتِغَاثَة": {
+  "arabic": "لَام الاسْتِغَاثَة",
+  "translit": "lām al-istighāthah",
+  "meaning": "the lām of calling for help (يَا لَزَيْدٍ)",
+  "lesson": "13-munada"
+ },
+ "التَّرْخِيم": {
+  "arabic": "التَّرْخِيم",
+  "translit": "at-tarkhīm",
+  "meaning": "shortening the vocative by dropping its end, for lightness",
+  "lesson": "13-munada"
+ },
+ "المَنْدُوب": {
+  "arabic": "المَنْدُوب",
+  "translit": "al-mandūb",
+  "meaning": "the lamented one: the one lamented with يَا or وَا",
+  "lesson": "13-munada"
+ },
+ "المَفْعُول فِيهِ": {
+  "arabic": "المَفْعُول فِيهِ",
+  "translit": "al-mafʿūl fīhi",
+  "meaning": "the object \"in it\": the noun in which the doer's act took place, of time or place; also called ẓarf",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "المُبْهَم": {
+  "arabic": "المُبْهَم",
+  "translit": "al-mubham",
+  "meaning": "the vague: a time or place with no fixed limit (دَهْر، حِين، خَلْفَكَ)",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "المَحْدُود": {
+  "arabic": "المَحْدُود",
+  "translit": "al-maḥdūd",
+  "meaning": "the limited: a time or place with a fixed limit (يَوْم، لَيْلَة، فِي الدَّارِ)",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "المَفْعُول لَهُ": {
+  "arabic": "المَفْعُول لَهُ",
+  "translit": "al-mafʿūl lahu",
+  "meaning": "the object \"for it\": the noun for whose sake the verb before it happens",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "المَفْعُول مَعَهُ": {
+  "arabic": "المَفْعُول مَعَهُ",
+  "translit": "al-mafʿūl maʿahu",
+  "meaning": "the object \"with it\": a noun after the wāw that means «with», for its being together with the object of the verb",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "وَاو المَعِيَّة": {
+  "arabic": "وَاو المَعِيَّة",
+  "translit": "wāw al-maʿiyyah",
+  "meaning": "the wāw of accompaniment (it means مَعَ)",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "العَطْف": {
+  "arabic": "العَطْف",
+  "translit": "al-ʿaṭf",
+  "meaning": "joining a noun to what precedes it, so that it follows its case",
+  "lesson": "14-maful-fih-lahu-maahu"
+ },
+ "الحَال": {
+  "arabic": "الحَال",
+  "translit": "al-ḥāl",
+  "meaning": "the circumstantial adverb: a word that shows the state of the doer, of the direct object, or of both",
+  "lesson": "15-hal"
+ },
+ "ذُو الحَال": {
+  "arabic": "ذُو الحَال",
+  "translit": "dhū al-ḥāl",
+  "meaning": "the owner of the state: the noun whose state the ḥāl shows",
+  "lesson": "15-hal"
+ },
+ "مَعْنَى الفِعْل": {
+  "arabic": "مَعْنَى الفِعْل",
+  "translit": "maʿnā al-fiʿl",
+  "meaning": "the sense of a verb in a word that is not a verb (such as the demonstrative in هَذَا زَيْدٌ قَائِمًا)",
+  "lesson": "15-hal"
+ },
+ "الفَاعِل المَعْنَوِيّ": {
+  "arabic": "الفَاعِل المَعْنَوِيّ",
+  "translit": "al-fāʿil al-maʿnawī",
+  "meaning": "the doer in meaning: a noun whose doer is understood from a hidden verb (زَيْدٌ فِي الدَّارِ قَائِمًا)",
+  "lesson": "15-hal"
+ },
+ "الصِّفَة": {
+  "arabic": "الصِّفَة",
+  "translit": "aṣ-ṣifah",
+  "meaning": "the adjective (the word that describes a noun)",
+  "lesson": "15-hal"
+ },
+ "التَّمْيِيز": {
+  "arabic": "التَّمْيِيز",
+  "translit": "at-tamyīz",
+  "meaning": "the specifier: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation",
+  "lesson": "16-tamyiz"
+ },
+ "المُمَيَّز": {
+  "arabic": "المُمَيَّز",
+  "translit": "al-mumayyaz",
+  "meaning": "the specified: the word whose ambiguity the tamyīz removes (عِشْرُونَ in عِشْرُونَ دِرْهَمًا)",
+  "lesson": "16-tamyiz"
+ },
+ "الإِبْهَام": {
+  "arabic": "الإِبْهَام",
+  "translit": "al-ibhām",
+  "meaning": "ambiguity",
+  "lesson": "16-tamyiz"
+ },
+ "المِقْدَار": {
+  "arabic": "المِقْدَار",
+  "translit": "al-miqdār",
+  "meaning": "the measure (a number, a measure of capacity, of weight or of area)",
+  "lesson": "16-tamyiz"
+ },
+ "الكَيْل": {
+  "arabic": "الكَيْل",
+  "translit": "al-kayl",
+  "meaning": "measure of capacity (قَفِيزَانِ بُرًّا)",
+  "lesson": "16-tamyiz"
+ },
+ "الوَزْن": {
+  "arabic": "الوَزْن",
+  "translit": "al-wazn",
+  "meaning": "weight (مَنَوَانِ سَمْنًا)",
+  "lesson": "16-tamyiz"
+ },
+ "المِسَاحَة": {
+  "arabic": "المِسَاحَة",
+  "translit": "al-misāḥah",
+  "meaning": "area (جَرِيبَانِ قُطْنًا)",
+  "lesson": "16-tamyiz"
+ },
+ "النِّسْبَة": {
+  "arabic": "النِّسْبَة",
+  "translit": "an-nisbah",
+  "meaning": "the relation inside a sentence (in طَابَ زَيْدٌ: what is it about Zayd that is good?)",
+  "lesson": "16-tamyiz"
+ },
+ "المُسْتَثْنَى": {
+  "arabic": "المُسْتَثْنَى",
+  "translit": "al-mustathná",
+  "meaning": "the excepted noun: a word mentioned after إِلَّا or its sisters, so that it is known that what was said of the words before is not ascribed to it",
+  "lesson": "17-mustathna"
+ },
+ "المُسْتَثْنَى مِنْهُ": {
+  "arabic": "المُسْتَثْنَى مِنْهُ",
+  "translit": "al-mustathná minhu",
+  "meaning": "the noun that the exception is taken from",
+  "lesson": "17-mustathna"
+ },
+ "الاسْتِثْنَاء": {
+  "arabic": "الاسْتِثْنَاء",
+  "translit": "al-istithnāʾ",
+  "meaning": "the exception: taking out what is after إِلَّا or one of its sisters from the rule of what is before",
+  "lesson": "17-mustathna"
+ },
+ "المُتَّصِل": {
+  "arabic": "المُتَّصِل",
+  "translit": "al-muttaṣil",
+  "meaning": "the connected exception: one taken out of a group by إِلَّا or its sisters",
+  "lesson": "17-mustathna"
+ },
+ "المُنْقَطِع": {
+  "arabic": "المُنْقَطِع",
+  "translit": "al-munqaṭiʿ",
+  "meaning": "the cut-off exception: one mentioned after إِلَّا that is not taken out of a group, since it is not inside the noun excepted from",
+  "lesson": "17-mustathna"
+ },
+ "الكَلَام المُوجَب": {
+  "arabic": "الكَلَام المُوجَب",
+  "translit": "al-kalām al-mūjab",
+  "meaning": "the positive sentence: a sentence with no negation, prohibition or question at its start",
+  "lesson": "17-mustathna"
+ },
+ "الكَلَام غَيْر المُوجَب": {
+  "arabic": "الكَلَام غَيْر المُوجَب",
+  "translit": "al-kalām ghayr al-mūjab",
+  "meaning": "the non-positive sentence: a sentence with negation, prohibition or a question",
+  "lesson": "17-mustathna"
+ },
+ "المُفَرَّغ": {
+  "arabic": "المُفَرَّغ",
+  "translit": "al-mufarragh",
+  "meaning": "the emptied: a noun after إِلَّا in a non-positive sentence when the noun excepted from is not mentioned; it takes its iʿrāb from the operators",
+  "lesson": "17-mustathna"
+ },
+ "البَدَل": {
+  "arabic": "البَدَل",
+  "translit": "al-badal",
+  "meaning": "the substitute: a noun that follows another and takes its case",
+  "lesson": "17-mustathna"
+ },
+ "أَخَوَات إِلَّا": {
+  "arabic": "أَخَوَات إِلَّا",
+  "translit": "akhawāt illā",
+  "meaning": "the sisters of إِلَّا: خَلَا، عَدَا، مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ، غَيْر، سِوَى، سَوَاء، حَاشَا",
+  "lesson": "17-mustathna"
+ },
+ "لَا لِنَفْيِ الجِنْس": {
+  "arabic": "لَا لِنَفْيِ الجِنْس",
+  "translit": "lā li-nafy al-jins",
+  "meaning": "the lā that denies the whole class (لَا رَجُلَ فِي الدَّارِ)",
+  "lesson": "18-baqiyyat-mansubat"
+ },
+ "المَنْصُوب بِلَا": {
+  "arabic": "المَنْصُوب بِلَا",
+  "translit": "al-manṣūb bi-lā",
+  "meaning": "the noun after the lā that denies the class: it is what is attributed to, after lā has entered",
+  "lesson": "18-baqiyyat-mansubat"
+ },
+ "خَبَر مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ": {
+  "arabic": "خَبَر مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ",
+  "translit": "khabar mā wa lā al-mushabbahatayn bi-laysa",
+  "meaning": "the predicate after مَا and لَا when they resemble لَيْسَ, now in naṣb",
+  "lesson": "18-baqiyyat-mansubat"
+ },
+ "النَّكِرَة المُفْرَدَة": {
+  "arabic": "النَّكِرَة المُفْرَدَة",
+  "translit": "an-nakirah al-mufradah",
+  "meaning": "the single indefinite (not annexed and not resembling the annexed)",
+  "lesson": "18-baqiyyat-mansubat"
+ },
+ "الحِجَاز": {
+  "arabic": "الحِجَاز",
+  "translit": "al-ḥijāz",
+  "meaning": "the Hijaz: the dialect of its people makes مَا and لَا work like لَيْسَ",
+  "lesson": "18-baqiyyat-mansubat"
+ },
+ "بَنُو تَمِيم": {
+  "arabic": "بَنُو تَمِيم",
+  "translit": "banū tamīm",
+  "meaning": "the tribe of Tamīm: it does not make مَا and لَا work",
+  "lesson": "18-baqiyyat-mansubat"
+ },
+ "المَجْرُورَات": {
+  "arabic": "المَجْرُورَات",
+  "translit": "al-majrūrāt",
+  "meaning": "the nouns in jarr: the muḍāf ilayhi only",
+  "lesson": "19-majrurat"
+ },
+ "المُضَاف إِلَيْهِ": {
+  "arabic": "المُضَاف إِلَيْهِ",
+  "translit": "al-muḍāf ilayhi",
+  "meaning": "the noun in jarr: every noun to which something is ascribed by a preposition pronounced, or understood",
+  "lesson": "19-majrurat"
+ },
+ "جَارّ وَمَجْرُور": {
+  "arabic": "جَارّ وَمَجْرُور",
+  "translit": "jārr wa-majrūr",
+  "meaning": "the preposition and the noun in jarr (مَرَرْتُ بِزَيْدٍ)",
+  "lesson": "19-majrurat"
+ },
+ "الإِضَافَة المَعْنَوِيَّة": {
+  "arabic": "الإِضَافَة المَعْنَوِيَّة",
+  "translit": "al-iḍāfah al-maʿnawiyyah",
+  "meaning": "annexation in meaning: the first noun is not an adjective annexed to what it governs; it gives definiteness or specification",
+  "lesson": "19-majrurat"
+ },
+ "الإِضَافَة اللَّفْظِيَّة": {
+  "arabic": "الإِضَافَة اللَّفْظِيَّة",
+  "translit": "al-iḍāfah al-lafẓiyyah",
+  "meaning": "annexation in wording: the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lightness in the wording",
+  "lesson": "19-majrurat"
+ },
+ "التَّعْرِيف": {
+  "arabic": "التَّعْرِيف",
+  "translit": "at-taʿrīf",
+  "meaning": "making definite",
+  "lesson": "19-majrurat"
+ },
+ "التَّخْصِيص": {
+  "arabic": "التَّخْصِيص",
+  "translit": "at-takhṣīṣ",
+  "meaning": "specification (reducing the commonness of an indefinite)",
+  "lesson": "19-majrurat"
+ },
+ "التَّخْفِيف": {
+  "arabic": "التَّخْفِيف",
+  "translit": "at-takhfīf",
+  "meaning": "lightness (in the wording)",
+  "lesson": "19-majrurat"
+ },
+ "التَّابِع": {
+  "arabic": "التَّابِع",
+  "translit": "at-tābiʿ",
+  "meaning": "the follower: every second word that takes the case of the word before it, from one respect; also, a noun whose case follows the case of what precedes it",
+  "lesson": "20-nat"
+ },
+ "المَتْبُوع": {
+  "arabic": "المَتْبُوع",
+  "translit": "al-matbūʿ",
+  "meaning": "the followed: the word whose case the follower takes",
+  "lesson": "20-nat"
+ },
+ "التَّوَابِع": {
+  "arabic": "التَّوَابِع",
+  "translit": "at-tawābiʿ",
+  "meaning": "the followers: five kinds (النَّعْت، العَطْف بِالحُرُوف، التَّأْكِيد، البَدَل، عَطْف البَيَان)",
+  "lesson": "20-nat"
+ },
+ "النَّعْت": {
+  "arabic": "النَّعْت",
+  "translit": "an-naʿt",
+  "meaning": "the adjective-follower: a follower that shows a meaning in the word it follows, or in what belongs to it; it is also called صِفَة",
+  "lesson": "20-nat"
+ },
+ "المَنْعُوت": {
+  "arabic": "المَنْعُوت",
+  "translit": "al-manʿūt",
+  "meaning": "the described noun: the noun that the naʿt describes",
+  "lesson": "20-nat"
+ },
+ "التَّوْضِيح": {
+  "arabic": "التَّوْضِيح",
+  "translit": "at-tawḍīḥ",
+  "meaning": "clarifying: the use of the naʿt when both words are definite",
+  "lesson": "20-nat"
+ },
+ "العَطْف بِالحَرْف": {
+  "arabic": "العَطْف بِالحَرْف",
+  "translit": "al-ʿaṭf bil-ḥarf",
+  "meaning": "the conjunction with a particle: a follower to which is ascribed what was ascribed to the word it follows, both being intended by that ascription; it is also called عَطْف النَّسَق",
+  "lesson": "21-atf-harf"
+ },
+ "عَطْف النَّسَق": {
+  "arabic": "عَطْف النَّسَق",
+  "translit": "ʿaṭf an-nasaq",
+  "meaning": "another name of العَطْف بِالحَرْف",
+  "lesson": "21-atf-harf"
+ },
+ "المَعْطُوف": {
+  "arabic": "المَعْطُوف",
+  "translit": "al-maʿṭūf",
+  "meaning": "the joined noun: the follower that has a particle of joining between it and the word it follows",
+  "lesson": "21-atf-harf"
+ },
+ "المَعْطُوف عَلَيْهِ": {
+  "arabic": "المَعْطُوف عَلَيْهِ",
+  "translit": "al-maʿṭūf ʿalayhi",
+  "meaning": "the noun that the joined noun follows",
+  "lesson": "21-atf-harf"
+ },
+ "حُرُوف العَطْف": {
+  "arabic": "حُرُوف العَطْف",
+  "translit": "ḥurūf al-ʿaṭf",
+  "meaning": "the particles of joining, ten in the matn: الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا، أَمْ، لَا، بَلْ، لَكِنْ (the ḥāshiyah list in lesson 21 has أَمَّا in place of إِمَّا)",
+  "lesson": "21-atf-harf"
+ },
+ "الضَّمِير المَرْفُوع المُتَّصِل": {
+  "arabic": "الضَّمِير المَرْفُوع المُتَّصِل",
+  "translit": "aḍ-ḍamīr al-marfūʿ al-muttaṣil",
+  "meaning": "the attached pronoun in rafʿ (the تُ of ضَرَبْتُ)",
+  "lesson": "21-atf-harf"
+ },
+ "الضَّمِير المُنْفَصِل": {
+  "arabic": "الضَّمِير المُنْفَصِل",
+  "translit": "aḍ-ḍamīr al-munfaṣil",
+  "meaning": "the detached pronoun (أَنَا، أَنْتَ)",
+  "lesson": "21-atf-harf"
+ },
+ "حَرْف الجَرّ": {
+  "arabic": "حَرْف الجَرّ",
+  "translit": "ḥarf al-jarr",
+  "meaning": "the preposition (مِنْ، فِي، بِ)",
+  "lesson": "21-atf-harf"
+ },
+ "التَّأْكِيد اللَّفْظِيّ": {
+  "arabic": "التَّأْكِيد اللَّفْظِيّ",
+  "translit": "at-taʾkīd al-lafẓī",
+  "meaning": "the confirmation by wording: repeating the first word itself (it is also allowed with particles)",
+  "lesson": "22-tawkid"
+ },
+ "التَّأْكِيد المَعْنَوِيّ": {
+  "arabic": "التَّأْكِيد المَعْنَوِيّ",
+  "translit": "at-taʾkīd al-maʿnawī",
+  "meaning": "the confirmation by meaning: it is done with fixed words (النَّفْس، العَيْن، كِلَا، كِلْتَا، كُلّ، أَجْمَع and its sisters)",
+  "lesson": "22-tawkid"
+ },
+ "النَّفْس وَالعَيْن": {
+  "arabic": "النَّفْس وَالعَيْن",
+  "translit": "an-nafs wal-ʿayn",
+  "meaning": "the two words نَفْس and عَيْن, used to confirm the singular, the dual and the plural, with a change of form and of pronoun",
+  "lesson": "22-tawkid"
+ },
+ "كِلَا وَكِلْتَا": {
+  "arabic": "كِلَا وَكِلْتَا",
+  "translit": "kilā wa-kiltā",
+  "meaning": "the two words for the dual only (كِلَا for the masculine, كِلْتَا for the feminine)",
+  "lesson": "22-tawkid"
+ },
+ "أَجْمَع وَأَخَوَاتهَا": {
+  "arabic": "أَجْمَع وَأَخَوَاتهَا",
+  "translit": "ajmaʿ wa-akhawātuhā",
+  "meaning": "أَجْمَع, أَكْتَع, أَبْتَع, أَبْصَع: used (with كُلّ) for what is not dual",
+  "lesson": "22-tawkid"
+ },
+ "بَدَل الكُلّ مِنَ الكُلّ": {
+  "arabic": "بَدَل الكُلّ مِنَ الكُلّ",
+  "translit": "badal al-kull min al-kull",
+  "meaning": "the substitute of the whole for the whole: what is meant is the same as what the followed word means",
+  "lesson": "23-badal-bayan"
+ },
+ "بَدَل البَعْض مِنَ الكُلّ": {
+  "arabic": "بَدَل البَعْض مِنَ الكُلّ",
+  "translit": "badal al-baʿḍ min al-kull",
+  "meaning": "the substitute of a part for the whole: what is meant is a part of what the followed word means",
+  "lesson": "23-badal-bayan"
+ },
+ "بَدَل الاشْتِمَال": {
+  "arabic": "بَدَل الاشْتِمَال",
+  "translit": "badal al-ishtimāl",
+  "meaning": "the substitute of inclusion: what is meant is something that belongs to the followed word",
+  "lesson": "23-badal-bayan"
+ },
+ "بَدَل الغَلَط": {
+  "arabic": "بَدَل الغَلَط",
+  "translit": "badal al-ghalaṭ",
+  "meaning": "the substitute of the slip: what is mentioned after a slip",
+  "lesson": "23-badal-bayan"
+ },
+ "عَطْف البَيَان": {
+  "arabic": "عَطْف البَيَان",
+  "translit": "ʿaṭf al-bayān",
+  "meaning": "the explaining conjunction: a follower that is not an adjective and makes the followed word clear; it is the better known of the two names of one thing",
+  "lesson": "23-badal-bayan"
+ },
+ "النَّكِرَة المَوْصُوفَة": {
+  "arabic": "النَّكِرَة المَوْصُوفَة",
+  "translit": "an-nakirah al-mawṣūfah",
+  "meaning": "the indefinite noun that is described (needed when an indefinite noun is substituted for a definite)",
+  "lesson": "23-badal-bayan"
+ },
+ "الاسْم المَبْنِيّ": {
+  "arabic": "الاسْم المَبْنِيّ",
+  "translit": "al-ism al-mabnī",
+  "meaning": "the built noun: a noun whose ending does not vary with the governors",
+  "lesson": "24-mudmarat"
+ },
+ "المُضْمَر": {
+  "arabic": "المُضْمَر",
+  "translit": "al-muḍmar",
+  "meaning": "the pronoun: a noun put to point to a speaker, an addressee or an absent person",
+  "lesson": "24-mudmarat"
+ },
+ "الضَّمِير": {
+  "arabic": "الضَّمِير",
+  "translit": "aḍ-ḍamīr",
+  "meaning": "the pronoun (the khulāṣah's name for al-muḍmar)",
+  "lesson": "24-mudmarat"
+ },
+ "الضَّمِير المُتَّصِل": {
+  "arabic": "الضَّمِير المُتَّصِل",
+  "translit": "aḍ-ḍamīr al-muttaṣil",
+  "meaning": "the attached pronoun: one that is not used alone",
+  "lesson": "24-mudmarat"
+ },
+ "ضَمِير الشَّأْن": {
+  "arabic": "ضَمِير الشَّأْن",
+  "translit": "ḍamīr ash-shaʾn",
+  "meaning": "the pronoun of the matter: a masculine absent pronoun that comes before a sentence which explains it",
+  "lesson": "24-mudmarat"
+ },
+ "ضَمِير القِصَّة": {
+  "arabic": "ضَمِير القِصَّة",
+  "translit": "ḍamīr al-qiṣṣah",
+  "meaning": "the pronoun of the story: a feminine absent pronoun with a sentence after it that explains it",
+  "lesson": "24-mudmarat"
+ },
+ "ضَمِير الفَصْل": {
+  "arabic": "ضَمِير الفَصْل",
+  "translit": "ḍamīr al-faṣl",
+  "meaning": "the pronoun of separation: a pronoun between the mubtadaʾ and the khabar that shows that what follows is a khabar, not an adjective",
+  "lesson": "24-mudmarat"
+ },
+ "اسْم الإِشَارَة": {
+  "arabic": "اسْم الإِشَارَة",
+  "translit": "ism al-ishārah",
+  "meaning": "the demonstrative: a noun put to point to what is pointed at",
+  "lesson": "25-ishara-mawsul"
+ },
+ "المُشَار إِلَيْهِ": {
+  "arabic": "المُشَار إِلَيْهِ",
+  "translit": "al-mushār ilayhi",
+  "meaning": "what is pointed at",
+  "lesson": "25-ishara-mawsul"
+ },
+ "هَاء التَّنْبِيه": {
+  "arabic": "هَاء التَّنْبِيه",
+  "translit": "hāʾ at-tanbīh",
+  "meaning": "the hā of alert that may be put before a demonstrative (هَذَا)",
+  "lesson": "25-ishara-mawsul"
+ },
+ "حَرْف الخِطَاب": {
+  "arabic": "حَرْف الخِطَاب",
+  "translit": "ḥarf al-khiṭāb",
+  "meaning": "the particle of address: the kāf joined to the end of a demonstrative (ذَاكَ)",
+  "lesson": "25-ishara-mawsul"
+ },
+ "الاسْم المَوْصُول": {
+  "arabic": "الاسْم المَوْصُول",
+  "translit": "al-ism al-mawṣūl",
+  "meaning": "the relative: a noun that is not a complete part of a sentence unless a clause follows it",
+  "lesson": "25-ishara-mawsul"
+ },
+ "الصِّلَة": {
+  "arabic": "الصِّلَة",
+  "translit": "aṣ-ṣilah",
+  "meaning": "the clause that completes the relative: it must be a statement",
+  "lesson": "25-ishara-mawsul"
+ },
+ "جُمْلَة خَبَرِيَّة": {
+  "arabic": "جُمْلَة خَبَرِيَّة",
+  "translit": "jumlah khabariyyah",
+  "meaning": "a statement sentence (not a command, a question or a wish)",
+  "lesson": "25-ishara-mawsul"
+ },
+ "العَائِد": {
+  "arabic": "العَائِد",
+  "translit": "al-ʿāʾid",
+  "meaning": "the word in the clause that returns to the relative (usually a pronoun)",
+  "lesson": "25-ishara-mawsul"
+ },
+ "اسْم الفِعْل": {
+  "arabic": "اسْم الفِعْل",
+  "translit": "ism al-fiʿl",
+  "meaning": "the verb-noun: a noun with the meaning of a command or a past verb",
+  "lesson": "26-asma-afal-aswat-murakkabat"
+ },
+ "فَعَالِ": {
+  "arabic": "فَعَالِ",
+  "translit": "faʿāli",
+  "meaning": "the pattern of the verb-noun with the meaning of a command, regular from the bare triliteral (نَزَالِ)",
+  "lesson": "26-asma-afal-aswat-murakkabat"
+ },
+ "اسْم الصَّوْت": {
+  "arabic": "اسْم الصَّوْت",
+  "translit": "ism aṣ-ṣawt",
+  "meaning": "the sound-word: a word with which a sound is imitated",
+  "lesson": "26-asma-afal-aswat-murakkabat"
+ },
+ "المُرَكَّب": {
+  "arabic": "المُرَكَّب",
+  "translit": "al-murakkab",
+  "meaning": "the compound: a name put together from two words with no relation between them of annexation or of predication",
+  "lesson": "26-asma-afal-aswat-murakkabat"
+ },
+ "بَعْلَبَكّ": {
+  "arabic": "بَعْلَبَكّ",
+  "translit": "baʿlabakk",
+  "meaning": "the compound name of a city, the book's example of a compound with no particle",
+  "lesson": "26-asma-afal-aswat-murakkabat"
+ },
+ "الكِنَايَات": {
+  "arabic": "الكِنَايَات",
+  "translit": "al-kināyāt",
+  "meaning": "the kināyāt: nouns that point to a vague number or a vague report",
+  "lesson": "27-kinayat"
+ },
+ "كَمْ الاسْتِفْهَامِيَّة": {
+  "arabic": "كَمْ الاسْتِفْهَامِيَّة",
+  "translit": "kam al-istifhāmiyyah",
+  "meaning": "the questioning kam: it asks about a number",
+  "lesson": "27-kinayat"
+ },
+ "كَمْ الخَبَرِيَّة": {
+  "arabic": "كَمْ الخَبَرِيَّة",
+  "translit": "kam al-khabariyyah",
+  "meaning": "the reporting kam: it states a large number",
+  "lesson": "27-kinayat"
+ },
+ "كَذَا": {
+  "arabic": "كَذَا",
+  "translit": "kadhā",
+  "meaning": "a kināyah for a vague number",
+  "lesson": "27-kinayat"
+ },
+ "كَيْتَ وَذَيْتَ": {
+  "arabic": "كَيْتَ وَذَيْتَ",
+  "translit": "kayta wa-dhayta",
+  "meaning": "the two kināyāt for a vague report",
+  "lesson": "27-kinayat"
+ },
+ "الظُّرُوف المَبْنِيَّة": {
+  "arabic": "الظُّرُوف المَبْنِيَّة",
+  "translit": "aẓ-ẓurūf al-mabniyyah",
+  "meaning": "the built adverbs: the eighth kind of built noun",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "المَقْطُوع عَنِ الإِضَافَة": {
+  "arabic": "المَقْطُوع عَنِ الإِضَافَة",
+  "translit": "al-maqṭūʿ ʿani l-iḍāfah",
+  "meaning": "an adverb whose second term of the annexation is dropped",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "الغَايَات": {
+  "arabic": "الغَايَات",
+  "translit": "al-ghāyāt",
+  "meaning": "the endpoint adverbs: قَبْلُ، بَعْدُ، فَوْقُ، تَحْتُ when cut off from the annexation",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "حَيْثُ": {
+  "arabic": "حَيْثُ",
+  "translit": "ḥaythu",
+  "meaning": "the built adverb of place, annexed to a sentence",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "إِذَا": {
+  "arabic": "إِذَا",
+  "translit": "idhā",
+  "meaning": "the built adverb for the future, with the sense of a condition; also the one of sudden surprise",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "إِذْ": {
+  "arabic": "إِذْ",
+  "translit": "idh",
+  "meaning": "the built adverb for the past",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "إِذَا الفُجَائِيَّة": {
+  "arabic": "إِذَا الفُجَائِيَّة",
+  "translit": "idhā al-fujāʾiyyah",
+  "meaning": "idhā of sudden surprise: after it the mubtadaʾ is preferred",
+  "lesson": "28-zuruf-mabniyyah-1"
+ },
+ "أَيْنَ وَأَنَّى": {
+  "arabic": "أَيْنَ وَأَنَّى",
+  "translit": "ayna wa-annā",
+  "meaning": "built adverbs of place, with the sense of a question or of a condition",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "مَتَى": {
+  "arabic": "مَتَى",
+  "translit": "matā",
+  "meaning": "the built adverb of time, for a condition or a question",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "كَيْفَ": {
+  "arabic": "كَيْفَ",
+  "translit": "kayfa",
+  "meaning": "the built word that asks about the state",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "أَيَّانَ": {
+  "arabic": "أَيَّانَ",
+  "translit": "ayyāna",
+  "meaning": "the built adverb of time, for a question only",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "مُذْ وَمُنْذُ": {
+  "arabic": "مُذْ وَمُنْذُ",
+  "translit": "mudh wa-mundhu",
+  "meaning": "built adverbs of time: the start of the period, or the whole period",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "لَدَى وَلَدُنْ": {
+  "arabic": "لَدَى وَلَدُنْ",
+  "translit": "ladā wa-ladun",
+  "meaning": "built adverbs with the sense of عِنْدَ, but needing the thing to be present",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "قَطُّ": {
+  "arabic": "قَطُّ",
+  "translit": "qaṭṭu",
+  "meaning": "the built adverb for the past after a negation",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "عَوْضُ": {
+  "arabic": "عَوْضُ",
+  "translit": "ʿawḍu",
+  "meaning": "the built adverb for the future after a negation",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "الشَّرْط": {
+  "arabic": "الشَّرْط",
+  "translit": "ash-sharṭ",
+  "meaning": "the condition: the sense of «if», with a verb in the jussive after it",
+  "lesson": "29-zuruf-mabniyyah-2"
+ },
+ "العَلَم": {
+  "arabic": "العَلَم",
+  "translit": "al-ʿalam",
+  "meaning": "the proper name: what is set for one particular thing and does not apply to others by a single imposition",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "المُبْهَمَات": {
+  "arabic": "المُبْهَمَات",
+  "translit": "al-mubhamāt",
+  "meaning": "the vague ones: the demonstratives and the relatives",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "المُعَرَّف بِاللَّام": {
+  "arabic": "المُعَرَّف بِاللَّام",
+  "translit": "al-muʿarraf bi-l-lām",
+  "meaning": "the noun made definite by الـ",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "المُعَرَّف بِالنِّدَاء": {
+  "arabic": "المُعَرَّف بِالنِّدَاء",
+  "translit": "al-muʿarraf bi-n-nidāʾ",
+  "meaning": "the noun made definite by being called (يَا رَجُلُ)",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "اسْم العَدَد": {
+  "arabic": "اسْم العَدَد",
+  "translit": "ism al-ʿadad",
+  "meaning": "the number word: a noun set to show the quantity of the units of things",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "أُصُول العَدَد": {
+  "arabic": "أُصُول العَدَد",
+  "translit": "uṣūl al-ʿadad",
+  "meaning": "the roots of number: twelve words (one to ten, مِائَة, أَلْف)",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "القِيَاس": {
+  "arabic": "القِيَاس",
+  "translit": "al-qiyās",
+  "meaning": "the regular way: for numbers, masculine without the tāʾ and feminine with it",
+  "lesson": "30-maarifah-nakirah-adad"
+ },
+ "المُمَيِّز": {
+  "arabic": "المُمَيِّز",
+  "translit": "al-mumayyiz",
+  "meaning": "the specifier: the counted noun that follows a number (the book's name here for التَّمْيِيز)",
+  "lesson": "31-adad-tamyiz"
+ },
+ "الآحَاد": {
+  "arabic": "الآحَاد",
+  "translit": "al-āḥād",
+  "meaning": "the units (one to nine)",
+  "lesson": "31-adad-tamyiz"
+ },
+ "العَشَرَات": {
+  "arabic": "العَشَرَات",
+  "translit": "al-ʿasharāt",
+  "meaning": "the tens (twenty to ninety)",
+  "lesson": "31-adad-tamyiz"
+ },
+ "المُفْرَد": {
+  "arabic": "المُفْرَد",
+  "translit": "al-mufrad",
+  "meaning": "the singular: one thing, not a dual or a plural",
+  "lesson": "31-adad-tamyiz"
+ },
+ "المَجْمُوع": {
+  "arabic": "المَجْمُوع",
+  "translit": "al-majmūʿ",
+  "meaning": "the plural",
+  "lesson": "31-adad-tamyiz"
+ },
+ "المُذَكَّر": {
+  "arabic": "المُذَكَّر",
+  "translit": "al-mudhakkar",
+  "meaning": "the masculine: what has no feminine sign, in wording or in thought",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "المُؤَنَّث": {
+  "arabic": "المُؤَنَّث",
+  "translit": "al-muʾannath",
+  "meaning": "the feminine: what has the sign of the feminine, in wording or in thought",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "عَلَامَة التَّأْنِيث": {
+  "arabic": "عَلَامَة التَّأْنِيث",
+  "translit": "ʿalāmat at-taʾnīth",
+  "meaning": "the sign of the feminine (the tāʾ, the short alif, the long alif)",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "التَّاء": {
+  "arabic": "التَّاء",
+  "translit": "at-tāʾ",
+  "meaning": "the tāʾ of the feminine (طَلْحَة)",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "المُقَدَّرَة": {
+  "arabic": "المُقَدَّرَة",
+  "translit": "al-muqaddarah",
+  "meaning": "the sign understood but not written: only the tāʾ, as in أَرْض and دَار",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "المُؤَنَّث اللَّفْظِيّ": {
+  "arabic": "المُؤَنَّث اللَّفْظِيّ",
+  "translit": "al-muʾannath al-lafẓī",
+  "meaning": "the feminine in wording only (the book's name for the non-real feminine: ظُلْمَة، عَيْن)",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "المَمْدُود": {
+  "arabic": "المَمْدُود",
+  "translit": "al-mamdūd",
+  "meaning": "the noun ending in the long alif with hamzah (قُرَّاء، حَمْرَاء)",
+  "lesson": "32-mudhakkar-muannath-muthanna"
+ },
+ "الجَمْع المُصَحَّح": {
+  "arabic": "الجَمْع المُصَحَّح",
+  "translit": "al-jamʿ al-muṣaḥḥaḥ",
+  "meaning": "the sound plural: the plural whose singular keeps its form",
+  "lesson": "33-majmu"
+ },
+ "جَمْع القِلَّة": {
+  "arabic": "جَمْع القِلَّة",
+  "translit": "jamʿ al-qillah",
+  "meaning": "the plural of fewness: the plural used for ten or less",
+  "lesson": "33-majmu"
+ },
+ "جَمْع الكَثْرَة": {
+  "arabic": "جَمْع الكَثْرَة",
+  "translit": "jamʿ al-kathrah",
+  "meaning": "the plural of abundance: the plural used for more than ten",
+  "lesson": "33-majmu"
+ },
+ "أُولُو العِلْم": {
+  "arabic": "أُولُو العِلْم",
+  "translit": "ulū al-ʿilm",
+  "meaning": "the people of knowledge (those with intellect): the sound masculine plural is only for them",
+  "lesson": "33-majmu"
+ },
+ "الحَدَث": {
+  "arabic": "الحَدَث",
+  "translit": "al-ḥadath",
+  "meaning": "the event: what the verbal noun points to, and nothing besides",
+  "lesson": "34-masdar-ism-fail-maful"
+ },
+ "اسْم الفَاعِل": {
+  "arabic": "اسْم الفَاعِل",
+  "translit": "ism al-fāʿil",
+  "meaning": "the active participle: a noun derived from a verb to show the one by whom the verb stands, in the sense of occurring",
+  "lesson": "34-masdar-ism-fail-maful"
+ },
+ "اسْم المَفْعُول": {
+  "arabic": "اسْم المَفْعُول",
+  "translit": "ism al-mafʿūl",
+  "meaning": "the passive participle: a noun derived from a transitive verb to show the one on whom the verb fell",
+  "lesson": "34-masdar-ism-fail-maful"
+ },
+ "الاعْتِمَاد": {
+  "arabic": "الاعْتِمَاد",
+  "translit": "al-iʿtimād",
+  "meaning": "reliance: the support the participle must lean on before it works like its verb",
+  "lesson": "34-masdar-ism-fail-maful"
+ },
+ "الصِّفَة المُشَبَّهَة": {
+  "arabic": "الصِّفَة المُشَبَّهَة",
+  "translit": "aṣ-ṣifah al-mushabbahah",
+  "meaning": "the adjective-like noun: a noun derived from an intransitive verb to show the one in whom the verb is fixed, in the sense of permanence",
+  "lesson": "35-sifah-mushabbahah-tafdil"
+ },
+ "الثُّبُوت": {
+  "arabic": "الثُّبُوت",
+  "translit": "ath-thubūt",
+  "meaning": "permanence (the meaning of the adjective-like noun, against occurring)",
+  "lesson": "35-sifah-mushabbahah-tafdil"
+ },
+ "اسْم التَّفْضِيل": {
+  "arabic": "اسْم التَّفْضِيل",
+  "translit": "ism at-tafḍīl",
+  "meaning": "the comparative: a noun derived from a verb to show the described as having more than another",
+  "lesson": "35-sifah-mushabbahah-tafdil"
+ },
+ "المَعْمُول": {
+  "arabic": "المَعْمُول",
+  "translit": "al-maʿmūl",
+  "meaning": "the governed word: the noun the adjective-like noun puts in rafʿ, naṣb or jarr",
+  "lesson": "35-sifah-mushabbahah-tafdil"
+ },
+ "الفِعْل المَاضِي": {
+  "arabic": "الفِعْل المَاضِي",
+  "translit": "al-fiʿl al-māḍī",
+  "meaning": "the past verb: a verb that shows a time before your time",
+  "lesson": "36-madi-mudari"
+ },
+ "حُرُوف أَتَيْنَ": {
+  "arabic": "حُرُوف أَتَيْنَ",
+  "translit": "ḥurūf ʾatayna",
+  "meaning": "the four letters (أ ت ي ن) that may stand at the start of the present verb",
+  "lesson": "36-madi-mudari"
+ },
+ "المُضَارَعَة": {
+  "arabic": "المُضَارَعَة",
+  "translit": "al-muḍāraʿah",
+  "meaning": "the resemblance of the present verb to the noun",
+  "lesson": "36-madi-mudari"
+ },
+ "لَام التَّأْكِيد": {
+  "arabic": "لَام التَّأْكِيد",
+  "translit": "lām at-taʾkīd",
+  "meaning": "the lām of emphasis (إِنَّ زَيْدًا لَيَقُومُ)",
+  "lesson": "36-madi-mudari"
+ },
+ "الرُّبَاعِيّ": {
+  "arabic": "الرُّبَاعِيّ",
+  "translit": "ar-rubāʿī",
+  "meaning": "the four-letter verb (يُدَحْرِجُ، يُخْرِجُ)",
+  "lesson": "36-madi-mudari"
+ },
+ "الجَزْم": {
+  "arabic": "الجَزْم",
+  "translit": "al-jazm",
+  "meaning": "the jussive: the third case of the present verb (a sukūn, or the dropping of a letter)",
+  "lesson": "36-madi-mudari"
+ },
+ "ثُبُوت النُّون": {
+  "arabic": "ثُبُوت النُّون",
+  "translit": "thubūt an-nūn",
+  "meaning": "the staying of the nūn: the sign of rafʿ in يَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلِينَ",
+  "lesson": "36-madi-mudari"
+ },
+ "حَذْف النُّون": {
+  "arabic": "حَذْف النُّون",
+  "translit": "ḥadhf an-nūn",
+  "meaning": "the dropping of the nūn: the sign of naṣb and jazm in those forms",
+  "lesson": "36-madi-mudari"
+ },
+ "الفِعْل النَّاقِص": {
+  "arabic": "الفِعْل النَّاقِص",
+  "translit": "al-fiʿl an-nāqiṣ",
+  "meaning": "the defective verb: a verb whose last letter is a weak letter (يَرْمِي، يَغْزُو، يَسْعَى)",
+  "lesson": "36-madi-mudari"
+ },
+ "حَذْف اللَّام": {
+  "arabic": "حَذْف اللَّام",
+  "translit": "ḥadhf al-lām",
+  "meaning": "the dropping of the last letter of the defective verb: its sign of jazm",
+  "lesson": "36-madi-mudari"
+ },
+ "العَامِل المَعْنَوِيّ": {
+  "arabic": "العَامِل المَعْنَوِيّ",
+  "translit": "al-ʿāmil al-maʿnawī",
+  "meaning": "the operator in meaning: for the raised present verb, its being free of any operator of naṣb or jazm",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "النَّوَاصِب": {
+  "arabic": "النَّوَاصِب",
+  "translit": "an-nawāṣib",
+  "meaning": "the operators of naṣb on the present verb: أَنْ، لَنْ، كَيْ، إِذَنْ، and the understood أَنْ",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "أَنْ المُقَدَّرَة": {
+  "arabic": "أَنْ المُقَدَّرَة",
+  "translit": "an al-muqaddarah",
+  "meaning": "the understood أَنْ: an أَنْ not pronounced, in seven places",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "لَام كَيْ": {
+  "arabic": "لَام كَيْ",
+  "translit": "lām kay",
+  "meaning": "the lām of «so that» (قَامَ زَيْدٌ لِيَذْهَبَ)",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "لَام الجُحُود": {
+  "arabic": "لَام الجُحُود",
+  "translit": "lām al-juḥūd",
+  "meaning": "the lām of denial (مَا كَانَ اللهُ لِيُعَذِّبَهُمْ)",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "أَنْ المُخَفَّفَة مِنَ المُثَقَّلَة": {
+  "arabic": "أَنْ المُخَفَّفَة مِنَ المُثَقَّلَة",
+  "translit": "an al-mukhaffafah min al-muthaqqalah",
+  "meaning": "the lightened أَنْ: أَنَّ made light; it does not put the verb in naṣb",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "الجَوَازِم": {
+  "arabic": "الجَوَازِم",
+  "translit": "al-jawāzim",
+  "meaning": "the operators of jazm on the present verb",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "لَام الأَمْر": {
+  "arabic": "لَام الأَمْر",
+  "translit": "lām al-amr",
+  "meaning": "the lām of the command (لِيَضْرِبْ)",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "كَلِمَات المُجَازَاة": {
+  "arabic": "كَلِمَات المُجَازَاة",
+  "translit": "kalimāt al-mujāzāh",
+  "meaning": "the words of requital: the particles and nouns that join two sentences as condition and result",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "لَمْ وَلَمَّا": {
+  "arabic": "لَمْ وَلَمَّا",
+  "translit": "lam wa-lammā",
+  "meaning": "the two negatives that turn the present verb into a negated past",
+  "lesson": "37-mudari-marfu-mansub"
+ },
+ "فِعْل الشَّرْط": {
+  "arabic": "فِعْل الشَّرْط",
+  "translit": "fiʿl ash-sharṭ",
+  "meaning": "the condition-clause: the first sentence after the word of requital",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "جَزَاء الشَّرْط": {
+  "arabic": "جَزَاء الشَّرْط",
+  "translit": "jazāʾ ash-sharṭ",
+  "meaning": "the result: the second sentence, which depends on the first",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "الفَاء فِي الجَزَاء": {
+  "arabic": "الفَاء فِي الجَزَاء",
+  "translit": "al-fāʾ fī al-jazāʾ",
+  "meaning": "the fā' of the result: a fā' that may or must join the result to the condition",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "جُمْلَة إِنْشَائِيَّة": {
+  "arabic": "جُمْلَة إِنْشَائِيَّة",
+  "translit": "jumlah inshāʾiyyah",
+  "meaning": "a sentence that is not a statement: a command, a prohibition, a question or a supplication",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "إِنْ المُقَدَّرَة": {
+  "arabic": "إِنْ المُقَدَّرَة",
+  "translit": "in al-muqaddarah",
+  "meaning": "the understood إِنْ: an «if» not pronounced, after a command, a prohibition, a question, a wish or an offer",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "التَّمَنِّي": {
+  "arabic": "التَّمَنِّي",
+  "translit": "at-tamannī",
+  "meaning": "the wish (لَيْتَ ...)",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "العَرْض": {
+  "arabic": "العَرْض",
+  "translit": "al-ʿarḍ",
+  "meaning": "the offer (أَلَا تَنْزِلْ بِنَا)",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "السَّبَبِيَّة": {
+  "arabic": "السَّبَبِيَّة",
+  "translit": "as-sababiyyah",
+  "meaning": "being a cause: the first sentence is the cause of the second",
+  "lesson": "38-kalimat-mujazah"
+ },
+ "هَمْزَة الوَصْل": {
+  "arabic": "هَمْزَة الوَصْل",
+  "translit": "hamzat al-waṣl",
+  "meaning": "the connecting hamzah: a hamzah put at the start of the command when the letter after the prefix is silent",
+  "lesson": "39-amr-majhul"
+ },
+ "المَبْنِيّ عَلَى عَلَامَةِ الجَزْمِ": {
+  "arabic": "المَبْنِيّ عَلَى عَلَامَةِ الجَزْمِ",
+  "translit": "al-mabnī ʿalā ʿalāmat al-jazm",
+  "meaning": "built on the sign of jazm: the command ends with a sukūn or with the dropping of the last letter or of the nūn",
+  "lesson": "39-amr-majhul"
+ },
+ "فِعْل مَا لَمْ يُسَمَّ فَاعِلُهُ": {
+  "arabic": "فِعْل مَا لَمْ يُسَمَّ فَاعِلُهُ",
+  "translit": "fiʿl mā lam yusamma fāʿiluhu",
+  "meaning": "the book's full name for the passive verb: the verb whose doer is not named",
+  "lesson": "39-amr-majhul"
+ },
+ "الأَجْوَف": {
+  "arabic": "الأَجْوَف",
+  "translit": "al-ajwaf",
+  "meaning": "the hollow verb: a verb whose middle letter is weak (قَالَ، بَاعَ)",
+  "lesson": "39-amr-majhul"
+ },
+ "الإِشْمَام": {
+  "arabic": "الإِشْمَام",
+  "translit": "al-ishmām",
+  "meaning": "a faint mixed sound in the passive of the hollow verb (قُيلَ، بُيعَ)",
+  "lesson": "39-amr-majhul"
+ },
+ "المُتَعَدِّي": {
+  "arabic": "المُتَعَدِّي",
+  "translit": "al-mutaʿaddī",
+  "meaning": "the transitive verb: a verb whose meaning depends on something connected to it other than the doer",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "اللَّازِم": {
+  "arabic": "اللَّازِم",
+  "translit": "al-lāzim",
+  "meaning": "the intransitive verb: a verb that is not like that (قَعَدَ زَيْدٌ)",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "الِاقْتِصَار": {
+  "arabic": "الِاقْتِصَار",
+  "translit": "al-iqtiṣār",
+  "meaning": "keeping to one of the two objects and leaving out the other",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "بَاب عَلِمْتُ": {
+  "arabic": "بَاب عَلِمْتُ",
+  "translit": "bāb ʿalimtu",
+  "meaning": "the group of ʿalimtu: verbs whose two objects cannot be kept apart",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "اليَقِين": {
+  "arabic": "اليَقِين",
+  "translit": "al-yaqīn",
+  "meaning": "certainty",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "الرُّجْحَان": {
+  "arabic": "الرُّجْحَان",
+  "translit": "ar-rujḥān",
+  "meaning": "likelihood: the stronger of two possibilities",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "الإِلْغَاء": {
+  "arabic": "الإِلْغَاء",
+  "translit": "al-ilghāʾ",
+  "meaning": "cancellation: a verb of the heart or a lightened particle does not work, in wording or in meaning",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "التَّعْلِيق": {
+  "arabic": "التَّعْلِيق",
+  "translit": "at-taʿlīq",
+  "meaning": "suspension: a verb of the heart does not work in wording but works in meaning",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "لَام الِابْتِدَاء": {
+  "arabic": "لَام الِابْتِدَاء",
+  "translit": "lām al-ibtidāʾ",
+  "meaning": "the lām of beginning: the lām put before a mubtadaʾ for emphasis (لَزَيْدٌ مُنْطَلِقٌ)",
+  "lesson": "40-lazim-mutaaddi-qulub"
+ },
+ "كَانَ النَّاقِصَة": {
+  "arabic": "كَانَ النَّاقِصَة",
+  "translit": "kāna an-nāqiṣah",
+  "meaning": "the incomplete كَانَ: it shows that its khabar was true of its ism in the past",
+  "lesson": "41-afal-naqisa"
+ },
+ "كَانَ التَّامَّة": {
+  "arabic": "كَانَ التَّامَّة",
+  "translit": "kāna at-tāmmah",
+  "meaning": "the complete كَانَ: it means «was or happened» and needs only a doer (كَانَ القِتَالُ)",
+  "lesson": "41-afal-naqisa"
+ },
+ "كَانَ الزَّائِدَة": {
+  "arabic": "كَانَ الزَّائِدَة",
+  "translit": "kāna az-zāʾidah",
+  "meaning": "the extra كَانَ: dropping it does not change the sense of the sentence",
+  "lesson": "41-afal-naqisa"
+ },
+ "حَرْف النَّفْي": {
+  "arabic": "حَرْف النَّفْي",
+  "translit": "ḥarf an-nafy",
+  "meaning": "the particle of negation (مَا, لَمْ, لَا)",
+  "lesson": "41-afal-naqisa"
+ },
+ "أَفْعَال المُقَارَبَة": {
+  "arabic": "أَفْعَال المُقَارَبَة",
+  "translit": "afʿāl al-muqārabah",
+  "meaning": "the verbs of nearness: verbs set to show that the khabar is near to its doer",
+  "lesson": "41-afal-naqisa"
+ },
+ "الرَّجَاء": {
+  "arabic": "الرَّجَاء",
+  "translit": "ar-rajāʾ",
+  "meaning": "hope (the sense of عَسَى)",
+  "lesson": "41-afal-naqisa"
+ },
+ "الحُصُول": {
+  "arabic": "الحُصُول",
+  "translit": "al-ḥuṣūl",
+  "meaning": "coming about: the khabar is close to happening (the sense of كَادَ)",
+  "lesson": "41-afal-naqisa"
+ },
+ "الشُّرُوع": {
+  "arabic": "الشُّرُوع",
+  "translit": "ash-shurūʿ",
+  "meaning": "beginning the act (the sense of طَفِقَ and its sisters)",
+  "lesson": "41-afal-naqisa"
+ },
+ "الفِعْل الجَامِد": {
+  "arabic": "الفِعْل الجَامِد",
+  "translit": "al-fiʿl al-jāmid",
+  "meaning": "the fixed verb: a verb of which only one tense is used",
+  "lesson": "41-afal-naqisa"
+ },
+ "فِعْل التَّعَجُّب": {
+  "arabic": "فِعْل التَّعَجُّب",
+  "translit": "fiʿl at-taʿajjub",
+  "meaning": "the verb of wonder: a verb set to bring about wonder",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "مَا أَفْعَلَهُ": {
+  "arabic": "مَا أَفْعَلَهُ",
+  "translit": "mā afʿalahu",
+  "meaning": "the first form of wonder (مَا أَحْسَنَ زَيْدًا)",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "أَفْعِلْ بِهِ": {
+  "arabic": "أَفْعِلْ بِهِ",
+  "translit": "afʿil bihi",
+  "meaning": "the second form of wonder (أَحْسِنْ بِزَيْدٍ)",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "فِعْل المَدْح وَالذَّمّ": {
+  "arabic": "فِعْل المَدْح وَالذَّمّ",
+  "translit": "fiʿl al-madḥ wa-adh-dhamm",
+  "meaning": "the verb of praise and blame: a verb set to bring about praise or blame",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "نِعْمَ": {
+  "arabic": "نِعْمَ",
+  "translit": "niʿma",
+  "meaning": "the verb of praise (نِعْمَ الرَّجُلُ زَيْدٌ)",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "حَبَّذَا": {
+  "arabic": "حَبَّذَا",
+  "translit": "ḥabbadhā",
+  "meaning": "the praise verb made of حَبَّ and its doer ذَا",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "بِئْسَ": {
+  "arabic": "بِئْسَ",
+  "translit": "biʾsa",
+  "meaning": "the first verb of blame (بِئْسَ الرَّجُلُ زَيْدٌ)",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "سَاءَ": {
+  "arabic": "سَاءَ",
+  "translit": "sāʾa",
+  "meaning": "the second verb of blame, used like بِئْسَ in all divisions",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "المَخْصُوص بِالمَدْح": {
+  "arabic": "المَخْصُوص بِالمَدْح",
+  "translit": "al-makhṣūṣ bi-al-madḥ",
+  "meaning": "the one praised: the name that is meant by the praise (زَيْدٌ in نِعْمَ الرَّجُلُ زَيْدٌ)",
+  "lesson": "42-taajjub-madh-dhamm"
+ },
+ "إِفْضَاء الفِعْل": {
+  "arabic": "إِفْضَاء الفِعْل",
+  "translit": "ifḍāʾ al-fiʿl",
+  "meaning": "carrying the verb, or what resembles it, across to the noun after it: the work of the preposition",
+  "lesson": "43-huruf-jarr"
+ },
+ "ابْتِدَاء الغَايَة": {
+  "arabic": "ابْتِدَاء الغَايَة",
+  "translit": "ibtidāʾ al-ghāyah",
+  "meaning": "the starting point: the use of مِنْ whose sign is that the end point fits against it",
+  "lesson": "43-huruf-jarr"
+ },
+ "انْتِهَاء الغَايَة": {
+  "arabic": "انْتِهَاء الغَايَة",
+  "translit": "intihāʾ al-ghāyah",
+  "meaning": "the end point: the use of إِلَى, and of حَتَّى when it is like إِلَى",
+  "lesson": "43-huruf-jarr"
+ },
+ "التَّبْيِين": {
+  "arabic": "التَّبْيِين",
+  "translit": "at-tabyīn",
+  "meaning": "the explaining use: the use of مِنْ whose sign is that الَّذِي can stand in its place",
+  "lesson": "43-huruf-jarr"
+ },
+ "التَّبْعِيض": {
+  "arabic": "التَّبْعِيض",
+  "translit": "at-tabʿīḍ",
+  "meaning": "the partitive use: the use of مِنْ whose sign is that the word بَعْض can stand in its place",
+  "lesson": "43-huruf-jarr"
+ },
+ "زَائِدَة": {
+  "arabic": "زَائِدَة",
+  "translit": "zāʾidah",
+  "meaning": "extra: a particle whose dropping does not spoil the meaning",
+  "lesson": "43-huruf-jarr"
+ },
+ "الظَّرْفِيَّة": {
+  "arabic": "الظَّرْفِيَّة",
+  "translit": "aẓ-ẓarfiyyah",
+  "meaning": "containment: the use of فِي, for a thing being in what holds it",
+  "lesson": "43-huruf-jarr"
+ },
+ "الإِلْصَاق": {
+  "arabic": "الإِلْصَاق",
+  "translit": "al-ilṣāq",
+  "meaning": "adhesion: the use of بِ for one thing sticking to another, in fact or in figure (بِهِ دَاءٌ، مَرَرْتُ بِزَيْدٍ)",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "الاسْتِعَانَة": {
+  "arabic": "الاسْتِعَانَة",
+  "translit": "al-istiʿānah",
+  "meaning": "the use of a tool: the use of بِ shown by كَتَبْتُ بِالقَلَمِ",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "التَّعْلِيل": {
+  "arabic": "التَّعْلِيل",
+  "translit": "at-taʿlīl",
+  "meaning": "giving the reason: the use of a particle to say why (ضَرَبْتُهُ لِلتَّأْدِيبِ)",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "المُصَاحَبَة": {
+  "arabic": "المُصَاحَبَة",
+  "translit": "al-muṣāḥabah",
+  "meaning": "accompaniment: the use of بِ shown by اشْتَرَيْتُ الفَرَسَ بِسَرْجِهِ",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "المُقَابَلَة": {
+  "arabic": "المُقَابَلَة",
+  "translit": "al-muqābalah",
+  "meaning": "exchange: the use of بِ shown by بِعْتُ هَذَا بِذَاكَ",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "التَّعْدِيَة": {
+  "arabic": "التَّعْدِيَة",
+  "translit": "at-taʿdiyah",
+  "meaning": "carrying across: the use of بِ shown by ذَهَبْتُ بِزَيْدٍ",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "الاخْتِصَاص": {
+  "arabic": "الاخْتِصَاص",
+  "translit": "al-ikhtiṣāṣ",
+  "meaning": "specification: the use of لِ shown by المَالُ لِزَيْدٍ",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "رُبَّ": {
+  "arabic": "رُبَّ",
+  "translit": "rubba",
+  "meaning": "the preposition of fewness: it takes the head of the sentence and enters an indefinite noun that is described",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "التَّقْلِيل": {
+  "arabic": "التَّقْلِيل",
+  "translit": "at-taqlīl",
+  "meaning": "fewness: the sense of رُبَّ, as the reporting كَمْ is for plenty",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "مَا الكَافَّة": {
+  "arabic": "مَا الكَافَّة",
+  "translit": "mā al-kāffah",
+  "meaning": "the restraining mā: a mā joined to a particle that stops it from governing, so that it can enter a sentence",
+  "lesson": "44-tatimmat-huruf-jarr"
+ },
+ "وَاو رُبَّ": {
+  "arabic": "وَاو رُبَّ",
+  "translit": "wāw rubba",
+  "meaning": "the wāw that begins a speech and has the sense of رُبَّ",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "وَاو القَسَم": {
+  "arabic": "وَاو القَسَم",
+  "translit": "wāw al-qasam",
+  "meaning": "the oath-wāw: it is confined to the apparent noun (وَاللهِ)",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "تَاء القَسَم": {
+  "arabic": "تَاء القَسَم",
+  "translit": "tāʾ al-qasam",
+  "meaning": "the oath-tāʾ: it is confined to the name of God alone (تَاللهِ)",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "بَاء القَسَم": {
+  "arabic": "بَاء القَسَم",
+  "translit": "bāʾ al-qasam",
+  "meaning": "the oath-bāʾ: it enters the apparent noun and the pronoun (بِاللهِ، بِكَ)",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "جَوَاب القَسَم": {
+  "arabic": "جَوَاب القَسَم",
+  "translit": "jawāb al-qasam",
+  "meaning": "the answer to the oath: the sentence sworn to, also called المُقْسَم عَلَيْهَا",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "المُجَاوَزَة": {
+  "arabic": "المُجَاوَزَة",
+  "translit": "al-mujāwazah",
+  "meaning": "passing beyond: the use of عَنْ shown by رَمَيْتُ السَّهْمَ عَنِ القَوْسِ",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "الاسْتِعْلَاء": {
+  "arabic": "الاسْتِعْلَاء",
+  "translit": "al-istiʿlāʾ",
+  "meaning": "rising on: the use of عَلَى shown by زَيْدٌ عَلَى السَّطْحِ",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "التَّشْبِيه": {
+  "arabic": "التَّشْبِيه",
+  "translit": "at-tashbīh",
+  "meaning": "comparison: the use of الكَاف shown by زَيْدٌ كَعَمْرٍو",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "خَلَا وَعَدَا وَحَاشَا": {
+  "arabic": "خَلَا وَعَدَا وَحَاشَا",
+  "translit": "khalā wa-ʿadā wa-ḥāshā",
+  "meaning": "the three words of exception",
+  "lesson": "45-baqiyyat-huruf-jarr"
+ },
+ "إِنَّ المَكْسُورَة": {
+  "arabic": "إِنَّ المَكْسُورَة",
+  "translit": "inna al-maksūrah",
+  "meaning": "the kasrah إِنَّ: it does not change the meaning of the sentence but confirms it",
+  "lesson": "46-huruf-mushabbaha-bil-fil"
+ },
+ "أَنَّ المَفْتُوحَة": {
+  "arabic": "أَنَّ المَفْتُوحَة",
+  "translit": "anna al-maftūḥah",
+  "meaning": "the fatḥah أَنَّ: with its noun and predicate it is in the sense of a single noun",
+  "lesson": "46-huruf-mushabbaha-bil-fil"
+ },
+ "العَطْف عَلَى المَحَلّ وَاللَّفْظ": {
+  "arabic": "العَطْف عَلَى المَحَلّ وَاللَّفْظ",
+  "translit": "al-ʿaṭf ʿalā al-maḥall wa-al-lafẓ",
+  "meaning": "joining to the place or to the form: the joined noun may follow the place (rafʿ) or the form (naṣb) of the noun of إِنَّ",
+  "lesson": "46-huruf-mushabbaha-bil-fil"
+ },
+ "إِنْ المُخَفَّفَة": {
+  "arabic": "إِنْ المُخَفَّفَة",
+  "translit": "in al-mukhaffafah",
+  "meaning": "the lightened إِنْ: the kasrah إِنَّ made light; the lām is required in its predicate",
+  "lesson": "47-baqiyyat-huruf-mushabbaha"
+ },
+ "أَنْ المُخَفَّفَة": {
+  "arabic": "أَنْ المُخَفَّفَة",
+  "translit": "an al-mukhaffafah",
+  "meaning": "the lightened أَنْ: the fatḥah أَنَّ made light; it must work in a hidden pronoun of the matter",
+  "lesson": "47-baqiyyat-huruf-mushabbaha"
+ },
+ "لَام الخَبَر": {
+  "arabic": "لَام الخَبَر",
+  "translit": "lām al-khabar",
+  "meaning": "the lām put on the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ)",
+  "lesson": "47-baqiyyat-huruf-mushabbaha"
+ },
+ "كَأَنَّ": {
+  "arabic": "كَأَنَّ",
+  "translit": "kaʾanna",
+  "meaning": "the particle of comparison, made of the kāf of comparison and إِنَّ",
+  "lesson": "47-baqiyyat-huruf-mushabbaha"
+ },
+ "الاسْتِدْرَاك": {
+  "arabic": "الاسْتِدْرَاك",
+  "translit": "al-istidrāk",
+  "meaning": "the correcting: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the joining لَكِنْ",
+  "lesson": "47-baqiyyat-huruf-mushabbaha"
+ },
+ "التَّرَجِّي": {
+  "arabic": "التَّرَجِّي",
+  "translit": "at-tarajjī",
+  "meaning": "the hope: the sense of لَعَلَّ",
+  "lesson": "47-baqiyyat-huruf-mushabbaha"
+ },
+ "الجَمْع مُطْلَقًا": {
+  "arabic": "الجَمْع مُطْلَقًا",
+  "translit": "al-jamʿ muṭlaqan",
+  "meaning": "joining with no condition of order: the use of الوَاو",
+  "lesson": "48-huruf-atf"
+ },
+ "التَّرْتِيب": {
+  "arabic": "التَّرْتِيب",
+  "translit": "at-tartīb",
+  "meaning": "order: the joined noun comes after the one it follows",
+  "lesson": "48-huruf-atf"
+ },
+ "المُهْلَة": {
+  "arabic": "المُهْلَة",
+  "translit": "al-muhlah",
+  "meaning": "the gap: time between the first act and the second (الفَاء has none, ثُمَّ has one)",
+  "lesson": "48-huruf-atf"
+ },
+ "ثُبُوت الحُكْم لِأَحَد الأَمْرَيْن": {
+  "arabic": "ثُبُوت الحُكْم لِأَحَد الأَمْرَيْن",
+  "translit": "thubūt al-ḥukm li-aḥad al-amrayn",
+  "meaning": "the ruling holding for one of two things: the use of أَوْ، إِمَّا، أَمْ",
+  "lesson": "48-huruf-atf"
+ },
+ "مُبْهَمًا لَا بِعَيْنِهِ": {
+  "arabic": "مُبْهَمًا لَا بِعَيْنِهِ",
+  "translit": "mubhaman lā bi-ʿaynihi",
+  "meaning": "left unspecified, not the particular one",
+  "lesson": "48-huruf-atf"
+ },
+ "أَمْ المُتَّصِلَة": {
+  "arabic": "أَمْ المُتَّصِلَة",
+  "translit": "am al-muttaṣilah",
+  "meaning": "the connected أَمْ: the one by which one asks to specify one of two things, the asker knowing that one of them holds",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "أَمْ المُنْقَطِعَة": {
+  "arabic": "أَمْ المُنْقَطِعَة",
+  "translit": "am al-munqaṭiʿah",
+  "meaning": "the cut-off أَمْ: the one with the sense of بَلْ together with the hamzah",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "التَّعْيِين": {
+  "arabic": "التَّعْيِين",
+  "translit": "at-taʿyīn",
+  "meaning": "specifying: naming which of the two is meant",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "الإِضْرَاب": {
+  "arabic": "الإِضْرَاب",
+  "translit": "al-iḍrāb",
+  "meaning": "turning away from the first and affirming the second: the use of بَلْ",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "الاسْتِئْنَاف": {
+  "arabic": "الاسْتِئْنَاف",
+  "translit": "al-istiʾnāf",
+  "meaning": "starting afresh with another question, after turning away from the first",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "مُعَيَّنًا": {
+  "arabic": "مُعَيَّنًا",
+  "translit": "muʿayyanan",
+  "meaning": "specified: the ruling is for one particular noun of the two",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "الاسْتِفْهَام": {
+  "arabic": "الاسْتِفْهَام",
+  "translit": "al-istifhām",
+  "meaning": "the question",
+  "lesson": "49-baqiyyat-huruf-atf"
+ },
+ "حُرُوف التَّنْبِيه": {
+  "arabic": "حُرُوف التَّنْبِيه",
+  "translit": "ḥurūf at-tanbīh",
+  "meaning": "the particles of alert: particles set to alert the addressee so that nothing of the speech escapes him (أَلَا، أَمَا، هَا)",
+  "lesson": "50-huruf-tanbih-nida-ijab"
+ },
+ "القَرِيب وَالبَعِيد وَالمُتَوَسِّط": {
+  "arabic": "القَرِيب وَالبَعِيد وَالمُتَوَسِّط",
+  "translit": "al-qarīb wal-baʿīd wal-mutawassiṭ",
+  "meaning": "the near, the far and the middle one called",
+  "lesson": "50-huruf-tanbih-nida-ijab"
+ },
+ "حُرُوف الإِيجَاب": {
+  "arabic": "حُرُوف الإِيجَاب",
+  "translit": "ḥurūf al-ījāb",
+  "meaning": "the particles of affirmation, six: نَعَمْ، بَلَى، إِيْ، أَجَلْ، جَيْرِ، إِنَّ",
+  "lesson": "50-huruf-tanbih-nida-ijab"
+ },
+ "التَّقْرِير": {
+  "arabic": "التَّقْرِير",
+  "translit": "at-taqrīr",
+  "meaning": "confirming: the use of نَعَمْ, to confirm a statement said before, positive or negative",
+  "lesson": "50-huruf-tanbih-nida-ijab"
+ },
+ "التَّصْدِيق": {
+  "arabic": "التَّصْدِيق",
+  "translit": "at-taṣdīq",
+  "meaning": "crediting a statement: the use of أَجَلْ، جَيْرِ، إِنَّ",
+  "lesson": "50-huruf-tanbih-nida-ijab"
+ },
+ "حُرُوف الزِّيَادَة": {
+  "arabic": "حُرُوف الزِّيَادَة",
+  "translit": "ḥurūf az-ziyādah",
+  "meaning": "the extra particles, seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام",
+  "lesson": "51-huruf-zaida-tafsir-masdar"
+ },
+ "حَرْفَا التَّفْسِير": {
+  "arabic": "حَرْفَا التَّفْسِير",
+  "translit": "ḥarfā at-tafsīr",
+  "meaning": "the two particles of explaining: أَيْ and أَنْ",
+  "lesson": "51-huruf-zaida-tafsir-masdar"
+ },
+ "التَّفْسِير لِمَعْنَى القَوْل": {
+  "arabic": "التَّفْسِير لِمَعْنَى القَوْل",
+  "translit": "at-tafsīr li-maʿnā al-qawl",
+  "meaning": "explaining the meaning of saying, not its wording: the condition on أَنْ",
+  "lesson": "51-huruf-zaida-tafsir-masdar"
+ },
+ "حُرُوف المَصْدَر": {
+  "arabic": "حُرُوف المَصْدَر",
+  "translit": "ḥurūf al-maṣdar",
+  "meaning": "the particles of the verbal noun, three: مَا، أَنْ، أَنَّ",
+  "lesson": "51-huruf-zaida-tafsir-masdar"
+ },
+ "التَّأْوِيل بِالمَصْدَر": {
+  "arabic": "التَّأْوِيل بِالمَصْدَر",
+  "translit": "at-taʾwīl bil-maṣdar",
+  "meaning": "turning the particle and its sentence into a verbal noun: عَلِمْتُ أَنَّكَ قَائِمٌ means «your standing»",
+  "lesson": "51-huruf-zaida-tafsir-masdar"
+ },
+ "حُرُوف التَّحْضِيض": {
+  "arabic": "حُرُوف التَّحْضِيض",
+  "translit": "ḥurūf at-taḥḍīḍ",
+  "meaning": "the urging particles, four: هَلَّا، أَلَّا، لَوْلَا، لَوْمَا",
+  "lesson": "52-huruf-tahdid"
+ },
+ "الحَضّ": {
+  "arabic": "الحَضّ",
+  "translit": "al-ḥaḍḍ",
+  "meaning": "urging: pressing for the doing of the act (with a present verb)",
+  "lesson": "52-huruf-tahdid"
+ },
+ "اللَّوْم وَالتَّعْيِير": {
+  "arabic": "اللَّوْم وَالتَّعْيِير",
+  "translit": "al-lawm wat-taʿyīr",
+  "meaning": "reproach: blaming for an act that has passed (with a past verb)",
+  "lesson": "52-huruf-tahdid"
+ },
+ "صَدْر الكَلَام": {
+  "arabic": "صَدْر الكَلَام",
+  "translit": "ṣadr al-kalām",
+  "meaning": "the head of the speech: the first place in a sentence, which some particles (the urging and the question particles) must take",
+  "lesson": "52-huruf-tahdid"
+ },
+ "إِضْمَار فِعْل": {
+  "arabic": "إِضْمَار فِعْل",
+  "translit": "iḍmār fiʿl",
+  "meaning": "a hidden verb: a verb understood after the particle when a noun follows it",
+  "lesson": "52-huruf-tahdid"
+ },
+ "مُرَكَّبَة": {
+  "arabic": "مُرَكَّبَة",
+  "translit": "murakkabah",
+  "meaning": "made of two parts: the urging particles are each made of a first part and a negative second part",
+  "lesson": "52-huruf-tahdid"
+ },
+ "امْتِنَاع الجُمْلَة الثَّانِيَة لِوُجُود الأُولَى": {
+  "arabic": "امْتِنَاع الجُمْلَة الثَّانِيَة لِوُجُود الأُولَى",
+  "translit": "imtināʿ al-jumlah ath-thāniyah li-wujūd al-ūlā",
+  "meaning": "the second sentence being ruled out because the first holds: the other meaning of لَوْلَا and لَوْمَا",
+  "lesson": "52-huruf-tahdid"
+ },
+ "حَرْف التَّوَقُّع": {
+  "arabic": "حَرْف التَّوَقُّع",
+  "translit": "ḥarf at-tawaqquʿ",
+  "meaning": "the particle of expectation: قَدْ",
+  "lesson": "53-huruf-tawaqqu-istifham"
+ },
+ "حَرْف التَّقْرِيب": {
+  "arabic": "حَرْف التَّقْرِيب",
+  "translit": "ḥarf at-taqrīb",
+  "meaning": "the particle of bringing near: the other name of قَدْ with the past verb",
+  "lesson": "53-huruf-tawaqqu-istifham"
+ },
+ "تَقْرِيب المَاضِي إِلَى الحَال": {
+  "arabic": "تَقْرِيب المَاضِي إِلَى الحَال",
+  "translit": "taqrīb al-māḍī ilā al-ḥāl",
+  "meaning": "bringing the past near the present: «قَدْ رَكِبَ الأَمِيرُ» means «a little before now»",
+  "lesson": "53-huruf-tawaqqu-istifham"
+ },
+ "التَّحْقِيق": {
+  "arabic": "التَّحْقِيق",
+  "translit": "at-taḥqīq",
+  "meaning": "certainty: قَدْ giving a sure sense (﴿قَدْ يَعْلَمُ اللَّهُ﴾)",
+  "lesson": "53-huruf-tawaqqu-istifham"
+ },
+ "حَرْفَا الاسْتِفْهَام": {
+  "arabic": "حَرْفَا الاسْتِفْهَام",
+  "translit": "ḥarfā al-istifhām",
+  "meaning": "the two question particles: الهَمْزَة and هَلْ",
+  "lesson": "53-huruf-tawaqqu-istifham"
+ },
+ "حُرُوف الشَّرْط": {
+  "arabic": "حُرُوف الشَّرْط",
+  "translit": "ḥurūf ash-sharṭ",
+  "meaning": "the conditional particles, three: إِنْ، لَوْ، أَمَّا (the book prints no label of jazm for them)",
+  "lesson": "54-huruf-shart"
+ },
+ "القَسَم": {
+  "arabic": "القَسَم",
+  "translit": "al-qasam",
+  "meaning": "the oath",
+  "lesson": "54-huruf-shart"
+ },
+ "الاسْتِقْبَال": {
+  "arabic": "الاسْتِقْبَال",
+  "translit": "al-istiqbāl",
+  "meaning": "the future time",
+  "lesson": "54-huruf-shart"
+ },
+ "تَفْصِيل مَا ذُكِرَ مُجْمَلًا": {
+  "arabic": "تَفْصِيل مَا ذُكِرَ مُجْمَلًا",
+  "translit": "tafṣīl mā dhukira mujmalan",
+  "meaning": "setting out in detail what was said in sum: the meaning of أَمَّا",
+  "lesson": "54-huruf-shart"
+ },
+ "حَرْف الرَّدْع": {
+  "arabic": "حَرْف الرَّدْع",
+  "translit": "ḥarf ar-radʿ",
+  "meaning": "the particle of deterrence: كَلَّا",
+  "lesson": "55-harf-radd-ta-sakinah"
+ },
+ "الرَّدْع وَالزَّجْر": {
+  "arabic": "الرَّدْع وَالزَّجْر",
+  "translit": "ar-radʿ waz-zajr",
+  "meaning": "deterrence and rebuke: turning the speaker back from what he said",
+  "lesson": "55-harf-radd-ta-sakinah"
+ },
+ "كَلَّا بِمَعْنَى حَقًّا": {
+  "arabic": "كَلَّا بِمَعْنَى حَقًّا",
+  "translit": "kallā bi-maʿnā ḥaqqan",
+  "meaning": "كَلَّا in the sense of «truly»: then a built noun, not a particle",
+  "lesson": "55-harf-radd-ta-sakinah"
+ },
+ "التِقَاء السَّاكِنَيْنِ": {
+  "arabic": "التِقَاء السَّاكِنَيْنِ",
+  "translit": "iltiqāʾ as-sākinayn",
+  "meaning": "the meeting of two silent letters",
+  "lesson": "55-harf-radd-ta-sakinah"
+ },
+ "الحَرَكَة العَارِضِيَّة": {
+  "arabic": "الحَرَكَة العَارِضِيَّة",
+  "translit": "al-ḥarakah al-ʿāriḍiyyah",
+  "meaning": "the accidental movement: a movement that comes only for a reason and is not original",
+  "lesson": "55-harf-radd-ta-sakinah"
+ },
+ "عَلَامَة التَّثْنِيَة وَالجَمْع": {
+  "arabic": "عَلَامَة التَّثْنِيَة وَالجَمْع",
+  "translit": "ʿalāmat at-tathniyah wal-jamʿ",
+  "meaning": "the sign of the dual and of the plural put on a verb (قَامَا، قَامُوا، قَمْنَ)",
+  "lesson": "55-harf-radd-ta-sakinah"
+ },
+ "تَنْوِين التَّمَكُّن": {
+  "arabic": "تَنْوِين التَّمَكُّن",
+  "translit": "tanwīn at-tamakkun",
+  "meaning": "the tanwin of firm standing: it shows the noun is firmly established as a noun, that is, a triptote (زَيْدٌ)",
+  "lesson": "56-tanwin-aqsam"
+ },
+ "تَنْوِين التَّنْكِير": {
+  "arabic": "تَنْوِين التَّنْكِير",
+  "translit": "tanwīn at-tankīr",
+  "meaning": "the tanwin of indefiniteness: it shows the noun is indefinite (صَهٍ)",
+  "lesson": "56-tanwin-aqsam"
+ },
+ "تَنْوِين العِوَض": {
+  "arabic": "تَنْوِين العِوَض",
+  "translit": "tanwīn al-ʿiwaḍ",
+  "meaning": "the tanwin of exchange: it stands in place of the dropped second noun of an annexation (حِينَئِذٍ)",
+  "lesson": "56-tanwin-aqsam"
+ },
+ "تَنْوِين المُقَابَلَة": {
+  "arabic": "تَنْوِين المُقَابَلَة",
+  "translit": "tanwīn al-muqābalah",
+  "meaning": "the tanwin of counterpart: the tanwin of the sound feminine plural, set against the nūn of the sound masculine plural (مُسْلِمَات)",
+  "lesson": "56-tanwin-aqsam"
+ },
+ "تَنْوِين التَّرَنُّم": {
+  "arabic": "تَنْوِين التَّرَنُّم",
+  "translit": "tanwīn at-tarannum",
+  "meaning": "the tanwin of singing: the one added at the end of lines and half-lines of verse",
+  "lesson": "56-tanwin-aqsam"
+ },
+ "نُون التَّأْكِيد": {
+  "arabic": "نُون التَّأْكِيد",
+  "translit": "nūn at-taʾkīd",
+  "meaning": "the emphatic nūn: a nūn set to emphasize the command and the present verb that has a request in it",
+  "lesson": "57-nun-taakid"
+ },
+ "النُّون الخَفِيفَة": {
+  "arabic": "النُّون الخَفِيفَة",
+  "translit": "an-nūn al-khafīfah",
+  "meaning": "the light nūn: it is always silent (اضْرِبَنْ)",
+  "lesson": "57-nun-taakid"
+ },
+ "النُّون الثَّقِيلَة": {
+  "arabic": "النُّون الثَّقِيلَة",
+  "translit": "an-nūn ath-thaqīlah",
+  "meaning": "the heavy nūn: it has a shaddah; it takes a fatḥah, or a kasrah when an alif comes before it (اضْرِبَنَّ، اضْرِبَانِّ)",
+  "lesson": "57-nun-taakid"
+ },
+ "الطَّلَب": {
+  "arabic": "الطَّلَب",
+  "translit": "aṭ-ṭalab",
+  "meaning": "the request: the sense of asking that is in the command, the prohibition, the question, the wish and the offer",
+  "lesson": "57-nun-taakid"
+ },
+ "النَّهْي": {
+  "arabic": "النَّهْي",
+  "translit": "an-nahy",
+  "meaning": "the prohibition",
+  "lesson": "57-nun-taakid"
+ }
+}

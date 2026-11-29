@@ -1,0 +1,135 @@
+{
+ "id": "30-maarifah-nakirah-adad",
+ "title": "المَعْرِفَة وَالنَّكِرَة وَأَسْمَاء العَدَد",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.114): how many roots of number does the book list?",
+   "choices": [
+    "Ten",
+    "Eleven",
+    "Twelve",
+    "Thirteen"
+   ],
+   "answer": 2,
+   "explanation": "The roots are twelve words: one to ten, مِائَة and أَلْف.",
+   "ref": "HN p.70; Bu p.112; Bu p.114 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 2 (p.114): define المَعْرِفَة and name its six kinds.",
+   "model_answer": "A noun set for one particular thing. Its kinds: the pronouns, the proper names, the vague ones (demonstratives and relatives), the noun with الـ, the noun annexed to one of these in meaning, and the called noun.",
+   "explanation": "The matn: المَعْرِفَةُ: اسْمٌ وُضِعَ لِشَيْءٍ مُعَيَّنٍ، وَهِيَ سِتَّةُ أَقْسَامٍ.",
+   "ref": "HN p.69; Bu p.112; Bu p.114 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.115), adapted: definite or indefinite?",
+   "categories": [
+    "Definite (المَعْرِفَة)",
+    "Indefinite (النَّكِرَة)"
+   ],
+   "items": [
+    {
+     "text": "هُوَ",
+     "category": 0
+    },
+    {
+     "text": "المُعَلِّمُ",
+     "category": 0
+    },
+    {
+     "text": "نَحْنُ",
+     "category": 0
+    },
+    {
+     "text": "رَجُلًا في السَّاحَةِ",
+     "category": 1
+    },
+    {
+     "text": "كَاتِبٌ شَهِيرٌ",
+     "category": 1
+    },
+    {
+     "text": "قَلَمًا جَدِيدًا",
+     "category": 1
+    }
+   ],
+   "explanation": "The pronouns and the noun with الـ are definite; a noun set for a thing that is not particular is indefinite.",
+   "ref": "Bu p.115 (التمارين 1); HN p.69; Bu p.112"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is the most definite of the definites, according to the book?",
+   "choices": [
+    "The proper name",
+    "The speaker's pronoun (أَنَا، نَحْنُ)",
+    "The noun with الـ",
+    "The absent pronoun (هُوَ)"
+   ],
+   "answer": 1,
+   "explanation": "The order: the speaker's pronoun, the addressee's, the absent, then the proper name, the vague ones, the noun with الـ, the called noun.",
+   "ref": "HN p.70; Bu p.112; Ḥ p.91 (note 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.114): how do you say «two women» by the book's rule for one and two?",
+   "choices": [
+    "اثْنَانِ",
+    "اثْنَتَانِ",
+    "ثَلَاثَةٌ",
+    "اثْنَا عَشَرَ"
+   ],
+   "answer": 1,
+   "explanation": "For one and two the number goes by the rule: feminine with tāʾ (اثْنَتَانِ, also ثِنْتَانِ).",
+   "ref": "HN p.70; Bu p.113; Bu p.114 (question 5)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 6 (p.114): «ثَلَاثُ نِسْوَةٍ» is correct, because from three to ten the number goes against the rule: without tāʾ for the feminine.",
+   "answer": true,
+   "explanation": "With the masculine the number takes the tāʾ (ثَلَاثَةُ رِجَالٍ); with the feminine it does not.",
+   "ref": "HN p.70; Bu p.113; Bu p.114 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 2 (p.115), adapted: how do you write «١٦ قلم»?",
+   "choices": [
+    "سِتَّ عَشْرَةَ قَلَمًا",
+    "سِتَّةَ عَشَرَ قَلَمًا",
+    "سِتَّةَ عَشْرَةَ أَقْلَامٍ",
+    "سِتُّونَ قَلَمًا"
+   ],
+   "answer": 1,
+   "explanation": "قَلَم is masculine, so the number has the pattern of the masculine teens (سِتَّةَ عَشَرَ), and the thing counted is a singular in naṣb.",
+   "ref": "Bu p.115 (التمارين 2); Bu p.113"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 8 (p.114): from twenty to ninety the number has a different form for the masculine and for the feminine.",
+   "answer": false,
+   "explanation": "The tens are the same for both: عِشْرُونَ رَجُلًا and عِشْرُونَ امْرَأَةً (the unit in 21-99 keeps its own pattern).",
+   "ref": "HN p.70-71; Bu p.113; Bu p.114 (question 8)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 24): the numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the built nouns, because they include a meaning of the particle.",
+   "answer": true,
+   "explanation": "Lesson 24 lists أَحَدَ عَشَرَ إِلَى تِسْعَةَ عَشَرَ as built because they contain the meaning of a particle.",
+   "ref": "HN p.58; Bu p.90-91 (lesson 24)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 25): what are the «المُبْهَمَات» of the six kinds of the definite?",
+   "choices": [
+    "The pronouns",
+    "The demonstratives and the relatives",
+    "The proper names",
+    "The nouns with الـ"
+   ],
+   "answer": 1,
+   "explanation": "The book says: المُبْهَمَات، أَعْنِي أَسْمَاءَ الإِشَارَاتِ وَالمَوْصُولَاتِ.",
+   "ref": "HN p.69; Bu p.112; lesson 25 (Bu p.93-98)"
+  }
+ ]
+}

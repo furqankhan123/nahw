@@ -1,0 +1,110 @@
+{
+ "id": "21-atf-harf",
+ "title": "العَطْف بِالحَرْف",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.78): define عَطْف النَّسَق and give an example.",
+   "model_answer": "A follower to which is ascribed what was ascribed to the word it follows, both being intended by it, with a particle of joining between them: قَامَ زَيْدٌ وَعَمْرٌو.",
+   "explanation": "The matn defines it and gives that example.",
+   "ref": "Bu p.77; Bu p.78 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.78): which is a particle of joining?",
+   "choices": [
+    "وَ",
+    "مِنْ",
+    "إِنَّ",
+    "لَمْ"
+   ],
+   "answer": 0,
+   "explanation": "The ḥāshiyah lists الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، أَمْ، أَمَّا، لَا، بَلْ، لَكِنْ.",
+   "ref": "Ḥ p.69; Bu p.78 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.78): what is required when you join to an attached pronoun in rafʿ?",
+   "choices": [
+    "Confirm it with a detached pronoun, or separate them",
+    "Repeat the preposition",
+    "Put the joined noun in naṣb",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "ضَرَبْتُ أَنَا وَزَيْدٌ, or ضَرَبْتُ اليَوْمَ وَزَيْدٌ.",
+   "ref": "Bu p.77; Bu p.78 (question 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 4 (p.78): when you join to a pronoun in jarr, the preposition must be repeated.",
+   "answer": true,
+   "explanation": "The matn: مَرَرْتُ بِكَ وَبِزَيْدٍ.",
+   "ref": "Bu p.77; Bu p.78 (question 4)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 3 (p.79): sort the sentences by what the joined noun needs.",
+   "categories": [
+    "Detached pronoun first",
+    "Preposition repeated"
+   ],
+   "items": [
+    {
+     "text": "ضَرَبْتُ أَنَا وَزَيْدٌ",
+     "category": 0
+    },
+    {
+     "text": "مَرَرْتُ بِكَ وَبِزَيْدٍ",
+     "category": 1
+    },
+    {
+     "text": "خَرَجْتُ أَنَا وَسَعِيدٌ",
+     "category": 0
+    }
+   ],
+   "explanation": "The first and third join to the attached rafʿ pronoun; the second joins to a pronoun in jarr.",
+   "ref": "Bu p.77; Bu p.79 (exercise 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.78): what is the iʿrāb of عَمْرٌو in قَامَ زَيْدٌ وَعَمْرٌو?",
+   "choices": [
+    "Rafʿ, joined to زَيْدٌ",
+    "Naṣb",
+    "Jarr",
+    "Built"
+   ],
+   "answer": 0,
+   "explanation": "The joined noun has the ruling of the noun it is joined to.",
+   "ref": "Bu p.77; Bu p.78 (question 5)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.79): what are the views of Farrāʾ and Sībawayh on joining to the governed words of two different operators?",
+   "model_answer": "Farrāʾ allows it with no condition; Sībawayh does not allow it at all. The book's own rule allows it when the one joined to is in jarr and put before the one in rafʿ.",
+   "explanation": "The matn: يَجُوزُ مُطْلَقًا عِنْدَ الفَرَّاءِ، وَلَا يَجُوزُ مُطْلَقًا عِنْدَ سِيبَوَيْهِ.",
+   "ref": "Bu p.78; Bu p.79 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 4(هـ) (p.80): in الشِّتَاءُ بَارِدٌ، وَالصَّيْفُ حَارٌّ, what is joined?",
+   "choices": [
+    "The second sentence to the first",
+    "A noun to a pronoun",
+    "A preposition",
+    "An adjective"
+   ],
+   "answer": 0,
+   "explanation": "Two sentences joined by وَ. (My analysis for the example.)",
+   "ref": "Bu p.77; Bu p.80 (exercise 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 20): the naʿt follows its noun in case.",
+   "answer": true,
+   "explanation": "The naʿt is a follower; it follows in case and definiteness.",
+   "ref": "Bu p.73 (lesson 20)"
+  }
+ ]
+}

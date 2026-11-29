@@ -1,0 +1,129 @@
+{
+ "id": "42-taajjub-madh-dhamm",
+ "title": "فِعْل التَّعَجُّب وَالمَدْح وَالذَّمّ",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.162): what are the two forms of the verb of wonder?",
+   "choices": [
+    "نِعْمَ and بِئْسَ",
+    "مَا أَفْعَلَهُ and أَفْعِلْ بِهِ",
+    "حَبَّذَا and سَاءَ",
+    "مَا أَفْعَلَهُ and نِعْمَ"
+   ],
+   "answer": 1,
+   "explanation": "The khulāṣah: «صِيغَتُهُ مَا أَفْعَلَهُ وَأَفْعِلْ بِهِ».",
+   "ref": "HN p.101; Bu p.161; Bu p.162 (الخلاصة, question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.163), adapted: which verb is it?",
+   "categories": [
+    "wonder",
+    "praise",
+    "blame"
+   ],
+   "items": [
+    {
+     "text": "مَا أَجْمَلَ الحَدِيقَةَ",
+     "category": 0
+    },
+    {
+     "text": "نِعْمَ الإِدَامُ الخَلُّ",
+     "category": 1
+    },
+    {
+     "text": "﴿بِئْسَ الِاسْمُ الفُسُوقُ﴾",
+     "category": 2
+    },
+    {
+     "text": "مَا أَكْثَرَ الوَرْدَ فِي الحَدِيقَةِ",
+     "category": 0
+    },
+    {
+     "text": "حَبَّذَا أَخًا سَعِيدٌ",
+     "category": 1
+    },
+    {
+     "text": "سَاءَ رَجُلًا ابْنُ سَبَاءٍ",
+     "category": 2
+    }
+   ],
+   "explanation": "مَا أَفْعَلَهُ is wonder; نِعْمَ and حَبَّذَا are praise; بِئْسَ and سَاءَ are blame. My analysis.",
+   "ref": "HN p.101-103; Bu p.161-162; Bu p.163 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "In «نِعْمَ الرَّجُلُ زَيْدٌ», what is زَيْدٌ called?",
+   "choices": [
+    "The doer",
+    "The one praised",
+    "The specifier",
+    "The ḥāl"
+   ],
+   "answer": 1,
+   "explanation": "The matn: «وَزَيْدٌ يُسَمَّى المَخْصُوصَ بِالمَدْحِ»; the doer is الرَّجُلُ.",
+   "ref": "HN p.102; Bu p.161; Bu p.162 (question 7)"
+  },
+  {
+   "type": "truefalse",
+   "q": "When the doer of نِعْمَ is a hidden pronoun, it must be specified by an indefinite noun in naṣb.",
+   "answer": true,
+   "explanation": "The matn: «وَيَجِبُ تَمْيِيزُهُ بِنَكِرَةٍ مَنْصُوبَةٍ، نَحْوُ: نِعْمَ رَجُلًا زَيْدٌ» (or by مَا).",
+   "ref": "HN p.102; Bu p.161; Bu p.163 (question 9)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 4 (p.162): may the verb of wonder be fronted, delayed or separated?",
+   "model_answer": "No. Neither form may be fronted, delayed or separated; al-Māzinī allowed a separation by an adverbial (مَا أَحْسَنَ اليَوْمَ زَيْدًا).",
+   "explanation": "The matn: «لَا يَجُوزُ التَّصَرُّفُ فِيهِمَا بِتَقْدِيمٍ وَلَا تَأْخِيرٍ وَلَا فَصْلٍ».",
+   "ref": "HN p.101-102; Bu p.161; Bu p.162 (question 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 10 (p.163): what may stand before or after the one praised of حَبَّذَا?",
+   "choices": [
+    "Only a doer",
+    "A specifier or a ḥāl",
+    "A verb",
+    "A particle"
+   ],
+   "answer": 1,
+   "explanation": "The matn gives حَبَّذَا رَجُلًا زَيْدٌ and حَبَّذَا زَيْدٌ رَجُلًا (specifier), and حَبَّذَا رَاكِبًا زَيْدٌ and حَبَّذَا زَيْدٌ رَاكِبًا (ḥāl).",
+   "ref": "HN p.102; Bu p.161-162; Bu p.163 (question 10)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which pair gives the blame verbs?",
+   "choices": [
+    "نِعْمَ and حَبَّذَا",
+    "بِئْسَ and سَاءَ",
+    "نِعْمَ and بِئْسَ",
+    "حَبَّذَا and سَاءَ"
+   ],
+   "answer": 1,
+   "explanation": "The khulāṣah: «وَسَاءَ وَبِئْسَ لِلذَّمِّ».",
+   "ref": "HN p.102-103; Bu p.162 (الخلاصة, question 11)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu exercise 3 (p.163), adapted: in «نِعْمَ الفَاكِهَةُ العِنَبُ» the doer is العِنَبُ.",
+   "answer": false,
+   "explanation": "The doer is الفَاكِهَةُ; العِنَبُ is the one praised. My analysis.",
+   "ref": "HN p.102; Bu p.161; Bu p.163 (التمارين 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 35): the wonder forms are built only from what?",
+   "choices": [
+    "From the verbal noun",
+    "From what the comparative is built from",
+    "From the active participle",
+    "From the passive verb"
+   ],
+   "answer": 1,
+   "explanation": "The matn: they are built only from what أَفْعَلُ التَّفْضِيلِ is built from, as in the lesson on the comparative.",
+   "ref": "Review: lesson 35 (HN p.80-84); HN p.101; Bu p.161"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+# 12. المَفْعُول المُطْلَق وَالمَفْعُول بِهِ: the absolute object and the direct object
+
+**Objective:** Learn the twelve nouns in naṣb, then the المَفْعُول المُطْلَق (its three purposes and when its verb is dropped) and the المَفْعُول بِهِ (its definition, its order, and three of the four places where its verb must be dropped).
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| المَنْصُوبَات | al-manṣūbāt | the nouns in naṣb (twelve kinds) |
+| النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
+| المَفْعُول المُطْلَق | al-mafʿūl al-muṭlaq | the absolute object: a verbal noun with the sense of a verb mentioned before it |
+| المَصْدَر | al-maṣdar | the verbal noun (ضَرْبًا, جُلُوسًا) |
+| التَّأْكِيد | at-taʾkīd | emphasis: confirming a meaning (the first purpose of the absolute object; also the follower of lesson 22) |
+| بَيَان النَّوْع | bayān an-nawʿ | showing the kind of the act |
+| بَيَان العَدَد | bayān al-ʿadad | showing the number of times |
+| المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
+| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| القَرِينَة | al-qarīnah | the contextual clue that removes doubt |
+| السَّمَاعِيّ | as-samāʿī | restricted to what is heard from the Arabs (Ḥ p.48) |
+| القِيَاسِيّ | al-qiyāsī | following a rule |
+| التَّحْذِير | at-taḥdhīr | warning: the second place where the object's verb is dropped (إِيَّاكَ وَالأَسَدَ) |
+| الاشْتِغَال | al-ishtighāl | the verb's being busy with the noun's pronoun instead of the noun itself (Bu question 8) |
+
+## Matn
+**المَقْصِدُ الثَّانِي فِي المَنْصُوبَاتِ:** الأَسْمَاءُ المَنْصُوبَةُ اثْنَا عَشَرَ قِسْمًا: المَفْعُولُ المُطْلَقُ، وَبِهِ، وَفِيهِ، وَلَهُ، وَمَعَهُ، وَالحَالُ، وَالتَّمْيِيزُ، وَالمُسْتَثْنَى، وَخَبَرُ «كَانَ» وَأَخَوَاتِهَا، وَاسْمُ «إِنَّ» وَأَخَوَاتِهَا، وَالمَنْصُوبُ بِـ«لَا» الَّتِي لِنَفْيِ الجِنْسِ، وَخَبَرُ «مَا» وَ«لَا» المُشَبَّهَتَيْنِ بِلَيْسَ.
+
+**القِسْمُ الأَوَّلُ: المَفْعُولُ المُطْلَقُ:** وَهُوَ مَصْدَرٌ بِمَعْنَى فِعْلٍ مَذْكُورٍ قَبْلَهُ، وَيُذْكَرُ لِلتَّأْكِيدِ، كَـ«ضَرَبْتُ ضَرْبًا» أَوْ لِبَيَانِ النَّوْعِ، نَحْوُ: «جَلَسْتُ جِلْسَةَ القَارِي» أَوْ لِبَيَانِ العَدَدِ، كَـ«جَلَسْتُ جَلْسَةً أَوْ جَلْسَتَيْنِ أَوْ جَلَسَاتٍ». وَقَدْ يَكُونُ مِنْ غَيْرِ لَفْظِ الفِعْلِ المَذْكُورِ، نَحْوُ: «قَعَدْتُ جُلُوسًا» وَ«أَنْبَتَ نَبَاتًا». وَقَدْ يُحْذَفُ فِعْلُهُ لِقِيَامِ قَرِينَةٍ جَوَازًا، كَقَوْلِكَ لِلقَادِمِ: «خَيْرَ مَقْدَمٍ» أَيْ قَدِمْتَ قُدُومًا خَيْرَ مَقْدَمٍ. (فَـ«خَيْرَ» اسْمُ تَفْضِيلٍ، وَمَصْدَرِيَّتُهُ بِاعْتِبَارِ المَوْصُوفِ أَوِ المُضَافِ إِلَيْهِ.) وَوُجُوبًا سَمَاعًا، نَحْوُ: «سَقْيًا، وَشُكْرًا، وَحَمْدًا، وَرَعْيًا» أَيْ «سَقَاكَ اللهُ سَقْيًا، وَشَكَرْتُكَ شُكْرًا، وَحَمِدْتُكَ حَمْدًا، وَرَعَاكَ اللهُ رَعْيًا».
+
+**القِسْمُ الثَّانِي: المَفْعُولُ بِهِ:** وَهُوَ اسْمُ مَا وَقَعَ عَلَيْهِ فِعْلُ الفَاعِلِ، كَـ«ضَرَبَ زَيْدٌ عَمْرًا». وَقَدْ يَتَقَدَّمُ عَلَى الفَاعِلِ، كَـ«ضَرَبَ عَمْرًا زَيْدٌ». وَقَدْ يُحْذَفُ فِعْلُهُ لِقِيَامِ قَرِينَةٍ جَوَازًا، نَحْوُ: «زَيْدًا» فِي جَوَابِ مَنْ قَالَ: «مَنْ أَضْرِبُ؟». وَوُجُوبًا فِي أَرْبَعَةِ مَوَاضِعَ:
+
+الأَوَّلُ: سَمَاعِيٌّ، نَحْوُ: «امْرَأً وَنَفْسَهُ» (أَيْ دَعْهُ وَنَفْسَهُ) وَ﴿انْتَهُوا خَيْرًا لَكُمْ﴾ (النساء: ١٧١) (أَيِ انْتَهُوا عَنِ التَّثْلِيثِ، وَاقْصِدُوا خَيْرًا لَكُمْ) وَ«أَهْلًا وَسَهْلًا» (أَيْ أَتَيْتَ مَكَانًا أَهْلًا وَأَتَيْتَ مَكَانًا سَهْلًا)، وَالبَوَاقِي قِيَاسِيَّةٌ.
+
+الثَّانِي: التَّحْذِيرُ، وَهُوَ مَعْمُولٌ بِتَقْدِيرِ «اتَّقِ» تَحْذِيرًا مِمَّا بَعْدَهُ، نَحْوُ: «إِيَّاكَ وَالأَسَدَ» أَصْلُهُ: اتَّقِ نَفْسَكَ مِنَ الأَسَدِ، أَوْ ذُكِرَ المُحَذَّرُ مِنْهُ مُكَرَّرًا نَحْوُ: «الطَّرِيقَ الطَّرِيقَ».
+
+الثَّالِثُ: مَا أُضْمِرَ عَامِلُهُ عَلَى شَرِيطَةِ التَّفْسِيرِ، وَهُوَ كُلُّ اسْمٍ بَعْدَهُ فِعْلٌ أَوْ شِبْهُهُ، يَشْتَغِلُ ذَلِكَ الفِعْلُ أَوْ شِبْهُهُ عَنْ ذَلِكَ الاسْمِ بِضَمِيرِهِ أَوْ مُتَعَلِّقِهِ، بِحَيْثُ لَوْ سُلِّطَ عَلَيْهِ هُوَ أَوْ مُنَاسِبُهُ لَنَصَبَهُ، نَحْوُ: «زَيْدًا ضَرَبْتُهُ» فَإِنَّ «زَيْدًا» مَنْصُوبٌ بِفِعْلٍ مَحْذُوفٍ مُضْمَرٍ، وَهُوَ «ضَرَبْتُ» يُفَسِّرُهُ الفِعْلُ المَذْكُورُ بَعْدَهُ، وَهُوَ «ضَرَبْتُهُ». وَلِهَذَا البَابِ فُرُوعٌ كَثِيرَةٌ.
+
+**Flags (image against digest).** (1) Bu p.45 prints only three of the four obligatory positions; the fourth is the المُنَادَى, which opens dars 13 (Bu p.48). (2) The Bu digest omits «اتَّقِ» and «تَحْذِيرًا» in the taḥdhīr line; the image has them, so I kept them. (3) The digest has «قدوما ما خير مقدم»; the image has no «ما». (4) The تاء of «قدمت» has no clear vowel in the image; I vowelled it as addressed to the arriver (my choice). (5) The list of twelve is partly smudged on the scan; the wording follows the digest. (6) The digests' «على على» (question 4) and «لمعناه» (khulāṣah) are typos for «على» and «لِمَعْنَاهُ»; the image shows no doubling.
+
+## Explanation
+**The twelve.** The second part of the syntax treats the nouns in naṣb. The book counts twelve: the absolute object, the direct object, and the objects "in it", "for it" and "with it", the حَال, the تَمْيِيز, the مُسْتَثْنَى, the khabar of كَانَ, the ism of إِنَّ, the noun after لَا of denial, and the khabar of مَا and لَا that resemble لَيْسَ. This lesson takes the first two; the next lessons take the rest.
+
+**The absolute object.** The المَفْعُول المُطْلَق is a maṣdar with the sense of a verb mentioned before it. It is mentioned for one of three purposes. First, emphasis: ضَرَبْتُ ضَرْبًا. Second, to show the kind: جَلَسْتُ جِلْسَةَ القَارِي. Third, to show the number: جَلْسَةً، جَلْسَتَيْنِ، جَلَسَاتٍ. It may also come from a word other than the verb's own, as in قَعَدْتُ جُلُوسًا, where the verb and the maṣdar share the sense but not the letters.
+
+**Dropping its verb.** The verb may be dropped when a clue shows it (جَوَازًا): to someone arriving you say خَيْرَ مَقْدَمٍ, meaning "you came an arrival better than any arrival". It must be dropped (وُجُوبًا) in forms heard from the Arabs: سَقْيًا، شُكْرًا، حَمْدًا، رَعْيًا.
+
+**The direct object.** The المَفْعُول بِهِ is the noun on which the doer's act fell: ضَرَبَ زَيْدٌ عَمْرًا. It may come before the doer: ضَرَبَ عَمْرًا زَيْدٌ. Its verb may be dropped with a clue, as when you answer «مَنْ أَضْرِبُ؟» with «زَيْدًا».
+
+**Four places of necessary deletion.** The verb of the direct object must be dropped in four places. The first is by hearing (سَمَاعِيّ): امْرَأً وَنَفْسَهُ, انْتَهُوا خَيْرًا لَكُمْ, أَهْلًا وَسَهْلًا. The rest follow rules (قِيَاسِيَّة). The second is warning (التَّحْذِير): the verb «اتَّقِ» is understood, as in إِيَّاكَ وَالأَسَدَ, or the thing feared is repeated, as in الطَّرِيقَ الطَّرِيقَ. The third is the verb whose operator is hidden because another verb explains it: in زَيْدًا ضَرَبْتُهُ, the visible verb is busy with the pronoun, and the noun is in naṣb by a hidden «ضَرَبْتُ». The fourth is the vocative, taken in the next lesson.
+
+## Worked examples
+- ضَرَبْتُ ضَرْبًا: ضَرْبًا is the absolute object in naṣb, for emphasis (Bu p.44).
+- جَلَسْتُ جِلْسَةَ القَارِي: جِلْسَةَ is the absolute object in naṣb showing the kind, and it is the mudāf (Bu p.44).
+- قَعَدْتُ جُلُوسًا: the maṣdar is from a different word than the verb (Bu p.44).
+- ضَرَبَ عَمْرًا زَيْدٌ: عَمْرًا is the direct object in naṣb, fronted; زَيْدٌ is the doer in rafʿ (Bu p.45).
+- زَيْدًا ضَرَبْتُهُ: زَيْدًا is in naṣb by a hidden verb «ضَرَبْتُ» that the visible «ضَرَبْتُهُ» explains (Bu p.45).
+- Bu exercise 1(أ) (p.47): ﴿وَرَتِّلِ القُرْآنَ تَرْتِيلًا﴾. تَرْتِيلًا is an absolute object for emphasis; القُرْآنَ is the direct object. (My analysis.)
+- Bu exercise 1(هـ) (p.47): النَّارَ النَّارَ. The thing feared is repeated, so this is taḥdhīr and the verb «اتَّقِ» is hidden. (My analysis.)
+- Bu exercise 1(و) (p.47): أَبَاكَ أَكْرَمْتُهُ. Same pattern as زَيْدًا ضَرَبْتُهُ. (My analysis.)
+- Bu exercise 3(ب) (p.47): أَدَّيْتُ وَاجِبِي أَدَاءً تَامًّا. وَاجِبِي is the direct object; أَدَاءً is an absolute object (its adjective تَامًّا follows). (My analysis.)
+
+## Common confusions
+- **Emphasis, kind and number are three different purposes.** The same maṣdar may serve any one of them; ask what it adds.
+- **The absolute object need not repeat the verb's letters.** قَعَدْتُ جُلُوسًا is also an absolute object.
+- **Jawāz is not wujūb.** The verb is dropped optionally with a clue, and necessarily in the four places.
+- **In زَيْدًا ضَرَبْتُهُ the visible verb does not govern زَيْدًا.** It is busy with the pronoun; a hidden verb of its kind does the governing.
+- **Bu p.45 gives only three of the four places.** The fourth is in the next lesson.
+
+## From the ḥāshiyah
+- **Why it is called "absolute".** It can be used without restriction by بِـ، لِـ، فِي or مَعَ, whereas the other objects need one of these particles; the others are modelled on it (Ḥ p.46, note 2; the digest marks the end of the note as compressed in the image).
+- **What the direct object is.** It is the thing the verb is attached to, so that the verb cannot be thought without it, whether the verb is affirmed or negated; hence only a transitive verb has one (Ḥ p.47, note 4).
+- **Why the first place is "heard".** سَمَاعِيّ means limited to what has been heard, because it is rarer than the rule-based cases (Ḥ p.48, note 1).
+- **Why the explained verb is dropped.** The explained and the explainer must not be combined (Ḥ p.48, note 5; the digest marks parts as compressed).
+
+## Khulāṣah
+المَفْعُولُ المُطْلَقُ: مَصْدَرٌ يُذْكَرُ بَعْدَ فِعْلٍ مِنْ لَفْظِهِ أَوْ مِنْ غَيْرِ لَفْظِهِ تَأْكِيدًا لِمَعْنَاهُ أَوْ بَيَانًا لِنَوْعِهِ أَوْ بَيَانًا لِعَدَدِهِ. المَفْعُولُ بِهِ: اسْمٌ وَقَعَ عَلَيْهِ فِعْلُ الفَاعِلِ، إِثْبَاتًا أَوْ نَفْيًا. حَذْفُ الفِعْلِ: يَجُوزُ حَذْفُ الفِعْلِ لِقِيَامِ قَرِينَةٍ: جَوَازًا، وَوُجُوبًا فِي أَرْبَعَةِ مَوَاضِعَ: أَوَّلُهَا سَمَاعِيَّةٌ وَالبَوَاقِي قِيَاسِيَّةٌ. (Bu p.46; wording from the image)
+
+## Check yourself
+:::question
+Name the three purposes for which the absolute object is mentioned, with an example of each. (Bu p.46, question 1)
+
+Emphasis (ضَرَبْتُ ضَرْبًا), the kind (جَلَسْتُ جِلْسَةَ القَارِي), the number (جَلَسْتُ جَلْسَتَيْنِ).
+:::
+
+:::question
+Why is زَيْدًا in naṣb in زَيْدًا ضَرَبْتُهُ? (Bu p.46, question 8)
+
+A hidden verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْتُهُ» is busy with the pronoun and explains the hidden one.
+:::
+
+## Sources
+- HN p.35-37 (matn: المقصد الثاني، المفعول المطلق، المفعول به)
+- Bu p.44-47 (dars 12: matn p.44-45, الخلاصة والأسئلة p.46, التمارين p.47)
+- Ḥ p.46-48

@@ -1,0 +1,122 @@
+{
+ "id": "18-baqiyyat-mansubat",
+ "title": "بَقِيَّة المَنْصُوبَات",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.67): what is the rule of the khabar of كَانَ? Give an example.",
+   "model_answer": "It is in naṣb and has the rule of the khabar of the mubtadaʾ, except that it may come before its ism even when definite: كَانَ زَيْدٌ مُنْطَلِقًا، كَانَ القَائِمَ زَيْدٌ.",
+   "explanation": "The matn: وَحُكْمُهُ كَحُكْمِ خَبَرِ المُبْتَدَأِ، إِلَّا أَنَّهُ يَجُوزُ تَقْدِيمُهُ عَلَى أَسْمَائِهَا مَعَ كَوْنِهِ مَعْرِفَةً.",
+   "ref": "Bu p.66; Bu p.67 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.67): what is the case of the ism of إِنَّ and its sisters?",
+   "choices": [
+    "Naṣb",
+    "Rafʿ",
+    "Jarr",
+    "Built"
+   ],
+   "answer": 0,
+   "explanation": "The matn: إِنَّ زَيْدًا قَائِمٌ; the ism is in naṣb and the khabar stays in rafʿ.",
+   "ref": "Bu p.66; Bu p.67 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 3 (p.67): classify each example by the form of the noun after لَا.",
+   "categories": [
+    "Built on fatḥah (single indefinite)",
+    "Rafʿ, with لَا repeated",
+    "Naṣb (annexed or resembling the annexed)"
+   ],
+   "items": [
+    {
+     "text": "لَا رَجُلَ فِي الدَّارِ",
+     "category": 0
+    },
+    {
+     "text": "لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو",
+     "category": 1
+    },
+    {
+     "text": "لَا غُلَامَ رَجُلٍ فِي الدَّارِ",
+     "category": 2
+    },
+    {
+     "text": "لَا عِشْرِينَ دِرْهَمًا فِي الكِيسِ",
+     "category": 2
+    }
+   ],
+   "explanation": "The matn gives these four cases for the noun after the lā that denies the class.",
+   "ref": "Bu p.66; Bu p.67 (question 3)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 4 (p.67): list the five forms allowed in لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+   "model_answer": "Both with fatḥah; both with rafʿ; fatḥah on the first and naṣb on the second; fatḥah on the first and rafʿ on the second; rafʿ on the first and fatḥah on the second.",
+   "explanation": "The matn: فَتْحُهُمَا، وَرَفْعُهُمَا، وَفَتْحُ الأَوَّلِ وَنَصْبُ الثَّانِي، وَفَتْحُ الأَوَّلِ وَرَفْعُ الثَّانِي، وَرَفْعُ الأَوَّلِ وَفَتْحُ الثَّانِي.",
+   "ref": "Bu p.66; Bu p.67 (question 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 5 (p.67): Banū Tamīm make مَا and لَا work like لَيْسَ.",
+   "answer": false,
+   "explanation": "The matn: أَمَّا بَنُو تَمِيمٍ، فَلَا يُعْمِلُونَهُمَا أَصْلًا. The Hijazis do, and their proof is مَا هَذَا بَشَرًا.",
+   "ref": "Bu p.67; Bu p.67 (question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 6 (p.67): in which sentence does مَا stop working like لَيْسَ?",
+   "choices": [
+    "مَا قَائِمٌ زَيْدٌ",
+    "مَا زَيْدٌ قَائِمًا",
+    "مَا هَذَا بَشَرًا",
+    "None of them"
+   ],
+   "answer": 0,
+   "explanation": "The work stops when the khabar comes before the ism: مَا قَائِمٌ زَيْدٌ.",
+   "ref": "Bu p.67; Bu p.67 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 4(ج) (p.68): in لَا طَالِبٌ حَاضِرًا, حَاضِرًا is:",
+   "choices": [
+    "The khabar of لَا resembling لَيْسَ, in naṣb",
+    "The ism of لَا of the class",
+    "A ḥāl of the doer",
+    "A tamyīz"
+   ],
+   "answer": 0,
+   "explanation": "طَالِبٌ is the ism in rafʿ, so this is لَا like لَيْسَ and its khabar is in naṣb. (My analysis.)",
+   "ref": "Bu p.67; Bu p.68 (exercise 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu matn (p.66): the khabar of كَانَ may precede its ism even when it is definite, unlike the khabar of the mubtadaʾ.",
+   "answer": true,
+   "explanation": "The matn: بِخِلَافِ خَبَرِ المُبْتَدَأِ، نَحْوُ: كَانَ القَائِمَ زَيْدٌ.",
+   "ref": "Bu p.66; Bu p.66 (matn)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 11): after إِنَّ, what happens to the khabar?",
+   "choices": [
+    "It stays in rafʿ",
+    "It goes to naṣb",
+    "It goes to jarr",
+    "It is dropped"
+   ],
+   "answer": 0,
+   "explanation": "In lesson 11, the khabar of إِنَّ is the one left in rafʿ while the ism goes to naṣb.",
+   "ref": "Bu p.41 (lesson 11)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 17): a noun after غَيْر is in jarr.",
+   "answer": true,
+   "explanation": "The matn of lesson 17, case (4): after غَيْر، سِوَى، سَوَاء and حَاشَا the noun is in jarr.",
+   "ref": "Bu p.62 (lesson 17)"
+  }
+ ]
+}

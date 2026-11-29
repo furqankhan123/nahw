@@ -1,0 +1,137 @@
+{
+ "id": "19-majrurat",
+ "title": "المَجْرُورَات",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.71): what are the kinds of the noun in jarr?",
+   "model_answer": "Two: in jarr by a preposition (جَارّ وَمَجْرُور), and in jarr by annexation (مُضَاف وَمُضَاف إِلَيْهِ).",
+   "explanation": "The khulāṣah: الِاسْمُ المَجْرُورُ نَوْعَانِ: المَجْرُورُ بِحَرْفِ الجَرِّ، وَالمَجْرُورُ بِالإِضَافَةِ.",
+   "ref": "Bu p.69; Bu p.71 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.71): what must the annexed noun (المُضَاف) be stripped of?",
+   "choices": [
+    "Tanwīn, or the nūn of the dual and plural",
+    "The definite article only",
+    "Its vowel",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "The matn: يَجِبُ تَجْرِيدُ المُضَافِ عَنِ التَّنْوِينِ أَوْ مَا يَقُومُ مَقَامَهُ، وَهُوَ نُونُ التَّثْنِيَةِ وَالجَمْعِ.",
+   "ref": "Bu p.69; Bu p.71 (question 3)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 and question 4 (p.71-72): classify each annexation.",
+   "categories": [
+    "In meaning (مَعْنَوِيَّة)",
+    "In wording (لَفْظِيَّة)"
+   ],
+   "items": [
+    {
+     "text": "غُلَامُ زَيْدٍ",
+     "category": 0
+    },
+    {
+     "text": "خَاتَمُ فِضَّةٍ",
+     "category": 0
+    },
+    {
+     "text": "صَلَاةُ اللَّيْلِ",
+     "category": 0
+    },
+    {
+     "text": "ضَارِبُ زَيْدٍ",
+     "category": 1
+    },
+    {
+     "text": "حَسَنُ الوَجْهِ",
+     "category": 1
+    }
+   ],
+   "explanation": "The matn's examples: the first three are annexation in meaning (with لِ, مِنْ and فِي); the last two are an adjective annexed to what it governs.",
+   "ref": "Bu p.69; Bu p.71-72 (question 4, exercise 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.71): annexation in meaning may carry the sense of:",
+   "choices": [
+    "لِ, مِنْ or فِي",
+    "عَلَى only",
+    "إِلَى only",
+    "None of these"
+   ],
+   "answer": 0,
+   "explanation": "The matn: بِمَعْنَى اللَّامِ (غُلَامُ زَيْدٍ)، بِمَعْنَى مِنْ (خَاتَمُ فِضَّةٍ)، بِمَعْنَى فِي (صَلَاةُ اللَّيْلِ).",
+   "ref": "Bu p.69; Bu p.71 (question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 6 (p.71): what is the benefit of annexation in wording?",
+   "choices": [
+    "Lightness in the wording only",
+    "Definiteness",
+    "Specification",
+    "Emphasis"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَفَائِدَتُهَا: تَخْفِيفٌ فِي اللَّفْظِ فَقَطْ.",
+   "ref": "Bu p.69; Bu p.71 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 7 (p.71): غُلَامٌ annexed to the speaker's yāʾ becomes:",
+   "choices": [
+    "غُلَامِي",
+    "غُلَامُي",
+    "غُلَامَي بِالفَتْحِ فَقَطْ",
+    "غُلَامٌي"
+   ],
+   "answer": 0,
+   "explanation": "A sound noun takes kasrah on its last letter, and the yāʾ is silent or has fatḥah: غُلَامِي وَدَلْوِي وَظَبْيِي.",
+   "ref": "Bu p.70; Bu p.71 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.72): القَاضِي annexed to the speaker's yāʾ becomes:",
+   "choices": [
+    "قَاضِيَّ",
+    "قَاضِي",
+    "قَاضَايَ",
+    "قَاضُوَّ"
+   ],
+   "answer": 0,
+   "explanation": "The two yāʾs merge and the second takes fatḥah, so that two silent letters do not meet: قَاضِيَّ.",
+   "ref": "Bu p.70; Bu p.72 (question 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 10 (p.72): which of the six nouns is never annexed to a pronoun?",
+   "choices": [
+    "ذُو",
+    "أَخ",
+    "أَب",
+    "حَم"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَذُو لَا يُضَافُ إِلَى مُضْمَرٍ أَصْلًا (it is annexed to a class noun). The printed numbering of the questions goes 8 then 10, as printed.",
+   "ref": "Bu p.70; Bu p.72 (question 10)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 18): in لَا غُلَامَ رَجُلٍ فِي الدَّارِ the noun after لَا is in naṣb because it is annexed.",
+   "answer": true,
+   "explanation": "The matn of lesson 18: لَا غُلَامَ رَجُلٍ فِي الدَّارِ, an annexed indefinite after the lā of the class.",
+   "ref": "Bu p.66 (lesson 18)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 16): in خَاتَمُ حَدِيدٍ, حَدِيدٍ is in jarr by annexation.",
+   "answer": true,
+   "explanation": "The matn of lesson 16 gives خَاتَمُ حَدِيدٍ as the commoner form.",
+   "ref": "Bu p.59 (lesson 16)"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "06-munsarif",
+ "title": "المُنْصَرِف وَغَيْر المُنْصَرِف",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "A المُنْصَرِف noun is one that has:",
+   "choices": [
+    "No cause at all",
+    "Fewer than two of the nine causes, or one cause that stands for two",
+    "Exactly two causes",
+    "Only the cause of the adjective"
+   ],
+   "answer": 1,
+   "explanation": "The matn: مَا لَيْسَ فِيهِ سَبَبَانِ أَوْ وَاحِدٌ يَقُومُ مَقَامَهُمَا.",
+   "ref": "HN p.17; Bu p.20 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Classify by how it is treated:",
+   "categories": [
+    "مُنْصَرِف",
+    "غَيْر مُنْصَرِف"
+   ],
+   "items": [
+    {
+     "text": "زَيْدٌ",
+     "category": 0
+    },
+    {
+     "text": "أَحْمَدُ",
+     "category": 1
+    },
+    {
+     "text": "حَمْرَاءُ",
+     "category": 1
+    },
+    {
+     "text": "أَرْبَعٍ (in نِسْوَةٍ أَرْبَعٍ)",
+     "category": 0
+    }
+   ],
+   "explanation": "زَيْد has no cause; أَحْمَد has proper-nameness and the verb's weight; حَمْرَاء has the long feminine alif; أَرْبَع is not an original adjective.",
+   "ref": "HN p.17-19; Bu p.20-21"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 3 (p.22): define the diptote and list the nine causes.",
+   "model_answer": "A noun with two of the nine causes, or one that stands for two; the nine: العَدْل، الوَصْف، التَّأْنِيث، المَعْرِفَة، العُجْمَة، الجَمْع، التَّرْكِيب، الأَلِف وَالنُّون الزَّائِدَتَان، وَزْن الفِعْل.",
+   "explanation": "The matn's definition and list.",
+   "ref": "Bu p.22 (question 3); HN p.17-18"
+  },
+  {
+   "type": "mcq",
+   "q": "How does a diptote look in jarr?",
+   "choices": [
+    "With the kasrah and tanwīn",
+    "With the fatḥah and no tanwīn",
+    "With the kasrah and no tanwīn",
+    "With the ḍammah"
+   ],
+   "answer": 1,
+   "explanation": "No kasrah and no tanwīn; it is fatḥah in the place of jarr always (e.g. مَرَرْتُ بِأَحْمَدَ).",
+   "ref": "HN p.18; Bu p.20"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.22): with which causes can deviation (العَدْل) combine?",
+   "choices": [
+    "The verb's weight",
+    "Proper-nameness and the adjective",
+    "Only the feminine",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "explanation": "It never combines with the verb's weight; it combines with proper-nameness (عُمَر) and the adjective (ثُلَاث).",
+   "ref": "Bu p.22 (question 5); HN p.18"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.22): what condition must the adjective meet to block ṣarf? Give an example.",
+   "model_answer": "It must be an adjective in the original placing of the word: أَسْوَد and أَرْقَم stay blocked even as names of a snake; أَرْبَع in نِسْوَةٍ أَرْبَعٍ is a triptote because the adjective is not original in it.",
+   "explanation": "The matn's condition.",
+   "ref": "Bu p.22 (question 6); HN p.18"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.22): a feminine proper name that is a triliteral with a silent middle letter and not foreign (هِنْد):",
+   "choices": [
+    "Must be blocked",
+    "May be given ṣarf or not",
+    "Must be given ṣarf",
+    "Is never a name"
+   ],
+   "answer": 1,
+   "explanation": "For lightness and the two causes present, ṣarf may be given or withheld; otherwise it must be blocked (زَيْنَب، سَقَر).",
+   "ref": "Bu p.22 (question 8); HN p.18-19"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 10 (p.22): why is ṣarf blocked for the feminine with the alif maqṣūra and mamdūda?",
+   "model_answer": "Because the alif stands in the place of the two causes: femininity and its permanence.",
+   "explanation": "From the matn.",
+   "ref": "Bu p.22 (question 10); HN p.19"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1, Bu p.22 (my analysis): the feminine alif in each:",
+   "categories": [
+    "الأَلِف المَقْصُورَة",
+    "الأَلِف المَمْدُودَة"
+   ],
+   "items": [
+    {
+     "text": "بُشْرَى",
+     "category": 0
+    },
+    {
+     "text": "خَضْرَاءُ",
+     "category": 1
+    },
+    {
+     "text": "حُبْلَى",
+     "category": 0
+    },
+    {
+     "text": "حَمْرَاءُ",
+     "category": 1
+    }
+   ],
+   "explanation": "A final ـى is the alif maqṣūra; ـاء is the alif mamdūda.",
+   "ref": "Bu p.22 (التمارين 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 04): the diptote takes the fatḥah in naṣb and jarr.",
+   "answer": true,
+   "explanation": "Kind 3 of the nine.",
+   "ref": "HN p.13; Bu p.15"
+  }
+ ]
+}

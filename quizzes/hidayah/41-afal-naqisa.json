@@ -1,0 +1,121 @@
+{
+ "id": "41-afal-naqisa",
+ "title": "الأَفْعَال النَّاقِصَة",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 1 (p.159): what do the defective verbs do to the mubtadaʾ and the khabar?",
+   "choices": [
+    "Raise both",
+    "Put both in naṣb",
+    "Raise the first as their ism and put the second in naṣb as their khabar",
+    "Put the first in naṣb and raise the second"
+   ],
+   "answer": 2,
+   "explanation": "The khulāṣah: they raise the first (their ism) and put the second in naṣb (their khabar).",
+   "ref": "HN p.98; Bu p.157; Bu p.159 (الخلاصة, question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.160), adapted: which kind of كَانَ is it?",
+   "categories": [
+    "incomplete",
+    "complete",
+    "extra"
+   ],
+   "items": [
+    {
+     "text": "كَانَ زَيْدٌ شَابًّا",
+     "category": 0
+    },
+    {
+     "text": "كَانَ القِتَالُ",
+     "category": 1
+    },
+    {
+     "text": "عَلَى كَانَ المُسَوَّمَةِ",
+     "category": 2
+    },
+    {
+     "text": "﴿وَكَانَ اللهُ عَلِيمًا حَكِيمًا﴾",
+     "category": 0
+    }
+   ],
+   "explanation": "Incomplete takes a khabar; complete means «happened»; extra can be dropped without changing the sense.",
+   "ref": "HN p.98-99; Bu p.157; Bu p.159 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1 (p.160): in «مَا بَرِحَ سَعِيدٌ جَالِسًا» the verb shows...",
+   "choices": [
+    "a move from one state to another",
+    "the khabar continuing",
+    "a limit set by a time",
+    "the night"
+   ],
+   "answer": 1,
+   "explanation": "مَا زَالَ، مَا فَتِئَ، مَا بَرِحَ، مَا انْفَكَّ show the khabar continuing, with a negation. My analysis of the example.",
+   "ref": "HN p.99; Bu p.158; Bu p.160 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 2 (p.160), adapted: what is the khabar in «أَخَذَ الشَّاعِرُ يُنْشِدُ قَصِيدَتَهُ»?",
+   "choices": [
+    "الشَّاعِرُ",
+    "يُنْشِدُ",
+    "قَصِيدَتَهُ",
+    "أَخَذَ"
+   ],
+   "answer": 1,
+   "explanation": "The khabar of the verbs of nearness is the present verb: يُنْشِدُ. الشَّاعِرُ is the ism. My analysis.",
+   "ref": "HN p.100-101; Bu p.159; Bu p.160 (التمارين 2)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The khabar of كَادَ is a present verb that normally has no أَنْ.",
+   "answer": true,
+   "explanation": "The matn: «كَادَ زَيْدٌ يَقُومُ», and أَنْ may enter («كَادَ زَيْدٌ أَنْ يَقُومَ»).",
+   "ref": "HN p.100; Bu p.158; Bu p.159 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which verb of nearness is for hope?",
+   "choices": [
+    "كَادَ",
+    "عَسَى",
+    "طَفِقَ",
+    "أَخَذَ"
+   ],
+   "answer": 1,
+   "explanation": "The first group is for hope, and it is عَسَى, a fixed verb used only in the past.",
+   "ref": "HN p.100; Bu p.158; Bu p.159 (question 5)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The negation particle may be left out before مَا زَالَ without a change in the sense.",
+   "answer": false,
+   "explanation": "The matn says the negation is needed; the ḥāshiyah explains that without it the sentence would suggest he was an amīr in childhood.",
+   "ref": "HN p.99; Bu p.158; Ḥ p.122 (note 5)"
+  },
+  {
+   "type": "short",
+   "q": "What do ظَلَّ and بَاتَ tie the sentence to?",
+   "model_answer": "ظَلَّ ties the content of the sentence to the day and بَاتَ to the night (ظَلَّ زَيْدٌ كَاتِبًا); both may also mean صَارَ.",
+   "explanation": "The matn gives «وَهُمَا: النَّهَارُ وَاللَّيْلُ».",
+   "ref": "HN p.99; Bu p.158"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 11): in «كَانَ زَيْدٌ قَائِمًا», what is قَائِمًا?",
+   "choices": [
+    "The ism of كَانَ in rafʿ",
+    "The khabar of كَانَ in naṣb",
+    "A ḥāl",
+    "The doer"
+   ],
+   "answer": 1,
+   "explanation": "زَيْدٌ is the ism in rafʿ and قَائِمًا the khabar in naṣb.",
+   "ref": "Review: lesson 11 (HN p.33-35); HN p.98; Bu p.157"
+  }
+ ]
+}

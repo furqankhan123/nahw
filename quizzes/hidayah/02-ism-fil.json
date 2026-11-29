@@ -1,0 +1,142 @@
+{
+ "id": "02-ism-fil",
+ "title": "حَدُّ الاسْمِ وَالفِعْل",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Which is the definition of الاسْم?",
+   "choices": [
+    "A word with a meaning tied to a time",
+    "A word with an independent meaning not tied to a time",
+    "A word with no meaning in itself",
+    "An utterance giving complete benefit"
+   ],
+   "answer": 1,
+   "explanation": "The matn: كَلِمَةٌ تَدُلُّ عَلَى مَعْنًى فِي نَفْسِهَا غَيْرِ مُقْتَرِنٍ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ.",
+   "ref": "HN p.8; Bu p.8"
+  },
+  {
+   "type": "classify",
+   "q": "Classify by kind:",
+   "categories": [
+    "اسْم",
+    "فِعْل"
+   ],
+   "items": [
+    {
+     "text": "غُلَام",
+     "category": 0
+    },
+    {
+     "text": "سَيَضْرِبُ",
+     "category": 1
+    },
+    {
+     "text": "الرَّجُل",
+     "category": 0
+    },
+    {
+     "text": "لَمْ يَضْرِبْ",
+     "category": 1
+    },
+    {
+     "text": "رُجَيْل",
+     "category": 0
+    }
+   ],
+   "explanation": "Al-, the diminutive and idafah show nouns; سـ and لَمْ show verbs.",
+   "ref": "HN p.9; Bu p.8"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is NOT a mark of the noun?",
+   "choices": [
+    "لَام التَّعْرِيف",
+    "التَّنْوِين",
+    "دُخُول قَدْ",
+    "النِّدَاء"
+   ],
+   "answer": 2,
+   "explanation": "قَدْ is a mark of the verb.",
+   "ref": "HN p.9; Bu p.8"
+  },
+  {
+   "type": "truefalse",
+   "q": "The verb can be predicated both about and with.",
+   "answer": false,
+   "explanation": "The verb can be predicated with only (الإِخْبَار بِهِ لَا عَنْهُ).",
+   "ref": "HN p.9; Bu p.8"
+  },
+  {
+   "type": "mcq",
+   "q": "The name اسْم is derived from:",
+   "choices": [
+    "وَسْم (a mark)",
+    "سُمُوّ (loftiness)",
+    "ضَمّ (joining)",
+    "اسْتِقْلَال (independence)"
+   ],
+   "answer": 1,
+   "explanation": "The matn: لِسُمُوِّهِ (لِعُلُوِّهِ) عَلَى قَسِيمَيْهِ، لَا لِكَوْنِهِ وَسْمًا.",
+   "ref": "HN p.8; Bu p.8"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 4: state the marks of the verb with an example for each.",
+   "model_answer": "قَدْ ضَرَبَ؛ سَيَضْرِبُ؛ سَوْفَ يَضْرِبُ؛ لَمْ يَضْرِبْ (the jazm); conjugation into past/present; command and prohibition; overt nominative pronoun ضَرَبْتُ; silent tā ضَرَبَتْ; nūn of emphasis اِضْرِبَنَّ.",
+   "explanation": "The marks are listed in the matn.",
+   "ref": "Bu p.9 (question 4); HN p.9"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise (أ), Bu p.9: sort the words of ﴿قُلْ هُوَ اللهُ أَحَدٌ﴾ by kind:",
+   "categories": [
+    "اسْم",
+    "فِعْل"
+   ],
+   "items": [
+    {
+     "text": "قُلْ",
+     "category": 1
+    },
+    {
+     "text": "اللهُ",
+     "category": 0
+    },
+    {
+     "text": "أَحَدٌ",
+     "category": 0
+    }
+   ],
+   "explanation": "قُلْ is a command (verb); اللهُ and أَحَدٌ are nouns.",
+   "ref": "Bu p.9 (التمارين أ)"
+  },
+  {
+   "type": "mcq",
+   "q": "In «بِزَيْدٍ», which marks show that زَيْدٍ is a noun?",
+   "choices": [
+    "Kasrah (jarr) and tanwīn",
+    "قَدْ before it",
+    "The silent tā",
+    "The nūn of emphasis"
+   ],
+   "answer": 0,
+   "explanation": "The matn gives بِزَيْدٍ as the example of الجَرّ وَالتَّنْوِين.",
+   "ref": "HN p.9; Bu p.8"
+  },
+  {
+   "type": "short",
+   "q": "Why is the verb called فِعْل?",
+   "model_answer": "After its source, the مَصْدَر, because the مَصْدَر is in reality the doer's act.",
+   "explanation": "The matn states this.",
+   "ref": "HN p.10; Bu p.9"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review: a word with no independent meaning is a حَرْف.",
+   "answer": true,
+   "explanation": "Lesson 01: the first branch of the division of الكَلِمَة.",
+   "ref": "HN p.7; Bu p.6"
+  }
+ ]
+}

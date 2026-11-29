@@ -1,0 +1,118 @@
+{
+ "id": "20-nat",
+ "title": "التَّوَابِع وَالنَّعْت",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu questions 1-2 (p.75): what is a follower (تَابِع), and how many kinds are there?",
+   "model_answer": "A noun whose case follows the case of what precedes it. Five kinds: النَّعْت، العَطْف بِالحُرُوف، عَطْف البَيَان، التَّأْكِيد، البَدَل.",
+   "explanation": "The khulāṣah: التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ; the matn lists five.",
+   "ref": "Bu p.73-74; Bu p.75 (questions 1-2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.75): what is the naʿt also called?",
+   "choices": [
+    "صِفَة",
+    "خَبَر",
+    "بَدَل",
+    "حَال"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَيُسَمَّى صِفَةً أَيْضًا.",
+   "ref": "Bu p.73; Bu p.75 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.75): in how many things does a naʿt that shows a meaning in the noun itself follow it?",
+   "choices": [
+    "Ten",
+    "Five",
+    "Three",
+    "Two"
+   ],
+   "answer": 0,
+   "explanation": "Three cases, definite or indefinite, three number items and two gender items: ten.",
+   "ref": "Bu p.73; Bu p.75 (question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.75): in how many things does a naʿt that shows a meaning in what belongs to the noun follow it?",
+   "choices": [
+    "Five",
+    "Ten",
+    "Three",
+    "Seven"
+   ],
+   "answer": 0,
+   "explanation": "The first five only: the case and definite or indefinite (مِنْ هَذِهِ القَرْيَةِ الظَّالِمِ أَهْلُهَا).",
+   "ref": "Bu p.73; Bu p.75 (question 5)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 6 (p.75): what is the use of the naʿt in each example?",
+   "categories": [
+    "Narrowing (تَخْصِيص)",
+    "Clarifying (تَوْضِيح)",
+    "Confirming"
+   ],
+   "items": [
+    {
+     "text": "جَاءَنِي رَجُلٌ عَالِمٌ",
+     "category": 0
+    },
+    {
+     "text": "جَاءَنِي زَيْدٌ الفَاضِلُ",
+     "category": 1
+    },
+    {
+     "text": "نَفْخَةٌ وَاحِدَةٌ",
+     "category": 2
+    }
+   ],
+   "explanation": "Both indefinite: narrowing; both definite: clarifying; the verse shows the confirming use.",
+   "ref": "Bu p.74; Bu p.75 (question 6)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 7 (p.75): a pronoun is described and may describe.",
+   "answer": false,
+   "explanation": "The matn: وَالمُضْمَرُ لَا يُوصَفُ وَلَا يُوصَفُ بِهِ.",
+   "ref": "Bu p.74; Bu p.75 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1(ب) (p.75): in الطِّفْلُ الصَّغِيرُ مَحْبُوبٌ, which word is the naʿt?",
+   "choices": [
+    "الصَّغِيرُ",
+    "الطِّفْلُ",
+    "مَحْبُوبٌ",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "الصَّغِيرُ follows الطِّفْلُ in rafʿ and definiteness. (My analysis for the example.)",
+   "ref": "Bu p.73; Bu p.75 (exercise 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu exercise 4(د) (p.76): give the iʿrāb of المُؤْمِنُ العَامِلُ يَنْتَصِرُ.",
+   "model_answer": "المُؤْمِنُ: subject in rafʿ; العَامِلُ: its naʿt in rafʿ; يَنْتَصِرُ: the predicate.",
+   "explanation": "(My analysis.) The naʿt follows its noun in case and definiteness.",
+   "ref": "Bu p.73; Bu p.76 (exercise 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 19): the only noun in jarr is the مُضَاف إِلَيْهِ.",
+   "answer": true,
+   "explanation": "The key terms of lesson 19: المَجْرُورَات: the nouns in jarr: the muḍāf ilayhi only.",
+   "ref": "Bu p.69 (lesson 19)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 16): the tamyīz is an indefinite noun.",
+   "answer": true,
+   "explanation": "The matn of lesson 16: وَهُوَ نَكِرَةٌ تُذْكَرُ بَعْدَ مِقْدَارٍ.",
+   "ref": "Bu p.59 (lesson 16)"
+  }
+ ]
+}

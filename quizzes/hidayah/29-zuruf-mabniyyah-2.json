@@ -1,0 +1,147 @@
+{
+ "id": "29-zuruf-mabniyyah-2",
+ "title": "الظُّرُوف المَبْنِيَّة (2)",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.109): for what meanings are أَيْنَ وَأَنَّى used? Give examples.",
+   "model_answer": "For place, with the sense of a question (أَيْنَ تَمْشِي؟، أَنَّى تَقْعُدُ؟) or of a condition (أَيْنَ تَجْلِسْ أَجْلِسْ، أَنَّى تَقُمْ أَقُمْ).",
+   "explanation": "The matn.",
+   "ref": "Bu p.108; Bu p.109 (question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 2 (p.109): classify each adverb by what it asks about or points to.",
+   "categories": [
+    "Place",
+    "Time",
+    "State"
+   ],
+   "items": [
+    {
+     "text": "أَيْنَ",
+     "category": 0
+    },
+    {
+     "text": "أَنَّى",
+     "category": 0
+    },
+    {
+     "text": "مَتَى",
+     "category": 1
+    },
+    {
+     "text": "أَيَّانَ",
+     "category": 1
+    },
+    {
+     "text": "كَيْفَ",
+     "category": 2
+    }
+   ],
+   "explanation": "The matn: أَيْنَ وَأَنَّى for place, مَتَى وَأَيَّانَ for time, كَيْفَ for the state.",
+   "ref": "Bu p.108; Bu p.109 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.109): in مَا رَأَيْتُهُ مُنْذُ يَوْمَانِ, what does مُنْذُ mean?",
+   "choices": [
+    "The whole period",
+    "The start of the period",
+    "The place",
+    "The condition"
+   ],
+   "answer": 0,
+   "explanation": "The matn: it answers كَمْ, so it means the whole period.",
+   "ref": "Bu p.108; Bu p.109 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.110): what is the difference between لَدَى and عِنْدَ?",
+   "choices": [
+    "لَدَى needs the thing to be present; عِنْدَ does not",
+    "عِنْدَ needs the thing to be present; لَدَى does not",
+    "لَدَى is for time, عِنْدَ for place",
+    "There is none"
+   ],
+   "answer": 0,
+   "explanation": "The matn: عِنْدَ لَا يُشْتَرَطُ فِيهِ الحُضُورُ، وَيُشْتَرَطُ ذَلِكَ فِي لَدَى وَلَدُنْ.",
+   "ref": "Bu p.109; Bu p.110 (question 5)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 6 (p.110): which adverb is used for each?",
+   "categories": [
+    "قَطُّ",
+    "عَوْضُ"
+   ],
+   "items": [
+    {
+     "text": "مَا رَأَيْتُهُ ....",
+     "category": 0
+    },
+    {
+     "text": "لَا أَضْرِبُهُ ....",
+     "category": 1
+    },
+    {
+     "text": "مَا قَرَأْتُهُ ....",
+     "category": 0
+    },
+    {
+     "text": "لَا أُكَلِّمُهُ ....",
+     "category": 1
+    }
+   ],
+   "explanation": "The matn: قَطُّ for the negated past, عَوْضُ for the negated future. The first two sentences are the matn's; the others are Bu exercise 1(و) and 1(هـ) (p.110). (My analysis for the last two.)",
+   "ref": "Bu p.109; Bu p.110 (question 6, exercise 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 7 (p.110): an adverb annexed to a sentence may be built on fatḥ.",
+   "answer": true,
+   "explanation": "The matn: جَازَ بِنَاؤُهَا عَلَى الفَتْحِ, as in يَوْمَئِذٍ and حِينَئِذٍ. It is allowed, not required.",
+   "ref": "Bu p.109; Bu p.110 (question 7)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 8 (p.110): what is the rule of مِثْل and غَيْر with ما, أَنْ and أَنَّ?",
+   "model_answer": "They may be built on fatḥ, like an adverb annexed to a sentence: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، وَغَيْرَ أَنْ ضَرَبَ زَيْدٌ.",
+   "explanation": "The matn, with the ḥāshiyah (the building is allowed, not required).",
+   "ref": "Bu p.109; Ḥ p.90; Bu p.110 (question 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 3(ب) (p.110): which adverb fills «مَا سَمِعْتُهُ ........»?",
+   "choices": [
+    "قَطُّ",
+    "عَوْضُ",
+    "أَيَّانَ",
+    "كَيْفَ"
+   ],
+   "answer": 0,
+   "explanation": "The verb is past and negated; the matn gives قَطُّ for that. (My analysis for the answer.)",
+   "ref": "Bu p.109; Bu p.110 (exercise 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 28): what are قَبْلُ وَبَعْدُ called when the second term of the annexation is dropped and meant?",
+   "choices": [
+    "الغَايَات",
+    "الكِنَايَات",
+    "المُرَكَّبَات",
+    "الأَصْوَات"
+   ],
+   "answer": 0,
+   "explanation": "The matn of lesson 28: وَتُسَمَّى الغَايَاتِ.",
+   "ref": "Bu p.105 (lesson 28)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 27): the تَمْيِيز of the reporting كَمْ is in jarr.",
+   "answer": true,
+   "explanation": "The khulāṣah of lesson 27: single or plural and majrūr.",
+   "ref": "Bu p.103 (lesson 27)"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "50-huruf-tanbih-nida-ijab",
+ "title": "حُرُوف التَّنْبِيه وَالنِّدَاء وَالإِيجَاب",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "For what are the particles of alert set?",
+   "choices": [
+    "To alert the addressee so that nothing of the speech escapes him",
+    "To call a far person",
+    "To affirm a negation",
+    "To join two nouns"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «حُرُوفٌ وُضِعَتْ لِتَنْبِيهِ المُخَاطَبِ؛ لِئَلَّا يَفُوتَهُ شَيْءٌ مِنَ الكَلَامِ».",
+   "ref": "HN p.117; Bu p.191; Bu p.192 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which two particles of alert enter only a sentence?",
+   "choices": [
+    "أَلَا وَأَمَا",
+    "أَمَا وَهَا",
+    "أَلَا وَهَا",
+    "هَا وَيَا"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «فَأَلَا وَأَمَا لَا تَدْخُلَانِ إِلَّا عَلَى الجُمْلَةِ»; هَا also enters a single word (هَذَا).",
+   "ref": "HN p.117; Bu p.191; Bu p.192 (question 2); Ḥ p.140 (note 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "هَا enters only a sentence, never a single word.",
+   "answer": false,
+   "explanation": "The matn: هَا enters the nominal sentence (هَا زَيْدٌ قَائِمٌ) and the single word (هَذَا وَهَؤُلَاءِ).",
+   "ref": "HN p.117; Bu p.191; Bu p.192 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.193), adapted: which are the particles of calling for the near one?",
+   "choices": [
+    "أَيَا وَهَيَا",
+    "أَيْ وَالهَمْزَة",
+    "يَا وَأَيَا",
+    "هَيَا وَأَيْ"
+   ],
+   "answer": 1,
+   "explanation": "The matn: «فَأَيْ وَالهَمْزَةُ لِلْقَرِيبِ، وَأَيَا وَهَيَا لِلْبَعِيدِ، وَيَا لَهُمَا وَلِلْمُتَوَسِّطِ».",
+   "ref": "HN p.118; Bu p.191; Bu p.193 (questions 5 and 6)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 2 (p.193), adapted: which particle of affirmation, and for what?",
+   "categories": [
+    "confirming a statement (نَعَمْ)",
+    "affirming what was negated (بَلَى)",
+    "affirming with an oath after a question (إِيْ)",
+    "crediting a statement (أَجَلْ، جَيْرِ، إِنَّ)"
+   ],
+   "items": [
+    {
+     "text": "هَلْ رَأَيْتَ سَعِيدًا؟ نَعَمْ",
+     "category": 0
+    },
+    {
+     "text": "أَلَا تَأْكُلُ مَعَنَا؟ بَلَى",
+     "category": 1
+    },
+    {
+     "text": "أَكَانَ يَعْمَلُ فِي البَيْتِ؟ إِي وَاللهِ",
+     "category": 2
+    },
+    {
+     "text": "لَدَيْكَ نُقُودٌ. أَجَلْ",
+     "category": 3
+    }
+   ],
+   "explanation": "These are exercise 2 (هـ), (د), (و) and (ب). My analysis for the sorting; in (د) the answer بَلَى shows the question is negative.",
+   "ref": "HN p.118; Bu p.192; Bu p.193 (التمارين 2)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 9 (p.193): to what is بَلَى confined? Give an example.",
+   "model_answer": "Affirming what was negated, in a question or a statement: ﴿أَلَسْتُ بِرَبِّكُمْ﴾ — بَلَى; or «لَمْ يَقُمْ زَيْدٌ» — بَلَى, meaning «he did stand».",
+   "explanation": "The matn: «بَلَى تَخْتَصُّ بِإِيجَابِ مَا نُفِيَ اسْتِفْهَامًا ... أَوْ خَبَرًا».",
+   "ref": "HN p.118; Bu p.192; Bu p.193 (question 9)"
+  },
+  {
+   "type": "truefalse",
+   "q": "إِيْ needs an oath after it.",
+   "answer": true,
+   "explanation": "The matn: «وَإِيْ لِلْإِثْبَاتِ بَعْدَ الاسْتِفْهَامِ، وَيَلْزَمُهَا القَسَمُ»; the ḥāshiyah says the verb of swearing is not stated.",
+   "ref": "HN p.118; Bu p.192; Ḥ p.141 (note 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "How many particles of affirmation does the matn count?",
+   "choices": [
+    "Four",
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "answer": 2,
+   "explanation": "The matn: «حُرُوفُ الإِيجَابِ سِتَّةٌ: نَعَمْ وَبَلَى وَإِيْ وَأَجَلْ وَجَيْرِ وَإِنَّ».",
+   "ref": "HN p.118; Bu p.191; Bu p.192 (الخلاصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 13): in «يَا عَبْدَ اللهِ» the called noun is in which state?",
+   "choices": [
+    "Built on ḍammah",
+    "In naṣb, because it is annexed",
+    "In jarr",
+    "In rafʿ by the doer"
+   ],
+   "answer": 1,
+   "explanation": "The annexed called noun is in naṣb (lesson 13); the single definite noun is built on ḍammah.",
+   "ref": "Review: lesson 13; Bu p.191"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 25): the هَا in «هَذَا» is called what?",
+   "choices": [
+    "هَاء التَّنْبِيه",
+    "حَرْف الخِطَاب",
+    "حَرْف النِّدَاء",
+    "هَاء الضَّمِير"
+   ],
+   "answer": 0,
+   "explanation": "The hā of alert that may be put before a demonstrative; the matn of lesson 50 lists هَا among the particles of alert.",
+   "ref": "Review: lesson 25; Bu p.191"
+  }
+ ]
+}

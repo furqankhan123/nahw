@@ -1,0 +1,135 @@
+{
+ "id": "57-nun-taakid",
+ "title": "نُون التَّأْكِيد",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "What are the two forms of the emphatic nūn?",
+   "choices": [
+    "Light and silent, heavy and with a shaddah",
+    "Past and present",
+    "Masculine and feminine",
+    "Definite and indefinite"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «خَفِيفَةٌ، أَيْ سَاكِنَةٌ أَبَدًا ... وَثَقِيلَةٌ، أَيْ مُشَدَّدَةٌ».",
+   "ref": "HN p.129-132; Bu p.215; Bu p.216 (الخلاصة); Bu p.217 (question 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 2 (p.217): the emphatic nūn is set to emphasize the past verb.",
+   "answer": false,
+   "explanation": "The matn: it is set to emphasize the command and the present verb that has a request in it, opposite قَدْ, which emphasizes the past.",
+   "ref": "HN p.129-132; Bu p.215; Bu p.217 (question 2); Ḥ p.153 (note 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "In which sentence does the matn say the emphatic nūn enters by necessity?",
+   "choices": [
+    "The oath",
+    "The command",
+    "The wish",
+    "The offer"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَقَدْ تَدْخُلُ فِي القَسَمِ وُجُوبًا» (وَاللهِ لَأَفْعَلَنَّ كَذَا); in the command, the prohibition, the question, the wish and the offer it is only allowed.",
+   "ref": "HN p.129-132; Bu p.215; Bu p.216 (الخلاصة); Bu p.217 (question 4)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.217), adapted, with the matn's own example: what comes before the emphatic nūn?",
+   "categories": [
+    "A ḍammah (masculine plural)",
+    "A kasrah (addressed feminine)",
+    "A fatḥah (the other forms)",
+    "An alif"
+   ],
+   "items": [
+    {
+     "text": "اضْرِبُنَّ (the matn's example)",
+     "category": 0
+    },
+    {
+     "text": "ادْرُسِنَّ كَيْ تَفْهَمِي المَوْضُوعَ",
+     "category": 1
+    },
+    {
+     "text": "تَاللهِ لَأَفْرَحَنَّ بِهَذَا",
+     "category": 2
+    },
+    {
+     "text": "اكْتُبَانِّ مَا أَقُولُهُ",
+     "category": 3
+    }
+   ],
+   "explanation": "The sentences are exercise 1 (ج), (د), (ه) and the matn's example اضْرِبُنَّ. The matn: ḍammah for the dropped wāw, kasrah for the dropped yā', fatḥah in the rest; with an alif before, the nūn itself takes a kasrah. My analysis for the sorting and the vowels; the book prints no answer.",
+   "ref": "HN p.129-132; Bu p.215; Bu p.216 (الخلاصة); Bu p.217 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.217): why does the light nūn not enter the dual and the feminine plural?",
+   "choices": [
+    "Moving it would make it heavy, and leaving it silent would bring two silent letters together",
+    "Because they are always past",
+    "Because they have no alif",
+    "Because the oath forbids it"
+   ],
+   "answer": 0,
+   "explanation": "The matn: if the nūn were moved it would not stay light; if it were left silent, two silent letters would meet in a way that is not good. The ḥāshiyah repeats this.",
+   "ref": "HN p.129-132; Bu p.216; Bu p.217 (question 8); Ḥ p.156 (note 2)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 7 (p.217): why is an alif added in the feminine plural before the heavy nūn?",
+   "model_answer": "To avoid the meeting of three nūns: the nūn of the pronoun and the two emphatic nūns.",
+   "explanation": "The matn: «وَزِيدَتِ الأَلِفُ قَبْلَ النُّونِ فِي جَمْعِ المُؤَنَّثِ؛ لِكَرَاهَةِ اجْتِمَاعِ ثَلَاثِ نُونَاتٍ».",
+   "ref": "HN p.129-132; Bu p.216; Bu p.217 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the singular take a fatḥah before the emphatic nūn?",
+   "choices": [
+    "A ḍammah would be taken for the masculine plural and a kasrah for the addressed feminine",
+    "Because the singular is silent",
+    "Because the nūn is light",
+    "Because the verb is past"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «أَمَّا فِي المُفْرَدِ؛ فَلِأَنَّهُ لَوْ ضُمَّ، لَالْتَبَسَ بِجَمْعِ المُذَكَّرِ، وَلَوْ كُسِرَ، لَالْتَبَسَ بِالمُخَاطَبَةِ».",
+   "ref": "HN p.129-132; Bu p.215; Bu p.216 (الخلاصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the ḥāshiyah, why does the matn name the light nūn first?",
+   "choices": [
+    "Because it is a part of the heavy nūn",
+    "Because it is more common",
+    "Because it enters the dual",
+    "Because it is a pronoun"
+   ],
+   "answer": 0,
+   "explanation": "The note: the light is named first because it is a part of the heavy, and its sense is a part of the heavy's sense.",
+   "ref": "HN p.129-132; Bu p.215; Ḥ p.154 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 38): the five sentences in which the emphatic nūn may enter (command, prohibition, question, wish, offer) are the same five in which an understood إِنْ may stand.",
+   "answer": true,
+   "explanation": "Lesson 38 lists the five after which إِنْ is understood: the command, the prohibition, the question, the wish and the offer. This lesson's five are the same list. My analysis for the comparison.",
+   "ref": "Review: lesson 38; Bu p.144-146; Bu p.215"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 45): in «تَاللهِ لَأَفْرَحَنَّ بِهَذَا» (Bu exercise 1 د, p.217), which oath particle is used?",
+   "choices": [
+    "The oath-tā', confined to the name of God",
+    "The oath-wāw",
+    "The oath-bā'",
+    "No oath particle"
+   ],
+   "answer": 0,
+   "explanation": "Lesson 45: the tā' of oath is confined to the name of God alone. Here لَأَفْرَحَنَّ is the answer to the oath, with the emphatic nūn the oath requires.",
+   "ref": "Review: lesson 45; Bu p.172-173; Bu p.217 (التمارين 1 د)"
+  }
+ ]
+}

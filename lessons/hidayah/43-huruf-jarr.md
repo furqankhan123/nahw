@@ -1,0 +1,86 @@
+# 43. حُرُوف الجَرّ: the prepositions (مِنْ، إِلَى، حَتَّى، فِي)
+
+**Objective:** Learn what the prepositions are set to do, then the uses of مِنْ (four, each with a sign), of إِلَى and حَتَّى (the end point), and of فِي (containment), with the book's examples.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| الحَرْف | al-ḥarf | particle: a word with no independent meaning |
+| حَرْف الجَرّ | ḥarf al-jarr | the preposition (مِنْ، فِي، بِ) |
+| جَارّ وَمَجْرُور | jārr wa-majrūr | the preposition and the noun in jarr (مَرَرْتُ بِزَيْدٍ) |
+| الجَرّ | al-jarr | the genitive case (kasrah ending) |
+| إِفْضَاء الفِعْل | ifḍāʾ al-fiʿl | carrying the verb, or what resembles it, across to the noun after it: the work of the preposition |
+| ابْتِدَاء الغَايَة | ibtidāʾ al-ghāyah | the starting point: the use of مِنْ whose sign is that the end point fits against it |
+| انْتِهَاء الغَايَة | intihāʾ al-ghāyah | the end point: the use of إِلَى, and of حَتَّى when it is like إِلَى |
+| التَّبْيِين | at-tabyīn | the explaining use: the use of مِنْ whose sign is that الَّذِي can stand in its place |
+| التَّبْعِيض | at-tabʿīḍ | the partitive use: the use of مِنْ whose sign is that the word بَعْض can stand in its place |
+| زَائِدَة | zāʾidah | extra: a particle whose dropping does not spoil the meaning |
+| الظَّرْفِيَّة | aẓ-ẓarfiyyah | containment: the use of فِي, for a thing being in what holds it |
+| الكَلَام المُوجَب | al-kalām al-mūjab | the positive sentence: a sentence with no negation, prohibition or question at its start |
+
+## Matn
+**القِسْمُ الثَّالِثُ: فِي الحَرْفِ.** وَقَدْ مَضَى تَعْرِيفُهُ، وَأَقْسَامُهُ سَبْعَةَ عَشَرَ: حُرُوفُ الجَرِّ، وَالحُرُوفُ المُشَبَّهَةُ بِالفِعْلِ، وَحُرُوفُ العَطْفِ، وَحُرُوفُ التَّنْبِيهِ، وَحُرُوفُ النِّدَاءِ، وَحُرُوفُ الإِيجَابِ، وَحُرُوفُ الزِّيَادَةِ، وَحَرْفَا التَّفْسِيرِ، وَحُرُوفُ المَصْدَرِ، وَحُرُوفُ التَّحْضِيضِ، وَحَرْفُ التَّوَقُّعِ، وَحَرْفَا الاسْتِفْهَامِ، وَحُرُوفُ الشَّرْطِ، وَحَرْفُ الرَّدْعِ، وَتَاءُ التَّأْنِيثِ السَّاكِنَةُ، وَالتَّنْوِينُ، وَنُونَا التَّأْكِيدِ.
+
+**حُرُوفُ الجَرِّ:** حُرُوفٌ وُضِعَتْ لِإِفْضَاءِ الفِعْلِ وَشِبْهِهِ، أَوْ مَعْنَى الفِعْلِ إِلَى مَا يَلِيهِ، نَحْوُ: «مَرَرْتُ بِزَيْدٍ، وَأَنَا مَارٌّ بِزَيْدٍ، وَهَذَا فِي الدَّارِ أَبُوكَ» أَيْ: الَّذِي أُشِيرَ إِلَيْهِ فِيهَا. وَهِيَ تِسْعَةَ عَشَرَ حَرْفًا: «مِنْ» وَهِيَ لِابْتِدَاءِ الغَايَةِ، وَعَلَامَتُهُ: أَنْ يَصِحَّ فِي مُقَابَلَتِهِ الِانْتِهَاءُ، نَحْوُ: «سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ». وَلِلتَّبْيِينِ، وَعَلَامَتُهُ: أَنْ يَصِحَّ وَضْعُ «الَّذِي» مَكَانَهُ، كَقَوْلِهِ تَعَالَى: ﴿فَاجْتَنِبُوا الرِّجْسَ مِنَ الأَوْثَانِ﴾ (الحج: ٣٠) أَيْ: الرِّجْسَ الَّذِي هُوَ الأَوْثَانُ. وَلِلتَّبْعِيضِ، وَعَلَامَتُهُ: أَنْ يَصِحَّ لَفْظُ «بَعْضٍ» مَكَانَهُ، نَحْوُ: «أَخَذْتُ مِنَ الدَّرَاهِمِ» أَيْ: بَعْضَ الدَّرَاهِمِ. وَزَائِدَةٌ، وَعَلَامَتُهُ: أَنْ لَا يَخْتَلَّ المَعْنَى بِإِسْقَاطِهَا، نَحْوُ: «مَا جَاءَنِي مِنْ أَحَدٍ». وَلَا تُزَادُ «مِنْ» فِي الكَلَامِ المُوجَبِ، خِلَافًا لِلكُوفِيِّينَ. وَأَمَّا قَوْلُهُمْ: «قَدْ كَانَ مِنْ مَطَرٍ» وَشِبْهِهِ، فَمُتَأَوَّلٌ.
+
+وَ«إِلَى» وَهِيَ لِانْتِهَاءِ الغَايَةِ، كَمَا مَرَّ. وَبِمَعْنَى «مَعَ» قَلِيلًا، كَقَوْلِهِ تَعَالَى: ﴿فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى المَرَافِقِ﴾ (المائدة: ٦).
+
+وَ«حَتَّى» وَهِيَ مِثْلُ «إِلَى» (أَيْ: لِانْتِهَاءِ الغَايَةِ) نَحْوُ: «نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ». وَبِمَعْنَى «مَعَ» كَثِيرًا، نَحْوُ: «قَدِمَ الحَاجُّ حَتَّى المُشَاةِ». وَلَا تَدْخُلُ إِلَّا عَلَى الظَّاهِرِ، فَلَا يُقَالُ: «حَتَّاهُ»، خِلَافًا لِلمُبَرِّدِ. وَأَمَّا قَوْلُ الشَّاعِرِ:
+فَلَا وَاللهِ لَا يَبْقَى أُنَاسٌ / فَتًى حَتَّاكَ يَا ابْنَ أَبِي زِيَادِ
+فَشَاذٌّ.
+
+وَ«فِي» وَهِيَ لِلظَّرْفِيَّةِ، نَحْوُ: «زَيْدٌ فِي الدَّارِ» وَ«المَاءُ فِي الكُوزِ». وَبِمَعْنَى «عَلَى» قَلِيلًا، نَحْوُ قَوْلِهِ تَعَالَى: ﴿وَلَأُصَلِّبَنَّكُمْ فِي جُذُوعِ النَّخْلِ﴾ (طه: ٧١).
+
+**Flags (image against digest).** (1) The list of the kinds of particle: the image prints «وَحُرُوفُ الشَّرْطِ» (plural), where the Bu digest has «وَحَرْفُ الشَّرْطِ»; I followed the image. I count seventeen items in the list as printed (the prepositions, the particles resembling verbs, joining, alert, calling, affirmation, extra, the two of explaining, the verbal noun, urging, expectation, the two of asking, condition, rebuke, the silent tāʾ, tanwīn, the two nūns of emphasis), so the count «سَبْعَةَ عَشَرَ» agrees with the list here; the digest's remark that it does not agree is not borne out by my count. (2) «وَهِيَ تِسْعَةَ عَشَرَ حَرْفًا: مِنْ وَهِيَ لِابْتِدَاءِ الغَايَةِ»: the image is clear, and the digest's ⚑ on «مِنْ وَهِيَ» is resolved. The matn says nineteen but the dars gives only its first four; the rest come in the next two durūs. (3) The verse: the image prints «لَا يَبْقَى» (digest: «لَا يُبْقَى»); «أُنَاسٌ» is unvowelled in print, so I wrote it by grammar; the number ٧ above the verse is a printed marker. (4) «وَلَا تُزَادُ مِنْ» (digest ⚑ «تزاد»): the image reads «تزاد» clearly. (5) The exercises: the numbering runs 1, then 3, then 4, with no ٢, on the printed pages 166-167 (checked on the images). In exercise 3, (د) is printed «اشتريت خاتما ..... ... ذهب» with two groups of dots and (ب) «أكثروا البرّ ... إعطاء المساكين» with one short group; I give them as printed. (6) The khulāṣah heading is faint in print, but its first line «الحرف: كلمة لا تدلّ على معنى إلّا مع غيرها» is clear at the foot of printed 165 and the rest runs on printed 166.
+
+## Explanation
+**What the prepositions do.** The preposition is a particle set to carry a verb, or a word that resembles a verb, or the meaning of a verb, across to the noun that follows it. In مَرَرْتُ بِزَيْدٍ the verb reaches زَيْدٍ by means of بِ. In أَنَا مَارٌّ بِزَيْدٍ a verb-like word (the active participle) does the same. In هَذَا فِي الدَّارِ أَبُوكَ there is no verb at all, only the meaning of one: the matn glosses it as «he who is pointed to is in it». The noun that comes after the preposition is put in jarr, which is why the two together are called جَارّ وَمَجْرُور. The khulāṣah says the same more briefly: particles set to bring the verb, and what resembles it, to the noun.
+
+**Where this stands.** The dars opens the third part of the book, the particles. It repeats that the particle is a word that means something only with another word, then lists the kinds of particle; the prepositions are the first kind. The matn counts nineteen prepositions. This dars gives only four of them: مِنْ، إِلَى، حَتَّى، فِي.
+
+**مِنْ has four uses, and the matn gives each one a sign.** For the starting point, the sign is that the end point can be set against it (مِنَ البَصْرَةِ إِلَى الكُوفَةِ). For explaining, the sign is that الَّذِي can be put in its place: «avoid the filth that is the idols». For the partitive, the sign is that the word «some» can be put in its place (أَخَذْتُ مِنَ الدَّرَاهِمِ means «I took some of the dirhams»). For the extra use, the sign is that dropping it does not spoil the meaning (مَا جَاءَنِي مِنْ أَحَدٍ). The matn adds that مِنْ is not made extra in the positive sentence, against the Kufans, and that a saying like «قَدْ كَانَ مِنْ مَطَرٍ» needs an explaining-away.
+
+**إِلَى** is for the end point; rarely it has the sense of «with», as in the verse about washing the hands «up to the elbows» (or «with the elbows»). **حَتَّى** is like إِلَى for the end point, but it very often has the sense of «with» (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ). It enters only an apparent noun, never a pronoun, so one does not say حَتَّاهُ; the verse with حَتَّاكَ is called odd. **فِي** is for containment (زَيْدٌ فِي الدَّارِ), and rarely for the sense of «on».
+
+**How to use the signs.** (My analysis.) Each sign is a substitution test: put the other word where the particle stands and see whether the meaning survives. If «some» fits, it is partitive; if «which is» fits, it is explaining; if the end point fits against it, it is the starting point; if the sentence loses nothing when it is dropped, it is extra.
+
+## Worked examples
+- «سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ» (Bu p.164): مِنْ is a preposition for the starting point and البَصْرَةِ is in jarr after it; إِلَى is for the end point and الكُوفَةِ is in jarr after it. (My analysis.)
+- «أَخَذْتُ مِنَ الدَّرَاهِمِ» (Bu p.164): مِنْ is partitive (بَعْضَ الدَّرَاهِمِ); الدَّرَاهِمِ is in jarr. (My analysis.)
+- «مَا جَاءَنِي مِنْ أَحَدٍ» (Bu p.164): مِنْ is extra; the meaning is the same without it; أَحَدٍ is the doer in meaning. (My analysis.)
+- «نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ» (Bu p.165): حَتَّى is like إِلَى; البَارِحَةَ is an adverbial of time in naṣb; الصَّبَاحِ is in jarr. (My analysis.)
+- Bu exercise 1 (pp.166-167): (أ) جَاءَ الوَلَدُ مِنَ المَدْرَسَةِ: مِنْ for the starting point. (ج) اشْتَرَيْتُ قِسْمًا مِنَ المَحَلَّاتِ: مِنْ is partitive. (د) مَا شَاهَدْتُ مِنْ أَحَدٍ: مِنْ is extra. (هـ) ذَهَبَ سَعِيدٌ إِلَى الصَّفِّ: إِلَى for the end point. (و) الزُّبْدُ فِي الثَّلَّاجَةِ: فِي for containment. (ز) سَهِرْتُ البَارِحَةَ حَتَّى الصَّبَاحِ: حَتَّى like إِلَى. (My analysis.) (ب) احْذَرُوا الشَّرَّ مِنْ أَعْمَالِ السُّفَهَاءِ: the explaining use fits («the evil that is the deeds of the foolish»), though the starting point also fits; I give both. (My analysis.) (ح) رَأَيْتُ المُسَافِرِينَ حَتَّى أَمْتِعَتَهُمْ: the sense is «with» (they were seen together with their luggage); the print does not show the vowel of أَمْتِعَتَهُمْ, so I do not say whether it is in jarr or follows by joining. (My analysis.)
+- Bu exercise 3 (p.167), possible fillings: (أ) خَرَجَ سَعِيدٌ مِنَ الصَّفِّ (starting point). (ج) سَافَرَ خَالِدٌ إِلَى مَكَّةَ (end point). (د) اشْتَرَيْتُ خَاتَمًا مِنْ ذَهَبٍ (explaining: a ring that is gold). (و) وَضَعْتُ الكُتُبَ فِي المِحْفَظَةِ (containment). (My analysis.)
+
+## Common confusions
+- **حَتَّى and إِلَى are not the same in every respect.** Both give the end point, but حَتَّى takes «with» often and إِلَى rarely, and حَتَّى never takes a pronoun.
+- **Extra does not mean useless in form.** The extra مِنْ still puts the noun after it in jarr, but it adds nothing to the meaning; and it is not made extra in a positive sentence (the Basran view the matn follows).
+- **The four uses of مِنْ are told apart by the sign, not by the sound.** Use the substitution test.
+- **The preposition does not need a verb.** The matn's third example has no verb: the meaning of a verb is enough.
+
+## From the ḥāshiyah
+- **Why the prepositions come first.** Logically the particles resembling verbs would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because they are original in their work (the others are derived) or because they are so frequent in speech (Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read).
+- **The extra مِنْ and the positive sentence.** The Basran rule the book follows is that مِنْ is extra only in a non-positive sentence, one with no negation and no question. The Kufans allow it in the positive and cite «يَغْفِرْ لَكُمْ مِنْ ذُنُوبِكُمْ» (الأحقاف: ٣١) and «إِنَّ اللهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا» (الزمر: ٥٣). The answer recorded is that the first verse is addressed to the people of Nūḥ, so «all» their sins cannot be meant for Muḥammad's nation, and مِنْ there is partitive (Ḥ p.127, note 3).
+- **The time example.** For the pair of starting and end point the note gives a time example, «صُمْتُ مِنْ يَوْمِ الجُمُعَةِ إِلَى يَوْمِ الخَمِيسِ» (Ḥ p.127, note 1).
+- **Two kinds of containment.** The note divides it into real, where the thing before فِي is a container (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ), and by consideration (نَظَرْتُ فِي الكِتَابِ، النَّجَاةُ فِي الصِّدْقِ) (Ḥ p.128, note 1; the digest marks the closing wording as partly unread).
+
+## Khulāṣah
+الحَرْفُ: كَلِمَةٌ لَا تَدُلُّ عَلَى مَعْنًى إِلَّا مَعَ غَيْرِهَا. حُرُوفُ الجَرِّ: حُرُوفٌ وُضِعَتْ لِإِيصَالِ الفِعْلِ وَشِبْهِهِ إِلَى الاسْمِ. وَتُسْتَعْمَلُ مِنْ: ١- لِابْتِدَاءِ الغَايَةِ ٢- لِلتَّبْيِينِ ٣- لِلتَّبْعِيضِ ٤- زَائِدَةً. وَتُسْتَعْمَلُ إِلَى لِانْتِهَاءِ الغَايَةِ، وَبِمَعْنَى مَعَ قَلِيلًا، وَتُسْتَعْمَلُ حَتَّى بِمَعْنَى إِلَى وَبِمَعْنَى مَعَ كَثِيرًا، وَلَا تَدْخُلُ عَلَى الضَّمِيرِ. وَتُسْتَعْمَلُ فِي لِلظَّرْفِيَّةِ، وَبِمَعْنَى عَلَى قَلِيلًا. (Bu p.165-166)
+
+## Check yourself
+:::question
+Name the four uses of مِنْ with the sign of each. (Bu p.166, question 3)
+
+The starting point (the end point fits against it), explaining (الَّذِي can stand in its place), the partitive (the word «some» can stand in its place) and extra (dropping it does not spoil the meaning).
+:::
+
+:::question
+Does حَتَّى enter a pronoun? What are its two senses? (Bu p.166, questions 5 and 6)
+
+No: it enters only an apparent noun, so one does not say حَتَّاهُ. Its senses are the end point, like إِلَى (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), and «with», which is common (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ).
+:::
+
+## Sources
+- HN p.103-105 (matn: القسم الثالث، حروف الجر: مِنْ، إِلَى، حَتَّى، فِي; the digest says the passage ends just before والباء)
+- Bu p.164-167 (dars 43: matn p.164-165, الخلاصة p.165-166, الأسئلة p.166, التمارين p.166-167)
+- Ḥ p.126-128

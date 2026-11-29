@@ -1,0 +1,123 @@
+{
+ "id": "15-hal",
+ "title": "الحَال",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.57): define the حَال and give an example.",
+   "model_answer": "A word that shows the state of the doer, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا.",
+   "explanation": "The matn: لَفْظٌ يَدُلُّ عَلَى بَيَانِ هَيْئَةِ الفَاعِلِ، أَوِ المَفْعُولِ بِهِ، أَوْ كِلَيْهِمَا.",
+   "ref": "Bu p.56; Bu p.57 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.57): what may the operator of the ḥāl be?",
+   "choices": [
+    "A verb or the sense of a verb",
+    "Only a particle",
+    "Only a noun",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَالعَامِلُ فِي الحَالِ فِعْلٌ أَوْ مَعْنَى فِعْلٍ.",
+   "ref": "Bu p.56; Bu p.57 (question 2)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 3 (p.57): the ḥāl is always indefinite and its owner is usually definite.",
+   "answer": true,
+   "explanation": "The matn: وَالحَالُ نَكِرَةٌ أَبَدًا، وَذُو الحَالِ مَعْرِفَةٌ غَالِبًا.",
+   "ref": "Bu p.56; Bu p.57 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.57): when must the ḥāl come before its owner?",
+   "choices": [
+    "When the owner is definite",
+    "When the owner is indefinite",
+    "Never",
+    "When the ḥāl is a clause"
+   ],
+   "answer": 1,
+   "explanation": "The matn: جَاءَنِي رَاكِبًا رَجُلٌ, to avoid confusion with an adjective in رَأَيْتُ رَجُلًا رَاكِبًا.",
+   "ref": "Bu p.56; Bu p.57 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 5 (p.57): when is the operator dropped? Give an example.",
+   "model_answer": "When a clue shows it: to a traveller you say سَالِمًا غَانِمًا, meaning «you will return safe and with gain».",
+   "explanation": "The matn: وَقَدْ يُحْذَفُ العَامِلُ لِقِيَامِ قَرِينَةٍ.",
+   "ref": "Bu p.56; Bu p.57 (question 5)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.57): is the operator a verb or the sense of a verb?",
+   "categories": [
+    "A verb",
+    "The sense of a verb"
+   ],
+   "items": [
+    {
+     "text": "وَقَفَ المُذْنِبُ خَائِفًا",
+     "category": 0
+    },
+    {
+     "text": "خَرَجَ المُعَلِّمُ رَاضِيًا عَنِ الطُّلَّابِ",
+     "category": 0
+    },
+    {
+     "text": "هَذَا أَبُو بَكْرٍ وَاعِظًا",
+     "category": 1
+    }
+   ],
+   "explanation": "In the last, the demonstrative carries the sense of a verb, like هَذَا زَيْدٌ قَائِمًا; the others have verbs. (My analysis.)",
+   "ref": "Bu p.56; Bu p.57 (exercise 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1(ز) (p.57): in رَأَيْتُ النَّاسَ وَهُمْ يَرْكُضُونَ, what is the ḥāl?",
+   "choices": [
+    "النَّاسَ",
+    "The clause وَهُمْ يَرْكُضُونَ",
+    "رَأَيْتُ",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explanation": "A statement clause may be a ḥāl, as in جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ. (My analysis.)",
+   "ref": "Bu p.56; Bu p.57 (exercise 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "In لَقِيتُ عَمْرًا رَاكِبَيْنِ the ḥāl shows the state of both doer and object.",
+   "answer": true,
+   "explanation": "The matn gives this example for a ḥāl that is of both.",
+   "ref": "Bu p.56"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 14): in صُمْتُ شَهْرًا what is implied?",
+   "choices": [
+    "فِي",
+    "لِ",
+    "مَعَ",
+    "مِنْ"
+   ],
+   "answer": 0,
+   "explanation": "The times are in naṣb with an implied «فِي».",
+   "ref": "Bu p.52 (lesson 14)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 10): which kind of khabar is زَيْدٌ قَامَ أَبُوهُ?",
+   "choices": [
+    "Single word",
+    "Verbal clause",
+    "Adverbial",
+    "Conditional clause"
+   ],
+   "answer": 1,
+   "explanation": "The khabar is the verbal clause قَامَ أَبُوهُ, with the returning pronoun هُ.",
+   "ref": "Bu p.37 (lesson 10)"
+  }
+ ]
+}

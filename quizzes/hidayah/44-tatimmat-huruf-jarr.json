@@ -1,0 +1,114 @@
+{
+ "id": "44-tatimmat-huruf-jarr",
+ "title": "تَتِمَّة حُرُوف الجَرّ",
+ "items": [
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.171), adapted: which use of بِ or لِ is it?",
+   "categories": [
+    "carrying across (بِ)",
+    "accompaniment (بِ)",
+    "extra (بِ)",
+    "tool (بِ)",
+    "reason (لِ)"
+   ],
+   "items": [
+    {
+     "text": "رَجَعْتُ بِسَعِيدٍ",
+     "category": 0
+    },
+    {
+     "text": "اشْتَرَيْتُ الدَّارَ بِأَفْرِشَتِهَا",
+     "category": 1
+    },
+    {
+     "text": "هَلْ سَعِيدٌ بِرَاكِبٍ؟",
+     "category": 2
+    },
+    {
+     "text": "قَرَأْتُ بِضَوْءِ الفَانُوسِ",
+     "category": 3
+    },
+    {
+     "text": "أَعْطَيْتُهُ الكِتَابَ لِلأَمَانَةِ",
+     "category": 4
+    }
+   ],
+   "explanation": "The book's examples of each use are ذَهَبْتُ بِزَيْدٍ, اشْتَرَيْتُ الفَرَسَ بِسَرْجِهِ, هَلْ زَيْدٌ بِقَائِمٍ؟, كَتَبْتُ بِالقَلَمِ and ضَرَبْتُهُ لِلتَّأْدِيبِ. My analysis.",
+   "ref": "HN p.105-106; Bu p.168; Bu p.171 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 6 (p.170): for what meaning is رُبَّ used?",
+   "choices": [
+    "Plenty",
+    "Fewness",
+    "The end point",
+    "Containment"
+   ],
+   "answer": 1,
+   "explanation": "«رُبَّ وَهِيَ لِلتَّقْلِيلِ، كَمَا أَنَّ كَمْ الخَبَرِيَّةَ لِلتَّكْثِيرِ».",
+   "ref": "HN p.106-107; Bu p.169; Bu p.170 (الخلاصة, question 6)"
+  },
+  {
+   "type": "truefalse",
+   "q": "According to the matn, the extra بِ after a negation is regular, while with a word in rafʿ it is only heard.",
+   "answer": true,
+   "explanation": "«زَائِدَةٌ قِيَاسًا فِي خَبَرِ النَّفْيِ ... وَسَمَاعًا فِي المَرْفُوعِ».",
+   "ref": "HN p.105-106; Bu p.168; Bu p.170 (question 3); Ḥ p.128 (note 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "In «رُبَّهُ رَجُلًا», what is رَجُلًا?",
+   "choices": [
+    "The described noun in jarr",
+    "The indefinite noun in naṣb that specifies the pronoun",
+    "The doer",
+    "The predicate"
+   ],
+   "answer": 1,
+   "explanation": "The matn: the hidden pronoun is «مُمَيَّزٌ بِنَكِرَةٍ مَنْصُوبَةٍ».",
+   "ref": "HN p.106-107; Bu p.169; Bu p.170 (question 5)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 7 (p.170), adapted: when does رُبَّ enter a sentence, and what must the sentence have?",
+   "model_answer": "When the restraining مَا joins it (رُبَّمَا قَامَ زَيْدٌ، رُبَّمَا زَيْدٌ قَائِمٌ). It needs a past verb, which is often deleted (رُبَّ رَجُلٍ أَكْرَمَنِي, with لَقِيتُهُ understood).",
+   "explanation": "The matn: «وَلَا بُدَّ لَهَا مِنْ فِعْلٍ مَاضٍ ... وَيُحْذَفُ ذَلِكَ الفِعْلُ غَالِبًا».",
+   "ref": "HN p.107; Bu p.169; Bu p.170 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.170): which pair gives uses of اللَّام from the matn?",
+   "choices": [
+    "Specification and the reason",
+    "Adhesion and exchange",
+    "Fewness and the oath-wāw",
+    "Tool and accompaniment"
+   ],
+   "answer": 0,
+   "explanation": "The lām is for specification (المَالُ لِزَيْدٍ) and for the reason (ضَرَبْتُهُ لِلتَّأْدِيبِ); it is also extra, the sense of «about», and the oath for wonder.",
+   "ref": "HN p.106; Bu p.168-169; Bu p.170 (question 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu exercise 2 (p.171), adapted: «لِلَّهِ مَاذَا فَعَلْتَ» has a lām in the sense of the oath-wāw, for wonder.",
+   "answer": true,
+   "explanation": "The matn gives the lām «بِمَعْنَى الوَاوِ فِي القَسَمِ لِلتَّعَجُّبِ» (the line of the Hudhalī begins with لِلَّهِ). My analysis.",
+   "ref": "HN p.106; Bu p.169; Bu p.171 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 16): in «رُبَّهُ رَجُلًا» the word رَجُلًا is the specifier. What is the specifier?",
+   "choices": [
+    "A definite noun in jarr",
+    "An indefinite noun that removes the ambiguity from a word or from a sentence's relation",
+    "A noun showing the state of the doer",
+    "A noun after إِلَّا"
+   ],
+   "answer": 1,
+   "explanation": "The glossary entry for التَّمْيِيز: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation.",
+   "ref": "Review: lesson 16; HN p.106; Bu p.169"
+  }
+ ]
+}

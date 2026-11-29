@@ -1,0 +1,111 @@
+{
+ "id": "22-tawkid",
+ "title": "التَّأْكِيد",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.83): define the taʾkīd and give an example.",
+   "model_answer": "Fixing the meaning in the mind of the addressee and removing error from the understanding of what is meant; for example جَاءَنِي زَيْدٌ نَفْسُهُ.",
+   "explanation": "The khulāṣah and the matn.",
+   "ref": "Bu p.81; Bu p.83 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.83): into how many kinds is the taʾkīd divided?",
+   "choices": [
+    "Two: by wording and by meaning",
+    "One",
+    "Three",
+    "Five"
+   ],
+   "answer": 0,
+   "explanation": "لَفْظِيّ and مَعْنَوِيّ.",
+   "ref": "Bu p.81; Bu p.83 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.84): classify the confirmation.",
+   "categories": [
+    "By wording",
+    "By meaning"
+   ],
+   "items": [
+    {
+     "text": "جَاءَ جَاءَ سَعِيدٌ",
+     "category": 0
+    },
+    {
+     "text": "ذَهَبَ الطِّفْلَانِ كِلَاهُمَا",
+     "category": 1
+    },
+    {
+     "text": "جَاءَتِ المُعَلِّمَاتُ أَنْفُسُهُنَّ",
+     "category": 1
+    }
+   ],
+   "explanation": "Repeating the word is by wording; نَفْس and كِلَا are by meaning.",
+   "ref": "Bu p.81; Bu p.84 (exercise 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.83): which pair is for the dual only?",
+   "choices": [
+    "كِلَا وَكِلْتَا",
+    "كُلّ وَأَجْمَع",
+    "نَفْس وَعَيْن",
+    "أَكْتَع وَأَبْتَع"
+   ],
+   "answer": 0,
+   "explanation": "The matn: لِلْمُثَنَّى خَاصَّةً.",
+   "ref": "Bu p.81; Bu p.83 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.83): how is an attached pronoun in rafʿ confirmed with نَفْس or عَيْن?",
+   "model_answer": "First by a detached pronoun in rafʿ: ضَرَبْتَ أَنْتَ نَفْسُكَ.",
+   "explanation": "The matn and the khulāṣah.",
+   "ref": "Bu p.82; Bu p.83 (question 6)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 3 (p.83): confirmation by wording may be done with particles too.",
+   "answer": true,
+   "explanation": "The matn: إِنَّ إِنَّ زَيْدًا قَائِمٌ.",
+   "ref": "Bu p.81; Bu p.83 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.83): which sentence is allowed?",
+   "choices": [
+    "اشْتَرَيْتُ العَبْدَ كُلَّهُ",
+    "أَكْرَمْتُ العَبْدَ كُلَّهُ",
+    "Both",
+    "Neither"
+   ],
+   "answer": 0,
+   "explanation": "كُلّ confirms only what has parts that can really be separated; the matn gives اشْتَرَيْتُ and not أَكْرَمْتُ.",
+   "ref": "Bu p.82; Bu p.83 (question 4)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 4 (p.83): أَكْتَع may be mentioned without أَجْمَع.",
+   "answer": false,
+   "explanation": "The khulāṣah: it is allowed only after أَجْمَع has been mentioned.",
+   "ref": "Bu p.82-83; Bu p.83 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Review (lesson 21): what must you repeat when joining to a pronoun in jarr?",
+   "model_answer": "The preposition: مَرَرْتُ بِكَ وَبِزَيْدٍ.",
+   "explanation": "The matn of lesson 21.",
+   "ref": "Bu p.77 (lesson 21)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 17): the noun after غَيْر is in jarr.",
+   "answer": true,
+   "explanation": "The matn of lesson 17: the noun after غَيْر، سِوَى، سَوَاء is in jarr.",
+   "ref": "Bu p.62 (lesson 17)"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "25-ishara-mawsul",
+ "title": "أَسْمَاء الإِشَارَة وَالاسْم المَوْصُول",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.96): what is اسْم الإِشَارَة? Give an example.",
+   "model_answer": "A noun put to point to what is pointed at (مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ), for example ذَا or هَؤُلَاءِ.",
+   "explanation": "The matn and the khulāṣah.",
+   "ref": "Bu p.93; Bu p.95 (khulāṣah); Bu p.96 (question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 2 (p.96): to whom does each demonstrative point?",
+   "categories": [
+    "Masculine",
+    "Feminine",
+    "Plural of both"
+   ],
+   "items": [
+    {
+     "text": "ذَا",
+     "category": 0
+    },
+    {
+     "text": "ذَيْنِ",
+     "category": 0
+    },
+    {
+     "text": "تَانِ",
+     "category": 1
+    },
+    {
+     "text": "تِي",
+     "category": 1
+    },
+    {
+     "text": "أُولَاءِ",
+     "category": 2
+    }
+   ],
+   "explanation": "The matn: ذَا and its dual for the masculine; تَا، تِي and the rest, with تَانِ and تَيْنِ, for the feminine; أُولَاءِ for both plurals.",
+   "ref": "Bu p.93; Bu p.95; Bu p.96 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 3 (p.97): which demonstrative fits «.... الكِتَابُ لَا رَيْبَ فِيهِ» (البقرة: ٢)?",
+   "choices": [
+    "ذَلِكَ (for the far)",
+    "هَؤُلَاءِ",
+    "ذَانِ",
+    "تَيْنِ"
+   ],
+   "answer": 0,
+   "explanation": "The verse reads ﴿ذَلِكَ الكِتَابُ لَا رَيْبَ فِيهِ﴾; the book gives ذَلِكَ for the far. The other choices do not agree with a masculine singular noun. (My analysis for the answer.)",
+   "ref": "Bu p.95 (khulāṣah); Bu p.97 (exercise 3)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 3 (p.96): define the relative and give an example.",
+   "model_answer": "A noun that is not a complete part of a sentence unless a clause follows it (the ṣilah, a statement), with a returning word in the clause: جَاءَ الَّذِي أَبُوهُ قَائِمٌ.",
+   "explanation": "The matn and the khulāṣah.",
+   "ref": "Bu p.93; Bu p.95 (khulāṣah); Bu p.96 (question 3)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu questions 4-6 (p.96): classify each relative.",
+   "categories": [
+    "Masculine singular",
+    "Feminine singular",
+    "Dual",
+    "Plural"
+   ],
+   "items": [
+    {
+     "text": "الَّذِي",
+     "category": 0
+    },
+    {
+     "text": "الَّتِي",
+     "category": 1
+    },
+    {
+     "text": "اللَّذَانِ",
+     "category": 2
+    },
+    {
+     "text": "اللَّتَيْنِ",
+     "category": 2
+    },
+    {
+     "text": "الَّذِينَ",
+     "category": 3
+    },
+    {
+     "text": "اللَّاتِي",
+     "category": 3
+    }
+   ],
+   "explanation": "The matn lists the relatives by gender and number.",
+   "ref": "Bu p.94; Bu p.95; Bu p.96 (questions 4-6)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 7 (p.96): أَيّ is always built.",
+   "answer": false,
+   "explanation": "It is variable except when the start of its ṣilah is dropped, as in ﴿أَيُّهُمْ أَشَدُّ﴾.",
+   "ref": "Bu p.94; Bu p.96 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 10 (p.96): when may the returning word be dropped from the ṣilah?",
+   "choices": [
+    "When it is an object",
+    "When it is the doer",
+    "When it is the khabar",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَيَجُوزُ حَذْفُ العَائِدِ مِنَ اللَّفْظِ إِنْ كَانَ مَفْعُولًا, as in قَامَ الَّذِي ضَرَبْتُ.",
+   "ref": "Bu p.94; Bu p.96 (question 10)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 4(هـ) (p.97): in ﴿قَدْ أَفْلَحَ المُؤْمِنُونَ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾, which word is the relative?",
+   "choices": [
+    "الَّذِينَ",
+    "هُمْ",
+    "صَلَاتِهِمْ",
+    "المُؤْمِنُونَ"
+   ],
+   "answer": 0,
+   "explanation": "الَّذِينَ is the plural masculine relative; هُمْ returns to it inside the ṣilah. (My analysis.)",
+   "ref": "Bu p.94; Bu p.97 (exercise 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 24): how many kinds of built noun does the khulāṣah list?",
+   "choices": [
+    "Eight",
+    "Six",
+    "Four",
+    "Twelve"
+   ],
+   "answer": 0,
+   "explanation": "The pronouns, the demonstratives, the relatives, the verb-nouns, the sound-words, the compounds, the kināyāt, and some adverbs.",
+   "ref": "Bu p.90 (lesson 24)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 24): the detached pronoun is used even where the attached pronoun is possible.",
+   "answer": false,
+   "explanation": "The matn of lesson 24: it is used only when the attached one is impossible.",
+   "ref": "Bu p.89 (lesson 24)"
+  }
+ ]
+}

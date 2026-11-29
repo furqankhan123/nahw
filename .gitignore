@@ -1,0 +1,8 @@
+*.pdf
+sources/pages/
+.remember/
+desktop.ini
+__pycache__/
+.playwright-mcp/
+render.log
+sources/

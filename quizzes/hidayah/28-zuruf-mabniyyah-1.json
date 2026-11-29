@@ -1,0 +1,139 @@
+{
+ "id": "28-zuruf-mabniyyah-1",
+ "title": "الظُّرُوف المَبْنِيَّة (1)",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.106): what are the ghāyāt, and when are they cut off from the annexation?",
+   "model_answer": "قَبْلُ، بَعْدُ، فَوْقُ and تَحْتُ, when the second term of the annexation is dropped and meant by the speaker, as in ﴿مِنْ قَبْلُ وَمِنْ بَعْدُ﴾.",
+   "explanation": "The matn and the khulāṣah.",
+   "ref": "Bu p.105; Bu p.106 (khulāṣah, question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.106): why is حَيْثُ built?",
+   "choices": [
+    "It resembles the ghāyāt, since it is mostly annexed to a sentence",
+    "It has fewer than three letters",
+    "It includes the meaning of a pronoun",
+    "It is a particle"
+   ],
+   "answer": 0,
+   "explanation": "The matn: بُنِيَتْ تَشْبِيهًا لَهَا بِالغَايَاتِ؛ لِمُلَازَمَتِهَا الإِضَافَةَ إِلَى الجُمْلَةِ فِي الأَكْثَرِ.",
+   "ref": "Bu p.105; Bu p.106 (question 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.106): to what must حَيْثُ be annexed, as its condition?",
+   "choices": [
+    "A sentence",
+    "A single noun",
+    "A pronoun",
+    "A particle"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَشَرْطُهُ: أَنْ يُضَافَ إِلَى الجُمْلَةِ. The poet's annexation to a single noun (حَيْثُ سُهَيْلٍ) is the exception.",
+   "ref": "Bu p.105; Bu p.106 (question 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 4 (p.106): إِذَا carries the sense of a condition.",
+   "answer": true,
+   "explanation": "The matn: وَفِيهَا مَعْنَى الشَّرْطِ, as in ﴿إِذَا جَاءَ نَصْرُ اللَّهِ﴾.",
+   "ref": "Bu p.106 (matn; question 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.106): what is chosen after the إِذَا of surprise?",
+   "choices": [
+    "The mubtadaʾ, as in خَرَجْتُ فَإِذَا السَّبُعُ وَاقِفٌ",
+    "A past verb",
+    "A particle",
+    "A command"
+   ],
+   "answer": 0,
+   "explanation": "The matn: فَيُخْتَارُ بَعْدَهَا المُبْتَدَأُ.",
+   "ref": "Bu p.106 (matn; question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 6 (p.106): which kinds of sentence may follow إِذْ?",
+   "choices": [
+    "Both the nominal and the verbal",
+    "Only the nominal",
+    "Only the verbal",
+    "Neither"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَهِيَ لِلْمَاضِي، وَتَقَعُ بَعْدَهَا الجُمْلَتَانِ: الاسْمِيَّةُ وَالفِعْلِيَّةُ.",
+   "ref": "Bu p.106 (matn; question 6)"
+  },
+  {
+   "type": "classify",
+   "q": "The built adverbs of the khulāṣah (Bu p.106): which group does each belong to?",
+   "categories": [
+    "Cut off from the annexation",
+    "حَيْثُ",
+    "إِذَا",
+    "إِذْ"
+   ],
+   "items": [
+    {
+     "text": "قَبْلُ",
+     "category": 0
+    },
+    {
+     "text": "تَحْتُ",
+     "category": 0
+    },
+    {
+     "text": "حَيْثُ",
+     "category": 1
+    },
+    {
+     "text": "إِذَا",
+     "category": 2
+    },
+    {
+     "text": "إِذْ",
+     "category": 3
+    }
+   ],
+   "explanation": "The khulāṣah lists four groups.",
+   "ref": "Bu p.106 (khulāṣah)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 2(هـ) (p.107): which built adverb fills «جِئْتُكَ ........ الشَّمْسُ طَالِعَةٌ»?",
+   "choices": [
+    "إِذْ",
+    "إِذَا of the future",
+    "حَيْثُ",
+    "قَبْلُ"
+   ],
+   "answer": 0,
+   "explanation": "The verb is past and a nominal sentence follows; the matn gives إِذْ for the past with either kind of sentence. (My analysis for the answer.)",
+   "ref": "Bu p.106; Bu p.107 (exercise 2)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 14): the ظَرْف is a word of place or time.",
+   "answer": true,
+   "explanation": "The glossary gloss of الظَّرْف; the khulāṣah of this lesson says the same.",
+   "ref": "Bu p.52 (lesson 14); Bu p.106 (khulāṣah)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 27): when is كَمْ in jarr?",
+   "choices": [
+    "When a preposition or an annexed noun is before it",
+    "When a verb not busy with its pronoun follows it",
+    "When it is a mubtadaʾ",
+    "When it is a khabar"
+   ],
+   "answer": 0,
+   "explanation": "The khulāṣah of lesson 27: الجَرُّ، إِذَا كَانَ مَا قَبْلَهَا حَرْفَ جَرٍّ أَوْ مُضَافًا.",
+   "ref": "Bu p.103 (lesson 27)"
+  }
+ ]
+}

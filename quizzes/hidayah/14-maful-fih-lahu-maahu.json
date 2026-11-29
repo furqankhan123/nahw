@@ -1,0 +1,144 @@
+{
+ "id": "14-maful-fih-lahu-maahu",
+ "title": "المَفْعُول فِيهِ وَلَهُ وَمَعَهُ",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.53): define the المَفْعُول فِيهِ.",
+   "model_answer": "The noun in which the doer's act took place, of time or place; it is called ظَرْف.",
+   "explanation": "The matn: وَهُوَ اسْمُ مَا وَقَعَ فِيهِ فِعْلُ الفَاعِلِ مِنَ الزَّمَانِ وَالمَكَانِ، وَيُسَمَّى ظَرْفًا.",
+   "ref": "Bu p.52; Bu p.53 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.53): what is implied in the naṣb of صُمْتُ دَهْرًا?",
+   "choices": [
+    "فِي",
+    "لِ",
+    "مَعَ",
+    "عَنْ"
+   ],
+   "answer": 0,
+   "explanation": "The matn: وَكُلُّهَا مَنْصُوبٌ بِتَقْدِيرِ «فِي».",
+   "ref": "Bu p.52; Bu p.53 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu questions 3-4 (p.53-54): classify each adverbial:",
+   "categories": [
+    "Vague (مُبْهَم)",
+    "Limited (مَحْدُود)"
+   ],
+   "items": [
+    {
+     "text": "دَهْر",
+     "category": 0
+    },
+    {
+     "text": "حِين",
+     "category": 0
+    },
+    {
+     "text": "خَلْفَكَ",
+     "category": 0
+    },
+    {
+     "text": "يَوْم",
+     "category": 1
+    },
+    {
+     "text": "شَهْر",
+     "category": 1
+    }
+   ],
+   "explanation": "The matn gives دَهْرٍ وَحِينٍ and خَلْفَكَ as vague; يَوْمٍ، لَيْلَةٍ، شَهْرٍ، سَنَةٍ as limited. (The limited place needs فِي pronounced.)",
+   "ref": "Bu p.52; Bu p.53-54 (questions 3-4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.54): which places must have «فِي» pronounced?",
+   "choices": [
+    "Vague places such as خَلْفَكَ",
+    "Limited places such as الدَّارِ",
+    "All places",
+    "No place"
+   ],
+   "answer": 1,
+   "explanation": "The matn: وَمَحْدُودٌ... لَا بُدَّ مِنْ ذِكْرِ «فِي» فِيهِ نَحْوُ: جَلَسْتُ فِي الدَّارِ.",
+   "ref": "Bu p.52; Bu p.54 (question 5)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 7 (p.54): what is implied in the naṣb of the المَفْعُول لَهُ?",
+   "model_answer": "The lām: ضَرَبْتُهُ تَأْدِيبًا means «لِلتَّأْدِيبِ».",
+   "explanation": "The matn: وَيُنْصَبُ بِتَقْدِيرِ اللَّامِ.",
+   "ref": "Bu p.52; Bu p.54 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1(هـ) (p.54): وَقَفْتُ احْتِرَامًا لِأَبِي. What is احْتِرَامًا?",
+   "choices": [
+    "Object in it",
+    "Object for it",
+    "Object with it",
+    "Absolute object"
+   ],
+   "answer": 1,
+   "explanation": "It gives the reason for standing. (My analysis from the matn definition.)",
+   "ref": "Bu p.52; Bu p.54 (exercise 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 9 (p.54): جِئْتُ وَزَيْدًا. Which is allowed for زَيْدًا?",
+   "choices": [
+    "Rafʿ only",
+    "Naṣb only, since ʿaṭf is not allowed",
+    "Either",
+    "Jarr"
+   ],
+   "answer": 1,
+   "explanation": "The matn: if ʿaṭf is not possible, naṣb is fixed: جِئْتُ وَزَيْدًا.",
+   "ref": "Bu p.53; Bu p.54 (question 9)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 9 (p.54): مَا لِزَيْدٍ وَعَمْرٍو. Which is fixed?",
+   "choices": [
+    "Naṣb",
+    "ʿAṭf",
+    "Either",
+    "Neither"
+   ],
+   "answer": 1,
+   "explanation": "The verb is only in meaning and ʿaṭf is possible, so ʿaṭf is fixed.",
+   "ref": "Bu p.53; Bu p.54 (question 9)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu exercise 1(ح) (p.54): in جِئْتُ أَنَا وَخَالِدًا both naṣb and rafʿ are allowed for خَالِدًا.",
+   "answer": true,
+   "explanation": "The matn: جِئْتُ أَنَا وَزَيْدًا، وَزَيْدٌ. (My application to the exercise.)",
+   "ref": "Bu p.53; Bu p.54 (exercise 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 13): which vocative is built on ḍammah?",
+   "choices": [
+    "يَا عَبْدَ اللهِ",
+    "يَا زَيْدُ",
+    "يَا طَالِعًا جَبَلًا",
+    "يَا رَجُلًا خُذْ بِيَدِي"
+   ],
+   "answer": 1,
+   "explanation": "The single definite noun is built on the sign of rafʿ; the other three are in naṣb.",
+   "ref": "Bu p.48; Bu p.49 (lesson 13)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 12): the direct object may come before the doer.",
+   "answer": true,
+   "explanation": "The matn: ضَرَبَ عَمْرًا زَيْدٌ.",
+   "ref": "Bu p.45 (lesson 12)"
+  }
+ ]
+}

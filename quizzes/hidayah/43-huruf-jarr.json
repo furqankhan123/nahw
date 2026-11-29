@@ -1,0 +1,126 @@
+{
+ "id": "43-huruf-jarr",
+ "title": "حُرُوف الجَرّ",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.166): for what are the prepositions set?",
+   "choices": [
+    "To make the noun after them take rafʿ",
+    "To carry the verb, or what resembles it, across to the noun after them",
+    "To join one noun to another",
+    "To make a verb take naṣb"
+   ],
+   "answer": 1,
+   "explanation": "The khulāṣah: «حُرُوفٌ وُضِعَتْ لِإِيصَالِ الفِعْلِ وَشِبْهِهِ إِلَى الاسْمِ»; the matn says «لِإِفْضَاءِ الفِعْلِ وَشِبْهِهِ».",
+   "ref": "HN p.103; Bu p.164; Bu p.166 (الخلاصة, question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (pp.166-167), adapted: which use of مِنْ, إِلَى or حَتَّى is it?",
+   "categories": [
+    "starting point (مِنْ)",
+    "partitive (مِنْ)",
+    "extra (مِنْ)",
+    "end point (إِلَى or حَتَّى)"
+   ],
+   "items": [
+    {
+     "text": "جَاءَ الوَلَدُ مِنَ المَدْرَسَةِ",
+     "category": 0
+    },
+    {
+     "text": "اشْتَرَيْتُ قِسْمًا مِنَ المَحَلَّاتِ",
+     "category": 1
+    },
+    {
+     "text": "مَا شَاهَدْتُ مِنْ أَحَدٍ",
+     "category": 2
+    },
+    {
+     "text": "ذَهَبَ سَعِيدٌ إِلَى الصَّفِّ",
+     "category": 3
+    },
+    {
+     "text": "سَهِرْتُ البَارِحَةَ حَتَّى الصَّبَاحِ",
+     "category": 3
+    }
+   ],
+   "explanation": "The signs: the end point fits against the starting point; «some» fits for the partitive; dropping the extra مِنْ spoils nothing; إِلَى and حَتَّى give the end point. My analysis.",
+   "ref": "HN p.103-104; Bu p.164-165; Bu p.166-167 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the sign of مِنْ for explaining?",
+   "choices": [
+    "The end point can be set against it",
+    "The word بَعْض can stand in its place",
+    "الَّذِي can stand in its place",
+    "Dropping it does not spoil the meaning"
+   ],
+   "answer": 2,
+   "explanation": "The matn: «وَعَلَامَتُهُ: أَنْ يَصِحَّ وَضْعُ الَّذِي مَكَانَهُ»، as in «الرِّجْسَ مِنَ الأَوْثَانِ».",
+   "ref": "HN p.103-104; Bu p.164 (question 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn follows the view that مِنْ may be made extra in a positive sentence.",
+   "answer": false,
+   "explanation": "The matn: «وَلَا تُزَادُ مِنْ فِي الكَلَامِ المُوجَبِ، خِلَافًا لِلكُوفِيِّينَ»; the Kufans allow it.",
+   "ref": "HN p.104; Bu p.165; Ḥ p.127 (note 3)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.166): does حَتَّى enter pronouns? Give the matn's example of what one does not say.",
+   "model_answer": "No. It enters only an apparent noun, so one does not say حَتَّاهُ (al-Mubarrad differs).",
+   "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الظَّاهِرِ، فَلَا يُقَالُ: حَتَّاهُ، خِلَافًا لِلمُبَرِّدِ»; the verse with حَتَّاكَ is called odd.",
+   "ref": "HN p.104-105; Bu p.165; Bu p.166 (الخلاصة, question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 7 (p.166): what is the main sense of فِي?",
+   "choices": [
+    "The end point",
+    "Containment",
+    "The starting point",
+    "The sense of «with»"
+   ],
+   "answer": 1,
+   "explanation": "«وَفِي وَهِيَ لِلظَّرْفِيَّةِ» (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ); rarely it has the sense of «on».",
+   "ref": "HN p.105; Bu p.165; Bu p.166 (question 7)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn gives حَتَّى the sense of «with» only rarely, like إِلَى.",
+   "answer": false,
+   "explanation": "إِلَى has the sense of «with» rarely, but حَتَّى has it often («بِمَعْنَى مَعَ كَثِيرًا», قَدِمَ الحَاجُّ حَتَّى المُشَاةِ).",
+   "ref": "HN p.104-105; Bu p.165; Bu p.166 (الخلاصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 3 (p.167), adapted: which preposition fits «سَافَرَ خَالِدٌ ............ مَكَّةَ» to give the end point?",
+   "choices": [
+    "مِنْ",
+    "إِلَى",
+    "فِي",
+    "عَنْ"
+   ],
+   "answer": 1,
+   "explanation": "إِلَى is for the end point (سَافَرَ خَالِدٌ إِلَى مَكَّةَ). My analysis.",
+   "ref": "HN p.103-104; Bu p.165; Bu p.167 (التمارين 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 19): in «مَرَرْتُ بِزَيْدٍ» the preposition and the noun in jarr are together called what?",
+   "choices": [
+    "مُضَاف وَمُضَاف إِلَيْهِ",
+    "جَارّ وَمَجْرُور",
+    "مُبْتَدَأ وَخَبَر",
+    "فِعْل وَفَاعِل"
+   ],
+   "answer": 1,
+   "explanation": "A pronounced preposition with its noun is the جَارّ وَمَجْرُور; the annexation pair is the one that has the preposition only understood.",
+   "ref": "Review: lesson 19 (Bu p.69); HN p.103; Bu p.164"
+  }
+ ]
+}

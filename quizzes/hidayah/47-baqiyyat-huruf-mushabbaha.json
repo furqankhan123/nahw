@@ -1,0 +1,122 @@
+{
+ "id": "47-baqiyyat-huruf-mushabbaha",
+ "title": "بَقِيَّة الحُرُوف المُشَبَّهَة بِالفِعْل",
+ "items": [
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (pp.182-183), adapted: what is the sense of the particle in each?",
+   "categories": [
+    "comparison",
+    "correcting",
+    "wish",
+    "lightened إِنْ with the lām"
+   ],
+   "items": [
+    {
+     "text": "كَأَنَّ زَيْدًا أَسَدٌ",
+     "category": 0
+    },
+    {
+     "text": "الرَّجُلُ فَقِيرٌ لَكِنَّهُ قَانِعٌ",
+     "category": 1
+    },
+    {
+     "text": "﴿قَالَ يَا لَيْتَ قَوْمِي يَعْلَمُونَ﴾",
+     "category": 2
+    },
+    {
+     "text": "﴿وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ﴾",
+     "category": 3
+    }
+   ],
+   "explanation": "كَأَنَّ is for comparison, لَكِنَّ for correcting, لَيْتَ for the wish; the lightened إِنْ takes the lām in its predicate. My analysis.",
+   "ref": "HN p.111-112; Bu p.180-181; Bu p.182-183 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 1 (p.182): what is required in the predicate when the kasrah إِنَّ is lightened?",
+   "choices": [
+    "قَدْ",
+    "The lām",
+    "The سِين",
+    "A negation"
+   ],
+   "answer": 1,
+   "explanation": "«تَلْزَمُ فِي خَبَرِهَا اللَّامُ فَرْقًا بَيْنَهَا وَبَيْنَ إِنِ النَّافِيَةِ».",
+   "ref": "HN p.111; Bu p.180; Bu p.181 (الخلاصة); Bu p.182 (question 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 2 (p.182): the lightened إِنْ may be cancelled, as in «وَإِنْ كُلٌّ لَمَّا جَمِيعٌ لَدَيْنَا مُحْضَرُونَ».",
+   "answer": true,
+   "explanation": "«وَحِينَئِذٍ يَجُوزُ إِلْغَاؤُهَا»; the ḥāshiyah gives the reason: it has lost its likeness to a verb in form.",
+   "ref": "HN p.111; Bu p.180; Bu p.182 (question 2); Ḥ p.134 (note 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.182): in what must the lightened أَنْ work?",
+   "choices": [
+    "A hidden pronoun of the matter",
+    "The verb after it",
+    "The noun before it",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "«يَجِبُ إِعْمَالُهَا فِي ضَمِيرِ شَأْنٍ مُقَدَّرٍ»; that pronoun is its noun and the sentence after it is its predicate.",
+   "ref": "HN p.111; Bu p.180; Bu p.181 (الخلاصة); Bu p.182 (question 4)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 5 (p.182): what must come before the verb after the lightened أَنْ? Give the matn's example.",
+   "model_answer": "The سِين, سَوْفَ, قَدْ or a negation, as in «عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى».",
+   "explanation": "«وَيَجِبُ دُخُولُ السِّينِ أَوْ سَوْفَ أَوْ قَدْ أَوْ حَرْفِ النَّفْيِ عَلَى الفِعْلِ».",
+   "ref": "HN p.111; Bu p.180; Bu p.182 (الخلاصة, question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does كَأَنَّ take fatḥah though it is made of the kāf and the kasrah إِنَّ?",
+   "choices": [
+    "Because the kāf comes before it",
+    "Because it is lightened",
+    "Because it enters a verb",
+    "Because it has no noun"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَإِنَّمَا فُتِحَتْ؛ لِتَقَدُّمِ الكَافِ عَلَيْهَا، تَقْدِيرُهُ: إِنَّ زَيْدًا كَالأَسَدِ».",
+   "ref": "HN p.112; Bu p.180; Ḥ p.135 (note 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 7 (p.182): the matn gives لَعَلَّ the sense of the wish and لَيْتَ the sense of hope.",
+   "answer": false,
+   "explanation": "لَيْتَ is for the wish (التَّمَنِّي) and لَعَلَّ is for hope (التَّرَجِّي); the jarr after لَعَلَّ is odd.",
+   "ref": "HN p.112; Bu p.181; Bu p.181-182 (الخلاصة); Bu p.182 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 24): what is the pronoun of the matter?",
+   "choices": [
+    "A feminine absent pronoun explained by a following sentence",
+    "A masculine absent pronoun that comes before a sentence which explains it",
+    "A pronoun between the mubtadaʾ and the khabar",
+    "The attached pronoun in rafʿ"
+   ],
+   "answer": 1,
+   "explanation": "The glossary entry for ضَمِير الشَّأْن: a masculine absent pronoun that comes before a sentence which explains it.",
+   "ref": "Review: lesson 24; HN p.111; Bu p.180"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 37): the lightened أَنْ after a verb of knowing (عَلِمَ أَنْ سَيَكُونُ) is the lightened form of what?",
+   "choices": [
+    "أَنَّ made light",
+    "إِنْ the negative",
+    "لَنْ",
+    "أَنْ that puts the verb in naṣb"
+   ],
+   "answer": 0,
+   "explanation": "In lesson 37 the same verse is the lightened أَنْ, which does not put the verb in naṣb; here it works in a hidden pronoun of the matter.",
+   "ref": "Review: lesson 37; HN p.111; Bu p.180"
+  }
+ ]
+}

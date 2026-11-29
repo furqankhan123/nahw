@@ -1,0 +1,75 @@
+# 01. الكَلِمَة وَأَقْسَامُهَا: the word and its three kinds
+
+**Objective:** State what naḥw is, its aim and subject matter, and define the word (كَلِمَة) and its three kinds: اِسْم, فِعْل, حَرْف.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| النَّحْو | an-naḥw | the science of the rules by which the final states of words are known |
+| الإِعْرَاب | al-iʿrāb | variable word endings (case) |
+| البِنَاء | al-bināʾ | fixed word endings |
+| الكَلِمَة | al-kalimah | the word: an utterance set for one single meaning |
+| الكَلَام | al-kalām | the sentence: a complete utterance |
+| اسْم | ism | noun: a word with an independent meaning, not tied to a tense |
+| فِعْل | fiʿl | verb: a word with an independent meaning, tied to a tense |
+| حَرْف | ḥarf | particle: a word with no independent meaning |
+| الخَطَأ اللَّفْظِيّ | al-khaṭaʾ al-lafẓī | verbal error |
+| المَوْضُوع | al-mawḍūʿ | the subject matter of a science |
+
+## Matn
+**مُقَدِّمَة:** وَفِيهَا فُصُولٌ ثَلَاثَة.
+
+١ - **النَّحْو:** عِلْمٌ بِأُصُولٍ يُعْرَفُ بِهَا أَحْوَالُ أَوَاخِرِ الكَلِمِ الثَّلَاثِ مِنْ حَيْثُ الإِعْرَابُ وَالبِنَاءُ، وَكَيْفِيَّةُ تَرْكِيبِ بَعْضِهَا مَعَ بَعْضٍ. وَالغَرَضُ مِنْهُ: صِيَانَةُ الذِّهْنِ عَنِ الخَطَأِ اللَّفْظِيِّ فِي كَلَامِ العَرَبِ. وَمَوْضُوعُهُ: الكَلِمَةُ وَالكَلَامُ.
+
+٢ - **الكَلِمَة:** لَفْظٌ وُضِعَ لِمَعْنًى مُفْرَدٍ، وَهِيَ مُنْحَصِرَةٌ فِي ثَلَاثَةِ أَقْسَامٍ: اسْمٌ وَفِعْلٌ وَحَرْفٌ؛ لِأَنَّهَا إِمَّا أَنْ لَا تَدُلَّ عَلَى مَعْنًى فِي نَفْسِهَا، وَهُوَ الحَرْفُ، أَوْ تَدُلَّ عَلَى مَعْنًى فِي نَفْسِهَا، وَيَقْتَرِنَ مَعْنَاهَا بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ، وَهُوَ الفِعْلُ، أَوْ تَدُلَّ عَلَى مَعْنًى فِي نَفْسِهَا، وَلَمْ يَقْتَرِنْ مَعْنَاهَا بِأَحَدِ الأَزْمِنَةِ، وَهُوَ الاسْمُ.
+
+## Explanation
+The book opens with a مُقَدِّمَة (introduction) of three فُصُول (sections): the definition of النَّحْو, the definition of الكَلِمَة, and the definition of الكَلَام. This lesson covers the first two.
+
+**What naḥw is.** النَّحْو is "a knowledge of principles by which are known the states of the endings of the three kinds of words, in respect of الإِعْرَاب and البِنَاء, and how they are put together with one another." Two things are studied. First, the final letter of a word: does it change with its grammatical role (الإِعْرَاب) or stay fixed (البِنَاء)? Second, how words are combined (تَرْكِيب) into speech.
+
+**Its aim.** The aim (الغَرَض) is "صِيَانَةُ الذِّهْنِ عَنِ الخَطَأِ اللَّفْظِيِّ فِي كَلَامِ العَرَبِ": guarding the mind against verbal error in Arabic speech. The Bushra summary calls this its فَائِدَة (benefit).
+
+**Its subject matter.** The موضوع of a science is what it investigates. For naḥw it is الكَلِمَة and الكَلَام, because the states of endings and of combination belong to words and to sentences.
+
+**The word.** الكَلِمَة is "an utterance (لَفْظ) set (وُضِعَ) for a single meaning (مَعْنًى مُفْرَد)". The book then proves that there are exactly three kinds by a two-step division of all words:
+
+1. Does the word have a meaning in itself? If **no**, it is a حَرْف.
+2. If **yes**, is that meaning tied to one of the three times (past, present, future)? If **yes**, it is a فِعْل; if **no**, it is an اسْم.
+
+So the division is exhaustive: every word falls in exactly one of the three kinds.
+
+## Worked examples
+The book gives no example sentences in these two sections, and no iʿrāb of its own examples here. Using the examples the book gives in the next lessons: رَجُل (man) and عَلَم (flag/name) are اسْم; ضَرَبَ، يَضْرِبُ، اِضْرِبْ are فِعْل; مِنْ (from) is حَرْف. Test each with the two questions above. For مِنْ: no independent meaning, so it is a حَرْف at once. For رَجُل: independent meaning, no tense, so اسْم. For ضَرَبَ: independent meaning (striking) tied to the past, so فِعْل.
+
+## Common confusions
+- **الكَلِمَة is not the sentence.** In naḥw a كَلِمَة is a single word of one meaning; a combination giving a complete benefit is الكَلَام (lesson 03).
+- **"Independent meaning" is not "any meaning".** A حَرْف has a meaning, but only in another word, not by itself (lesson 03).
+- **The error guarded against is verbal**, not an error of fact or meaning (see the ḥāshiyah below).
+
+## From the ḥāshiyah
+- **"مُقَدِّمَة" is a borrowed term.** The word is borrowed from مُقَدِّمَةُ الجَيْش (the vanguard of an army) because in both, one thing depends on what comes before it: the sciences' questions depend on the introductory principles (Ḥ p.7).
+- **"عَنِ الخَطَأِ اللَّفْظِيِّ" limits the aim.** "Verbal" excludes errors of form (the aim of علم التصريف) and errors of meaning (the aim of علمَي المعاني والبيان), and a third error that is the aim of علم الميزان (logic) (Ḥ p.7).
+- **Objection on "how words are combined".** It is objected that no one knows all the states of speech. The answer given: the aim is knowing some of the states, not all, and the earlier grammarian is not thereby excluded; the name applies to whoever knows some of the states (Ḥ p.7).
+- **Why كَلِمَة and كَلَام are the subject.** The naḥw studies the states of words in iʿrāb and bināʾ; such states are attributes of those two, so they are its subject. The two share one "subject" because they share one concept as a base, like the four sources in uṣūl al-fiqh (Ḥ p.8).
+
+## Khulāṣah
+النَّحْوُ عِلْمٌ بِقَوَاعِدِ كَلَامِ العَرَبِ مِنْ حَيْثُ الإِعْرَابُ وَالبِنَاءُ. وَفَائِدَتُهُ: صِيَانَةُ الذِّهْنِ عَنِ الخَطَأِ فِي الكَلَامِ. وَمَوْضُوعُهُ: الكَلِمَةُ وَالكَلَامُ. وَالكَلِمَةُ: لَفْظٌ وُضِعَ لِمَعْنًى مُفْرَدٍ. (Bu p.6)
+
+## Check yourself
+:::question
+Why are there exactly three kinds of الكَلِمَة, according to the matn?
+
+Because a word either has no meaning in itself (حَرْف), or has one meaning in itself tied to one of the three times (فِعْل), or has one in itself not tied to a time (اسْم). No fourth possibility remains.
+:::
+
+:::question
+Give the definition, the aim and the subject of النَّحْو (Bu question 1-3).
+
+Definition: knowledge of principles by which the states of the endings of words are known in respect of iʿrāb and bināʾ, and how they are combined. Aim: guarding the mind against verbal error in Arabic speech. Subject: الكَلِمَة and الكَلَام.
+:::
+
+## Sources
+- HN p.7-8 (matn: فصل النحو، فصل الكلمة)
+- Bu p.6-7 (dars 1: text, الخلاصة p.6, الأسئلة p.7)
+- Ḥ p.7-8

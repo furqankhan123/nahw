@@ -1,0 +1,133 @@
+{
+ "id": "40-lazim-mutaaddi-qulub",
+ "title": "اللَّازِم وَالمُتَعَدِّي وَأَفْعَال القُلُوب",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 1 (p.155): which of these is an intransitive verb?",
+   "choices": [
+    "ضَرَبَ زَيْدٌ عَمْرًا",
+    "قَعَدَ زَيْدٌ",
+    "أَعْطَى زَيْدٌ عَمْرًا دِرْهَمًا",
+    "أَعْلَمَ اللهُ زَيْدًا عَمْرًا فَاضِلًا"
+   ],
+   "answer": 1,
+   "explanation": "قَعَدَ is complete with its doer; the others pass to one, two or three objects.",
+   "ref": "HN p.95; Bu p.153; Bu p.154 (الخلاصة); Bu p.155 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "How many verbs are in the three-object group of the matn?",
+   "choices": [
+    "Three",
+    "Five",
+    "Seven",
+    "Nine"
+   ],
+   "answer": 2,
+   "explanation": "The matn says «وَهَذِهِ السَّبْعَةُ»: أَعْلَمَ and the six named after «وَمِنْهُ» (أَرَى، أَنْبَأَ، نَبَّأَ، أَخْبَرَ، خَبَّرَ، حَدَّثَ). My count.",
+   "ref": "HN p.96; Bu p.153"
+  },
+  {
+   "type": "truefalse",
+   "q": "You may say «أَعْلَمْتُ زَيْدًا خَيْرَ النَّاسِ», leaving out the second object.",
+   "answer": false,
+   "explanation": "The second and the third objects are bound like the two objects of عَلِمْتُ; the matn gives أَعْلَمْتُ زَيْدًا عَمْرًا خَيْرَ النَّاسِ.",
+   "ref": "HN p.96; Bu p.153"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 2 (p.156), adapted: what is the verb in each sentence?",
+   "categories": [
+    "a transitive verb with one object",
+    "a verb of the heart with two objects",
+    "a verb of the heart that is cancelled",
+    "an intransitive verb"
+   ],
+   "items": [
+    {
+     "text": "أَنْشَأْتُ قَصِيدَةً",
+     "category": 0
+    },
+    {
+     "text": "رَأَيْتُ العِلْمَ نَافِعًا",
+     "category": 1
+    },
+    {
+     "text": "سَعِيدٌ نَاجِحٌ وَجَدْتُ",
+     "category": 2
+    },
+    {
+     "text": "جَلَسَ الطَّالِبُ عَلَى رِحْلَتِهِ",
+     "category": 3
+    },
+    {
+     "text": "خِلْتُكَ مُسَافِرًا",
+     "category": 1
+    }
+   ],
+   "explanation": "أَنْشَأَ takes one object; رَأَى (in the sense of the heart) and خَالَ take two; وَجَدْتُ comes last, so it is cancelled; جَلَسَ has a doer and a prepositional phrase only. My analysis.",
+   "ref": "HN p.96-97; Bu p.153-154; Bu p.156 (التمارين 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1 (p.156), adapted: how many objects does «أَنْبَأَ زَيْدٌ عَمْرًا سَعِيدًا نَاجِحًا» have?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "أَنْبَأَ is in the three-object group: عَمْرًا, سَعِيدًا and نَاجِحًا. My analysis.",
+   "ref": "HN p.96; Bu p.153; Bu p.156 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 10 (p.156): what is the difference between suspension and cancellation?",
+   "model_answer": "Suspension is not working in wording but still working in meaning (it comes before a question, a negation or the lām of beginning). Cancellation is not working in wording or in meaning (the verb stands in the middle or at the end).",
+   "explanation": "The khulāṣah says: التَّعْلِيقُ عَدَمُ إِعْمَالِ الفِعْلِ لَفْظًا لَا مَعْنًى، وَالإِلْغَاءُ عَدَمُ إِعْمَالِهَا لَفْظًا وَمَعْنًى.",
+   "ref": "HN p.97; Bu p.154; Bu p.155 (الخلاصة); Bu p.156 (question 10)"
+  },
+  {
+   "type": "truefalse",
+   "q": "In «عَلِمْتُ الخَبَرَ» the verb is a verb of the heart with two objects.",
+   "answer": false,
+   "explanation": "عَلِمْتُ means «I knew» here and takes one object, so it is not a verb of the heart. My analysis of Bu exercise 1 (هـ).",
+   "ref": "HN p.97; Bu p.154; Bu p.156 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these makes the verb of the heart suspended?",
+   "choices": [
+    "It stands at the end of the sentence",
+    "A negation follows it (عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ)",
+    "It has a pronoun as its doer",
+    "It has two objects"
+   ],
+   "answer": 1,
+   "explanation": "Suspension comes before a question, a negation or the lām of beginning.",
+   "ref": "HN p.97; Bu p.154"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 39): only a transitive verb may be made passive.",
+   "answer": true,
+   "explanation": "The passive verb is restricted to the transitive verb; this is why the transitive and intransitive division matters.",
+   "ref": "Review: lesson 39 (HN p.93-95); Bu p.149-150"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 8): in «ضَرَبَ زَيْدٌ عَمْرًا», what is عَمْرًا?",
+   "choices": [
+    "The doer",
+    "The direct object",
+    "The predicate",
+    "The ḥāl"
+   ],
+   "answer": 1,
+   "explanation": "The doer is زَيْدٌ; عَمْرًا is the direct object in naṣb.",
+   "ref": "Review: lesson 8 (المفعول به); HN p.96; Bu p.153"
+  }
+ ]
+}

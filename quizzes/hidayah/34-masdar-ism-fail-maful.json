@@ -1,0 +1,117 @@
+{
+ "id": "34-masdar-ism-fail-maful",
+ "title": "المَصْدَر وَاسْم الفَاعِل وَاسْم المَفْعُول",
+ "items": [
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.129), adapted: which kind of word is each?",
+   "categories": [
+    "Verbal noun",
+    "Active participle",
+    "Passive participle"
+   ],
+   "items": [
+    {"text": "الإِسْلَام (يُعْجِبُنِي المُتَأَدِّبُ بِالإِسْلَامِ)", "category": 0},
+    {"text": "المُحَاسِب (سَافَرَ المُحَاسِبُ أَمْسِ)", "category": 1},
+    {"text": "مَرْسُومَة (الخَارِطَةُ مَرْسُومَةٌ بِدِقَّةٍ)", "category": 2},
+    {"text": "مُسْتَخْرَج (هَذَا المِثَالُ مُسْتَخْرَجٌ مِنَ الكُتُبِ القَدِيمَةِ)", "category": 2},
+    {"text": "كَاتِب (أَكَاتِبٌ أَنْتَ القِصَّةَ؟)", "category": 1}
+   ],
+   "explanation": "الإِسْلَام is on the pattern الإِفْعَال; المُحَاسِب and كَاتِب are the doers' forms; مَرْسُومَة and مُسْتَخْرَج are the forms of the one on whom the action fell. This is my analysis.",
+   "ref": "HN p.78-80; Bu p.126-127; Bu p.129 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.128): what does the matn say about the governed word of the verbal noun?",
+   "choices": [
+    "It may come before the verbal noun",
+    "It may not come before the verbal noun",
+    "It must be in jarr",
+    "It must be dropped"
+   ],
+   "answer": 1,
+   "explanation": "The matn says one may not say «أَعْجَبَنِي زَيْدٌ ضَرْبٌ عَمْرًا» nor «عَمْرًا ضَرْبٌ زَيْدٌ».",
+   "ref": "HN p.78; Bu p.126; Bu p.128 (question 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "In ضَرَبْتُ ضَرْبًا عَمْرًا, what puts عَمْرًا in naṣb?",
+   "choices": [
+    "ضَرْبًا, the verbal noun",
+    "ضَرَبْتُ, the verb before it",
+    "Both together",
+    "Nothing; it is in naṣb by itself"
+   ],
+   "answer": 1,
+   "explanation": "When the verbal noun is an absolute object, the work belongs to the verb before it, not to the verbal noun.",
+   "ref": "HN p.78; Bu p.126"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.128): how is the active participle formed from a verb of more than three letters? Give an example.",
+   "model_answer": "On the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last: مُدْخِل، مُسْتَخْرِج.",
+   "explanation": "From the bare trilateral it is on فَاعِل (ضَارِب، نَاصِر).",
+   "ref": "HN p.79; Bu p.127; Bu p.128 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is not one of the supports on which the active participle must lean to work?",
+   "choices": [
+    "The subject (المُبْتَدَأ)",
+    "The question hamzah",
+    "A negative particle",
+    "The preposition مِنْ"
+   ],
+   "answer": 3,
+   "explanation": "The matn gives the subject, the owner of the state, a relative, a described noun, the question hamzah and a negative.",
+   "ref": "HN p.79; Bu p.127; Bu p.128 (question 7)"
+  },
+  {
+   "type": "truefalse",
+   "q": "When the active participle means the past and has no article, annexation is a must in meaning, as in زَيْدٌ ضَارِبُ عَمْرٍو أَمْسِ.",
+   "answer": true,
+   "explanation": "With the article the participle is the same for every time (الآنَ أَوْ غَدًا أَوْ أَمْسِ).",
+   "ref": "HN p.79-80; Bu p.127; Bu p.128 (question 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "How does the passive participle of a verb of more than three letters differ from its active participle?",
+   "choices": [
+    "It has a kasrah on the letter before the last",
+    "It has a fatḥah on the letter before the last",
+    "It takes no mīm",
+    "It is on the pattern فَاعِل"
+   ],
+   "answer": 1,
+   "explanation": "مُدْخِل (active) against مُدْخَل (passive); مُسْتَخْرِج against مُسْتَخْرَج.",
+   "ref": "HN p.80; Bu p.127; Bu p.129 (question 10)"
+  },
+  {
+   "type": "short",
+   "q": "Bu exercise 2 (p.129), adapted: fill the blank with a suitable participle or verbal noun and name it: الكِتَابُ ... عَلَى المِنْضَدَةِ.",
+   "model_answer": "مَوْضُوعٌ (a passive participle): الكِتَابُ مَوْضُوعٌ عَلَى المِنْضَدَةِ.",
+   "explanation": "The book is the one on whom the action of putting fell, so the passive participle fits. Any suitable passive participle is acceptable. This is my adaptation.",
+   "ref": "HN p.80; Bu p.127; Bu p.129 (التمارين 2)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 12): the absolute object is a verbal noun that has the sense of a verb mentioned before it.",
+   "answer": true,
+   "explanation": "This is the same definition as in lesson 12, and it is why the verbal noun does not govern when it is an absolute object.",
+   "ref": "HN p.35-37; Bu p.44 (lesson 12)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 8): in زَيْدٌ قَائِمٌ أَبُوهُ, what is أَبُوهُ in relation to قَائِمٌ?",
+   "choices": [
+    "Its doer in rafʿ",
+    "Its object in naṣb",
+    "A second subject",
+    "An annexed noun in jarr"
+   ],
+   "answer": 0,
+   "explanation": "The active participle leans on the subject and works like its verb: it puts its doer in rafʿ.",
+   "ref": "HN p.79; Bu p.127; HN p.22-25 (lesson 8)"
+  }
+ ]
+}

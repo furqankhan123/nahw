@@ -1,0 +1,98 @@
+# 17. المُسْتَثْنَى: the excepted noun
+
+**Objective:** Learn what the المُسْتَثْنَى is, its two kinds (connected and cut off), the four cases of its iʿrāb, and how غَيْر takes the case that the noun after إِلَّا would take.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| المُسْتَثْنَى | al-mustathná | the excepted noun: a word mentioned after إِلَّا or its sisters, so that it is known that what was said of the words before is not ascribed to it |
+| المُسْتَثْنَى مِنْهُ | al-mustathná minhu | the noun that the exception is taken from |
+| الاسْتِثْنَاء | al-istithnāʾ | the exception: taking out what is after إِلَّا or one of its sisters from the rule of what is before |
+| المُتَّصِل | al-muttaṣil | the connected exception: one taken out of a group by إِلَّا or its sisters |
+| المُنْقَطِع | al-munqaṭiʿ | the cut-off exception: one mentioned after إِلَّا that is not taken out of a group, since it is not inside the noun excepted from |
+| الكَلَام المُوجَب | al-kalām al-mūjab | the positive sentence: a sentence with no negation, prohibition or question at its start |
+| الكَلَام غَيْر المُوجَب | al-kalām ghayr al-mūjab | the non-positive sentence: a sentence with negation, prohibition or a question |
+| المُفَرَّغ | al-mufarragh | the emptied: a noun after إِلَّا in a non-positive sentence when the noun excepted from is not mentioned; it takes its iʿrāb from the operators |
+| البَدَل | al-badal | the substitute: a noun that follows another and takes its case |
+| أَخَوَات إِلَّا | akhawāt illā | the sisters of إِلَّا: خَلَا، عَدَا، مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ، غَيْر، سِوَى، سَوَاء، حَاشَا |
+| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
+| الجَرّ | al-jarr | the genitive case (kasrah ending) |
+| الصِّفَة | aṣ-ṣifah | the adjective (the word that describes a noun) |
+
+## Matn
+**القِسْمُ الثَّامِنُ: المُسْتَثْنَى:** وَهُوَ لَفْظٌ يُذْكَرُ بَعْدَ «إِلَّا» وَأَخَوَاتِهَا؛ لِيُعْلَمَ أَنَّهُ لَا يُنْسَبُ إِلَيْهِ مَا نُسِبَ إِلَى مَا قَبْلَهَا. وَهُوَ عَلَى قِسْمَيْنِ: مُتَّصِلٌ: وَهُوَ مَا أُخْرِجَ عَنْ مُتَعَدِّدٍ بِـ«إِلَّا» وَأَخَوَاتِهَا، نَحْوُ: «جَاءَنِي القَوْمُ إِلَّا زَيْدًا»، وَمُنْقَطِعٌ: وَهُوَ المَذْكُورُ بَعْدَ «إِلَّا» وَأَخَوَاتِهَا، غَيْرُ مُخْرَجٍ عَنْ مُتَعَدِّدٍ؛ لِعَدَمِ دُخُولِهِ فِي المُسْتَثْنَى مِنْهُ، نَحْوُ: «جَاءَنِي القَوْمُ إِلَّا حِمَارًا».
+
+وَاعْلَمْ: أَنَّ إِعْرَابَ المُسْتَثْنَى عَلَى أَرْبَعَةِ أَقْسَامٍ:
+
+(١) فَإِنْ كَانَ مُتَّصِلًا، وَقَعَ بَعْدَ «إِلَّا» فِي كَلَامٍ مُوجَبٍ، (وَهُوَ كُلُّ كَلَامٍ لَا يَكُونُ فِي أَوَّلِهِ نَفْيٌ وَلَا نَهْيٌ وَلَا اسْتِفْهَامٌ، نَحْوُ: «جَاءَنِي القَوْمُ إِلَّا زَيْدًا») أَوْ مُنْقَطِعًا، كَمَا مَرَّ، أَوْ مُقَدَّمًا عَلَى المُسْتَثْنَى مِنْهُ، نَحْوُ: «مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ» أَوْ كَانَ بَعْدَ «خَلَا» وَ«عَدَا» عِنْدَ الأَكْثَرِ، أَوْ بَعْدَ «مَا خَلَا» وَ«مَا عَدَا» وَ«لَيْسَ» وَ«لَا يَكُونُ» نَحْوُ: «جَاءَنِي القَوْمُ خَلَا زَيْدًا» إِلَى آخِرِهِ، كَانَ مَنْصُوبًا.
+
+(٢) وَإِنْ كَانَ بَعْدَ «إِلَّا» فِي كَلَامٍ غَيْرِ مُوجَبٍ، وَهُوَ كُلُّ كَلَامٍ يَكُونُ فِيهِ نَفْيٌ وَنَهْيٌ وَاسْتِفْهَامٌ، وَالمُسْتَثْنَى مِنْهُ مَذْكُورٌ، يَجُوزُ فِيهِ الوَجْهَانِ: النَّصْبُ وَالبَدَلُ عَمَّا قَبْلَهَا، نَحْوُ: «مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا، وَإِلَّا زَيْدٌ».
+
+(٣) وَإِنْ كَانَ مُفَرَّغًا: بِأَنْ يَكُونَ بَعْدَ «إِلَّا» فِي كَلَامٍ غَيْرِ مُوجَبٍ، وَالمُسْتَثْنَى مِنْهُ غَيْرُ مَذْكُورٍ، كَانَ إِعْرَابُهُ بِحَسَبِ العَوَامِلِ، تَقُولُ: «مَا جَاءَنِي إِلَّا زَيْدٌ، وَمَا مَرَرْتُ إِلَّا بِزَيْدٍ، وَمَا رَأَيْتُ إِلَّا زَيْدًا».
+
+(٤) وَإِنْ كَانَ بَعْدَ «غَيْرِ» وَ«سِوَى» وَ«سَوَاءٍ» وَ«حَاشَا» عِنْدَ الأَكْثَرِ، كَانَ مَجْرُورًا، نَحْوُ: «جَاءَنِي القَوْمُ غَيْرِ زَيْدٍ وَسِوَى زَيْدٍ وَسَوَاءِ زَيْدٍ وَحَاشَا زَيْدٍ».
+
+وَاعْلَمْ أَنَّ إِعْرَابَ «غَيْرِ» كَإِعْرَابِ المُسْتَثْنَى بِـ«إِلَّا»، تَقُولُ: «جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ، وَغَيْرَ حِمَارٍ، وَمَا جَاءَنِي غَيْرَ زَيْدٍ القَوْمُ، وَمَا جَاءَنِي أَحَدٌ غَيْرُ زَيْدٍ، وَمَا جَاءَنِي غَيْرُ زَيْدٍ، وَمَا رَأَيْتُ غَيْرَ زَيْدٍ، وَمَا مَرَرْتُ بِغَيْرِ زَيْدٍ».
+
+وَاعْلَمْ: أَنَّ لَفْظَةَ «غَيْرِ» مَوْضُوعَةٌ لِلصِّفَةِ، وَقَدْ تُسْتَعْمَلُ لِلِاسْتِثْنَاءِ، كَمَا أَنَّ لَفْظَةَ «إِلَّا» مَوْضُوعَةٌ لِلِاسْتِثْنَاءِ، وَقَدْ تُسْتَعْمَلُ لِلصِّفَةِ، كَمَا فِي قَوْلِهِ تَعَالَى: ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾ (الأنبياء: ٢٢) أَيْ غَيْرُ اللَّهِ، وَكَذَلِكَ قَوْلُكَ: «لَا إِلَهَ إِلَّا اللَّهُ».
+
+**Flags (image against digest).** (1) In case (1) the image (Bu p.61) carries the parenthesis defining the positive sentence, with the example «جَاءَنِي القَوْمُ إِلَّا زَيْدًا»; the matn digest (part-2 §6.9) omits it, and the Bu digest has it. I trust the image. (2) In case (4) the digest and the image agree on «سواء زيد»; I vowel it سَوَاءِ زَيْدٍ following the jarr rule of that case. (3) In the examples with غَيْر, the image is small; the matn digest has «غَيْرِ زَيْدٍ» after «جَاءَنِي القَوْمُ»; I vowel غَيْرَ in the first, the fronted and the object examples, since the rule of the book is that غَيْر takes the iʿrāb of the noun after إِلَّا, and keep «غَيْرِ زَيْدٍ» (jarr) in case (4) as printed there (My analysis; not fully legible at this resolution). (4) The khulāṣah on Bu p.62-63 agrees with the digest line by line.
+
+## Explanation
+**What it is.** The مُسْتَثْنَى is a word mentioned after إِلَّا or its sisters, so that it is known that what is said of the earlier words is not ascribed to it. In جَاءَنِي القَوْمُ إِلَّا زَيْدًا the coming is said of the people and taken away from Zayd. The khulāṣah calls this the اسْتِثْنَاء: taking out what follows إِلَّا (or a sister) from the rule of what precedes; the one taken out is the مُسْتَثْنَى and the one taken from is the مُسْتَثْنَى مِنْهُ.
+
+**Two kinds.** It is مُتَّصِل when Zayd is taken out of a group (the people), and مُنْقَطِع when what follows إِلَّا was never inside the group, as in إِلَّا حِمَارًا.
+
+**Four cases of iʿrāb.**
+1. *Naṣb.* Obligatory in these places: the connected exception after إِلَّا in a positive sentence (a sentence with no negation, prohibition or question at its start); the cut-off exception; the exception put before the noun excepted from (مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ); and after خَلَا and عَدَا (according to most), and after مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ.
+2. *Naṣb or badal.* After إِلَّا in a non-positive sentence (with negation, prohibition or a question) when the noun excepted from is mentioned: مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا or إِلَّا زَيْدٌ.
+3. *By the operators.* The emptied (المُفَرَّغ): in a non-positive sentence, with the noun excepted from not mentioned. It takes the case its operator gives: مَا جَاءَنِي إِلَّا زَيْدٌ (doer, rafʿ), مَا رَأَيْتُ إِلَّا زَيْدًا (object, naṣb), مَا مَرَرْتُ إِلَّا بِزَيْدٍ (jarr by the preposition).
+4. *Jarr.* After غَيْر، سِوَى، سَوَاء and حَاشَا (according to most), in the sense that the noun after them is annexed to them.
+
+**غَيْر.** The book says غَيْر takes the iʿrāb of the noun after إِلَّا. It is in naṣb in جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ, in rafʿ in مَا جَاءَنِي غَيْرُ زَيْدٍ, and in jarr after a preposition (مَا مَرَرْتُ بِغَيْرِ زَيْدٍ), while the noun after غَيْر is always in jarr (it is annexed).
+
+**Adjective or exception.** غَيْر is set for the adjective and used for the exception; إِلَّا is set for the exception and may be used for the adjective, as in the verse: لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ, meaning «other than Allah», and لَا إِلَهَ إِلَّا اللَّهُ.
+
+## Worked examples
+- جَاءَنِي القَوْمُ إِلَّا زَيْدًا: زَيْدًا is the connected exception in naṣb; القَوْمُ is the noun excepted from (Bu p.61).
+- جَاءَنِي القَوْمُ إِلَّا حِمَارًا: the cut-off exception in naṣb (Bu p.61).
+- مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ: the exception precedes the noun excepted from, so naṣb (Bu p.61).
+- مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا / إِلَّا زَيْدٌ: naṣb or badal from أَحَدٌ (Bu p.61).
+- مَا مَرَرْتُ إِلَّا بِزَيْدٍ: the emptied; زَيْدٍ is in jarr by the preposition بِ (Bu p.62).
+- Bu exercise 1(أ) (p.64): مَا جَاءَ إِلَّا سَعِيدٌ. The emptied; سَعِيدٌ is the doer in rafʿ; no noun excepted from is mentioned. (My analysis.)
+- Bu exercise 1(ب) (p.64): جَاءَ المُسَافِرُونَ عَدَا سَعِيدًا. المُسَافِرُونَ is the noun excepted from; سَعِيدًا is the connected exception in naṣb after عَدَا (naṣb after عَدَا according to most, as the matn says). (My analysis.)
+- Bu exercise 1(د) (p.64): مَا جَاءَ الطُّلَّابُ سِوَى مُعَلِّمِهِمْ. سِوَى is the exception word; مُعَلِّمِهِمْ is in jarr by annexation (jarr after سِوَى). (My analysis.)
+
+## Common confusions
+- **Not every noun after إِلَّا is in naṣb.** It depends on the sentence: positive, non-positive with the noun excepted from mentioned, or emptied.
+- **The emptied is not an exception in the full sense.** The noun excepted from is not mentioned, so the operator decides the case (the book's own wording: بِحَسَبِ العَوَامِلِ).
+- **غَيْر is not always jarr.** The noun after it is in jarr; غَيْر itself takes the iʿrāb the noun after إِلَّا would take.
+- **إِلَّا may be an adjective.** In لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ it means «other than» (Bu p.62).
+
+## From the ḥāshiyah
+- **The word itself.** Lexically المُسْتَثْنَى means المَنْع (prevention). As a term it is the noun after إِلَّا and its sisters, which the note lists as حَاشَا، لَيْسَ، لَا يَكُونُ، غَيْر، سِوَى (Ḥ p.56, note 5).
+- **Why only "out of a group".** The words «عَنْ مُتَعَدِّدٍ» exclude single things; the cut-off exception is also covered, since its noun is outside the group, as in جَاءَنِي القَوْمُ إِلَّا حِمَارًا; the note cites al-Jāmī for the example (Ḥ p.56, note 9).
+- **Why naṣb in the first three cases.** The note says the exception resembles the object in being an addition to the sentence (فَضْلَة) (Ḥ p.57, note 2; the digest marks the rest of the argument as compressed).
+- **Why it is called "emptied".** The operator is left free (يُفَرَّغُ العَامِلُ), since no noun excepted from occupies it; the noun after إِلَّا then takes the iʿrāb its operator gives, as in مَا جَاءَنِي إِلَّا زَيْدٌ (Ḥ p.58, note 3).
+
+## Khulāṣah
+الِاسْتِثْنَاءُ: هُوَ إِخْرَاجُ مَا بَعْدَ إِلَّا أَوْ إِحْدَى أَخَوَاتِهَا مِنْ حُكْمِ مَا قَبْلَهَا، وَالمُخْرَجُ يُسَمَّى مُسْتَثْنًى، وَالمُخْرَجُ مِنْهُ مُسْتَثْنًى مِنْهُ. الِاسْتِثْنَاءُ: مُتَّصِلٌ، وَمُنْقَطِعٌ. إِعْرَابُ المُسْتَثْنَى عَلَى أَنْوَاعٍ: ١- النَّصْبُ، وَيَكُونُ فِي أَرْبَعَةِ مَوَاضِعَ: المُسْتَثْنَى المُتَّصِلُ فِي الكَلَامِ المُوجَبِ التَّامِّ، وَالمُسْتَثْنَى المُنْقَطِعُ، وَالمُسْتَثْنَى المُتَقَدِّمُ عَلَى المُسْتَثْنَى مِنْهُ، وَالمُسْتَثْنَى بِـ«عَدَا» وَأَخَوَاتِهَا. ٢- جَوَازُ النَّصْبِ وَالتَّبَعِيَّةِ. ٣- الإِعْرَابُ حَسَبَ العَوَامِلِ. وَيُخْفَضُ المُسْتَثْنَى إِذَا كَانَ الِاسْتِثْنَاءُ بِـ«غَيْرِ» وَ«سِوَى» وَ«سَوَاءٍ» وَ«حَاشَا»، وَخَفْضُهُ فِي «حَاشَا» عِنْدَ الأَكْثَرِ. وَكَلِمَةُ «غَيْرِ» تُعْرَبُ بِإِعْرَابِ المُسْتَثْنَى بِـ«إِلَّا». (Bu p.62-63)
+
+## Check yourself
+:::question
+What is the mustathná, and into how many kinds is it divided? (Bu p.63, questions 1-2)
+
+A word mentioned after إِلَّا or its sisters, so that what is said of the words before is not ascribed to it. Two kinds: connected (مُتَّصِل: taken out of a group, جَاءَنِي القَوْمُ إِلَّا زَيْدًا) and cut off (مُنْقَطِع: not inside the group, جَاءَنِي القَوْمُ إِلَّا حِمَارًا).
+:::
+
+:::question
+What is the iʿrāb of مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا / إِلَّا زَيْدٌ? (Bu p.63, question 3)
+
+In a non-positive sentence with the noun excepted from mentioned, two forms are allowed: naṣb, or badal from what precedes.
+:::
+
+## Sources
+- HN p.43-46 (matn: المستثنى)
+- Bu p.61-65 (dars 17: matn p.61-62, الخلاصة p.62-63, الأسئلة p.63-64, التمارين p.64-65)
+- Ḥ p.56-59

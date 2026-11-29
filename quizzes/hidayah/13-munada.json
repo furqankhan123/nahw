@@ -1,0 +1,131 @@
+{
+ "id": "13-munada",
+ "title": "المُنَادَى",
+ "items": [
+  {
+   "type": "short",
+   "q": "Bu question 1 (p.50): define the مُنَادَى.",
+   "model_answer": "A noun called by a particle of calling that is pronounced, as in يَا عَبْدَ اللهِ (the verb «أَدْعُو» is hidden).",
+   "explanation": "The matn: وَهُوَ اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ لَفْظًا.",
+   "ref": "Bu p.48; Bu p.50 (question 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.50): how many particles of calling does the book list?",
+   "choices": [
+    "Three",
+    "Four",
+    "Five",
+    "Six"
+   ],
+   "answer": 2,
+   "explanation": "يَا، أَيَا، هَيَا، أَيْ and the hamzah with fatḥah.",
+   "ref": "Bu p.48; Bu p.50 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu questions 3-5 (p.50): is the vocative built or in naṣb?",
+   "categories": [
+    "Built on the sign of rafʿ",
+    "In naṣb"
+   ],
+   "items": [
+    {
+     "text": "يَا زَيْدُ",
+     "category": 0
+    },
+    {
+     "text": "يَا زَيْدُونَ",
+     "category": 0
+    },
+    {
+     "text": "يَا عَبْدَ اللهِ",
+     "category": 1
+    },
+    {
+     "text": "يَا طَالِعًا جَبَلًا",
+     "category": 1
+    },
+    {
+     "text": "يَا رَجُلًا خُذْ بِيَدِي",
+     "category": 1
+    }
+   ],
+   "explanation": "The single definite noun is built; the annexed, the one resembling the annexed and the indefinite-unaimed are in naṣb.",
+   "ref": "Bu p.48-49; Bu p.50 (questions 3-5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.50): which particle belongs only to the lamented one?",
+   "choices": [
+    "يَا",
+    "وَا",
+    "أَيَا",
+    "هَيَا"
+   ],
+   "answer": 1,
+   "explanation": "وَا is specific to the lamented one; يَا is shared between calling and lament.",
+   "ref": "Bu p.49; Bu p.50 (question 8)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.50): what is التَّرْخِيم and when is the vocative shortened?",
+   "model_answer": "Dropping the end of the vocative for lightness (مَالِكٌ to يَا مَالِ); allowed for a proper name not annexed, with more than three letters, or a feminine ending in the feminine tāʾ.",
+   "explanation": "The matn: حَذْفٌ فِي آخِرِهِ لِلتَّخْفِيفِ; the condition is from the Bu khulāṣah.",
+   "ref": "Bu p.48; Bu p.49 (khulāṣah); Bu p.50 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 9 (p.50): what is understood in يَا عَبْدَ اللهِ?",
+   "choices": [
+    "أَدْعُو",
+    "أَكْتُبُ",
+    "أَذْهَبُ",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "The matn: أَيْ أَدْعُو عَبْدَ اللهِ; the particle stands in place of «أَدْعُو وَأَطْلُبُ».",
+   "ref": "Bu p.48; Bu p.50 (question 9)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu exercise 2(هـ) (p.50): يَا حَارُ is a shortened form of حَارِث.",
+   "answer": true,
+   "explanation": "The matn gives حَارِث becoming يَا حَارُ or يَا حَارِ.",
+   "ref": "Bu p.48; Bu p.50 (exercise 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 3(ج) (p.51): in وَا مُحَمَّدَاهْ the noun is:",
+   "choices": [
+    "A vocative of calling",
+    "The lamented one",
+    "An absolute object",
+    "A khabar"
+   ],
+   "answer": 1,
+   "explanation": "وَا belongs only to the lament. (My analysis.)",
+   "ref": "Bu p.49; Bu p.51 (exercise 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 12): the vocative is the fourth place where the direct object's verb is necessarily dropped.",
+   "answer": true,
+   "explanation": "Bu p.48 opens it as «الرَّابِعُ (مِمَّا يُحْذَفُ فِعْلُهُ وُجُوبًا)»; Bu p.45 lists only three before it.",
+   "ref": "Bu p.45; Bu p.48 (lesson 12)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 8): the doer of a verb is in which case?",
+   "choices": [
+    "Naṣb",
+    "Rafʿ",
+    "Jarr",
+    "It varies"
+   ],
+   "answer": 1,
+   "explanation": "The doer is one of the nouns in rafʿ (the first of the eight marfūʿāt).",
+   "ref": "Bu p.27 (lesson 8)"
+  }
+ ]
+}

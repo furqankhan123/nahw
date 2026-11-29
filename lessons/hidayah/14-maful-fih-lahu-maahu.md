@@ -1,0 +1,82 @@
+# 14. المَفْعُول فِيهِ وَلَهُ وَمَعَهُ: the objects "in it", "for it" and "with it"
+
+**Objective:** Learn the three objects that answer when, where, why and with whom: the المَفْعُول فِيهِ (time and place), the المَفْعُول لَهُ (the reason) and the المَفْعُول مَعَهُ (accompaniment), with the rules of the vague and the limited and of رفع or نصب after the wāw.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| المَفْعُول فِيهِ | al-mafʿūl fīhi | the object "in it": the noun in which the doer's act took place, of time or place; also called ẓarf |
+| الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
+| المُبْهَم | al-mubham | the vague: a time or place with no fixed limit (دَهْر، حِين، خَلْفَكَ) |
+| المَحْدُود | al-maḥdūd | the limited: a time or place with a fixed limit (يَوْم، لَيْلَة، فِي الدَّارِ) |
+| المَفْعُول لَهُ | al-mafʿūl lahu | the object "for it": the noun for whose sake the verb before it happens |
+| المَفْعُول مَعَهُ | al-mafʿūl maʿahu | the object "with it": a noun after the wāw that means «with», for its being together with the object of the verb |
+| وَاو المَعِيَّة | wāw al-maʿiyyah | the wāw of accompaniment (it means مَعَ) |
+| العَطْف | al-ʿaṭf | joining a noun to what precedes it, so that it follows its case |
+| النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
+| الرَّفْع | ar-rafʿ | the nominative case (ḍammah ending) |
+| القَرِينَة | al-qarīnah | the contextual clue that removes doubt |
+
+## Matn
+**القِسْمُ الثَّالِثُ: المَفْعُولُ فِيهِ:** وَهُوَ اسْمُ مَا وَقَعَ فِيهِ فِعْلُ الفَاعِلِ مِنَ الزَّمَانِ وَالمَكَانِ، وَيُسَمَّى ظَرْفًا. وَظُرُوفُ الزَّمَانِ عَلَى قِسْمَيْنِ: مُبْهَمٌ: وَهُوَ مَا لَا يَكُونُ لَهُ حَدٌّ مُعَيَّنٌ، كَـ«دَهْرٍ» وَ«حِينٍ». وَمَحْدُودٌ: وَهُوَ مَا يَكُونُ لَهُ حَدٌّ مُعَيَّنٌ، كَـ«يَوْمٍ» وَ«لَيْلَةٍ» وَ«شَهْرٍ» وَ«سَنَةٍ». وَكُلُّهَا مَنْصُوبٌ بِتَقْدِيرِ «فِي» تَقُولُ: «صُمْتُ دَهْرًا، وَسَافَرْتُ شَهْرًا» أَيْ فِي دَهْرٍ وَفِي شَهْرٍ. وَظُرُوفُ المَكَانِ كَذَلِكَ: مُبْهَمٌ، وَهُوَ مَنْصُوبٌ أَيْضًا بِتَقْدِيرِ «فِي» نَحْوُ: «جَلَسْتُ خَلْفَكَ وَأَمَامَكَ». وَمَحْدُودٌ، وَهُوَ مَا لَا يَكُونُ مَنْصُوبًا بِتَقْدِيرِ «فِي» بَلْ لَا بُدَّ مِنْ ذِكْرِ «فِي» فِيهِ نَحْوُ: «جَلَسْتُ فِي الدَّارِ، وَفِي السُّوقِ، وَفِي المَسْجِدِ».
+
+**القِسْمُ الرَّابِعُ: المَفْعُولُ لَهُ:** وَهُوَ اسْمُ مَا لِأَجْلِهِ يَقَعُ الفِعْلُ المَذْكُورُ قَبْلَهُ، وَيُنْصَبُ بِتَقْدِيرِ اللَّامِ، نَحْوُ: «ضَرَبْتُهُ تَأْدِيبًا» أَيْ لِلتَّأْدِيبِ وَ«قَعَدْتُ عَنِ الحَرْبِ جُبْنًا» أَيْ لِلجُبْنِ. وَعِنْدَ الزَّجَّاجِ: هُوَ مَصْدَرٌ، تَقْدِيرُهُ: أَدَّبْتُهُ تَأْدِيبًا وَجَبُنْتُ جُبْنًا.
+
+**القِسْمُ الخَامِسُ: المَفْعُولُ مَعَهُ:** وَهُوَ مَا يُذْكَرُ بَعْدَ الوَاوِ لِمُصَاحَبَتِهِ مَعْمُولَ الفِعْلِ، بِمَعْنَى «مَعَ»، نَحْوُ: «جَاءَ البَرْدُ وَالجُبَّاتِ، وَجِئْتُ أَنَا وَزَيْدًا»، أَيْ: مَعَ الجُبَّاتِ وَمَعَ زَيْدٍ. فَإِنْ كَانَ الفِعْلُ لَفْظًا، وَجَازَ العَطْفُ، يَجُوزُ فِيهِ الوَجْهَانِ: النَّصْبُ وَالرَّفْعُ، نَحْوُ: «جِئْتُ أَنَا وَزَيْدًا، وَزَيْدٌ» وَإِنْ لَمْ يَجُزِ العَطْفُ، تَعَيَّنَ النَّصْبُ، نَحْوُ: «جِئْتُ وَزَيْدًا». وَإِنْ كَانَ الفِعْلُ مَعْنًى وَجَازَ العَطْفُ، تَعَيَّنَ العَطْفُ، نَحْوُ: «مَا لِزَيْدٍ وَعَمْرٍو» وَإِنْ لَمْ يَجُزِ العَطْفُ، تَعَيَّنَ النَّصْبُ، نَحْوُ: «مَالُكَ وَزَيْدًا» وَ«مَا شَأْنُكَ وَعَمْرًا»؛ لِأَنَّ المَعْنَى: مَا تَصْنَعُ.
+
+**Flags (image against digest).** (1) The Bu digest and matn digest print «ما لزيد وعمروٌ» (ḍammah); the image shows tanwīn under the last letter, which is the ʿaṭf on «زيد» in jarr, so I wrote «وَعَمْرٍو» and trust the image. (2) The image shows «والجُبَّاتِ» with a vowelled جيم, which I kept.
+
+## Explanation
+**The object "in it".** The المَفْعُول فِيهِ is the noun in which the doer's act took place, whether of time or of place, and it is called ظَرْف. Time and place are each divided in two: the vague (مُبْهَم), which has no fixed limit (دَهْر، حِين), and the limited (مَحْدُود), which has one (يَوْم، لَيْلَة، شَهْر، سَنَة). All the times are in naṣb with an implied «فِي»: صُمْتُ دَهْرًا means «in a period». Of place, the vague ones are also in naṣb with an implied «فِي»: جَلَسْتُ خَلْفَكَ وَأَمَامَكَ. The limited place cannot be in naṣb by implied «فِي»; the particle must be pronounced: جَلَسْتُ فِي الدَّارِ.
+
+**The object "for it".** The المَفْعُول لَهُ is the noun for whose sake the verb before it takes place. It is in naṣb with an implied «لِ»: ضَرَبْتُهُ تَأْدِيبًا means «for discipline». The book adds the view of al-Zajjāj: it is a maṣdar, so ضَرَبْتُهُ تَأْدِيبًا is understood as أَدَّبْتُهُ تَأْدِيبًا.
+
+**The object "with it".** The المَفْعُول مَعَهُ is a noun after the wāw that means «مَعَ», mentioned for being together with the object of the verb. In جَاءَ البَرْدُ وَالجُبَّاتِ the meaning is «with the winter garments». The rules depend on the verb. If the verb is pronounced and ʿaṭf is possible, two forms are allowed, naṣb and rafʿ: جِئْتُ أَنَا وَزَيْدًا or وَزَيْدٌ. If ʿaṭf is not possible, naṣb is fixed: جِئْتُ وَزَيْدًا. If the verb is only in meaning and ʿaṭf is possible, ʿaṭf is fixed: مَا لِزَيْدٍ وَعَمْرٍو. If it is not possible, naṣb is fixed: مَالُكَ وَزَيْدًا, because the meaning is «مَا تَصْنَعُ».
+
+**Telling the three apart.** (My analysis.) Ask the question the noun answers: when or where? why? with whom? The first is the ẓarf, the second a reason (a maṣdar in naṣb), the third follows a wāw that means «مَعَ».
+
+## Worked examples
+- صُمْتُ دَهْرًا: دَهْرًا is a vague time in naṣb with implied «فِي» (Bu p.52).
+- سَافَرْتُ شَهْرًا: a limited time, in naṣb with implied «فِي» (Bu p.52).
+- جَلَسْتُ خَلْفَكَ: a vague place in naṣb (Bu p.52).
+- جَلَسْتُ فِي الدَّارِ: a limited place; «فِي» is pronounced (Bu p.52).
+- ضَرَبْتُهُ تَأْدِيبًا: the object for it, in naṣb, meaning «لِلتَّأْدِيبِ» (Bu p.52).
+- جِئْتُ وَزَيْدًا: naṣb is fixed since ʿaṭf is not allowed; زَيْدًا is the object with it (Bu p.53).
+- Bu exercise 1(أ) (p.54): جِئْتُ يَوْمَ الجُمُعَةِ. يَوْمَ is a limited time in naṣb. (My analysis.)
+- Bu exercise 1(ب) (p.54): وَقَفَ المُدَرِّسُ أَمَامَ الطُّلَّابِ. أَمَامَ is a vague place in naṣb. (My analysis.)
+- Bu exercise 1(هـ) (p.54): وَقَفْتُ احْتِرَامًا لِأَبِي. احْتِرَامًا is the object for it. (My analysis.)
+- Bu exercise 1(ح) (p.54): جِئْتُ أَنَا وَخَالِدًا. خَالِدًا is the object with it, in naṣb; rafʿ by ʿaṭf is also allowed because أَنَا separates the pronoun. (My analysis from the matn rule.)
+
+## Common confusions
+- **A limited place needs «فِي» pronounced.** Only the vague places take naṣb alone.
+- **All times take implied «فِي»,** limited or vague (دَهْرًا and شَهْرًا alike).
+- **The wāw is not always the wāw of accompaniment.** If ʿaṭf is possible with a pronounced verb, rafʿ is also allowed.
+- **A verb "in meaning".** In مَا لِزَيْدٍ وَعَمْرٍو the word before the wāw is not a verb in form, and ʿaṭf is fixed.
+- **Not every noun after the wāw is "with it".** Compare جِئْتُ أَنَا وَزَيْدٌ (ʿaṭf) with جِئْتُ وَزَيْدًا (accompaniment).
+
+## From the ḥāshiyah
+- **The word «فِعْل» in the definition.** It is the act in its lexical sense, as against noun and particle, so the definition includes the maṣdar and its noun, as in يَوْمُ الجُمُعَةِ حَسَنٌ (Ḥ p.51, note 2).
+- **What «مِنَ الزَّمَانِ وَالمَكَانِ» means.** مِنْ explains what is meant; time is what can answer «مَتَى» and place what can answer «أَيْنَ» (Ḥ p.51, note 3).
+- **The two kinds of cause.** The note divides the cause into the aim the doer intends and the cause of the act's existing; تَأْدِيب is an aim, which is the kind that is the object for it (Ḥ p.52, note 3; the digest marks the second half as compressed in the image, so I do not state it).
+- **Why جِئْتُ وَزَيْدًا is naṣb.** The attached pronoun of the verb is not reinforced by a separate pronoun, so ʿaṭf is not allowed in the author's view, and naṣb is fixed (Ḥ p.53, note 3).
+
+## Khulāṣah
+المَفْعُولُ فِيهِ: اسْمٌ يُذْكَرُ لِبَيَانِ زَمَانِ وُقُوعِ الفِعْلِ أَوْ مَكَانِهِ، وَيُسَمَّى ظَرْفًا، وَالظَّرْفُ سَوَاءٌ كَانَ زَمَانًا أَوْ مَكَانًا عَلَى قِسْمَيْنِ: مُبْهَمٌ وَمَحْدُودٌ. المَفْعُولُ لَهُ: اسْمٌ يُذْكَرُ بَعْدَ الفِعْلِ لِبَيَانِ سَبَبِ وُقُوعِهِ. المَفْعُولُ مَعَهُ: اسْمٌ يُذْكَرُ بَعْدَ «وَاوِ» المَعِيَّةِ لِيَدُلَّ عَلَى المُصَاحَبَةِ. (Bu p.53)
+
+## Check yourself
+:::question
+When is naṣb fixed for the object with it, and when is ʿaṭf fixed? (Bu p.54, question 9)
+
+Naṣb is fixed when the verb is pronounced and ʿaṭf is not possible (جِئْتُ وَزَيْدًا), or when the verb is only in meaning and ʿaṭf is not possible (مَالُكَ وَزَيْدًا). ʿAṭf is fixed when the verb is in meaning and ʿaṭf is possible (مَا لِزَيْدٍ وَعَمْرٍو).
+:::
+
+:::question
+Which places need «فِي» pronounced, and why? (Bu p.54, question 5)
+
+The limited places (فِي الدَّارِ، فِي السُّوقِ، فِي المَسْجِدِ): they cannot be in naṣb by an implied «فِي».
+:::
+
+## Sources
+- HN p.39-41 (matn: المفعول فيه، له، معه)
+- Bu p.52-55 (dars 14: matn p.52-53, الخلاصة p.53, الأسئلة p.53-54, التمارين p.54-55)
+- Ḥ p.51-53

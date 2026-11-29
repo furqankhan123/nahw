@@ -1,0 +1,28 @@
+.ar{font-family:"Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif;font-size:1.3em;line-height:1.9;unicode-bidi:isolate;font-feature-settings:"liga","calt","kern"}
+td .ar,th .ar{font-size:1.45em}
+.ar.gl{cursor:help;border-bottom:1px dotted #6200EE}
+.lesson{max-width:780px;margin:0 auto;padding:8px 4px 40px}
+.lesson h1{font-size:1.9rem;margin:8px 0 12px}.lesson h2{font-size:1.35rem;margin:28px 0 8px;color:#6200EE}
+.v-theme--dark .lesson h2{color:#BB86FC}
+.lesson p,.lesson li{line-height:1.75;margin-bottom:8px}.lesson ul,.lesson ol{padding-left:24px}
+.lesson table{border-collapse:collapse;width:100%;margin:12px 0}
+.lesson td,.lesson th{border:1px solid rgba(128,128,128,.35);padding:6px 10px;text-align:start}
+.lesson th{background:rgba(98,0,238,.08)}
+.lesson details{border:1px solid rgba(128,128,128,.35);border-left:4px solid #795548;border-radius:6px;padding:8px 12px;margin:10px 0}
+.lesson summary{cursor:pointer;font-weight:600}
+.lesson .objective{border-left:4px solid #6200EE;background:rgba(98,0,238,.07);padding:10px 14px;border-radius:6px;margin:10px 0}
+.lesson .sources{font-size:.9rem;opacity:.85}
+.tip{position:fixed;z-index:9999;max-width:260px;background:#212121;color:#fff;border-radius:6px;padding:8px 10px;font-size:.85rem;line-height:1.4;pointer-events:none}
+.tip .ar{color:#fff;font-size:1.3em}
+@media(max-width:400px){.app-title{font-size:1.05rem!important}}
+.lesson details.reveal{border:0;padding:0;margin:4px 0}
+.diagram{overflow-x:auto;margin:14px 0;text-align:center}
+.diagram svg{max-width:100%;height:auto}
+.lesson svg[stroke="currentColor"],.diagram svg{color:inherit}
+.diagram text,.diagram .ar{font-family:"Amiri","Noto Naskh Arabic",serif}
+.rtl-block{text-align:right;font-size:1.1em}
+.rtl-block p,.rtl-block li{line-height:2.1}
+.rtl-block .ar{font-size:1.2em}
+.rtl-block .lt{unicode-bidi:isolate;font-size:.8em;opacity:.8}
+.rtl-block table{direction:rtl}
+.lesson td.ar-only,.lesson th.ar-only{text-align:right}

@@ -1,0 +1,129 @@
+{
+ "id": "49-baqiyyat-huruf-atf",
+ "title": "بَقِيَّة حُرُوف العَطْف",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.189), adapted: how is a question with أَمْ answered?",
+   "choices": [
+    "With نَعَمْ or لَا",
+    "By naming one of the two",
+    "With بَلَى",
+    "It needs no answer"
+   ],
+   "answer": 1,
+   "explanation": "The matn: the answer to أَمْ is by specifying; «دُونَ نَعَمْ أَوْ لَا». With أَوْ and إِمَّا the answer is نَعَمْ or لَا.",
+   "ref": "HN p.115; Bu p.187; Bu p.189 (question 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is NOT a condition for the connected أَمْ?",
+   "choices": [
+    "A hamzah comes before it",
+    "What follows it is like what follows the hamzah",
+    "The asker knows one of the two holds",
+    "A negation comes before it"
+   ],
+   "answer": 3,
+   "explanation": "The three conditions: the hamzah, the same kind of word after it, and one of the two certain to the asker.",
+   "ref": "HN p.115; Bu p.187; Bu p.188 (الخلاصة)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.189), adapted: which particle of joining is it?",
+   "categories": [
+    "أَمْ",
+    "لَا",
+    "بَلْ",
+    "لَكِنْ"
+   ],
+   "items": [
+    {
+     "text": "أَفِي الدَّارِ سَعِيدٌ أَمْ خَالِدٌ؟",
+     "category": 0
+    },
+    {
+     "text": "سَافَرَ سَلْمَانُ لَا حُذَيْفَةُ",
+     "category": 1
+    },
+    {
+     "text": "إِنْ هُمْ إِلَّا كَالأَنْعَامِ بَلْ هُمْ أَضَلُّ سَبِيلًا",
+     "category": 2
+    },
+    {
+     "text": "وَمَا ظَلَمُونَا وَلَكِنْ كَانُوا أَنْفُسَهُمْ يَظْلِمُونَ",
+     "category": 3
+    }
+   ],
+   "explanation": "These are the items of تمارين 1 (أ), (ج) and the two Qur'anic items; the digest labels the last two both (د), the image seems to show (د) and (هـ). My analysis for the sorting.",
+   "ref": "HN p.115-117; Bu p.187-188; Bu p.189 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 5 (p.189): what is the cut-off أَمْ? Explain with the matn's example.",
+   "model_answer": "It has the sense of بَلْ together with the hamzah: you say «they are camels», then doubt and say «أَمْ هِيَ شَاةٌ», turning from the first report and asking afresh; the sense is «بَلْ أَهِيَ شَاةٌ».",
+   "explanation": "The matn: «مَا تَكُونُ بِمَعْنَى بَلْ مَعَ الهَمْزَةِ»، with the example of the shape seen from afar.",
+   "ref": "HN p.116; Bu p.187; Bu p.189 (question 5)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The cut-off أَمْ is used only in a report and in a question.",
+   "answer": true,
+   "explanation": "The matn and the khulāṣah: «لَا تُسْتَعْمَلُ إِلَّا فِي الخَبَرِ أَوِ الاسْتِفْهَامِ».",
+   "ref": "HN p.116; Bu p.188 (matn and الخلاصة)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn says that «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا» is correct.",
+   "answer": false,
+   "explanation": "The matn: «فَلَا يُقَالُ: أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا»; a verb follows the hamzah but a noun follows أَمْ (Ḥ p.138, note 4).",
+   "ref": "HN p.115; Bu p.187; Ḥ p.138 (note 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does «مَا جَاءَنِي بَكْرٌ بَلْ خَالِدٌ» mean, according to the matn?",
+   "choices": [
+    "بَلْ جَاءَنِي خَالِدٌ",
+    "بَلْ مَا جَاءَنِي خَالِدٌ",
+    "بَلْ جَاءَنِي بَكْرٌ",
+    "مَا جَاءَنِي أَحَدٌ"
+   ],
+   "answer": 1,
+   "explanation": "The matn glosses it «بَلْ مَا جَاءَنِي خَالِدٌ», so the negation passes to خَالِدٌ.",
+   "ref": "HN p.116-117; Bu p.188"
+  },
+  {
+   "type": "truefalse",
+   "q": "لَكِنْ as a particle of joining needs a negation before it or after it.",
+   "answer": true,
+   "explanation": "The matn: «وَيَلْزَمُهَا النَّفْيُ قَبْلَهَا ... أَوْ بَعْدَهَا»; the ḥāshiyah repeats that the negation is required (Ḥ p.140, note 2).",
+   "ref": "HN p.117; Bu p.188; Bu p.190 (التمارين 3(د)); Ḥ p.140 (note 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the three, لَا، بَلْ، لَكِنْ, denies for the second noun what was due to the first?",
+   "choices": [
+    "لَا",
+    "بَلْ",
+    "لَكِنْ",
+    "None of them"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «أَمَّا لَا فَلِنَفْيِ مَا وَجَبَ لِلْأَوَّلِ عَنِ الثَّانِي»; بَلْ turns away and affirms the second; لَكِنْ corrects.",
+   "ref": "HN p.117; Bu p.188"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 48): which particle of joining is for order with a gap?",
+   "choices": [
+    "الوَاو",
+    "الفَاء",
+    "ثُمَّ",
+    "أَوْ"
+   ],
+   "answer": 2,
+   "explanation": "The matn of lesson 48: «وَثُمَّ لِلتَّرْتِيبِ بِمُهْلَةٍ»; الفَاء has no gap.",
+   "ref": "Review: lesson 48; HN p.113; Bu p.184"
+  }
+ ]
+}

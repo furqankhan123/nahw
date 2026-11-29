@@ -1,0 +1,121 @@
+{
+ "id": "52-huruf-tahdid",
+ "title": "حُرُوف التَّحْضِيض",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Where do the urging particles stand in the sentence?",
+   "choices": [
+    "At the end",
+    "At the head of the speech",
+    "After the verb",
+    "Between two sentences"
+   ],
+   "answer": 1,
+   "explanation": "The matn: «وَلَهَا صَدْرُ الكَلَامِ»; the ḥāshiyah says the kind of speech must be known from the start.",
+   "ref": "HN p.120; Bu p.198; Bu p.199 (question 2); Ḥ p.144 (note 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 4 (p.199), adapted: what do the urging particles give when they enter a past verb?",
+   "choices": [
+    "Urging",
+    "Reproach and blame",
+    "The ruling out of the second sentence",
+    "A question"
+   ],
+   "answer": 1,
+   "explanation": "The matn: «وَلَوْمٌ إِنْ دَخَلَتْ عَلَى المَاضِي»; the khulāṣah says «اللَّوْمَ وَالتَّعْيِيرَ».",
+   "ref": "HN p.120; Bu p.198; Bu p.199 (question 4)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (pp.199-200), adapted: which meaning is it?",
+   "categories": [
+    "urging (with a present verb)",
+    "reproach (with a past verb)",
+    "the second sentence ruled out because the first holds"
+   ],
+   "items": [
+    {
+     "text": "هَلَّا تَشْتَرِكُ مَعَهُمْ فِي الأَمْرِ؟",
+     "category": 0
+    },
+    {
+     "text": "هَلَّا أَكْرَمْتَ أَخَاكَ",
+     "category": 1
+    },
+    {
+     "text": "لَوْمَا مُحَمَّدٌ، لَرَسَبْتُ",
+     "category": 2
+    },
+    {
+     "text": "لَوْلَا الحِجَابُ، لَتَشِيعُ الفَوَاحِشُ",
+     "category": 2
+    }
+   ],
+   "explanation": "These are exercise 1 (هـ), (ج), (ز), (و). My analysis for the sorting.",
+   "ref": "HN p.120-121; Bu p.198; Bu p.199-200 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.199): do لَوْلَا and لَوْمَا have a meaning other than urging? Give an example.",
+   "model_answer": "Yes: the second sentence is ruled out because the first holds, as in «لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ».",
+   "explanation": "The matn: «وَلَوْلَا وَلَوْمَا لَهُمَا مَعْنًى آخَرُ، وَهُوَ امْتِنَاعُ الجُمْلَةِ الثَّانِيَةِ؛ لِوُجُودِ الجُمْلَةِ الأُولَى».",
+   "ref": "HN p.121; Bu p.198; Bu p.199 (question 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "In the second meaning of لَوْلَا and لَوْمَا, which of the two sentences must be nominal?",
+   "choices": [
+    "The first",
+    "The second",
+    "Both",
+    "Neither"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «تَحْتَاجُ إِلَى الجُمْلَتَيْنِ أَوَّلُهُمَا اسْمِيَّةٌ أَبَدًا»; the ḥāshiyah notes al-Kisāʾī's view that it may be verbal.",
+   "ref": "HN p.121; Bu p.198; Bu p.199 (question 7); Ḥ p.145 (notes 2 and 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The urging particles may enter a noun directly.",
+   "answer": false,
+   "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الفِعْلِ»; if a noun follows, a verb is hidden (هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا).",
+   "ref": "HN p.120; Bu p.198; Bu p.199 (question 5); Ḥ p.144 (note 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "«هَلَّا زَيْدًا», said to a man who struck some people, means what?",
+   "choices": [
+    "هَلَّا ضَرَبْتَ زَيْدًا",
+    "هَلَّا جَاءَ زَيْدٌ",
+    "هَلَّا زَيْدٌ قَائِمٌ",
+    "لَوْلَا زَيْدٌ"
+   ],
+   "answer": 0,
+   "explanation": "The matn: a hidden verb is understood, and زَيْدًا is its object in naṣb.",
+   "ref": "HN p.120; Bu p.198; Ḥ p.145 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn says each of the urging particles is made of two parts, the second being the particle of negation.",
+   "answer": true,
+   "explanation": "The matn: «وَجَمِيعُهَا مُرَكَّبَةٌ، جُزْؤُهَا الثَّانِي حَرْفُ النَّفْيِ، وَالأَوَّلُ حَرْفُ الشَّرْطِ، أَوِ الاسْتِفْهَامِ، أَوْ حَرْفُ المَصْدَرِ».",
+   "ref": "HN p.121; Bu p.198"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 51), as in Bu question 1 (p.199): which are the two particles of explaining?",
+   "choices": [
+    "أَيْ وَأَنْ",
+    "مَا وَأَنْ",
+    "هَلَّا وَلَوْلَا",
+    "إِنْ وَأَنْ"
+   ],
+   "answer": 0,
+   "explanation": "The matn of lesson 51: «حَرْفَا التَّفْسِيرِ: أَيْ وَأَنْ». The first question of dars 52 is printed asking this, which belongs to dars 51.",
+   "ref": "Review: lesson 51; Bu p.195; Bu p.199 (question 1)"
+  }
+ ]
+}

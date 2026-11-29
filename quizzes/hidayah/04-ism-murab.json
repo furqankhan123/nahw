@@ -1,0 +1,136 @@
+{
+ "id": "04-ism-murab",
+ "title": "الاسْم المُعْرَب",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Which noun is NOT a variable noun according to the definition?",
+   "choices": [
+    "زَيْدٌ in قَامَ زَيْدٌ",
+    "هَؤُلَاءِ in قَامَ هَؤُلَاءِ",
+    "مُوسَى in جَاءَنِي مُوسَى",
+    "رِجَالٌ in جَاءَنِي رِجَالٌ"
+   ],
+   "answer": 1,
+   "explanation": "هَؤُلَاءِ resembles a primary fixed word (the particle), so it is fixed.",
+   "ref": "HN p.11; Bu p.13"
+  },
+  {
+   "type": "truefalse",
+   "q": "زَيْدٌ said alone, with nothing compounded with it, is a variable noun.",
+   "answer": false,
+   "explanation": "The definition requires that the noun be compounded with another word (لِعَدَمِ التَّرْكِيبِ).",
+   "ref": "HN p.11; Bu p.13"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 1: define the اسْم مُعْرَب and give an example.",
+   "model_answer": "Every noun compounded with another word that does not resemble a primary fixed word (the particle, the present-addressed imperative, the past verb), e.g. زَيْدٌ in قَامَ زَيْدٌ.",
+   "explanation": "The matn's definition, with its example and the two counter-examples.",
+   "ref": "Bu p.15 (question 1); HN p.11"
+  },
+  {
+   "type": "mcq",
+   "q": "Why is the variation in مُوسَى called taqdīrī (implied)?",
+   "choices": [
+    "The word is a diptote",
+    "The final alif cannot take a visible mark",
+    "It is a proper name",
+    "It has no tanwīn"
+   ],
+   "answer": 1,
+   "explanation": "The alif cannot show a ḍammah, fatḥah or kasrah, so the case is understood only.",
+   "ref": "HN p.12; Bu p.13; Ḥ p.15"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 4/5 (p.15): classify each by what it is in قَامَ زَيْدٌ:",
+   "categories": [
+    "العَامِل",
+    "مَحَلّ الإِعْرَاب",
+    "الإِعْرَاب"
+   ],
+   "items": [
+    {
+     "text": "قَامَ",
+     "category": 0
+    },
+    {
+     "text": "الدَّال (last letter of زَيْد)",
+     "category": 1
+    },
+    {
+     "text": "الضَّمَّة",
+     "category": 2
+    }
+   ],
+   "explanation": "The book's example: قَامَ is the operator, the ḍammah is the case sign, the last letter is its place.",
+   "ref": "Bu p.15 (questions 3-5); HN p.12"
+  },
+  {
+   "type": "mcq",
+   "q": "Which noun takes the fatḥah in both naṣb and jarr?",
+   "choices": [
+    "مُسْلِمَاتٌ",
+    "رِجَالٌ",
+    "عُمَرُ",
+    "أَخُوكَ"
+   ],
+   "answer": 2,
+   "explanation": "عُمَرُ is a diptote (kind 3): ḍammah in rafʿ, fatḥah in naṣb and jarr. مُسْلِمَات takes the kasrah in both.",
+   "ref": "HN p.13; Bu p.15 (question 10)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 11: name the six nouns and give the signs of their iʿrāb.",
+   "model_answer": "أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُوكَ، فُوكَ، ذُو مَالٍ: rafʿ with the wāw, naṣb with the alif, jarr with the yāʾ (e.g. جَاءَنِي أَخُوكَ، رَأَيْتُ أَخَاكَ، مَرَرْتُ بِأَخِيكَ), when singular, not diminutive and not annexed to the speaker's yāʾ.",
+   "explanation": "The fourth kind of iʿrāb.",
+   "ref": "Bu p.16 (question 11); HN p.13"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1(د), Bu p.16: جَاءَ أَبُو حَسَنٍ مِنْ دِمَشْقَ. Choose the case sign of each noun:",
+   "categories": [
+    "الواو (rafʿ)",
+    "الكَسْرَة (jarr)",
+    "الفَتْحَة (jarr, diptote)"
+   ],
+   "items": [
+    {
+     "text": "أَبُو",
+     "category": 0
+    },
+    {
+     "text": "حَسَنٍ",
+     "category": 1
+    },
+    {
+     "text": "دِمَشْقَ",
+     "category": 2
+    }
+   ],
+   "explanation": "أَبُو is one of the six nouns; حَسَنٍ takes the kasrah after being annexed to; دِمَشْقَ is read as a diptote (my analysis, from lessons 06-07).",
+   "ref": "Bu p.16 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 02): which mark proves that بِزَيْدٍ is a noun?",
+   "choices": [
+    "The silent tā",
+    "The jarr and tanwīn",
+    "قَدْ before it",
+    "It cannot be predicated about"
+   ],
+   "answer": 1,
+   "explanation": "Jarr and tanwīn are marks of the noun.",
+   "ref": "HN p.9; Bu p.8"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 03): قَامَ زَيْدٌ is a nominal sentence.",
+   "answer": false,
+   "explanation": "It begins with a verb, so it is a verbal sentence.",
+   "ref": "HN p.11; Bu p.11"
+  }
+ ]
+}

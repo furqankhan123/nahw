@@ -1,0 +1,79 @@
+# 34. المَصْدَر وَاسْم الفَاعِل وَاسْم المَفْعُول: the verbal noun; the active and passive participles
+
+**Objective:** Learn the definition of the verbal noun and when it works like its verb, then the active and passive participles: their patterns, and the conditions under which they work like their verbs.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| المَصْدَر | al-maṣdar | the verbal noun (ضَرْبًا, جُلُوسًا) |
+| الحَدَث | al-ḥadath | the event: what the verbal noun points to, and nothing besides |
+| اسْم الفَاعِل | ism al-fāʿil | the active participle: a noun derived from a verb to show the one by whom the verb stands, in the sense of occurring |
+| اسْم المَفْعُول | ism al-mafʿūl | the passive participle: a noun derived from a transitive verb to show the one on whom the verb fell |
+| الاعْتِمَاد | al-iʿtimād | reliance: the support the participle must lean on before it works like its verb |
+| الفَاعِل | al-fāʿil | the doer: a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
+| المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
+| المَفْعُول المُطْلَق | al-mafʿūl al-muṭlaq | the absolute object: a verbal noun with the sense of a verb mentioned before it |
+| ذُو الحَال | dhū al-ḥāl | the owner of the state: the noun whose state the ḥāl shows |
+| الفِعْل المَجْهُول | al-fiʿl al-majhūl | the passive verb |
+
+## Matn
+**الفَصْلُ السَّادِسُ: فِي المَصْدَرِ:** هُوَ اسْمٌ يَدُلُّ عَلَى الحَدَثِ فَقَطْ، وَيُشْتَقُّ مِنْهُ الأَفْعَالُ، كَـ«الضَّرْبِ» وَ«النَّصْرِ» مَثَلًا. وَأَبْنِيَتُهُ مِنَ الثُّلَاثِيِّ المُجَرَّدِ غَيْرُ مَضْبُوطَةٍ، تُعْرَفُ بِالسَّمَاعِ، وَمِنْ غَيْرِهِ قِيَاسِيَّةٌ، كَـ«الإِفْعَالِ» وَ«الانْفِعَالِ» وَ«الاسْتِفْعَالِ» وَ«الفَعْلَلَةِ» وَ«التَّفَعْلُلِ» مَثَلًا. فَالمَصْدَرُ إِنْ لَمْ يَكُنْ مَفْعُولًا مُطْلَقًا، يَعْمَلُ عَمَلَ فِعْلِهِ، أَعْنِي يَرْفَعُ الفَاعِلَ إِنْ كَانَ لَازِمًا، نَحْوُ: «أَعْجَبَنِي قِيَامُ زَيْدٍ» وَيَنْصِبُ مَفْعُولًا بِهِ أَيْضًا إِنْ كَانَ مُتَعَدِّيًا، نَحْوُ: «أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا». وَلَا يَجُوزُ تَقْدِيمُ مَعْمُولِ المَصْدَرِ عَلَيْهِ، فَلَا يُقَالُ: «أَعْجَبَنِي زَيْدٌ ضَرْبٌ عَمْرًا»، وَلَا «عَمْرًا ضَرْبٌ زَيْدٌ». وَيَجُوزُ إِضَافَتُهُ إِلَى الفَاعِلِ، نَحْوُ: «كَرِهْتُ ضَرْبَ زَيْدٍ عَمْرًا» أَوْ إِلَى المَفْعُولِ بِهِ، نَحْوُ: «كَرِهْتُ ضَرْبَ عَمْرٍو زَيْدٌ». وَأَمَّا إِنْ كَانَ مَفْعُولًا مُطْلَقًا، فَالعَمَلُ لِلْفِعْلِ الَّذِي قَبْلَهُ، نَحْوُ: «ضَرَبْتُ ضَرْبًا عَمْرًا» فَـ«عَمْرًا» مَنْصُوبٌ بِـ«ضَرَبْتُ» (لَا بِـ«ضَرْبًا»).
+
+**الفَصْلُ السَّابِعُ: فِي اسْمِ الفَاعِلِ وَالمَفْعُولِ:** اسْمُ الفَاعِلِ: اسْمٌ مُشْتَقٌّ مِنْ فِعْلٍ؛ لِيَدُلَّ عَلَى مَنْ قَامَ بِهِ الفِعْلُ بِمَعْنَى الحُدُوثِ. وَصِيغَتُهُ مِنَ الثُّلَاثِيِّ المُجَرَّدِ عَلَى وَزْنِ «فَاعِلٍ» كَـ«ضَارِبٍ» وَ«نَاصِرٍ». وَمِنْ غَيْرِهِ عَلَى صِيغَةِ المُضَارِعِ مِنْ ذَلِكَ الفِعْلِ بِمِيمٍ مَضْمُومَةٍ مَكَانَ حَرْفِ المُضَارَعَةِ، وَكَسْرِ مَا قَبْلَ الآخِرِ، كَـ«مُدْخِلٍ» وَ«مُسْتَخْرِجٍ». وَهُوَ يَعْمَلُ عَمَلَ فِعْلِهِ المَعْرُوفِ إِنْ كَانَ بِمَعْنَى الحَالِ أَوِ الاسْتِقْبَالِ، وَمُعْتَمِدًا عَلَى المُبْتَدَأِ، نَحْوُ: «زَيْدٌ قَائِمٌ أَبُوهُ» أَوْ ذِي الحَالِ، نَحْوُ: «جَاءَنِي زَيْدٌ ضَارِبًا أَبُوهُ عَمْرًا» أَوْ مَوْصُولٍ، نَحْوُ: «مَرَرْتُ بِالضَّارِبِ أَبُوهُ عَمْرًا» أَوْ مَوْصُوفٍ، نَحْوُ: «عِنْدِي رَجُلٌ ضَارِبٌ أَبُوهُ عَمْرًا» أَوْ هَمْزَةِ الاسْتِفْهَامِ، نَحْوُ: «أَقَائِمٌ زَيْدٌ» أَوْ حَرْفِ النَّفْيِ، نَحْوُ: «مَا قَائِمٌ زَيْدٌ». فَإِنْ كَانَ بِمَعْنَى المَاضِي، وَجَبَتِ الإِضَافَةُ مَعْنًى، نَحْوُ: «زَيْدٌ ضَارِبُ عَمْرٍو أَمْسِ». هَذَا إِذَا كَانَ مُنَكَّرًا، أَمَّا إِذَا كَانَ مُعَرَّفًا بِاللَّامِ، يَسْتَوِي فِي جَمِيعِ الأَزْمِنَةِ، نَحْوُ: «زَيْدٌ الضَّارِبُ أَبُوهُ عَمْرًا الآنَ أَوْ غَدًا أَوْ أَمْسِ».
+
+وَاسْمُ المَفْعُولِ: اسْمٌ مُشْتَقٌّ مِنْ فِعْلٍ مُتَعَدٍّ؛ لِيَدُلَّ عَلَى مَنْ وَقَعَ عَلَيْهِ الفِعْلُ. وَصِيغَتُهُ مِنَ الثُّلَاثِيِّ المُجَرَّدِ عَلَى وَزْنِ «مَفْعُولٍ» لَفْظًا، كَـ«مَضْرُوبٍ» أَوْ تَقْدِيرًا، كَـ«مَقُولٍ» وَ«مَرْمِيٍّ». وَمِنْ غَيْرِهِ كَاسْمِ الفَاعِلِ مِنْهُ بِفَتْحِ مَا قَبْلَ الآخِرِ، كَـ«مُدْخَلٍ» وَ«مُسْتَخْرَجٍ». وَيَعْمَلُ عَمَلَ فِعْلِهِ المَجْهُولِ بِالشَّرَائِطِ المَذْكُورَةِ فِي اسْمِ الفَاعِلِ، نَحْوُ: «زَيْدٌ المَضْرُوبُ غُلَامُهُ الآنَ أَوْ غَدًا أَوْ أَمْسِ».
+
+**Flags (image against digest).** (1) The list of the standard patterns of the verbal noun from the non-trilateral: the Bu digest read seven («الإفعال والانفعال والاستفعال والفعللة والتفعلل» plus «الافعلال والافتعلال»), with ⚑ on «الفعللة». The image prints exactly five: «الإِفْعَال، الانْفِعَال، الاسْتِفْعَال، الفَعْلَلَة، التَّفَعْلُل», and the HN digest agrees; «الفعللة» is correct. (2) «ماذاهب» in exercise 1(ز) (digest ⚑): the image prints it as one run-together word, «ماذاهب سعيد الآن أو غدا»; the sense is «مَا ذَاهِبٌ سَعِيدٌ» (a negative), and I wrote it so in the exercise. (3) Exercise 1(أ): the digest has a stray «المتأدب» inside the line; the image has «رَأَيْتُ قَائِدَ الكَتِيبَةِ», and «المتأدّب» belongs to (ب). (4) The Bu digest's «أعجبني قيامُ زيدٌ» and «كرهت ضربُ زيد عمروا» have dammah or tanwīn marks that are hard to read in the image; I vowelled the examples by their grammar, and the wrong phrases «زَيْدٌ ضَرْبٌ عَمْرًا / عَمْرًا ضَرْبٌ زَيْدٌ» as printed. (5) The sentence on the verbal noun as an absolute object («وأمّا إن كان مفعولا مطلقا ... ضربت ضربا عمروا») is on the Bu image but not in the HN digest (part-3); I kept it. (6) The mixed marks on «ضاربا أبوه» in «جاءني زيد ضاربا أبوه عمروا» are as printed; «جاء ني» is joined in the image («جاءني»).
+
+## Explanation
+**The verbal noun.** The verbal noun is a noun that points to the event alone, with no time and no doer, and the verbs are derived from it. Its patterns from the bare trilateral are not fixed and are known by hearing (الضَّرْب، النَّصْر); from other verbs they are regular: الإِفْعَال, الانْفِعَال, الاسْتِفْعَال, الفَعْلَلَة, التَّفَعْلُل.
+
+**Its work.** A verbal noun that is not an absolute object works like its verb. It puts the doer in rafʿ if the verb is intransitive (أَعْجَبَنِي قِيَامُ زَيْدٍ) and also puts a direct object in naṣb if the verb is transitive (أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا). What it governs may not come before it: not «أَعْجَبَنِي زَيْدٌ ضَرْبٌ عَمْرًا». It may be annexed to its doer (كَرِهْتُ ضَرْبَ زَيْدٍ عَمْرًا) or to its direct object (كَرِهْتُ ضَرْبَ عَمْرٍو زَيْدٌ). If it is an absolute object, the work belongs to the verb before it: in ضَرَبْتُ ضَرْبًا عَمْرًا the word عَمْرًا is in naṣb by ضَرَبْتُ, not by ضَرْبًا.
+
+**The active participle.** It is a noun derived from a verb to show who did the action, in the sense of occurring. From the bare trilateral it is on the pattern فَاعِل (ضَارِب، نَاصِر). From others it takes the form of the present verb with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last (مُدْخِل، مُسْتَخْرِج).
+
+**Its work.** It works like its active verb if it means the present or the future and leans on one of six supports: the subject (زَيْدٌ قَائِمٌ أَبُوهُ), the owner of the state, a relative, a described noun, the question hamzah (أَقَائِمٌ زَيْدٌ) or a negative (مَا قَائِمٌ زَيْدٌ). If it means the past, annexation is a must in meaning (زَيْدٌ ضَارِبُ عَمْرٍو أَمْسِ). This is when it is indefinite; if it has the article, it is the same for every time.
+
+**The passive participle.** It is derived from a transitive verb to show the one on whom the action fell. From the bare trilateral it is on مَفْعُول, in wording (مَضْرُوب) or in thought (مَقُول، مَرْمِيّ). From others it is like the active participle but with fatḥah on the letter before the last (مُدْخَل، مُسْتَخْرَج). It works like its passive verb under the same conditions (زَيْدٌ المَضْرُوبُ غُلَامُهُ الآنَ أَوْ غَدًا أَوْ أَمْسِ).
+
+## Worked examples
+- «أَعْجَبَنِي قِيَامُ زَيْدٍ»: «قِيَامُ» is the doer of «أَعْجَبَنِي» in rafʿ, annexed; «زَيْدٍ» is in jarr by annexation and is the doer of the verbal noun in meaning. (My analysis.) (Bu p.126.)
+- «مَرَرْتُ بِالضَّارِبِ أَبُوهُ عَمْرًا»: the participle leans on the relative «الـ»; «أَبُوهُ» is its doer in rafʿ with the wāw; «عَمْرًا» is its direct object in naṣb (Bu p.127).
+- «مُدْخِل» and «مُدْخَل»: the same letters, the active with kasrah and the passive with fatḥah on the letter before the last (Bu p.127).
+- Bu exercise 1 (p.129): (ج) «المُحَاسِبُ» active participle; (د) «أَكَاتِبٌ أَنْتَ القِصَّةَ؟»: «كَاتِبٌ» is an active participle leaning on the question hamzah, «أَنْتَ» its doer, «القِصَّةَ» its direct object in naṣb; (هـ) «مَرْسُومَةٌ» passive participle; (و) «مُسْتَخْرَجٌ» passive participle; (ب) «الإِسْلَامِ» a verbal noun (the pattern الإِفْعَال) and «المُتَأَدِّبُ» an active participle. (My analysis.)
+- Bu exercise 3(ب) (p.129): الغِيبَةُ جُهْدُ العَاجِزِ. «الغِيبَةُ» is the subject in rafʿ; «جُهْدُ» its predicate in rafʿ, annexed; «العَاجِزِ» is in jarr, the second noun of the annexation, and is an active participle. (My analysis.)
+- Bu exercise 3(ج) (p.129): الحِلْمُ غِطَاءٌ سَاتِرٌ. «الحِلْمُ» is the subject in rafʿ; «غِطَاءٌ» its predicate in rafʿ; «سَاتِرٌ» an adjective in rafʿ, an active participle. (My analysis.)
+
+## Common confusions
+- **The verbal noun and the absolute object.** A verbal noun works like its verb only when it is not an absolute object; as an absolute object it does not govern, the verb does.
+- **Order of the governed word.** The doer and the object of the verbal noun come after it, never before it.
+- **Active against passive pattern.** For the non-trilateral the two differ only in the vowel of the letter before the last: kasrah for the active (مُسْتَخْرِج), fatḥah for the passive (مُسْتَخْرَج).
+- **Past meaning.** The active participle in the past sense is annexed (ضَارِبُ عَمْرٍو أَمْسِ), not given an object in naṣb; with the article it works whatever the time.
+- **Leaning is not optional.** Without one of the six supports and the sense of present or future, the active participle does not govern; the passive participle needs the same conditions.
+
+## From the ḥāshiyah
+- **Why the verbal noun comes first.** By the Basran view it is the source of derivation, or likely so, while all the others are agreed to derive from it (Ḥ p.101, note 1).
+- **How the verbal noun works.** The note says it works as «أَنْ» with a verb, and that verb may be past, present or future; the clause «إِنْ لَمْ يَكُنْ مَفْعُولًا مُطْلَقًا» is there because the absolute object has its own rule (Ḥ p.101, note 7).
+- **Why its governed word may not come before it.** «أَنْ» is a relative particle, and what stands in its clause may not come before it; the note adds that al-Raḍī allowed it with adverbs (Ḥ p.101, note 8; partly compressed).
+- **Why both «مُدْخِل» and «مُسْتَخْرِج» are given.** One differs from the present verb only by the mīm in place of the prefix, the other also in the vowel of the mīm (Ḥ p.102, note 4; compressed).
+
+## Khulāṣah
+الخُلَاصَةُ: المَصْدَرُ: اسْمٌ يَدُلُّ عَلَى الحَدَثِ فَقَطْ. وَيَعْمَلُ المَصْدَرُ عَمَلَ فِعْلِهِ بِرَفْعِ الفَاعِلِ، وَنَصْبِ المَفْعُولِ بِهِ إِنْ لَمْ يَكُنْ مَفْعُولًا مُطْلَقًا، وَلَا يَجُوزُ تَقْدِيمُ مَعْمُولِهِ عَلَيْهِ. اسْمُ الفَاعِلِ: اسْمٌ يَدُلُّ عَلَى مَنْ صَدَرَ عَنْهُ الفِعْلُ بِمَعْنَى الحُدُوثِ لَا الثُّبُوتِ، وَيُشْتَقُّ مِنَ الفِعْلِ المَعْلُومِ، وَيَعْمَلُ عَمَلَ فِعْلِهِ إِذَا كَانَ بِمَعْنَى الحَالِ أَوِ الاسْتِقْبَالِ، وَمُعْتَمِدًا عَلَى المُبْتَدَأِ، أَوْ ذِي الحَالِ، أَوْ هَمْزَةِ الاسْتِفْهَامِ، أَوْ حَرْفِ النَّفْيِ، أَوِ المَوْصُوفِ. وَإِنْ كَانَ اسْمُ الفَاعِلِ مُعَرَّفًا بِاللَّامِ، فَلَا يُشْتَرَطُ فِي عَمَلِهِ كَوْنُهُ بِمَعْنَى الحَالِ وَالاسْتِقْبَالِ. اسْمُ المَفْعُولِ: اسْمٌ يَدُلُّ عَلَى مَنْ وَقَعَ عَلَيْهِ الفِعْلُ، وَيُشْتَقُّ مِنَ الفِعْلِ المَجْهُولِ، وَيَعْمَلُ عَمَلَ فِعْلِهِ بِالشُّرُوطِ المُتَقَدِّمَةِ فِي اسْمِ الفَاعِلِ. (Bu p.128; its list of supports for the active participle names five and leaves out the relative, which the matn names.)
+
+## Check yourself
+:::question
+When does the verbal noun work like its verb, and may what it governs come before it? Give an example. (Bu p.128, questions 2 and 4)
+
+It works like its verb when it is not an absolute object: it puts the doer in rafʿ (أَعْجَبَنِي قِيَامُ زَيْدٍ) and, if the verb is transitive, a direct object in naṣb (أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا). What it governs may not come before it.
+:::
+
+:::question
+How is the active participle formed from a verb of more than three letters, and how does the passive participle differ? (Bu p.128, questions 6 and 10)
+
+On the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last (مُسْتَخْرِج). The passive is the same with a fatḥah on the letter before the last (مُسْتَخْرَج).
+:::
+
+## Sources
+- HN p.78-80 (matn: المصدر، اسم الفاعل، اسم المفعول; the section ends on HN p.80)
+- Bu p.126-129 (dars 34: matn p.126-127, الخلاصة p.128, الأسئلة p.128-129, التمارين p.129)
+- Ḥ p.101-103

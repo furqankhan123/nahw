@@ -1,0 +1,236 @@
+const { createApp, ref, reactive, computed, watch, onMounted, nextTick } = Vue;
+const load = (k, d) => JSON.parse(localStorage.getItem(k) || JSON.stringify(d));
+const save = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+const strip = s => s.replace(/[ً-ٰٟۖ-ۭـ]/g, "").replace(/\s+/g, " ").trim();
+const AR = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿](?:[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿‌‍\s:()\-]*[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿])?/g;
+const NC = { cache: "no-cache" }; // always revalidate: lessons/quizzes change while editing
+const quizCache = {};
+const BOOKS = { hidayah: "Hidāyat al-Naḥw" };
+let mmSeq = 0;
+// Turn ```mermaid code blocks into rendered diagrams (theme-aware).
+async function renderDiagrams(root, dark) {
+  const blocks = [...root.querySelectorAll("pre > code.language-mermaid")];
+  if (!blocks.length || !window.mermaid) return;
+  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose" });
+  for (const code of blocks) {
+    const pre = code.parentElement, div = document.createElement("div");
+    div.className = "diagram"; div.dataset.src = code.textContent;
+    pre.replaceWith(div);
+  }
+  await drawAll(root, dark);
+}
+async function drawAll(root, dark) {
+  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose" });
+  for (const d of root.querySelectorAll(".diagram[data-src]")) {
+    try { const { svg } = await mermaid.render("mm" + (++mmSeq), d.dataset.src); d.innerHTML = svg; }
+    catch (e) { d.textContent = "Diagram error: " + e.message; console.error("mermaid", e); }
+  }
+}
+let glossary = {}, glossByPlain = {};
+
+// :::note / :::rule / :::question / :::summary callouts -> alert-style boxes
+const CALL = { note: ["#009688", "mdi-information"], rule: ["#6200EE", "mdi-head-snowflake"], question: ["#795548", "mdi-head-question"], summary: ["#1976D2", "mdi-text-box-check"] };
+function callouts(md) {
+  return md.replace(/^:::(\w+)[ \t]*\n([\s\S]*?)^:::[ \t]*$/gm, (_, k, body) => {
+    const [c, ic] = CALL[k] || CALL.note, inner = marked.parse(body);
+    let html = inner;
+    if (k === "question") { // first paragraph = the question (visible), the rest = the answer (hidden)
+      const [q, ...rest] = body.trim().split(/\n\s*\n/);
+      html = marked.parse(q) + (rest.length ? `<details class="reveal"><summary>Show answer</summary>${marked.parse(rest.join("\n\n"))}</details>` : "");
+    }
+    return `\n<div class="my-5" style="border-left:4px solid ${c};background:${c}18;padding:12px 16px;border-radius:6px;overflow:hidden"><i class="mdi ${ic}" style="color:${c};float:left;margin-right:10px;font-size:1.5em"></i>${html}</div>\n`;
+  });
+}
+function renderLesson(md) {
+  let html = marked.parse(callouts(md));
+  html = html.replace(/<p><strong>Objective:<\/strong>([\s\S]*?)<\/p>/, '<div class="objective"><strong>Objective:</strong>$1</div>');
+  html = html.replace(/(<h2[^>]*>Sources<\/h2>)([\s\S]*)$/, '$1<div class="sources">$2</div>');
+  html = html.replace(/(<h2[^>]*>(?:Matn|Khul[^<]*)<\/h2>)([\s\S]*?)(?=<h2|$)/g, '$1<div class="rtl-block" dir="rtl" lang="ar">$2</div>');
+  return html;
+}
+// Wrap Arabic runs in .ar spans; those matching a glossary term get tooltip data.
+// Inside RTL blocks, isolate runs of Latin/digits (refs like "(Bu p.18)") so they keep LTR order.
+function ltr(f, t, rtl) {
+  if (!t) return;
+  if (!rtl || !/[A-Za-z0-9]/.test(t)) return f.append(t);
+  const m = t.match(/^(\s*)([\s\S]*?)(\s*)$/), s = document.createElement("span");
+  s.dir = "ltr"; s.className = "lt"; s.textContent = m[2]; f.append(m[1], s, m[3]);
+}
+function styleArabic(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n =>
+    n.parentElement.closest(".ar,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  for (const n of nodes) {
+    AR.lastIndex = 0; const rtl = !!n.parentElement.closest(".rtl-block");
+    const f = document.createDocumentFragment(); let last = 0, m;
+    while ((m = AR.exec(n.data))) {
+      ltr(f, n.data.slice(last, m.index), rtl);
+      const s = document.createElement("span"); s.className = "ar"; s.lang = "ar"; s.dir = "rtl"; s.textContent = m[0];
+      const g = glossByPlain[strip(m[0])]; if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
+      f.append(s); last = m.index + m[0].length;
+    }
+    ltr(f, n.data.slice(last), rtl); n.replaceWith(f);
+  }
+  root.querySelectorAll("td,th").forEach(c => c.classList.toggle("ar-only", !!c.querySelector(".ar") && !/[A-Za-z]/.test(c.textContent)));
+}
+
+createApp({
+  setup() {
+    const manifest = ref([]), route = ref(location.hash), drawer = ref(null);
+    const progress = ref(load("nahw.progress", {})), missed = ref(load("nahw.missed", {}));
+    const lessonHtml = ref(""), quiz = ref(null), title = ref("Nahw Made Easy");
+    const ans = reactive({}), checked = ref(false), shortSelf = reactive({}), tip = reactive({ show: false, x: 0, y: 0, g: null });
+    const dark = ref(load("nahw.dark", matchMedia("(prefers-color-scheme: dark)").matches));
+    const parts = computed(() => route.value.split("/")), kind = computed(() => parts.value[1] || "home"), id = computed(() => parts.value[2]);
+    const cur = computed(() => manifest.value.find(x => x.id === id.value));
+    const missedCount = computed(() => Object.keys(missed.value).length);
+    const groups = computed(() => { const g = {}; manifest.value.forEach(l => (g[l.lesson.split("/")[1]] ??= []).push(l)); return g; });
+    const bookName = b => BOOKS[b] || b;
+    const bookDone = ls => ls.filter(l => progress.value[l.id]).length;
+    const key = it => `${it._id}|${it._i}`;
+    function isOk(it) {
+      if (it.type === "mcq" || it.type === "truefalse") return ans[key(it)] === it.answer;
+      if (it.type === "classify") return it.items.every((s, j) => ans[key(it) + "|" + j] === s.category);
+      return shortSelf[key(it)] === true;
+    }
+    const score = computed(() => {
+      if (!checked.value || !quiz.value) return null;
+      const g = quiz.value.filter(it => it.type !== "short"); return { c: g.filter(isOk).length, n: g.length, s: quiz.value.length - g.length };
+    });
+
+    const getQuiz = async l => quizCache[l.id] ??= await (await fetch("../" + l.quiz, NC)).json();
+    function reset() { Object.keys(ans).forEach(k => delete ans[k]); Object.keys(shortSelf).forEach(k => delete shortSelf[k]); checked.value = false; }
+    async function go() {
+      reset(); quiz.value = null; lessonHtml.value = "";
+      if (!manifest.value.length) return;
+      if (kind.value === "lesson" && cur.value) {
+        title.value = cur.value.title;
+        lessonHtml.value = renderLesson((await (await fetch("../" + cur.value.lesson, NC)).text()).replace(/\r\n/g, "\n"));
+      } else if (kind.value === "quiz" && cur.value) {
+        title.value = "Quiz: " + cur.value.title;
+        quiz.value = (await getQuiz(cur.value)).items.map((it, i) => ({ ...it, _id: cur.value.id, _i: i }));
+      } else if (kind.value === "review") {
+        title.value = "Review missed"; const items = [];
+        for (const k of Object.keys(missed.value)) {
+          const [lid, i] = k.split("|"), l = manifest.value.find(x => x.id === lid);
+          if (l) { const q = await getQuiz(l); if (q.items[i]) items.push({ ...q.items[i], _id: lid, _i: +i }); }
+        }
+        quiz.value = items;
+      } else title.value = "Nahw Made Easy";
+      await nextTick(); const el = document.querySelector(".lesson"); if (el) { await renderDiagrams(el, dark.value); styleArabic(el); } scrollTo(0, 0);
+    }
+    addEventListener("hashchange", () => { route.value = location.hash; });
+    watch(route, go);
+    onMounted(async () => {
+      manifest.value = (await (await fetch("../quizzes/manifest.json", NC)).json()).lessons;
+      try { glossary = await (await fetch("../glossary.json", NC)).json(); Object.values(glossary).forEach(g => glossByPlain[strip(g.arabic)] ??= g); } catch {}
+      go();
+    });
+    watch(dark, async v => { save("nahw.dark", v); await nextTick(); const el = document.querySelector(".lesson"); if (el && window.mermaid) { await drawAll(el, v); styleArabic(el); } });
+    watch([quiz, checked], async () => { await nextTick(); const el = document.querySelector(".quiz"); if (el) styleArabic(el); });
+
+    function check() {
+      checked.value = true; const m = { ...missed.value }; let c = 0, n = 0;
+      quiz.value.forEach(it => { if (it.type === "short") return; n++; if (isOk(it)) { c++; delete m[key(it)]; } else m[key(it)] = 1; });
+      missed.value = m; save("nahw.missed", m);
+      if (kind.value === "quiz") {
+        const p = { ...progress.value }, r = p[id.value] || { best: 0, attempts: 0 }, pct = n ? Math.round(100 * c / n) : 100;
+        p[id.value] = { best: Math.max(r.best, pct), last: pct, attempts: r.attempts + 1 }; progress.value = p; save("nahw.progress", p);
+      }
+      scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function selfGrade(it, v) { shortSelf[key(it)] = v; const m = { ...missed.value }; v ? delete m[key(it)] : (m[key(it)] = 1); missed.value = m; save("nahw.missed", m); }
+    function hover(e) {
+      const t = e.target.closest?.(".gl"); if (!t) { tip.show = false; return; }
+      const r = t.getBoundingClientRect(); tip.g = glossary[t.dataset.g]; tip.x = Math.min(r.left, innerWidth - 280); tip.y = r.bottom + 6; tip.show = !!tip.g;
+    }
+    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, check, selfGrade, isOk, key, hover, bookName, bookDone };
+  },
+  template: `
+<v-app :theme="dark ? 'dark' : 'light'">
+  <v-app-bar color="primary" density="comfortable">
+    <v-app-bar-nav-icon @click="drawer = !drawer"></v-app-bar-nav-icon>
+    <v-app-bar-title class="app-title"><a href="#/" style="color:inherit;text-decoration:none">Nahw Made Easy</a></v-app-bar-title>
+    <v-chip v-if="missedCount" size="small" class="mr-2" href="#/review" prepend-icon="mdi-history">{{ missedCount }}<span class="d-none d-sm-inline">&nbsp;to review</span></v-chip>
+    <v-btn icon @click="dark = !dark"><v-icon>{{ dark ? 'mdi-weather-sunny' : 'mdi-weather-night' }}</v-icon></v-btn>
+  </v-app-bar>
+  <v-navigation-drawer v-model="drawer" width="320">
+    <v-list density="compact" nav>
+      <v-list-item prepend-icon="mdi-home" title="Home" href="#/"></v-list-item>
+      <v-list-item prepend-icon="mdi-history" :title="'Review missed (' + missedCount + ')'" href="#/review" :disabled="!missedCount"></v-list-item>
+      <template v-for="(ls, book) in groups" :key="book">
+        <v-list-subheader class="text-uppercase">{{ bookName(book) }}</v-list-subheader>
+        <v-list-item v-for="l in ls" :key="l.id" :href="'#/lesson/' + l.id" :active="id === l.id" :title="l.title">
+          <template #prepend><v-icon :color="progress[l.id] ? 'success' : undefined">{{ progress[l.id] ? 'mdi-check-circle' : 'mdi-circle-outline' }}</v-icon></template>
+        </v-list-item>
+      </template>
+    </v-list>
+  </v-navigation-drawer>
+  <v-main @mouseover="hover" @click="hover" @mouseleave="tip.show=false">
+    <v-container>
+      <div v-if="kind === 'home' || !manifest.length" class="lesson">
+        <h1>Nahw Made Easy</h1>
+        <p class="text-medium-emphasis">Read a lesson, take its quiz, then review what you missed.</p>
+        <section v-for="(ls, book) in groups" :key="book" class="mb-6">
+          <h2 class="mb-1">{{ bookName(book) }}</h2>
+          <div class="text-medium-emphasis mb-2">{{ bookDone(ls) }} / {{ ls.length }} quizzes taken</div>
+          <v-progress-linear :model-value="100 * bookDone(ls) / ls.length" height="8" rounded color="success" class="mb-4"></v-progress-linear>
+          <v-card v-for="l in ls" :key="l.id" class="mb-3" variant="outlined">
+            <v-card-item>
+              <template #prepend><v-icon :color="progress[l.id] ? 'success' : undefined">{{ progress[l.id] ? 'mdi-check-circle' : 'mdi-circle-outline' }}</v-icon></template>
+              <v-card-title class="text-wrap">{{ l.title }}</v-card-title>
+              <v-card-subtitle>{{ progress[l.id] ? 'best ' + progress[l.id].best + '% · ' + progress[l.id].attempts + ' attempt(s)' : 'not attempted' }}</v-card-subtitle>
+            </v-card-item>
+            <v-card-actions><v-btn :href="'#/lesson/' + l.id" color="primary" variant="tonal">Lesson</v-btn><v-btn :href="'#/quiz/' + l.id" variant="text">Quiz</v-btn></v-card-actions>
+          </v-card>
+        </section>
+      </div>
+      <div v-else-if="kind === 'lesson'" class="lesson">
+        <div v-html="lessonHtml"></div>
+        <v-btn v-if="cur" :href="'#/quiz/' + cur.id" color="primary" size="large" class="mt-6" prepend-icon="mdi-pencil">Test yourself</v-btn>
+      </div>
+      <div v-else class="lesson quiz">
+        <h1>{{ title }}</h1>
+        <p v-if="quiz && !quiz.length">Nothing to review.</p>
+        <v-alert v-if="score" type="info" variant="tonal" class="my-4" prominent>
+          Score: <b>{{ score.c }}/{{ score.n }}</b> ({{ score.n ? Math.round(100*score.c/score.n) : 100 }}%)<span v-if="score.s"> + {{ score.s }} self-graded</span>
+          <template #append><v-btn href="#/" variant="text">Home</v-btn></template>
+        </v-alert>
+        <v-card v-for="(it, n) in quiz" :key="key(it)" class="mb-4" variant="outlined" :color="checked && it.type !== 'short' ? (isOk(it) ? 'success' : 'error') : undefined">
+          <v-card-text class="text-high-emphasis">
+            <div class="text-subtitle-1 mb-2"><b>{{ n + 1 }}.</b> {{ it.q }}</div>
+            <v-radio-group v-if="it.type === 'mcq'" v-model="ans[key(it)]" :disabled="checked" hide-details>
+              <v-radio v-for="(c, i) in it.choices" :key="i" :value="i" :label="(checked && i === it.answer ? '✓ ' : '') + c" :class="checked && i === it.answer ? 'font-weight-bold' : ''"></v-radio>
+            </v-radio-group>
+            <v-radio-group v-else-if="it.type === 'truefalse'" v-model="ans[key(it)]" :disabled="checked" hide-details inline>
+              <v-radio :value="true" :label="(checked && it.answer === true ? '✓ ' : '') + 'True'"></v-radio><v-radio :value="false" :label="(checked && it.answer === false ? '✓ ' : '') + 'False'"></v-radio>
+            </v-radio-group>
+            <div v-else-if="it.type === 'classify'">
+              <div v-for="(s, j) in it.items" :key="j" class="d-flex align-center flex-wrap mb-1">
+                <span class="mr-3" style="min-width:140px">{{ s.text }}</span>
+                <v-chip-group v-model="ans[key(it) + '|' + j]" :disabled="checked" selected-class="text-primary">
+                  <v-chip v-for="(c, k) in it.categories" :key="k" :value="k" filter variant="outlined">{{ c }}</v-chip>
+                </v-chip-group>
+                <v-icon v-if="checked" :color="ans[key(it) + '|' + j] === s.category ? 'success' : 'error'" class="ml-2">{{ ans[key(it) + '|' + j] === s.category ? 'mdi-check' : 'mdi-close' }}</v-icon>
+                <span v-if="checked && ans[key(it) + '|' + j] !== s.category" class="ml-2 text-medium-emphasis">→ {{ it.categories[s.category] }}</span>
+              </div>
+            </div>
+            <v-textarea v-else v-model="ans[key(it)]" :disabled="checked" rows="2" auto-grow variant="outlined" label="Your answer" hide-details></v-textarea>
+            <div v-if="checked" class="mt-3">
+              <v-alert v-if="it.type === 'short'" type="success" variant="tonal" density="compact" class="mb-2"><b>Model answer:</b> {{ it.model_answer }}</v-alert>
+              <div v-if="it.type === 'short'" class="mb-2">
+                <v-btn size="small" color="success" :variant="shortSelf[key(it)] === true ? 'flat' : 'outlined'" class="mr-2" @click="selfGrade(it, true)">I got it</v-btn>
+                <v-btn size="small" color="error" :variant="shortSelf[key(it)] === false ? 'flat' : 'outlined'" @click="selfGrade(it, false)">Missed it</v-btn>
+              </div>
+              <div class="text-body-2">{{ it.explanation }} <i class="text-medium-emphasis">({{ it.ref }})</i></div>
+            </div>
+          </v-card-text>
+        </v-card>
+        <v-btn v-if="quiz && quiz.length && !checked" color="primary" size="large" @click="check">Check answers</v-btn>
+        <v-btn v-if="cur && kind === 'quiz'" :href="'#/lesson/' + cur.id" variant="text" class="ml-2">Back to lesson</v-btn>
+      </div>
+    </v-container>
+    <div v-if="tip.show" class="tip" :style="{left: tip.x + 'px', top: tip.y + 'px'}"><span class="ar">{{ tip.g.arabic }}</span><br><b>{{ tip.g.translit }}</b>: {{ tip.g.meaning }}</div>
+  </v-main>
+</v-app>`
+}).use(Vuetify.createVuetify()).mount("#app");

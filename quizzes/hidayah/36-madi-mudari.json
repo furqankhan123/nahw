@@ -1,0 +1,132 @@
+{
+ "id": "36-madi-mudari",
+ "title": "المَاضِي وَالمُضَارِع",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 2 (p.138): on what is the past verb built when a raised moving pronoun is attached, as in ضَرَبْتُ؟",
+   "choices": [
+    "fatḥah",
+    "sukūn",
+    "ḍamm",
+    "kasrah"
+   ],
+   "answer": 1,
+   "explanation": "The matn says: fatḥah if no raised moving pronoun and no wāw is with it (ضَرَبَ), sukūn with the raised moving pronoun (ضَرَبْتُ), ḍamm with the wāw (ضَرَبُوا).",
+   "ref": "HN p.84; Bu p.135; Bu p.138 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.138-139), adapted: what is the sign of rafʿ of each present verb?",
+   "categories": [
+    "ḍammah",
+    "staying of the nūn",
+    "implied ḍammah"
+   ],
+   "items": [
+    {
+     "text": "يَضْرِبُ (هُوَ يَضْرِبُ)",
+     "category": 0
+    },
+    {
+     "text": "يَلْعَبُونَ (الأَوْلَادُ يَلْعَبُونَ)",
+     "category": 1
+    },
+    {
+     "text": "تَلْعَبَانِ (البِنْتَانِ تَلْعَبَانِ)",
+     "category": 1
+    },
+    {
+     "text": "يَسْعَى (الطَّالِبُ يَسْعَى)",
+     "category": 2
+    },
+    {
+     "text": "يَهْدِي (القُرْآنَ يَهْدِي)",
+     "category": 2
+    }
+   ],
+   "explanation": "The sound singular takes ḍammah; the dual and the masculine plural take the staying of the nūn; the defective verbs (يَسْعَى، يَهْدِي) have an implied ḍammah. This is my analysis of the book's sentences.",
+   "ref": "HN p.85-86; Bu p.136-137; Bu p.138-139 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 5 (p.138): why is the present verb called مُضَارِع?",
+   "model_answer": "Because it resembles the noun by one of the letters أَتَيْنَ at its start, in wording (agreement of vowels and silent letters, the lām of emphasis, the same number of letters) and in meaning (it is shared between the present and the future, as the active participle is).",
+   "explanation": "The Bu khulāṣah says the same in short: it resembles the noun by one of the letters أَتَيْنَ, and so it is called مُضَارِع.",
+   "ref": "HN p.84-85; Bu p.135; Bu p.137 (الخلاصة); Bu p.138 (question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.138): which forms take rafʿ by the staying of the nūn and naṣb and jazm by dropping it?",
+   "choices": [
+    "The sound singular",
+    "The dual, the masculine plural and the addressed feminine singular",
+    "The defective verb ending in alif",
+    "The defective verb ending in yāʾ"
+   ],
+   "answer": 1,
+   "explanation": "This is the second class: يَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلِينَ, and لَنْ يَفْعَلَا، لَنْ يَفْعَلُوا، لَنْ تَفْعَلِي، لَمْ تَفْعَلَا.",
+   "ref": "HN p.86; Bu p.136; Bu p.138 (question 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the sign of jazm of يَرْمِي in لَمْ يَرْمِ?",
+   "choices": [
+    "sukūn",
+    "dropping the nūn",
+    "dropping the last letter",
+    "kasrah"
+   ],
+   "answer": 2,
+   "explanation": "In the third class (the defective verb ending in yāʾ or wāw) the jazm is by dropping the last letter: لَمْ يَرْمِ، لَمْ يَغْزُ.",
+   "ref": "HN p.86; Bu p.137"
+  },
+  {
+   "type": "truefalse",
+   "q": "The matn says the original state of the verb is iʿrāb, so the present verb is variable by its own nature.",
+   "answer": false,
+   "explanation": "The original state of the verb is building; the present verb is variable only because it resembles the noun, whose original state is iʿrāb.",
+   "ref": "HN p.85; Bu p.136"
+  },
+  {
+   "type": "truefalse",
+   "q": "The letters سِين and سَوْف make the present verb special to the future, and the open lām makes it special to the present.",
+   "answer": true,
+   "explanation": "The matn gives سَيَضْرِبُ، سَوْفَ يَضْرِبُ for the future and لَيَضْرِبُ for the present.",
+   "ref": "HN p.85; Bu p.135; Bu p.137 (الخلاصة)"
+  },
+  {
+   "type": "mcq",
+   "q": "What vowel does the letter of the present take in the four-letter verb such as يُدَحْرِجُ؟",
+   "choices": [
+    "fatḥah",
+    "kasrah",
+    "ḍammah",
+    "sukūn"
+   ],
+   "answer": 2,
+   "explanation": "The matn says the letters of the present have ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in the others (يَضْرِبُ، يَسْتَخْرِجُ).",
+   "ref": "HN p.85; Bu p.136"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 34): the present verb resembles the active participle in meaning because both are shared between the present and the future.",
+   "answer": true,
+   "explanation": "The matn of this lesson names the active participle in this comparison; lesson 34 gave its pattern فَاعِل and its work when it means the present or the future.",
+   "ref": "HN p.78-80 (lesson 34); HN p.84-85; Bu p.127; Bu p.135"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 2): the verb is a word with an independent meaning that is ...",
+   "choices": [
+    "not tied to a tense",
+    "tied to a tense",
+    "a particle",
+    "only a doer"
+   ],
+   "answer": 1,
+   "explanation": "This is the definition of the verb that this lesson recalls («وَقَدْ سَبَقَ تَعْرِيفُهُ»); the noun is the one not tied to a tense.",
+   "ref": "HN p.8-10 (lesson 2); HN p.84; Bu p.8-9"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "03-harf-kalam",
+ "title": "الحَرْف وَالكَلَام",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "The particle مِنْ shows its meaning (الِابْتِدَاء):",
+   "choices": [
+    "by itself",
+    "only after the starting point is named",
+    "only with a verb",
+    "only at the end of a sentence"
+   ],
+   "answer": 1,
+   "explanation": "The matn: only after naming what the beginning is from, e.g. البَصْرَة.",
+   "ref": "HN p.10; Bu p.10"
+  },
+  {
+   "type": "truefalse",
+   "q": "A particle can be predicated about but not with.",
+   "answer": false,
+   "explanation": "It cannot be predicated about or with.",
+   "ref": "HN p.10; Bu p.10"
+  },
+  {
+   "type": "mcq",
+   "q": "What does the name حَرْف mean in the matn?",
+   "choices": [
+    "sound",
+    "edge (طَرَف)",
+    "connection",
+    "mark"
+   ],
+   "answer": 1,
+   "explanation": "Because it is not an aim in itself in speech.",
+   "ref": "HN p.11; Bu p.10; Ḥ p.12"
+  },
+  {
+   "type": "mcq",
+   "q": "Which is the definition of الكَلَام?",
+   "choices": [
+    "Any word",
+    "An utterance of two words joined by isnād giving complete benefit",
+    "A letter",
+    "Any noun"
+   ],
+   "answer": 1,
+   "explanation": "The matn: لَفْظٌ تَضَمَّنَ كَلِمَتَيْنِ بِالإِسْنَادِ... فَائِدَةً تَامَّةً يَصِحُّ السُّكُوتُ عَلَيْهَا.",
+   "ref": "HN p.11; Bu p.11"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1, Bu p.12: classify the sentences by type:",
+   "categories": [
+    "جُمْلَة اسْمِيَّة",
+    "جُمْلَة فِعْلِيَّة"
+   ],
+   "items": [
+    {
+     "text": "اشْتَرَيْتُ الكِتَابَ",
+     "category": 1
+    },
+    {
+     "text": "هَذَا صَدِيقِي",
+     "category": 0
+    },
+    {
+     "text": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+     "category": 0
+    },
+    {
+     "text": "رَأَيْتُ الحَقَّ مُنْتَصِرًا",
+     "category": 1
+    },
+    {
+     "text": "أَكَلَ الوَلَدُ الخُبْزَ",
+     "category": 1
+    }
+   ],
+   "explanation": "A verbal sentence starts with a verb; a nominal sentence is noun plus noun (إِنَّمَا is a particle before the nouns).",
+   "ref": "Bu p.12 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 4: from what is الكَلَام composed, and when can the speaker stop?",
+   "model_answer": "From two nouns, or a verb and a noun; the speaker can stop when the benefit is complete.",
+   "explanation": "The musnad and the musnad ilayhi are found together only in these.",
+   "ref": "Bu p.12 (question 4); HN p.11"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does يَا زَيْدُ! not contradict the rule that a sentence needs two nouns or a verb and a noun?",
+   "choices": [
+    "It is not a sentence",
+    "The vocative particle stands for the verb أَدْعُو or أَطْلُبُ",
+    "زَيْدُ is a verb",
+    "It has two nouns"
+   ],
+   "answer": 1,
+   "explanation": "The reply in the matn.",
+   "ref": "HN p.11; Bu p.11"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 2: mention the uses of the particle, with an example.",
+   "model_answer": "Linking: two nouns (زَيْدٌ فِي الدَّارِ), two verbs (أُرِيدُ أَنْ تَضْرِبَ), noun and verb (ضَرَبْتُ بِالخَشَبَةِ), two sentences (إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ).",
+   "explanation": "From the matn.",
+   "ref": "Bu p.12 (question 2); HN p.10"
+  },
+  {
+   "type": "classify",
+   "q": "Review (lesson 02): classify by kind:",
+   "categories": [
+    "اسْم",
+    "فِعْل",
+    "حَرْف"
+   ],
+   "items": [
+    {
+     "text": "بِزَيْدٍ (زَيْدٍ)",
+     "category": 0
+    },
+    {
+     "text": "ضَرَبَتْ",
+     "category": 1
+    },
+    {
+     "text": "إِلَى",
+     "category": 2
+    }
+   ],
+   "explanation": "Marks: jarr and tanwīn, silent tā, and no marks at all.",
+   "ref": "HN p.9-10; Bu p.8-10"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 01): the subject of النَّحْو is الكَلِمَة وَالكَلَام.",
+   "answer": true,
+   "explanation": "Lesson 01.",
+   "ref": "Bu p.6"
+  }
+ ]
+}

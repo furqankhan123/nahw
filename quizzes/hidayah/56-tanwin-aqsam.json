@@ -1,0 +1,123 @@
+{
+ "id": "56-tanwin-aqsam",
+ "title": "التَّنْوِين وَأَقْسَامُهُ",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "How many kinds of tanwin does the book give?",
+   "choices": [
+    "Three",
+    "Four",
+    "Five",
+    "Six"
+   ],
+   "answer": 2,
+   "explanation": "The matn: «وَهِيَ خَمْسَةُ أَقْسَامٍ». The khulāṣah numbers four and adds a fifth, the tanwin of singing.",
+   "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة and question 3)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.214), adapted: which kind of tanwin is on the underlined word?",
+   "categories": [
+    "التَّمَكُّن",
+    "العِوَض",
+    "المُقَابَلَة",
+    "التَّرَنُّم"
+   ],
+   "items": [
+    {
+     "text": "زَيْدٌ in «هَذَا زَيْدٌ أَخُوكَ»",
+     "category": 0
+    },
+    {
+     "text": "يَوْمَئِذٍ in ﴿يُنَبَّأُ الإِنْسَانُ يَوْمَئِذٍ﴾",
+     "category": 1
+    },
+    {
+     "text": "مُسْلِمَاتٌ in «هُنَّ مُسْلِمَاتٌ مُؤْمِنَاتٌ»",
+     "category": 2
+    },
+    {
+     "text": "العِتَابَنْ in «أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ»",
+     "category": 3
+    }
+   ],
+   "explanation": "The sentences are exercise 1 (ب), (د), (ج), (ه). My analysis for the sorting; the book asks and prints no answer.",
+   "ref": "HN p.128-129; Bu p.212; Bu p.214 (التمارين 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "«صَهٍ» with the tanwin and «صَهْ» with the sukūn have the same meaning.",
+   "answer": false,
+   "explanation": "The matn: صَهٍ means «be silent at some time or other», and صَهْ means «be silent now».",
+   "ref": "HN p.128-129; Bu p.212; Bu p.213 (question 5)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 6 (p.214): what is the tanwin of exchange? Give the matn's examples.",
+   "model_answer": "The tanwin that stands in place of the dropped second noun of an annexation: حِينَئِذٍ، سَاعَتَئِذٍ، يَوْمَئِذٍ, meaning «at the time when such a thing was».",
+   "explanation": "The matn: «وَهُوَ: مَا يَكُونُ عِوَضًا عَنِ المُضَافِ إِلَيْهِ».",
+   "ref": "HN p.128-129; Bu p.212; Bu p.214 (question 6)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 7 (p.214): what is the tanwin of counterpart, and what is it set against?",
+   "model_answer": "The tanwin of the sound feminine plural (مُسْلِمَاتٌ), set against the nūn of the sound masculine plural (مُسْلِمِينَ).",
+   "explanation": "The matn: «وَهُوَ: التَّنْوِينُ الَّذِي فِي جَمْعِ المُؤَنَّثِ السَّالِمِ ... لِيُقَابِلَ نُونَ جَمْعِ المُذَكَّرِ السَّالِمِ».",
+   "ref": "HN p.128-129; Bu p.212; Bu p.214 (question 7); Ḥ p.152 (note 9)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which kinds of tanwin does the matn say belong to the noun only?",
+   "choices": [
+    "The first four",
+    "All five",
+    "Only the tanwin of singing",
+    "Only the tanwin of exchange"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَهَذِهِ الأَرْبَعَةُ تَخْتَصُّ بِالِاسْمِ»; the ḥāshiyah adds that the fifth, the tanwin of singing, is shared with the verb.",
+   "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة and question 2); Ḥ p.153 (note 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "In which case does the matn say the tanwin may be dropped from a proper name?",
+   "choices": [
+    "When it is described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name",
+    "When it comes at the end of a line of verse",
+    "When it follows إِذْ",
+    "When it is feminine"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَقَدْ يُحْذَفُ مِنَ العَلَمِ إِذَا كَانَ مَوْصُوفًا بِابْنٍ أَوِ ابْنَةٍ مُضَافًا إِلَى عَلَمٍ آخَرَ»: جَاءَنِي زَيْدُ بْنُ عَمْرٍو.",
+   "ref": "HN p.128-129; Bu p.213; Ḥ p.153 (note 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the ḥāshiyah, what does «منصرف» mean in the tanwin of firm standing?",
+   "choices": [
+    "A noun that takes the case-signs, so this tanwin is also called the tanwin of ṣarf",
+    "A noun that is always built",
+    "A verb that takes the tanwin",
+    "An indefinite noun only"
+   ],
+   "answer": 0,
+   "explanation": "The note: منصرف is a noun that accepts the case-signs, and the tanwin occurs only on such a noun.",
+   "ref": "HN p.128-129; Bu p.212; Ḥ p.152 (note 3)"
+  },
+  {
+   "type": "truefalse",
+   "q": "In the verse «وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ» the tanwin of singing stands on a verb.",
+   "answer": true,
+   "explanation": "أَصَابَنْ is a past verb, and the fifth kind is the one the khulāṣah and the ḥāshiyah say joins the verb. My analysis for reading the verse as an example of this.",
+   "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة); Bu p.214 (التمارين 3 ه); Ḥ p.153 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 6): a triptote takes all three vowels with the tanwin.",
+   "answer": true,
+   "explanation": "Lesson 6 names it المُنْصَرِف; this lesson's tanwin of firm standing is the tanwin that such a noun takes (زَيْدٌ).",
+   "ref": "Review: lesson 6; Bu p.25; Bu p.212"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "54-huruf-shart",
+ "title": "حُرُوف الشَّرْط",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Which are the three conditional particles of the matn?",
+   "choices": [
+    "إِنْ، لَوْ، أَمَّا",
+    "إِنْ، إِذَا، مَتَى",
+    "لَوْ، لَوْلَا، لَوْمَا",
+    "قَدْ، هَلْ، أَمَّا"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «وَهِيَ ثَلَاثَةٌ: إِنْ وَلَوْ وَأَمَّا». The pages print no label of jazm for them.",
+   "ref": "HN p.123-126; Bu p.204; Bu p.206 (الخلاصة); Bu p.207 (question 1)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.207-208), adapted: which particle, and so which time, is in each sentence?",
+   "categories": [
+    "إِنْ: the future",
+    "لَوْ: the past"
+   ],
+   "items": [
+    {
+     "text": "إِنْ أَسَأْتَ فَأُعَاقِبُكَ",
+     "category": 0
+    },
+    {
+     "text": "إِنْ سَافَرْتَ أُسَافِرْ",
+     "category": 0
+    },
+    {
+     "text": "﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾",
+     "category": 1
+    },
+    {
+     "text": "لَوْ جِئْتَنَا لَوَجَدْتَنَا",
+     "category": 1
+    }
+   ],
+   "explanation": "The sentences are exercise 1 (أ), (ب), (هـ), (و). The matn: إِنْ is for the future even with a past verb, and لَوْ is for the past. My analysis for the sorting; the book prints no answer.",
+   "ref": "Bu p.204; Bu p.207-208 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.207): when an oath is first and comes before the condition, what must the verb that the conditional particle enters be?",
+   "choices": [
+    "Past in wording or in meaning",
+    "Present only",
+    "A command",
+    "Dropped"
+   ],
+   "answer": 0,
+   "explanation": "The matn: «يَجِبُ أَنْ يَكُونَ الفِعْلُ الَّذِي تَدْخُلُ عَلَيْهِ حَرْفُ الشَّرْطِ مَاضِيًا لَفْظًا ... أَوْ مَعْنًى».",
+   "ref": "HN p.123-126; Bu p.204; Bu p.206 (الخلاصة); Bu p.207 (question 5)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1 (ج) (p.207), adapted: in «تَاللهِ إِنْ جِئْتَنِي لَأَكْرَمْتُكَ», why does the lām enter the second sentence?",
+   "choices": [
+    "Because the second sentence is the answer to the oath",
+    "Because إِنْ is for the past",
+    "Because the first sentence is nominal",
+    "Because أَمَّا is dropped"
+   ],
+   "answer": 0,
+   "explanation": "The matn: after an oath that comes first, the second sentence is the answer to the oath and not the result of the condition, so it takes the lām and the like.",
+   "ref": "HN p.123-126; Bu p.204-205; Bu p.207 (التمارين 1 ج)"
+  },
+  {
+   "type": "truefalse",
+   "q": "One may say «آتِيكَ إِنْ طَلَعَتِ الشَّمْسُ».",
+   "answer": false,
+   "explanation": "The matn: إِنْ is used only for doubtful matters, so one says «آتِيكَ إِذَا طَلَعَتِ الشَّمْسُ».",
+   "ref": "HN p.123-126; Bu p.204; Bu p.206 (الخلاصة); Bu p.207 (question 3)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 8 (p.207): what must the answer of أَمَّا have?",
+   "model_answer": "Three things: the fā', the first part being the cause of the second, and the dropping of its verb of condition.",
+   "explanation": "The matn: «وَيَجِبُ فِي جَوَابِهَا الفَاءُ، وَأَنْ يَكُونَ الأَوَّلُ سَبَبًا لِلثَّانِي، وَأَنْ يُحْذَفَ فِعْلُهَا».",
+   "ref": "HN p.123-126; Bu p.205; Bu p.206 (الخلاصة); Bu p.207 (question 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 9 (p.207): why is the verb of the condition dropped after أَمَّا?",
+   "choices": [
+    "To show that what is meant is the ruling on the noun after أَمَّا",
+    "Because the verb is past",
+    "Because لَوْ requires it",
+    "To make the sentence a question"
+   ],
+   "answer": 0,
+   "explanation": "The matn: it is dropped «لِيَكُونَ تَنْبِيهًا عَلَى أَنَّ المَقْصُودَ بِهَا حُكْمُ الاسْمِ الوَاقِعِ بَعْدَهَا». The ḥāshiyah gives the same reason.",
+   "ref": "HN p.123-126; Bu p.205; Bu p.207 (question 9); Ḥ p.149 (note 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "In «أَمَّا يَوْمَ الجُمْعَةِ فَزَيْدٌ مُنْطَلِقٌ», what is the operator in يَوْمَ الجُمْعَةِ according to the matn?",
+   "choices": [
+    "مُنْطَلِقٌ, as an adverbial of time",
+    "أَمَّا",
+    "زَيْدٌ",
+    "The fā'"
+   ],
+   "answer": 0,
+   "explanation": "The matn: if the first part cannot begin a sentence, its operator is what follows the fā'; «فَمُنْطَلِقٌ عَامِلٌ فِي يَوْمَ الجُمْعَةِ عَلَى الظَّرْفِيَّةِ».",
+   "ref": "HN p.123-126; Bu p.205; Ḥ p.149 (note 6)"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the ḥāshiyah, what does «يُلْغَى» mean in «إِنْ تَأْتِنِي وَاللهِ آتِكَ»?",
+   "choices": [
+    "The answer is made the answer of the condition",
+    "The condition is dropped",
+    "The oath is repeated",
+    "The answer takes the lām"
+   ],
+   "answer": 0,
+   "explanation": "The note: it means that the answer is made the answer of the condition; the oath is ignored as to the answer.",
+   "ref": "HN p.123-126; Bu p.205; Ḥ p.149 (note 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 38): what is the second sentence after a word of requital called?",
+   "choices": [
+    "جَزَاء الشَّرْط",
+    "فِعْل الشَّرْط",
+    "جَوَاب القَسَم",
+    "صَدْر الكَلَام"
+   ],
+   "answer": 0,
+   "explanation": "The khulāṣah of lesson 38: the first sentence is called فِعْل الشَّرْط and the second جَزَاء الشَّرْط. This lesson adds that after an oath at the start the second sentence is the answer of the oath instead.",
+   "ref": "Review: lesson 38; Bu p.146; Bu p.204-205"
+  }
+ ]
+}

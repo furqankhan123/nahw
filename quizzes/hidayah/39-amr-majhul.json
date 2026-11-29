@@ -1,0 +1,163 @@
+{
+ "id": "39-amr-majhul",
+ "title": "الأَمْر وَالفِعْل المَجْهُول",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu questions 3 to 5 (p.151): the hamzat al-waṣl of the command is added when ...",
+   "choices": [
+    "the letter after the prefix is silent",
+    "the letter after the prefix moves",
+    "the verb is past",
+    "the verb is passive"
+   ],
+   "answer": 0,
+   "explanation": "If the letter after the prefix moves, no hamzah is needed (عِدْ، حَاسِبْ).",
+   "ref": "HN p.93; Bu p.149; Bu p.150 (الخلاصة); Bu p.151 (question 3)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.152), adapted: what vowel does the hamzat al-waṣl take in each command?",
+   "categories": [
+    "ḍammah",
+    "kasrah",
+    "no hamzat al-waṣl"
+   ],
+   "items": [
+    {
+     "text": "اُنْصُرْ",
+     "category": 0
+    },
+    {
+     "text": "اُكْتُبْ",
+     "category": 0
+    },
+    {
+     "text": "اِعْمَلْ",
+     "category": 1
+    },
+    {
+     "text": "اِقْرَأْ",
+     "category": 1
+    },
+    {
+     "text": "تَوَاضَعْ",
+     "category": 2
+    }
+   ],
+   "explanation": "The hamzah has ḍammah if the middle letter of the present is ḍammah (يَنْصُرُ، يَكْتُبُ), otherwise kasrah (يَعْمَلُ، يَقْرَأُ); in تَوَاضَعْ the letter after the prefix moves. This is my analysis.",
+   "ref": "HN p.93-94; Bu p.149-150; Bu p.152 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu exercise 2 (p.152), adapted: make the command from نَهَضَ and from غَزَا, and say why the hamzah differs.",
+   "model_answer": "اِنْهَضْ (from يَنْهَضُ, the third letter has fatḥah, so the hamzah has kasrah) and اُغْزُ (from يَغْزُو, the third letter has ḍammah, so the hamzah has ḍammah).",
+   "explanation": "The command is also built on the dropping of the last letter in غَزَا (the matn writes it as اِغْزُ). This is my adaptation of the exercise by the rule.",
+   "ref": "HN p.93-94; Bu p.149; Bu p.152 (التمارين 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "The command is built on the sign of jazm. Which is the form with the nūn dropped?",
+   "choices": [
+    "اِضْرِبْ",
+    "اِغْزُ",
+    "اِضْرِبُوا",
+    "اِسْعَ"
+   ],
+   "answer": 2,
+   "explanation": "اِضْرِبْ is built on sukūn, اِغْزُ and اِسْعَ on the dropping of the last letter, اِضْرِبَا، اِضْرِبُوا، اِضْرِبِي on the dropping of the nūn.",
+   "ref": "HN p.93; Bu p.149"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 8 (p.151): how is the past passive made for ضَرَبَ?",
+   "choices": [
+    "ضَرِبَ",
+    "ضُرِبَ",
+    "ضُرُبَ",
+    "ضَرَبُ"
+   ],
+   "answer": 1,
+   "explanation": "The first letter takes ḍammah only and the letter before the last takes kasrah: ضُرِبَ، دُحْرِجَ، أُكْرِمَ.",
+   "ref": "HN p.94; Bu p.149; Bu p.151 (question 8)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 3 and question 11 (p.151-152), adapted: past passive or present passive?",
+   "categories": [
+    "past passive",
+    "present passive"
+   ],
+   "items": [
+    {
+     "text": "ضُرِبَ",
+     "category": 0
+    },
+    {
+     "text": "يُنْظَرُ (يُنْظَرُ غَدًا فِي الأَمْرِ)",
+     "category": 1
+    },
+    {
+     "text": "اُسْتُخْرِجَ",
+     "category": 0
+    },
+    {
+     "text": "يُسْتَخْرَجُ",
+     "category": 1
+    },
+    {
+     "text": "أُمِرُوا",
+     "category": 0
+    }
+   ],
+   "explanation": "The past passive has ḍammah at the start and kasrah before the last; the present passive has ḍammah on the letter of the present and fatḥah before the last. This is my analysis.",
+   "ref": "HN p.94-95; Bu p.149-150; Bu p.151 (questions 8 and 11); Bu p.152 (التمارين 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 13 (p.151): which is a form of the past passive of the hollow verb بَاعَ, according to the matn?",
+   "choices": [
+    "بِيعَ",
+    "بَيَعَ",
+    "بُاعَ",
+    "بَاعِ"
+   ],
+   "answer": 0,
+   "explanation": "The matn gives three forms: kasrah on the first letter (قِيلَ، بِيعَ), the ishmām (قُيلَ، بُيعَ), and the wāw (قُولَ، بُوعَ).",
+   "ref": "HN p.95; Bu p.150; Bu p.151 (question 13)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The passive verb is made from every verb, whether transitive or not.",
+   "answer": false,
+   "explanation": "The matn says the passive verb is restricted to the transitive verb («وَيَخْتَصُّ بِالمُتَعَدِّي»).",
+   "ref": "HN p.94; Bu p.149"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 8): in the passive verb, what stands in the place of the doer?",
+   "choices": [
+    "The deputy of the doer",
+    "The subject",
+    "The direct object in naṣb",
+    "The predicate"
+   ],
+   "answer": 0,
+   "explanation": "The object stands in the place of the doer and takes its rafʿ; lesson 8 named it the deputy of the doer.",
+   "ref": "HN p.22-25, 30 (lesson 8); Bu p.27-31; Bu p.149"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 36): which present verb has an implied ḍammah as its sign of rafʿ?",
+   "choices": [
+    "يَضْرِبُ",
+    "يَفْعَلُونَ",
+    "يَسْعَى",
+    "يَفْعَلَانِ"
+   ],
+   "answer": 2,
+   "explanation": "The defective verbs ending in alif, yāʾ or wāw have an implied ḍammah; the dual and the plural have the staying of the nūn.",
+   "ref": "HN p.86 (lesson 36); Bu p.137"
+  }
+ ]
+}

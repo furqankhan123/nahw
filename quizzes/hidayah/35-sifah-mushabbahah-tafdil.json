@@ -1,0 +1,116 @@
+{
+ "id": "35-sifah-mushabbahah-tafdil",
+ "title": "الصِّفَة المُشَبَّهَة وَاسْم التَّفْضِيل",
+ "items": [
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.133), adapted: is the word an adjective-like noun or a comparative?",
+   "categories": [
+    "Adjective-like noun",
+    "Comparative"
+   ],
+   "items": [
+    {"text": "أَشَدُّ (هَذَا أَشَدُّ بَيَاضًا)", "category": 1},
+    {"text": "شُجَاعٌ (الحَارِسُ شُجَاعٌ)", "category": 0},
+    {"text": "أَحْسَنُ (سَعِيدٌ أَحْسَنُ أَخْلَاقًا)", "category": 1},
+    {"text": "شَرِيفٌ (أَبُوكَ رَجُلٌ شَرِيفٌ)", "category": 0},
+    {"text": "عَسِيرٌ (وَعَلَيْنَا صَعْبٌ عَسِيرٌ)", "category": 0}
+   ],
+   "explanation": "The adjective-like noun is known by hearing (شُجَاع، شَرِيف are in the book's list); the comparative is on أَفْعَل. This is my analysis.",
+   "ref": "HN p.80-82; Bu p.130-131; Bu p.133 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 3 (p.133), adapted: the matn says the adjective-like noun works \"in eighteen cases\". How is the number reached?",
+   "choices": [
+    "Two kinds of ṣifah x three kinds of governed word x three cases",
+    "Six kinds x three kinds",
+    "Three kinds of ṣifah x six cases",
+    "Nine cases x two genders"
+   ],
+   "answer": 0,
+   "explanation": "The ṣifah is with the article or bare (2), its governed word is annexed, with the article, or bare (3), and it is in rafʿ, naṣb or jarr (3): 2 x 3 x 3 = 18.",
+   "ref": "HN p.81; Bu p.130; Ḥ p.104 (note 5)"
+  },
+  {
+   "type": "truefalse",
+   "q": "When the governed word of the adjective-like noun is in rafʿ, the adjective holds a pronoun for the described.",
+   "answer": false,
+   "explanation": "The rule: when you put its governed word in rafʿ, there is no pronoun in it; when you put it in naṣb or jarr, it holds the pronoun of the described.",
+   "ref": "HN p.82; Bu p.131"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these two forms does the matn call impossible?",
+   "choices": [
+    "الحَسَنُ وَجْهُهُ",
+    "الحَسَنُ وَجْهِهِ",
+    "حَسَنٌ وَجْهُهُ",
+    "حَسَنٌ الوَجْهُ"
+   ],
+   "answer": 1,
+   "explanation": "The matn names الحَسَنُ وَجْهِهِ and الحَسَنُ وَجْهٍ as impossible; the ḥāshiyah says the annexation does not serve its purpose here.",
+   "ref": "HN p.81; Bu p.130; Ḥ p.105 (note 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 6 (p.133): how is the comparative formed from a verb of more than three letters?",
+   "choices": [
+    "أَفْعَل is built directly from it",
+    "أَفْعَل is built from a bare trilateral that shows intensity, then the verbal noun follows as a specifier in naṣb",
+    "The verb is dropped and the plural is used",
+    "It takes مِنْ and the article together"
+   ],
+   "answer": 1,
+   "explanation": "Example: هُوَ أَشَدُّ اسْتِخْرَاجًا. The same applies to a colour or a defect (أَقْوَى حُمْرَةً، أَقْبَحُ عَرَجًا).",
+   "ref": "HN p.83; Bu p.131; Bu p.133 (question 6)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 7 (p.133): what are the three uses of the comparative, and how does each agree with the described?",
+   "model_answer": "Annexed (أَفْضَلُ القَوْمِ): it may stay singular or agree. With the article (الأَفْضَلُ): it must agree. With مِنْ (أَفْضَلُ مِنْ عَمْرٍو): it must be singular and masculine always.",
+   "explanation": "Taken from the matn of dars 35: ويجوز في الأوّل ... وفي الثاني يجب المطابقة ... وفي الثالث يجب كونه مفردا مذكرا أبدا.",
+   "ref": "HN p.83-84; Bu p.131-132; Bu p.133 (question 7)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu exercise 4(ج) (p.134), adapted: in ﴿وَالفِتْنَةُ أَشَدُّ مِنَ القَتْلِ﴾ the comparative أَشَدُّ stays masculine singular although الفِتْنَة is feminine.",
+   "answer": true,
+   "explanation": "With مِنْ the comparative must be singular and masculine always. This is my analysis from the third use.",
+   "ref": "HN p.84; Bu p.132; Bu p.134 (التمارين 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "On what does the comparative work, according to the matn?",
+   "choices": [
+    "On the hidden pronoun only, and never on an explicit noun (except in the saying of الكُحْل)",
+    "On an explicit noun always",
+    "On both equally",
+    "On nothing"
+   ],
+   "answer": 0,
+   "explanation": "The doer is hidden in it, and it works on this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
+   "ref": "HN p.84; Bu p.132; Ḥ p.107 (note 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 16): in هُوَ أَشَدُّ اسْتِخْرَاجًا, what is the case of اسْتِخْرَاجًا and what is it?",
+   "choices": [
+    "Rafʿ, a doer",
+    "Naṣb, a specifier",
+    "Jarr, an annexed noun",
+    "Naṣb, a state"
+   ],
+   "answer": 1,
+   "explanation": "The verbal noun after the comparative is a specifier (تَمْيِيز) in naṣb.",
+   "ref": "HN p.83; Bu p.131; HN p.43; Bu p.59 (lesson 16)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 34): the adjective-like noun has the pattern فَاعِل like the active participle.",
+   "answer": false,
+   "explanation": "Its pattern is different from the active and passive participles and is known by hearing (حَسَن، صَعْب، شُجَاع).",
+   "ref": "HN p.80; Bu p.130; Bu p.127 (lesson 34)"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "08-fail-naib",
+ "title": "الفَاعِل وَنَائِب الفَاعِل",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "Bu question 1 (p.30): how many kinds of marfūʿ nouns does the book list?",
+   "choices": ["Five", "Six", "Eight", "Nine"],
+   "answer": 2,
+   "explanation": "The fāʿil, the deputy of the doer, the mubtadaʾ, the khabar, the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا like لَيْسَ, and the khabar of لَا for denying the class.",
+   "ref": "HN p.22; Bu p.27, p.29; Bu p.30 (question 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 2 (p.30): define the الفَاعِل and give an example.",
+   "model_answer": "A noun with a verb (or verb-like word) before it, to which the verb is attributed in the sense that it performed the act and the act did not fall on it, e.g. قَامَ زَيْدٌ.",
+   "explanation": "The matn: كُلُّ اسْمٍ قَبْلَهُ فِعْلٌ أَوْ صِفَةٌ، أُسْنِدَ إِلَيْهِ عَلَى مَعْنَى أَنَّهُ قَامَ بِهِ لَا وَقَعَ عَلَيْهِ.",
+   "ref": "Bu p.27; Bu p.30 (question 2)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu question 3 (p.30): classify the doer in each example:",
+   "categories": ["Overt noun (مُظْهَر)", "Pronoun that shows (ضَمِير بَارِز)", "Hidden pronoun (مُسْتَتِر)"],
+   "items": [
+    {"text": "ذَهَبَ زَيْدٌ", "category": 0},
+    {"text": "ضَرَبْتُ زَيْدًا", "category": 1},
+    {"text": "زَيْدٌ ذَهَبَ", "category": 2}
+   ],
+   "explanation": "The book's three examples of the three forms of the doer.",
+   "ref": "HN p.22-23; Bu p.27; Bu p.30 (question 3)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 5 (p.30): which verb is correct with an overt dual doer?",
+   "choices": ["ضَرَبَا الزَّيْدَانِ", "ضَرَبَ الزَّيْدَانِ", "ضَرَبُوا الزَّيْدَانِ", "ضَرَبَتَا الزَّيْدَانِ"],
+   "answer": 1,
+   "explanation": "With an overt doer the verb stays singular always. It is dual only when the doer is a pronoun: الزَّيْدَانِ ضَرَبَا.",
+   "ref": "Bu p.27; Bu p.30 (question 5)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Bu question 6 (p.30): with a real feminine doer separated from the verb (ضَرَبَ اليَوْمَ هِنْدٌ), both the masculine and the feminine verb are allowed.",
+   "answer": true,
+   "explanation": "The matn gives the choice after a separator: ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ. (Al-Mubarrad disagrees, Ḥ p.32.)",
+   "ref": "Bu p.28; Bu p.30 (question 6); Ḥ p.32"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu question 7 (p.30): in which case must the doer come before the object?",
+   "choices": [
+    "When both are maqṣūr nouns and confusion is feared, as in ضَرَبَ مُوسَى عِيسَى",
+    "Whenever the object is a pronoun",
+    "Whenever the verb is feminine",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "The vowels of a maqṣūr do not show, so order alone tells doer from object.",
+   "ref": "Bu p.28; Bu p.30 (question 7)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 1(أ) (p.30): in كُتِبَ عَلَيْكُمُ الصِّيَامُ, what is الصِّيَامُ?",
+   "choices": ["The doer", "The deputy of the doer", "The direct object of an active verb", "A khabar"],
+   "answer": 1,
+   "explanation": "The verb is passive, so الصِّيَامُ is the deputy of the doer, in rafʿ. (My analysis.)",
+   "ref": "Bu p.30 (التمارين 1)"
+  },
+  {
+   "type": "short",
+   "q": "Bu exercise 2(أ) (p.31): delete the doer from أَكَلْتُ التُّفَّاحَةَ and make the object its deputy.",
+   "model_answer": "أُكِلَتِ التُّفَّاحَةُ (the verb is passive and feminine; التُّفَّاحَةُ is in rafʿ).",
+   "explanation": "The deputy follows its verb in gender as a doer does (my conversion, not printed in the book).",
+   "ref": "Bu p.31 (التمارين 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 05): by which sign is أَبُو in جَاءَ أَبُو زَيْدٍ marked for rafʿ?",
+   "choices": ["A ḍammah", "The wāw", "The alif", "An implied ḍammah"],
+   "answer": 1,
+   "explanation": "أَبُو is one of the six nouns, which show rafʿ with the wāw. (It is the doer here.)",
+   "ref": "HN p.13-14; Bu p.17; Bu p.19 (التمارين)"
+  },
+  {
+   "type": "truefalse",
+   "q": "Review (lesson 04): the doer زَيْدٌ in قَامَ زَيْدٌ takes a ḍammah in rafʿ because it is a sound singular noun.",
+   "answer": true,
+   "explanation": "Kind 1 of the nine: ḍammah, fatḥah, kasrah.",
+   "ref": "HN p.11-12; Bu p.13"
+  }
+ ]
+}

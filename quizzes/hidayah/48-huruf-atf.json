@@ -1,0 +1,122 @@
+{
+ "id": "48-huruf-atf",
+ "title": "حُرُوف العَطْف",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "What does الوَاو give in joining?",
+   "choices": [
+    "Order with no gap",
+    "Order with a gap",
+    "Joining with no condition of order",
+    "One of two, unspecified"
+   ],
+   "answer": 2,
+   "explanation": "The matn: «فَالوَاوُ لِلْجَمْعِ مُطْلَقًا»; it makes no difference whether زَيْدٌ or عَمْرٌو came first.",
+   "ref": "HN p.113; Bu p.184; Bu p.185 (الخلاصة)"
+  },
+  {
+   "type": "classify",
+   "q": "Bu exercise 1 (p.186) and the matn, adapted: which use is it?",
+   "categories": [
+    "joining with no order (الوَاو)",
+    "order, no gap (الفَاء)",
+    "order with a gap (ثُمَّ)",
+    "one of two (أَوْ)"
+   ],
+   "items": [
+    {
+     "text": "سَافَرَ سَعِيدٌ وَخَالِدٌ",
+     "category": 0
+    },
+    {
+     "text": "قَامَ زَيْدٌ فَعَمْرٌو",
+     "category": 1
+    },
+    {
+     "text": "دَخَلَ خَالِدٌ ثُمَّ سَعِيدٌ",
+     "category": 2
+    },
+    {
+     "text": "خُذِ الكِتَابَ، أَوِ المَجَلَّةَ",
+     "category": 3
+    }
+   ],
+   "explanation": "The first and the third are Bu exercise 1 (أ) and (ج); the second is the matn's example; the fourth is exercise 1 (و). My analysis for the sorting.",
+   "ref": "HN p.113; Bu p.184; Bu p.186 (التمارين 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "Bu exercise 2(هـ) (p.186), adapted: which pair of particles fits «يَا سَعِيدُ، ........ أَنْ تَكْتُبَ ........ تَقْرَأَ»?",
+   "choices": [
+    "ثُمَّ ... ثُمَّ",
+    "إِمَّا ... أَوْ",
+    "بَلْ ... لَكِنْ",
+    "حَتَّى ... فَـ"
+   ],
+   "answer": 1,
+   "explanation": "The matn allows إِمَّا to come before أَوْ (زَيْدٌ إِمَّا كَاتِبٌ أَوْ أُمِّيٌّ). My analysis for the filling.",
+   "ref": "HN p.114; Bu p.185; Bu p.186 (التمارين 2)"
+  },
+  {
+   "type": "short",
+   "q": "Bu question 4 (p.185): how does حَتَّى differ from ثُمَّ in joining? Give the matn's two examples.",
+   "model_answer": "حَتَّى is like ثُمَّ in order and gap, but its gap is shorter, and its joined noun must be part of the noun it follows; it adds strength (مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ) or weakness (قَدِمَ الحَاجُّ حَتَّى المُشَاةُ).",
+   "explanation": "The matn: «حَتَّى كَثُمَّ فِي التَّرْتِيبِ وَالمُهْلَةِ، إِلَّا أَنَّ مُهْلَتَهَا أَقَلُّ مِنْ مُهْلَةِ ثُمَّ»، with the condition that the joined noun be inside the first.",
+   "ref": "HN p.113; Bu p.184; Bu p.185 (question 4)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of the following is NOT among the three that are for the ruling holding for one of two things, unspecified?",
+   "choices": [
+    "أَوْ",
+    "إِمَّا",
+    "أَمْ",
+    "ثُمَّ"
+   ],
+   "answer": 3,
+   "explanation": "The matn: «وَأَوْ وَإِمَّا وَأَمْ هَذِهِ الثَّلَاثَةُ لِثُبُوتِ الحُكْمِ لِأَحَدِ الأَمْرَيْنِ مُبْهَمًا». ثُمَّ is for order with a gap.",
+   "ref": "HN p.113-114; Bu p.184"
+  },
+  {
+   "type": "truefalse",
+   "q": "The noun joined by حَتَّى must be inside the noun it is joined to.",
+   "answer": true,
+   "explanation": "The matn: «وَيُشْتَرَطُ أَنْ يَكُونَ مَعْطُوفُهَا دَاخِلًا فِي المَعْطُوفِ عَلَيْهِ»; the ḥāshiyah says the same of the fact.",
+   "ref": "HN p.113; Bu p.184; Ḥ p.137 (note 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "إِمَّا is a particle of joining wherever it appears.",
+   "answer": false,
+   "explanation": "The matn: «وَإِمَّا إِنَّمَا تَكُونُ حَرْفَ العَطْفِ إِذَا كَانَ تَقَدَّمَ عَلَيْهَا إِمَّا أُخْرَى»; the ḥāshiyah repeats this.",
+   "ref": "HN p.113-114; Bu p.185 (question 6); Ḥ p.138 (note 1)"
+  },
+  {
+   "type": "mcq",
+   "q": "What does the ḥāshiyah say «بِلَا مُهْلَةٍ» means for الفَاء?",
+   "choices": [
+    "At the same instant",
+    "With customary continuity",
+    "After a long time",
+    "With no order"
+   ],
+   "answer": 1,
+   "explanation": "The note glosses بِلَا مُهْلَةٍ as «with customary continuity» and cites ﴿فَخَلَقْنَا العَلَقَةَ مُضْغَةً﴾.",
+   "ref": "Ḥ p.137 (note 1); Bu p.184"
+  },
+  {
+   "type": "mcq",
+   "q": "Review (lesson 21): in «جَاءَ زَيْدٌ وَعَمْرٌو» which word is the المَعْطُوف?",
+   "choices": [
+    "جَاءَ",
+    "زَيْدٌ",
+    "وَ",
+    "عَمْرٌو"
+   ],
+   "answer": 3,
+   "explanation": "The مَعْطُوف is the joined noun, the one after the particle of joining; زَيْدٌ is the مَعْطُوف عَلَيْهِ.",
+   "ref": "Review: lesson 21; HN p.113; Bu p.184"
+  }
+ ]
+}
