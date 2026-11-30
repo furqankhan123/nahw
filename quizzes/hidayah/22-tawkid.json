@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.83): define the taʾkīd and give an example.",
+   "q": "Define the taʾkīd and give an example.",
    "model_answer": "Fixing the meaning in the mind of the addressee and removing error from the understanding of what is meant; for example جَاءَنِي زَيْدٌ نَفْسُهُ.",
    "explanation": "The khulāṣah and the matn.",
    "ref": "Bu p.81; Bu p.83 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.83): into how many kinds is the taʾkīd divided?",
+   "q": "Into how many kinds is the taʾkīd divided?",
    "choices": [
     "Two: by wording and by meaning",
     "One",
@@ -24,7 +24,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.84): classify the confirmation.",
+   "q": "Classify the confirmation.",
    "categories": [
     "By wording",
     "By meaning"
@@ -48,7 +48,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.83): which pair is for the dual only?",
+   "q": "Which pair is for the dual only?",
    "choices": [
     "كِلَا وَكِلْتَا",
     "كُلّ وَأَجْمَع",
@@ -61,21 +61,21 @@
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.83): how is an attached pronoun in rafʿ confirmed with نَفْس or عَيْن?",
+   "q": "How is an attached pronoun in rafʿ confirmed with نَفْس or عَيْن?",
    "model_answer": "First by a detached pronoun in rafʿ: ضَرَبْتَ أَنْتَ نَفْسُكَ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.82; Bu p.83 (question 6)"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 3 (p.83): confirmation by wording may be done with particles too.",
+   "q": "Confirmation by wording may be done with particles too.",
    "answer": true,
    "explanation": "The matn: إِنَّ إِنَّ زَيْدًا قَائِمٌ.",
    "ref": "Bu p.81; Bu p.83 (question 3)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.83): which sentence is allowed?",
+   "q": "Which sentence is allowed?",
    "choices": [
     "اشْتَرَيْتُ العَبْدَ كُلَّهُ",
     "أَكْرَمْتُ العَبْدَ كُلَّهُ",
@@ -88,7 +88,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 4 (p.83): أَكْتَع may be mentioned without أَجْمَع.",
+   "q": "أَكْتَع may be mentioned without أَجْمَع.",
    "answer": false,
    "explanation": "The khulāṣah: it is allowed only after أَجْمَع has been mentioned.",
    "ref": "Bu p.82-83; Bu p.83 (question 4)"

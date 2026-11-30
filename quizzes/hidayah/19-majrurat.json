@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.71): what are the kinds of the noun in jarr?",
+   "q": "What are the kinds of the noun in jarr?",
    "model_answer": "Two: in jarr by a preposition (جَارّ وَمَجْرُور), and in jarr by annexation (مُضَاف وَمُضَاف إِلَيْهِ).",
    "explanation": "The khulāṣah: الِاسْمُ المَجْرُورُ نَوْعَانِ: المَجْرُورُ بِحَرْفِ الجَرِّ، وَالمَجْرُورُ بِالإِضَافَةِ.",
    "ref": "Bu p.69; Bu p.71 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 3 (p.71): what must the annexed noun (المُضَاف) be stripped of?",
+   "q": "What must the annexed noun (المُضَاف) be stripped of?",
    "choices": [
     "Tanwīn, or the nūn of the dual and plural",
     "The definite article only",
@@ -24,7 +24,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 and question 4 (p.71-72): classify each annexation.",
+   "q": "Classify each annexation.",
    "categories": [
     "In meaning (مَعْنَوِيَّة)",
     "In wording (لَفْظِيَّة)"
@@ -56,7 +56,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.71): annexation in meaning may carry the sense of:",
+   "q": "Annexation in meaning may carry the sense of:",
    "choices": [
     "لِ, مِنْ or فِي",
     "عَلَى only",
@@ -69,7 +69,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 6 (p.71): what is the benefit of annexation in wording?",
+   "q": "What is the benefit of annexation in wording?",
    "choices": [
     "Lightness in the wording only",
     "Definiteness",
@@ -82,7 +82,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 7 (p.71): غُلَامٌ annexed to the speaker's yāʾ becomes:",
+   "q": "غُلَامٌ annexed to the speaker's yāʾ becomes:",
    "choices": [
     "غُلَامِي",
     "غُلَامُي",
@@ -95,7 +95,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.72): القَاضِي annexed to the speaker's yāʾ becomes:",
+   "q": "القَاضِي annexed to the speaker's yāʾ becomes:",
    "choices": [
     "قَاضِيَّ",
     "قَاضِي",
@@ -108,7 +108,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 10 (p.72): which of the six nouns is never annexed to a pronoun?",
+   "q": "Which of the six nouns is never annexed to a pronoun?",
    "choices": [
     "ذُو",
     "أَخ",

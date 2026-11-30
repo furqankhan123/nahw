@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu questions 3 to 5 (p.151): the hamzat al-waṣl of the command is added when ...",
+   "q": "The hamzat al-waṣl of the command is added when ...",
    "choices": [
     "the letter after the prefix is silent",
     "the letter after the prefix moves",
@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.152), adapted: what vowel does the hamzat al-waṣl take in each command?",
+   "q": "What vowel does the hamzat al-waṣl take in each command?",
    "categories": [
     "ḍammah",
     "kasrah",
@@ -45,14 +45,14 @@
      "category": 2
     }
    ],
-   "explanation": "The hamzah has ḍammah if the middle letter of the present is ḍammah (يَنْصُرُ، يَكْتُبُ), otherwise kasrah (يَعْمَلُ، يَقْرَأُ); in تَوَاضَعْ the letter after the prefix moves. This is my analysis.",
+   "explanation": "The hamzah has ḍammah if the middle letter of the present is ḍammah (يَنْصُرُ، يَكْتُبُ), otherwise kasrah (يَعْمَلُ، يَقْرَأُ); in تَوَاضَعْ the letter after the prefix moves. The book does not give this classification.",
    "ref": "HN p.93-94; Bu p.149-150; Bu p.152 (التمارين 1)"
   },
   {
    "type": "short",
-   "q": "Bu exercise 2 (p.152), adapted: make the command from نَهَضَ and from غَزَا, and say why the hamzah differs.",
+   "q": "Make the command from نَهَضَ and from غَزَا, and say why the hamzah differs.",
    "model_answer": "اِنْهَضْ (from يَنْهَضُ, the third letter has fatḥah, so the hamzah has kasrah) and اُغْزُ (from يَغْزُو, the third letter has ḍammah, so the hamzah has ḍammah).",
-   "explanation": "The command is also built on the dropping of the last letter in غَزَا (the matn writes it as اِغْزُ). This is my adaptation of the exercise by the rule.",
+   "explanation": "The command is also built on the dropping of the last letter in غَزَا (the matn writes it as اِغْزُ). The book does not give these answers; they follow from the rule.",
    "ref": "HN p.93-94; Bu p.149; Bu p.152 (التمارين 2)"
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.151): how is the past passive made for ضَرَبَ?",
+   "q": "How is the past passive made for ضَرَبَ?",
    "choices": [
     "ضَرِبَ",
     "ضُرِبَ",
@@ -83,7 +83,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 3 and question 11 (p.151-152), adapted: past passive or present passive?",
+   "q": "Past passive or present passive?",
    "categories": [
     "past passive",
     "present passive"
@@ -110,12 +110,12 @@
      "category": 0
     }
    ],
-   "explanation": "The past passive has ḍammah at the start and kasrah before the last; the present passive has ḍammah on the letter of the present and fatḥah before the last. This is my analysis.",
+   "explanation": "The past passive has ḍammah at the start and kasrah before the last; the present passive has ḍammah on the letter of the present and fatḥah before the last. The book does not give this classification.",
    "ref": "HN p.94-95; Bu p.149-150; Bu p.151 (questions 8 and 11); Bu p.152 (التمارين 3)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 13 (p.151): which is a form of the past passive of the hollow verb بَاعَ, according to the matn?",
+   "q": "Which is a form of the past passive of the hollow verb بَاعَ, according to the matn?",
    "choices": [
     "بِيعَ",
     "بَيَعَ",

@@ -32,28 +32,27 @@
 وَاعْلَمْ: أَنَّ كُلَّ مَا شُرِطَ فِيهِ العَلَمِيَّةُ، وَهُوَ التَّأْنِيثُ بِالتَّاءِ، وَالمَعْنَوِيُّ، وَالعُجْمَةُ، وَالتَّرْكِيبُ، وَالاسْمُ الَّذِي فِيهِ الأَلِفُ وَالنُّونُ الزَّائِدَتَانِ، أَوْ مَا لَمْ يُشْتَرَطْ فِيهِ ذَلِكَ، وَاجْتَمَعَ مَعَ سَبَبٍ وَاحِدٍ فَقَطْ، وَهُوَ العَلَمُ المَعْدُولُ، وَوَزْنُ الفِعْلِ، إِذَا نُكِّرَ صُرِفَ. أَمَّا فِي القِسْمِ الأَوَّلِ؛ فَلِبَقَائِهِ بِلَا سَبَبٍ. وَأَمَّا فِي القِسْمِ الثَّانِي؛ فَلِبَقَائِهِ عَلَى سَبَبٍ وَاحِدٍ؛ تَقُولُ: «جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ، وَقَامَ عُمَرُ وَعُمَرٌ آخَرُ، وَضَرَبَ أَحْمَدُ وَأَحْمَدٌ آخَرُ». وَكُلُّ مَا لَا يَنْصَرِفُ، إِذَا أُضِيفَ أَوْ دَخَلَهُ اللَّامُ، فَيَدْخُلُهُ الكَسْرَةُ فِي حَالَةِ الجَرِّ، نَحْوَ: «مَرَرْتُ بِأَحْمَدِكُمْ وَبِالأَحْمَدِ».
 
 ## Explanation
-**العُجْمَة (foreign origin).** It requires the word to be a name in the foreign language itself, and either more than three letters (إِبْرَاهِيم، إِسْمَاعِيل) or a triliteral whose middle letter has a vowel (شَتَر). لِجَام is a triptote (not a name in the foreign language); نُوح is a triptote (its middle letter is silent).
+**العُجْمَة (foreign origin).** The word must be a name in the foreign language itself, and either have more than three letters (إِبْرَاهِيم، إِسْمَاعِيل) or be a triliteral whose middle letter has a vowel (شَتَر). لِجَام is a triptote, because it is not a name in the foreign language, and نُوح is a triptote, because its middle letter is silent.
 
-**الجَمْع (plural).** It requires the pattern of the furthest plurals: after the plural's alif, two letters with vowels (مَسَاجِد), or one doubled letter (دَوَابّ), or three letters with the middle silent and not accepting the tā (مَصَابِيح). صَيَاقِلَة and فَرَازِنَة are triptotes, because they accept the tā. This cause alone stands for two: the plural, its permanence, and the impossibility of being pluralised again, as if it had been pluralised twice.
+**الجَمْع (plural).** The word must have the pattern of the furthest plurals. That means that after the plural's alif there are two letters with vowels (مَسَاجِد), or one doubled letter (دَوَابّ), or three letters with the middle one silent, in a word that does not accept the tā (مَصَابِيح). صَيَاقِلَة and فَرَازِنَة are triptotes because they accept the tā. This cause alone stands in for two: the plural, its permanence, and the impossibility of being pluralised again, as if it had already been pluralised twice.
 
-**التَّرْكِيب (compounding).** It requires a proper name with no annexation and no predication: بَعْلَبَكّ. عَبْدُ اللهِ is a triptote (annexation); مَعْدِيكَرِب is a diptote; شَابَ قَرْنَاهَا is fixed (a predication).
+**التَّرْكِيب (compounding).** The word must be a proper name compounded without annexation or predication, such as بَعْلَبَكّ. عَبْدُ اللهِ is a triptote (annexation), مَعْدِيكَرِب is a diptote, and شَابَ قَرْنَاهَا is fixed (predication).
 
-**الأَلِف وَالنُّون الزَّائِدَتَان.** In a noun it requires a proper name: عِمْرَان، عُثْمَان. سَعْدَان, the name of a plant, is a triptote (no proper-nameness). In an adjective it requires that the feminine not be on the pattern فَعْلَانَة: سَكْرَان، عَطْشَان. نَدْمَان is a triptote, since نَدْمَانَة exists.
+**الأَلِف وَالنُّون الزَّائِدَتَان.** In a noun, the word must be a proper name: عِمْرَان، عُثْمَان. سَعْدَان, the name of a plant, is a triptote since it is not a name. In an adjective, the feminine must not be on the pattern فَعْلَانَة: سَكْرَان، عَطْشَان. نَدْمَان is a triptote, because the feminine نَدْمَانَة exists.
 
-**وَزْن الفِعْل (verb's weight).** It must belong to the verb alone, found in a noun only if moved from the verb (ضُرِبَ، شَمَّرَ); or, if not exclusive to the verb, it must begin with one of the present-tense letters (أ ت ي ن) and not take the tā: أَحْمَد، يَشْكُر، تَغْلِب، نَرْجِس. يَعْمَل is a triptote since it accepts the tā (ناقة يَعْمَلَة).
+**وَزْن الفِعْل (the verb's weight).** Either the weight belongs to the verb alone and is found in a noun only if the noun was moved over from the verb (ضُرِبَ، شَمَّرَ). Or, if it is not exclusive to the verb, the word must begin with one of the present-tense letters (أ ت ي ن) and not accept the tā: أَحْمَد، يَشْكُر، تَغْلِب، نَرْجِس. يَعْمَل is a triptote because it accepts the tā.
 
-**Indefinite, annexed, with الـ.** What required proper-nameness (feminine by tā, understood feminine, foreign, compounded, alif-nūn in a noun), when made indefinite, takes ṣarf, since it has no cause left. The same for the proper name with deviation or the verb's weight, when made indefinite, as it is left with one cause. When annexed or given الـ, a diptote takes the kasrah in jarr (بِأَحْمَدِكُمْ، بِالأَحْمَدِ).
+**Indefinite, annexed, with الـ.** Where proper-nameness was a condition (the feminine with the tā, the understood feminine, foreign origin, compounding, and the alif and nūn in a noun), the word takes ṣarf once it is made indefinite, since it is left with no cause. The same holds for the proper name with deviation, and for the verb's weight: made indefinite, each is left with one cause only. When a diptote is annexed or takes الـ, it takes the kasrah in jarr (بِأَحْمَدِكُمْ، بِالأَحْمَدِ).
 
 ## Worked examples
-- جَاءَنِي إِبْرَاهِيمُ، وَرَأَيْتُ إِبْرَاهِيمَ، وَمَرَرْتُ بِإِبْرَاهِيمَ: a diptote (foreign, a name, more than three letters); jarr by the fatḥah. (Parsing is my analysis.)
-- جَاءَنِي مَسَاجِدُ، وَمَرَرْتُ بِمَسَاجِدَ: the pattern of furthest plurals, a diptote.
-- جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ: the first is a name with the tā, a diptote; the second is indefinite and takes tanwīn (the book's example, Bu p.24).
-- ضَرَبَ أَحْمَدُ وَأَحْمَدٌ آخَرُ: the verb's weight and proper-nameness; indefinite, it takes ṣarf.
-- مَرَرْتُ بِأَحْمَدِكُمْ وَبِالأَحْمَدِ: annexed or with الـ, the jarr is a kasrah.
-- Bu exercise (p.26): جَاءَتْ زَيْنَبُ إِلَى المَدْرَسَةِ. زَيْنَبُ is a diptote (understood feminine and proper name; from lesson 06).
-- Bu exercise (p.26): أَنَا عَطْشَانُ. عَطْشَانُ is a diptote: the alif-nūn in an adjective whose feminine is not فَعْلَانَة (the matn's example).
-- Bu exercise (p.26): رَأَيْتُ عَدْنَانَ فِي الصَّفِّ. عَدْنَان is a diptote, a name with the alif-nūn (my analysis).
-
+- إِبْرَاهِيم: a diptote, since it is a foreign name of more than three letters. ^[HN p.19; iʿrāb not given in the book.]
+- مَسَاجِد: the pattern of the furthest plurals, so a diptote. ^[HN p.20.]
+- جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ: the first is a name with the tā, a diptote; the second is indefinite and takes tanwīn. ^[HN p.22; Bu p.24.]
+- ضَرَبَ أَحْمَدُ وَأَحْمَدٌ آخَرُ: the verb's weight plus proper-nameness; made indefinite, it takes ṣarf. ^[HN p.22.]
+- مَرَرْتُ بِأَحْمَدِكُمْ وَبِالأَحْمَدِ: annexed or with الـ, the jarr is a kasrah. ^[HN p.22.]
+- جَاءَتْ زَيْنَبُ إِلَى المَدْرَسَةِ: زَيْنَبُ is a diptote (an understood feminine and a proper name, as in lesson 06). ^[Bu p.26, exercise 2(أ); iʿrāb not given in the book.]
+- أَنَا عَطْشَانُ: عَطْشَانُ is a diptote, with the alif and nūn in an adjective whose feminine is not on فَعْلَانَة. ^[Bu p.26, exercise 2(د); iʿrāb not given in the book.]
+- رَأَيْتُ عَدْنَانَ فِي الصَّفِّ: عَدْنَان is a diptote, a name with the alif and nūn. ^[Bu p.26, exercise 2(ج); iʿrāb not given in the book.]
 ## Common confusions
 - **Each cause has its condition.** The foreign cause needs a name in the foreign tongue; the plural cause needs the pattern of furthest plurals; the alif-nūn in a noun needs proper-nameness.
 - **A diptote can become a triptote.** Made indefinite, طَلْحَة and أَحْمَد take tanwīn; the matn does not say the rest changes.
@@ -61,13 +60,13 @@
 - **Verb's weight needs more than shape.** يَعْمَل looks like a verb, but it accepts the tā, so it is a triptote.
 
 ## From the ḥāshiyah
-- **"وَتَجْتَمِع مَعَ غَيْرِ الوَصْف".** The adjective names an indefinite thing and a proper name names a specific one; they are opposites, so they cannot be in one place (Ḥ p.26, note 1).
-- **"بِلَا إِضَافَة".** Annexation moves the first term under the rules of the second term, so it cannot carry a cause of its own; the note applies the same to predication, as such names belong to the fixed (Ḥ p.27, note 4).
-- **"شَمَّر" and "ضُرِبَ".** The first is the active past with doubling, the second the passive past; both weights belong only to verbs. As a man's name they are diptote (name and verb's weight); as a woman's name the verb's weight alone is not enough (Ḥ p.28, note 5).
-- **"يَدْخُلُهُ الكَسْرَة".** The annex and الـ are marks of the noun; they strengthen its noun side, move it from the verb and weaken the verb-likeness (Ḥ p.29, entry on "يَدْخُلُهُ الكَسْرَة").
+- **"وَتَجْتَمِع مَعَ غَيْرِ الوَصْف".** The adjective names an indefinite thing and a proper name names a specific one; they are opposites, so they cannot be in one place. ^[Ḥ p.26, note 1.]
+- **"بِلَا إِضَافَة".** Annexation moves the first term under the rules of the second term, so it cannot carry a cause of its own; the note applies the same to predication, as such names belong to the fixed. ^[Ḥ p.27, note 4.]
+- **"شَمَّر" and "ضُرِبَ".** The first is the active past with doubling, the second the passive past; both weights belong only to verbs. As a man's name they are diptote (name and verb's weight); as a woman's name the verb's weight alone is not enough. ^[Ḥ p.28, note 5.]
+- **"يَدْخُلُهُ الكَسْرَة".** The annex and الـ are marks of the noun; they strengthen its noun side, move it from the verb and weaken the verb-likeness. ^[Ḥ p.29, entry on "يَدْخُلُهُ الكَسْرَة".]
 
 ## Khulāṣah
-الاسْمُ المُعْرَبُ عَلَى نَوْعَيْنِ: ١- مُنْصَرِفٌ: وَهُوَ مَا لَيْسَ فِيهِ سَبَبَانِ مِنْ أَسْبَابِ مَنْعِ الصَّرْفِ التِّسْعَةِ أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَهُمَا، وَتَدْخُلُهُ الحَرَكَاتُ الثَّلَاثُ وَالتَّنْوِينُ. ٢- غَيْرُ مُنْصَرِفٍ: وَهُوَ الَّذِي اجْتَمَعَ فِيهِ سَبَبَانِ مِنَ الأَسْبَابِ التِّسْعَةِ، أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَ السَّبَبَيْنِ، وَلَا تَدْخُلُهُ الكَسْرَةُ وَلَا التَّنْوِينُ. الأَسْبَابُ التِّسْعَةُ لِمَنْعِ الصَّرْفِ: ١- العَدْلُ ٢- الوَصْفُ ٣- التَّأْنِيثُ ٤- المَعْرِفَةُ ٥- العُجْمَةُ ٦- الجَمْعُ ٧- التَّرْكِيبُ ٨- الأَلِفُ وَالنُّونُ الزَّائِدَتَانِ ٩- وَزْنُ الفِعْلِ. (Bu p.25)
+الاسْمُ المُعْرَبُ عَلَى نَوْعَيْنِ: ١- مُنْصَرِفٌ: وَهُوَ مَا لَيْسَ فِيهِ سَبَبَانِ مِنْ أَسْبَابِ مَنْعِ الصَّرْفِ التِّسْعَةِ أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَهُمَا، وَتَدْخُلُهُ الحَرَكَاتُ الثَّلَاثُ وَالتَّنْوِينُ. ٢- غَيْرُ مُنْصَرِفٍ: وَهُوَ الَّذِي اجْتَمَعَ فِيهِ سَبَبَانِ مِنَ الأَسْبَابِ التِّسْعَةِ، أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَ السَّبَبَيْنِ، وَلَا تَدْخُلُهُ الكَسْرَةُ وَلَا التَّنْوِينُ. الأَسْبَابُ التِّسْعَةُ لِمَنْعِ الصَّرْفِ: ١- العَدْلُ ٢- الوَصْفُ ٣- التَّأْنِيثُ ٤- المَعْرِفَةُ ٥- العُجْمَةُ ٦- الجَمْعُ ٧- التَّرْكِيبُ ٨- الأَلِفُ وَالنُّونُ الزَّائِدَتَانِ ٩- وَزْنُ الفِعْلِ. ^[Bu p.25.]
 
 ## Check yourself
 :::question
@@ -77,7 +76,7 @@ Its middle letter is silent, and a triliteral foreign name blocks ṣarf only wh
 :::
 
 :::question
-What happens to طَلْحَة and أَحْمَد when they are made indefinite (جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ)? (Bu p.26, questions 8-9)
+What happens to طَلْحَة and أَحْمَد when they are made indefinite (جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ)? ^[Bu p.26, questions 8-9]
 
 They take ṣarf (tanwīn): the first has no cause left, the second keeps only one.
 :::

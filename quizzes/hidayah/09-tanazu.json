@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.36): what is meant by tanāzuʿ al-fiʿlayn?",
+   "q": "What is meant by تَنَازُع الفِعْلَيْنِ (the conflict of two verbs)?",
    "model_answer": "That two verbs conflict over an overt noun after them, each verb wanting to govern that noun.",
    "explanation": "From the khulāṣah: أَنْ يَتَنَازَعَا فِي اسْمٍ ظَاهِرٍ بَعْدَهُمَا بِأَنْ يُرِيدَ كُلُّ وَاحِدٍ مِنَ الفِعْلَيْنِ أَنْ يَعْمَلَ فِي ذَلِكَ الاسْمِ.",
    "ref": "Bu p.32; Bu p.35; Bu p.36 (question 1)"
   },
   {
    "type": "classify",
-   "q": "Bu question 2 (p.36): place each example under its form of tanāzuʿ:",
+   "q": "Place each example under its form of the conflict of two verbs:",
    "categories": [
     "Over the doer only",
     "Over the object only",
@@ -25,11 +25,11 @@
     {"text": "ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ", "category": 3}
    ],
    "explanation": "The book's four examples, in order.",
-   "ref": "HN p.25; Bu p.32; Bu p.35"
+   "ref": "HN p.25; Bu p.32; Bu p.35; Bu p.36 (question 2)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.36): which verb do the Basrans choose to let work?",
+   "q": "Which verb do the Basrans choose to let work?",
    "choices": ["The first, for precedence", "The second, for nearness", "Both together", "Neither"],
    "answer": 1,
    "explanation": "The Basrans choose the second verb for nearness and adjacency; the Kufans choose the first for precedence and entitlement.",
@@ -37,28 +37,28 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 3 (p.36): in all four forms it is permitted to let the first verb work or the second.",
+   "q": "In all four forms it is permitted to let the first verb work or the second.",
    "answer": true,
    "explanation": "The matn states permission for both in all four forms; al-Farrāʾ disagrees in forms 1 and 3 and holds that only the first may work (Ḥ p.34).",
    "ref": "Bu p.32; Bu p.36 (questions 3-4); Ḥ p.34"
   },
   {
    "type": "short",
-   "q": "Bu question 4 (p.36): what is al-Farrāʾ's objection, and what is his proof?",
+   "q": "What is al-Farrāʾ's objection, and what is his proof?",
    "model_answer": "In the first and third forms he allows only the first verb to work. His proof: working the second verb forces either deleting the first verb's doer or a pronoun before its noun, and both are forbidden.",
    "explanation": "From the matn and Ḥ p.35 note 1.",
    "ref": "Bu p.32; Bu p.36 (question 4); Ḥ p.34-35"
   },
   {
    "type": "short",
-   "q": "Bu exercise 1(د) (p.36): which noun is disputed in أَطْعَمَنِي وَسَقَانِي زَيْدٌ, and for what role?",
+   "q": "Which noun is disputed in أَطْعَمَنِي وَسَقَانِي زَيْدٌ, and for what role?",
    "model_answer": "زَيْدٌ, wanted as doer by both verbs (form 1).",
-   "explanation": "Both أَطْعَمَنِي and سَقَانِي need a doer, and only زَيْدٌ stands after them. (My analysis.)",
+   "explanation": "Both أَطْعَمَنِي and سَقَانِي need a doer, and only زَيْدٌ stands after them. The book does not give the iʿrāb.",
    "ref": "Bu p.36 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3(ب) (p.36): أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ is which form?",
+   "q": "أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ is which form?",
    "choices": [
     "Over the doer only",
     "Over the object only",
@@ -66,7 +66,7 @@
     "First verb wants the object, second the doer"
    ],
    "answer": 3,
-   "explanation": "أَكْرَمْتُ looks for an object and ضَرَبَنِي for a doer, which is the reverse form (form 4). (My analysis.)",
+   "explanation": "أَكْرَمْتُ looks for an object and ضَرَبَنِي for a doer, which is the reverse form (form 4). The book does not give the iʿrāb.",
    "ref": "Bu p.36 (التمارين 3)"
   },
   {

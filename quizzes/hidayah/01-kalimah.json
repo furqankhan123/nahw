@@ -110,17 +110,17 @@
   },
   {
    "type": "short",
-   "q": "Bu question 3: mention the benefit (فَائِدَة) of علم النحو.",
+   "q": "What is the benefit (فَائِدَة) of علم النحو?",
    "model_answer": "Guarding the mind against error in speech (الخَطَأ فِي الكَلَام).",
    "explanation": "From the Bu خلاصة.",
-   "ref": "Bu p.7 (question 3); Bu p.6"
+   "ref": "Bu p.7, question 3; Bu p.6"
   },
   {
    "type": "short",
-   "q": "Bu question 4: define الكَلِمَة and state its kinds.",
+   "q": "Define الكَلِمَة and state its kinds.",
    "model_answer": "An utterance set for one meaning; it has three kinds: اسْم، فِعْل، حَرْف.",
    "explanation": "Combine the definition with the division.",
-   "ref": "Bu p.7 (question 4)"
+   "ref": "Bu p.7 question 4"
   }
  ]
 }

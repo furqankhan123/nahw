@@ -28,52 +28,49 @@
 **الفِعْل:** وَحَدُّ الفِعْلِ: أَنَّهُ كَلِمَةٌ تَدُلُّ عَلَى مَعْنًى فِي نَفْسِهَا مُقْتَرِنَةٌ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ، كَـ«ضَرَبَ، يَضْرِبُ، اِضْرِبْ». وَعَلَامَتُهُ: أَنْ يَصِحَّ الإِخْبَارُ بِهِ لَا عَنْهُ، وَدُخُولُ «قَدْ، وَالسِّينِ، وَسَوْفَ، وَالجَزْمِ»، نَحْوَ: «قَدْ ضَرَبَ، وَسَيَضْرِبُ، وَسَوْفَ يَضْرِبُ، وَلَمْ يَضْرِبْ». وَالتَّصْرِيفُ إِلَى المَاضِي وَالمُضَارِعِ، وَكَوْنُهُ أَمْرًا وَنَهْيًا، وَاتِّصَالُ الضَّمَائِرِ البَارِزَةِ المَرْفُوعَةِ، نَحْوَ: «ضَرَبْتُ»، وَتَاءِ التَّأْنِيثِ السَّاكِنَةِ، نَحْوَ: «ضَرَبَتْ»، وَنُونَيِ التَّأْكِيدِ (أَيِ الثَّقِيلَةِ وَالخَفِيفَةِ)، نَحْوَ: «اِضْرِبَنَّ، اِضْرِبَنْ»؛ فَإِنَّ كُلَّ هَذِهِ مِنْ خَوَاصِّ الفِعْلِ. وَمَعْنَى الإِخْبَارِ بِهِ: أَنْ يَكُونَ مَحْكُومًا بِهِ كَالخَبَرِ. وَيُسَمَّى فِعْلًا بِاسْمِ أَصْلِهِ وَهُوَ المَصْدَرُ؛ لِأَنَّ المَصْدَرَ هُوَ فِعْلُ الفَاعِلِ حَقِيقَةً.
 
 ## Explanation
-Lesson 01 divided words by two questions. This lesson defines the two kinds that have an independent meaning.
+The previous lesson divided words by two questions. This lesson defines the two kinds that have a meaning of their own, and gives the marks by which each is recognised.
 
-**الاسْم.** A noun is a word with an independent meaning not tied to one of the three times: past, present, future. رَجُل and عَلَم are given as examples. A noun is recognised by its marks:
+**الاسْم.** A noun is a word that has a meaning of its own, not tied to any of the three times: past, present and future. رَجُل and عَلَم are the book's examples. A noun is recognised by any of these marks:
 
-1. It can be predicated **about and with**: زَيْدٌ قَائِمٌ (زَيْدٌ is spoken about, قَائِمٌ is said of him; both are nouns).
+1. It can be spoken about and can also be used to say something: زَيْدٌ قَائِمٌ.
 2. الإِضَافَة: غُلَامُ زَيْدٍ.
 3. لَام التَّعْرِيف: الرَّجُل.
 4. الجَرّ and التَّنْوِين: بِزَيْدٍ.
-5. التَّثْنِيَة (dual): رَجُلَانِ.
-6. الجَمْع (plural) and النَّعْت (adjective): رَجُلٌ عَالِمٌ.
-7. التَّصْغِير (diminutive): رُجَيْلٌ.
-8. النِّدَاء (vocative): يَا زَيْدُ.
+5. التَّثْنِيَة (the dual): رَجُلَانِ.
+6. الجَمْع (the plural) and النَّعْت (the adjective): رَجُلٌ عَالِمٌ.
+7. التَّصْغِير (the diminutive): رُجَيْلٌ.
+8. النِّدَاء (the vocative): يَا زَيْدُ.
 
-"Predicated about" means being the one judged: a فَاعِل, a مَفْعُول مَا لَمْ يُسَمَّ فَاعِلُهُ, or a مُبْتَدَأ. The name اسْم comes from سُمُوّ (loftiness): it is above its two partners the verb and the particle; it does not come from وَسْم (a mark on the meaning).
+To be spoken about means to be the one the statement is made on, whether as a فَاعِل, a مَفْعُول مَا لَمْ يُسَمَّ فَاعِلُهُ or a مُبْتَدَأ. The name اسْم comes from سُمُوّ (loftiness): the noun is above its two partners, the verb and the particle. It does not come from وَسْم, a mark on the meaning.
 
-**الفِعْل.** A verb is a word with an independent meaning tied to a time of that meaning: ضَرَبَ (past), يَضْرِبُ (present/future), اِضْرِبْ (command). Its marks:
+**الفِعْل.** A verb is a word that has a meaning of its own, tied to one of the three times: ضَرَبَ (past), يَضْرِبُ (present or future) and اِضْرِبْ (command). Its marks:
 
-1. It can be predicated **with** but never **about**.
-2. قَدْ, السِّين, سَوْفَ, الجَزْم: قَدْ ضَرَبَ، سَيَضْرِبُ، سَوْفَ يَضْرِبُ، لَمْ يَضْرِبْ.
-3. التَّصْرِيف into past and present, and being a command or prohibition.
-4. Attachment of the overt nominative pronouns (ضَرَبْتُ), the silent feminine tā (ضَرَبَتْ), and the two nuns of emphasis, heavy and light (اِضْرِبَنَّ، اِضْرِبَنْ).
+1. It can be used to say something, but never be spoken about.
+2. قَدْ, السِّين, سَوْفَ and الجَزْم may precede it: قَدْ ضَرَبَ، سَيَضْرِبُ، سَوْفَ يَضْرِبُ، لَمْ يَضْرِبْ.
+3. It is conjugated into the past and the present, and can be a command or a prohibition.
+4. The overt nominative pronouns attach to it (ضَرَبْتُ), as does the silent feminine tā (ضَرَبَتْ) and the two nuns of emphasis, heavy and light (اِضْرِبَنَّ، اِضْرِبَنْ).
 
-"Predicated with" means being the judgement itself, like the predicate. The verb is called فِعْل after its source, the مَصْدَر (verbal noun), since the مَصْدَر is the doer's act in reality.
+To be used to say something means to be the statement itself, like a predicate. The verb takes its name فِعْل from its source, the مَصْدَر (verbal noun), because the مَصْدَر is, in reality, the doer's act.
 
 ## Worked examples
-The book gives no iʿrāb for these examples; each is classified by its mark.
-- زَيْدٌ قَائِمٌ: both words are nouns (each is predicated about or with).
+- زَيْدٌ قَائِمٌ: both words are nouns, since each can be spoken about or used to say something.
 - غُلَامُ زَيْدٍ: غُلَامُ takes الإِضَافَة, so it is a noun; زَيْدٍ carries الجَرّ.
 - بِزَيْدٍ: the kasrah and tanwīn on زَيْدٍ show a noun.
 - قَدْ ضَرَبَ، سَيَضْرِبُ، سَوْفَ يَضْرِبُ، لَمْ يَضْرِبْ: each verb is marked by the particle before it.
-- ضَرَبْتُ، ضَرَبَتْ، اِضْرِبَنَّ: pronoun, silent tā, and nūn of emphasis show a verb.
-
+- ضَرَبْتُ، ضَرَبَتْ، اِضْرِبَنَّ: the pronoun, the silent tā and the nūn of emphasis show a verb. ^[HN pp.8-10; the book gives no iʿrāb for these examples.]
 ## Common confusions
 - **"About" versus "with".** A noun can be both; a verb is only ever the thing said (with). A particle is neither.
 - **A mark need not appear on every noun.** The marks are checks: one is enough to show the kind.
 - **Time is part of the verb's meaning**, not just a sign: رَجُل and ضَرَبَ both have independent meaning, but only ضَرَبَ is tied to a time.
 
 ## From the ḥāshiyah
-- **"غَيْرِ مُقْتَرِنٍ" and verb-nouns.** The non-attachment of time is by the first placing (الوَضْع الأَوَّل); so verb-nouns (أَسْمَاءُ الأَفْعَالِ) enter the noun definition. And كَادَ وَعَسَى وَنِعْمَ وَبِئْسَ, though their time is lost by the second placing, are verbs by the first (Ḥ p.9).
-- **Why الـ cannot enter a verb.** لَام التَّعْرِيف gives definiteness, and its object must be indefinite and able to benefit the listener; the jarr and tanwīn belong to the noun because jarr is the effect of a particle of jarr, and tanwīn cuts off what follows it, so the verb cannot take them (Ḥ p.9).
-- **Why dual, plural, diminutive are marks of the noun.** They belong to meanings, and the verb denotes a bare quiddity free of fewness or abundance; so the verb is not dualled or pluralised, just as the verbal noun is neither (Ḥ p.9).
-- **Why قَدْ and the jazm mark the verb.** قَدْ is used for the verb's occurrence with nearness, expectation, or lessening; the jazm is the negation or command effect that can only come with a verb (e.g. لَمْ، لَمَّا، لَامُ الأَمْرِ، لَا النَّاهِيَة، the conditional particles) (Ḥ p.10).
+- **"غَيْرِ مُقْتَرِنٍ" and verb-nouns.** The non-attachment of time is by the first placing (الوَضْع الأَوَّل); so verb-nouns (أَسْمَاءُ الأَفْعَالِ) enter the noun definition. And كَادَ وَعَسَى وَنِعْمَ وَبِئْسَ, though their time is lost by the second placing, are verbs by the first. ^[Ḥ p.9.]
+- **Why الـ cannot enter a verb.** لَام التَّعْرِيف gives definiteness, and its object must be indefinite and able to benefit the listener; the jarr and tanwīn belong to the noun because jarr is the effect of a particle of jarr, and tanwīn cuts off what follows it, so the verb cannot take them. ^[Ḥ p.9.]
+- **Why dual, plural, diminutive are marks of the noun.** They belong to meanings, and the verb denotes a bare quiddity free of fewness or abundance; so the verb is not dualled or pluralised, just as the verbal noun is neither. ^[Ḥ p.9.]
+- **Why قَدْ and the jazm mark the verb.** قَدْ is used for the verb's occurrence with nearness, expectation, or lessening; the jazm is the negation or command effect that can only come with a verb (e.g. لَمْ، لَمَّا، لَامُ الأَمْرِ، لَا النَّاهِيَة، the conditional particles). ^[Ḥ p.10.]
 
 ## Khulāṣah
-Dars 2 has no separate خلاصة in Bu. The single الخلاصة that sums the kinds (printed p.11) reads:
-اسْمٌ: وَهُوَ مَا دَلَّ عَلَى مَعْنًى مُسْتَقِلٍّ مِنْ غَيْرِ اقْتِرَانٍ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ. وَفِعْلٌ: وَهُوَ مَا دَلَّ عَلَى مَعْنًى مُسْتَقِلٍّ مَعَ اقْتِرَانِهِ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ. (Bu p.11)
+اسْمٌ: وَهُوَ مَا دَلَّ عَلَى مَعْنًى مُسْتَقِلٍّ مِنْ غَيْرِ اقْتِرَانٍ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ. وَفِعْلٌ: وَهُوَ مَا دَلَّ عَلَى مَعْنًى مُسْتَقِلٍّ مَعَ اقْتِرَانِهِ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ. ^[No khulāṣah is printed in this dars; this one is from Bu p.11 (next dars).]
 
 ## Check yourself
 :::question

@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 1 (p.25): what is the condition of foreign origin (العُجْمَة)?",
+   "q": "What is the condition of foreign origin (العُجْمَة)?",
    "choices": [
     "A name in the foreign language, with more than three letters or a triliteral with a vowelled middle",
     "Any foreign word",
@@ -13,11 +13,11 @@
    ],
    "answer": 0,
    "explanation": "Examples: إِبْرَاهِيم, شَتَر; لِجَام is not a name in the foreign language, and نُوح has a silent middle letter.",
-   "ref": "Bu p.25 (questions 1-2); HN p.19-20"
+   "ref": "Bu p.25, questions 1-2; HN p.19-20"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 3 (p.26), my analysis: classify by status:",
+   "q": "Classify by status:",
    "categories": [
     "مُنْصَرِف",
     "غَيْر مُنْصَرِف"
@@ -58,21 +58,21 @@
   },
   {
    "type": "short",
-   "q": "Bu question 5 (p.25): if the compounding is by annexation or predication, does it block ṣarf? Give an example.",
+   "q": "If the compounding is by annexation or predication, does it block ṣarf? Give an example.",
    "model_answer": "No. عَبْدُ اللهِ (annexation) is a triptote; شَابَ قَرْنَاهَا (predication) is fixed. Only a name compounded without either, like مَعْدِيكَرِب or بَعْلَبَكّ, is a diptote.",
    "explanation": "From the matn.",
-   "ref": "Bu p.25 (question 5); HN p.21"
+   "ref": "Bu p.25, question 5; HN p.21"
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.25): what conditions must the alif and nūn meet to block ṣarf, in a noun and in an adjective?",
+   "q": "What conditions must the alif and nūn meet to block ṣarf, in a noun and in an adjective?",
    "model_answer": "In a noun the word must be a proper name (عِمْرَان، عُثْمَان; سَعْدَان is a triptote). In an adjective the feminine must not be on فَعْلَانَة (سَكْرَان، عَطْشَان; نَدْمَان is a triptote).",
    "explanation": "From the matn.",
-   "ref": "Bu p.25 (question 6); HN p.21"
+   "ref": "Bu p.25, question 6; HN p.21"
   },
   {
    "type": "mcq",
-   "q": "Bu question 7 (p.26): which is a condition of the verb's weight if it is not exclusive to the verb?",
+   "q": "Which is a condition of the verb's weight if it is not exclusive to the verb?",
    "choices": [
     "It begins with one of the letters أ ت ي ن and does not take the tā",
     "It ends in alif",
@@ -81,14 +81,14 @@
    ],
    "answer": 0,
    "explanation": "أَحْمَد، يَشْكُر، تَغْلِب، نَرْجِس; يَعْمَل is a triptote since it accepts the tā.",
-   "ref": "Bu p.26 (question 7); HN p.21-22"
+   "ref": "Bu p.26, question 7; HN p.21-22"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 8-9 (p.26): a name that was blocked because of proper-nameness takes ṣarf when it is made indefinite.",
+   "q": "A name that was blocked because of proper-nameness takes ṣarf when it is made indefinite.",
    "answer": true,
    "explanation": "E.g. جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ.",
-   "ref": "Bu p.26 (questions 8-9); HN p.22"
+   "ref": "Bu p.26, questions 8-9; HN p.22"
   },
   {
    "type": "mcq",

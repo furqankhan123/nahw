@@ -4,21 +4,21 @@
  "items": [
   {
    "type": "truefalse",
-   "q": "Bu question 3 (p.117): the number is mentioned together with the specifier in one and two.",
+   "q": "The number is mentioned together with the specifier in one and two.",
    "answer": false,
    "explanation": "The specifier itself shows the quantity for one and two (عِنْدِي رَجُلٌ وَرَجُلَانِ), so the number is not repeated.",
    "ref": "HN p.71-72; Bu p.116; Bu p.117 (question 3)"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 1 (p.117): مِائَة and أَلْف take different forms for masculine and feminine.",
+   "q": "مِائَة and أَلْف take different forms for masculine and feminine.",
    "answer": false,
    "explanation": "They are used without distinction: مِائَةُ رَجُلٍ and مِائَةُ امْرَأَةٍ, أَلْفُ رَجُلٍ and أَلْفُ امْرَأَةٍ.",
    "ref": "HN p.71; Bu p.116; Bu p.117 (question 1)"
   },
   {
    "type": "classify",
-   "q": "Bu question 5 (p.118) and the Khulāṣah (p.117), adapted: what is the form of the specifier?",
+   "q": "What is the form of the specifier?",
    "categories": [
     "Plural in jarr",
     "Singular in naṣb",
@@ -59,14 +59,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 4 (p.118): what is the form of the specifier after مِائَة? Give an example.",
+   "q": "What is the form of the specifier after مِائَة? Give an example.",
    "model_answer": "A singular in jarr, for example مِائَةُ رَجُلٍ; and three hundred is ثَلَاثُ مِائَةٍ, with the singular مِائَةٍ.",
    "explanation": "The matn: مَخْفُوضًا مُفْرَدًا، تَقُولُ: «ثَلَاثُ مِائَةٍ» وَ«تِسْعُ مِائَةٍ».",
    "ref": "HN p.72-73; Bu p.116-117; Bu p.118 (question 4)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.117): in which order are the parts of a large number said?",
+   "q": "In which order are the parts of a large number said?",
    "choices": [
     "Tens, units, hundreds, thousands",
     "Thousands, hundreds, units, tens",
@@ -79,7 +79,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3(ب) (p.118), adapted: which specifier fits «سَلَّمْتُ عَلَى أَحَدَ عَشَرَ ...»?",
+   "q": "Which specifier fits «سَلَّمْتُ عَلَى أَحَدَ عَشَرَ ...»?",
    "choices": [
     "رَجُلًا",
     "رِجَالٍ",
@@ -92,7 +92,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3(هـ) (p.118), adapted: which specifier fits «شَاهَدْتُ أَلْفَيْ ...»?",
+   "q": "Which specifier fits «شَاهَدْتُ أَلْفَيْ ...»?",
    "choices": [
     "رَجُلٍ",
     "رِجَالٍ",
@@ -105,7 +105,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 4(هـ) (p.118): in ﴿رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا﴾, what is كَوْكَبًا?",
+   "q": "In ﴿رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا﴾, what is كَوْكَبًا?",
    "choices": [
     "The specifier, in naṣb",
     "The subject, in rafʿ",

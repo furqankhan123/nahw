@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.171), adapted: which use of بِ or لِ is it?",
+   "q": "Which use of بِ or لِ is it?",
    "categories": [
     "carrying across (بِ)",
     "accompaniment (بِ)",
@@ -34,12 +34,12 @@
      "category": 4
     }
    ],
-   "explanation": "The book's examples of each use are ذَهَبْتُ بِزَيْدٍ, اشْتَرَيْتُ الفَرَسَ بِسَرْجِهِ, هَلْ زَيْدٌ بِقَائِمٍ؟, كَتَبْتُ بِالقَلَمِ and ضَرَبْتُهُ لِلتَّأْدِيبِ. My analysis.",
+   "explanation": "The book's examples of each use are ذَهَبْتُ بِزَيْدٍ, اشْتَرَيْتُ الفَرَسَ بِسَرْجِهِ, هَلْ زَيْدٌ بِقَائِمٍ؟, كَتَبْتُ بِالقَلَمِ and ضَرَبْتُهُ لِلتَّأْدِيبِ.",
    "ref": "HN p.105-106; Bu p.168; Bu p.171 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 6 (p.170): for what meaning is رُبَّ used?",
+   "q": "For what meaning is رُبَّ used?",
    "choices": [
     "Plenty",
     "Fewness",
@@ -72,14 +72,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 7 (p.170), adapted: when does رُبَّ enter a sentence, and what must the sentence have?",
+   "q": "When does رُبَّ enter a sentence, and what must the sentence have?",
    "model_answer": "When the restraining مَا joins it (رُبَّمَا قَامَ زَيْدٌ، رُبَّمَا زَيْدٌ قَائِمٌ). It needs a past verb, which is often deleted (رُبَّ رَجُلٍ أَكْرَمَنِي, with لَقِيتُهُ understood).",
    "explanation": "The matn: «وَلَا بُدَّ لَهَا مِنْ فِعْلٍ مَاضٍ ... وَيُحْذَفُ ذَلِكَ الفِعْلُ غَالِبًا».",
    "ref": "HN p.107; Bu p.169; Bu p.170 (question 7)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.170): which pair gives uses of اللَّام from the matn?",
+   "q": "Which pair gives uses of اللَّام from the matn?",
    "choices": [
     "Specification and the reason",
     "Adhesion and exchange",
@@ -92,9 +92,9 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu exercise 2 (p.171), adapted: «لِلَّهِ مَاذَا فَعَلْتَ» has a lām in the sense of the oath-wāw, for wonder.",
+   "q": "«لِلَّهِ مَاذَا فَعَلْتَ» has a lām in the sense of the oath-wāw, for wonder.",
    "answer": true,
-   "explanation": "The matn gives the lām «بِمَعْنَى الوَاوِ فِي القَسَمِ لِلتَّعَجُّبِ» (the line of the Hudhalī begins with لِلَّهِ). My analysis.",
+   "explanation": "The matn gives the lām «بِمَعْنَى الوَاوِ فِي القَسَمِ لِلتَّعَجُّبِ» (the line of the Hudhalī begins with لِلَّهِ).",
    "ref": "HN p.106; Bu p.169; Bu p.171 (التمارين 1)"
   },
   {

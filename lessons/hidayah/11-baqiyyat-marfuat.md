@@ -24,59 +24,57 @@
 ## Matn
 **القِسْمُ الخَامِسُ: خَبَرُ إِنَّ وَأَخَوَاتِهَا:** وَهِيَ: «أَنَّ، وَكَأَنَّ، وَلَكِنَّ، وَلَيْتَ، وَلَعَلَّ». فَهَذِهِ الحُرُوفُ تَدْخُلُ عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَنْصِبُ المُبْتَدَأَ، وَيُسَمَّى اسْمَ إِنَّ، وَتَرْفَعُ الخَبَرَ، وَيُسَمَّى خَبَرَ إِنَّ، فَخَبَرُ إِنَّ هُوَ المُسْنَدُ بَعْدَ دُخُولِهَا، نَحْوُ: «إِنَّ زَيْدًا قَائِمٌ». وَحُكْمُهُ فِي كَوْنِهِ مُفْرَدًا أَوْ جُمْلَةً، مَعْرِفَةً أَوْ نَكِرَةً، كَحُكْمِ خَبَرِ المُبْتَدَأِ. وَلَا يَجُوزُ تَقْدِيمُ أَخْبَارِهَا عَلَى أَسْمَائِهَا إِلَّا إِذَا كَانَ ظَرْفًا، نَحْوُ: «إِنَّ فِي الدَّارِ زَيْدًا»؛ لِمَجَالِ التَّوَسُّعِ فِي الظُّرُوفِ.
 
-**القِسْمُ السَّادِسُ: اسْمُ كَانَ وَأَخَوَاتِهَا:** (the book numbers sixteen:) ١- صَارَ، ٢- أَصْبَحَ، ٣- أَمْسَى، ٤- أَضْحَى، ٥- ظَلَّ، ٦- بَاتَ، ٧- آضَ، ٨- عَادَ، ٩- غَدَا، ١٠- رَاحَ، ١١- مَازَالَ، ١٢- مَابَرِحَ، ١٣- مَافَتِئَ، ١٤- مَا انْفَكَّ، ١٥- مَادَامَ، ١٦- لَيْسَ. فَهَذِهِ الأَفْعَالُ النَّاقِصَةُ تَدْخُلُ أَيْضًا عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَرْفَعُ المُبْتَدَأَ، وَيُسَمَّى اسْمَ كَانَ، وَتَنْصِبُ الخَبَرَ، وَيُسَمَّى خَبَرَ كَانَ، فَاسْمُ كَانَ هُوَ المُسْنَدُ إِلَيْهِ بَعْدَ دُخُولِهَا، نَحْوُ: «كَانَ زَيْدٌ قَائِمًا». وَيَجُوزُ فِي الكُلِّ تَقْدِيمُ أَخْبَارِهَا عَلَى أَسْمَائِهَا (لِقُوَّتِهَا فِي العَمَلِ)، نَحْوُ: «كَانَ قَائِمًا زَيْدٌ»، وَيَجُوزُ تَقْدِيمُ أَخْبَارِهَا عَلَى نَفْسِ الأَفْعَالِ أَيْضًا مِنْ كَانَ إِلَى رَاحَ، نَحْوُ: «قَائِمًا كَانَ زَيْدٌ»، وَلَا يَجُوزُ ذَلِكَ فِيمَا أَوَّلُهُ «مَا»، فَلَا يُقَالُ: «قَائِمًا مَا زَالَ زَيْدٌ»، وَفِي لَيْسَ خِلَافٌ. وَبَاقِي الكَلَامِ فِي هَذِهِ الأَفْعَالِ يَجِيءُ فِي القِسْمِ الثَّانِي إِنْ شَاءَ اللهُ تَعَالَى.
+**القِسْمُ السَّادِسُ: اسْمُ كَانَ وَأَخَوَاتِهَا:** ^[The book numbers sixteen.] ١- صَارَ، ٢- أَصْبَحَ، ٣- أَمْسَى، ٤- أَضْحَى، ٥- ظَلَّ، ٦- بَاتَ، ٧- آضَ، ٨- عَادَ، ٩- غَدَا، ١٠- رَاحَ، ١١- مَازَالَ، ١٢- مَابَرِحَ، ١٣- مَافَتِئَ، ١٤- مَا انْفَكَّ، ١٥- مَادَامَ، ١٦- لَيْسَ. فَهَذِهِ الأَفْعَالُ النَّاقِصَةُ تَدْخُلُ أَيْضًا عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَرْفَعُ المُبْتَدَأَ، وَيُسَمَّى اسْمَ كَانَ، وَتَنْصِبُ الخَبَرَ، وَيُسَمَّى خَبَرَ كَانَ، فَاسْمُ كَانَ هُوَ المُسْنَدُ إِلَيْهِ بَعْدَ دُخُولِهَا، نَحْوُ: «كَانَ زَيْدٌ قَائِمًا». وَيَجُوزُ فِي الكُلِّ تَقْدِيمُ أَخْبَارِهَا عَلَى أَسْمَائِهَا (لِقُوَّتِهَا فِي العَمَلِ) ^[Parenthesised in Bu.]، نَحْوُ: «كَانَ قَائِمًا زَيْدٌ»، وَيَجُوزُ تَقْدِيمُ أَخْبَارِهَا عَلَى نَفْسِ الأَفْعَالِ أَيْضًا مِنْ كَانَ إِلَى رَاحَ ^[Printed this way in Bu p.41-42, read from the page image; the HN digest words it «فِي التِّسْعَةِ الأُوَلِ».]، نَحْوُ: «قَائِمًا كَانَ زَيْدٌ»، وَلَا يَجُوزُ ذَلِكَ فِيمَا أَوَّلُهُ «مَا»، فَلَا يُقَالُ: «قَائِمًا مَا زَالَ زَيْدٌ»، وَفِي لَيْسَ خِلَافٌ. وَبَاقِي الكَلَامِ فِي هَذِهِ الأَفْعَالِ يَجِيءُ فِي القِسْمِ الثَّانِي إِنْ شَاءَ اللهُ تَعَالَى.
 
 **القِسْمُ السَّابِعُ: اسْمُ مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ:** هُوَ المُسْنَدُ إِلَيْهِ بَعْدَ دُخُولِهِمَا، نَحْوُ: «مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ أَفْضَلَ مِنْكَ»، وَيَدْخُلُ «مَا» عَلَى المَعْرِفَةِ وَالنَّكِرَةِ، وَيَخْتَصُّ «لَا» بِالنَّكِرَاتِ.
 
-**القِسْمُ الثَّامِنُ: خَبَرُ لَا الَّتِي لِنَفْيِ الجِنْسِ:** وَهُوَ المُسْنَدُ بَعْدَ دُخُولِهَا، نَحْوُ: «لَا رَجُلَ قَائِمٌ».
-
-(Vowelling follows the scan of Bu p.41-42; the sentence on fronting is printed there as «مِنْ كَانَ إِلَى رَاحَ», read from the page image; the HN digest words it as «فِي التِّسْعَةِ الأُوَلِ». The words «لِقُوَّتِهَا فِي العَمَلِ» are in parentheses in Bu.)
+**القِسْمُ الثَّامِنُ: خَبَرُ لَا الَّتِي لِنَفْيِ الجِنْسِ:** وَهُوَ المُسْنَدُ بَعْدَ دُخُولِهَا، نَحْوُ: «لَا رَجُلَ قَائِمٌ». ^[Bu p.41-42; the vowelling follows the scan.]
 
 ## Explanation
-**What these four have in common.** The mubtadaʾ and khabar of lesson 10 are not touched by any verbal operator. In this lesson a word enters, and one of the two nouns changes its case. In two cases the subject stays in rafʿ and the predicate goes to naṣb; in two the subject goes to naṣb and the predicate stays in rafʿ.
+**What these four have in common.** The مُبْتَدَأ and خَبَر of lesson 10 are free of any verbal operator. In this lesson a word comes in front of them, and one of the two nouns changes its case. With the particles of the first kind the subject goes to naṣb and the predicate stays in rafʿ; with the verbs of the second kind the subject stays in rafʿ and the predicate goes to naṣb.
 
-**The khabar of إِنَّ and its sisters.** The five particles that resemble verbs, أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ, plus إِنَّ itself, enter a mubtadaʾ and a khabar. They put the mubtadaʾ in naṣb (it is now called اسْم إِنَّ) and keep the khabar in rafʿ (خَبَر إِنَّ): إِنَّ زَيْدًا قَائِمٌ. The khabar follows the rules of the khabar in lesson 10: a single word or a clause, definite or indefinite. It may not be put before the ism, unless it is an adverbial: إِنَّ فِي الدَّارِ زَيْدًا, because adverbials have latitude.
+**The khabar of إِنَّ and its sisters.** إِنَّ and its sisters, أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ, come in front of a مُبْتَدَأ and a خَبَر. They put the مُبْتَدَأ in naṣb, and it is now called اسْم إِنَّ, and they raise the خَبَر, now called خَبَر إِنَّ: إِنَّ زَيْدًا قَائِمٌ. This خَبَر is treated like the خَبَر of a مُبْتَدَأ: it may be a single word or a clause, definite or indefinite. It may not be put before the اسْم, unless it is an adverbial, because adverbials are given room: إِنَّ فِي الدَّارِ زَيْدًا.
 
-**The ism of كَانَ and its sisters.** These defective verbs also enter a mubtadaʾ and a khabar, but the other way round: they keep the mubtadaʾ in rafʿ (اسْم كَانَ) and put the khabar in naṣb (خَبَر كَانَ): كَانَ زَيْدٌ قَائِمًا. The book numbers sixteen of them, from صَارَ to لَيْسَ. Their khabar may be put before their ism (كَانَ قَائِمًا زَيْدٌ), and for the verbs from كَانَ to رَاحَ even before the verb itself (قَائِمًا كَانَ زَيْدٌ). That is not allowed for those that begin with مَا (قَائِمًا مَا زَالَ زَيْدٌ is not said), and the book notes a dispute about لَيْسَ.
+**The ism of كَانَ and its sisters.** These defective verbs also come in front of a مُبْتَدَأ and a خَبَر, but the other way round: they raise the مُبْتَدَأ, now called اسْم كَانَ, and put the خَبَر in naṣb, now called خَبَر كَانَ: كَانَ زَيْدٌ قَائِمًا. The book lists sixteen of them, from صَارَ to لَيْسَ. Their خَبَر may be put before their اسْم (كَانَ قَائِمًا زَيْدٌ), and for the verbs from كَانَ to رَاحَ even before the verb itself (قَائِمًا كَانَ زَيْدٌ). This is not allowed for those that begin with مَا, so one does not say قَائِمًا مَا زَالَ زَيْدٌ, and there is a dispute about لَيْسَ.
 
-**The ism of مَا and لَا.** When مَا and لَا work like لَيْسَ, the noun after them is the subject (اسْم): مَا زَيْدٌ قَائِمًا. مَا enters definite and indefinite nouns; لَا only indefinite ones. (The Bu text gives the example and the restriction but not the khabar's case; that comes under the manṣūbāt later.)
+**The ism of مَا and لَا.** The اسْم of مَا and لَا, when they resemble لَيْسَ, is the subject after them: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ أَفْضَلَ مِنْكَ. مَا may come in front of a definite or an indefinite noun, while لَا is restricted to indefinite nouns.
 
-**The khabar of لَا that denies the class.** After لَا that denies the whole class the predicate is what is attributed: لَا رَجُلَ قَائِمٌ. The book gives only the definition and this example here.
+**The khabar of لَا that denies the class.** This is the predicate after لَا that denies the whole class: لَا رَجُلَ قَائِمٌ. The book gives only this definition and example here.
 
 ## Worked examples
-- إِنَّ زَيْدًا قَائِمٌ: زَيْدًا is اسْم إِنَّ in naṣb; قَائِمٌ is خَبَر إِنَّ in rafʿ (Bu p.41).
-- إِنَّ فِي الدَّارِ زَيْدًا: the adverbial khabar comes before the ism, which is allowed only for an adverbial (Bu p.41).
-- كَانَ زَيْدٌ قَائِمًا: زَيْدٌ is اسْم كَانَ in rafʿ; قَائِمًا is خَبَر كَانَ in naṣb (Bu p.41).
-- كَانَ قَائِمًا زَيْدٌ and قَائِمًا كَانَ زَيْدٌ: the khabar fronted before the ism, and before the verb (Bu p.42).
-- مَا زَيْدٌ قَائِمًا and لَا رَجُلٌ أَفْضَلَ مِنْكَ: the ism after مَا and لَا like لَيْسَ (Bu p.42).
-- Bu exercise 1(ب) (p.43): صَارَ العَجِينُ خُبْزًا. العَجِينُ is اسْم صَارَ in rafʿ; خُبْزًا is its khabar in naṣb. (My analysis.)
-- Bu exercise 1(ج) (p.43): إِنَّ الدِّينَ عِنْدَ اللَّهِ الْإِسْلَامُ. الدِّينَ is اسْم إِنَّ in naṣb; الْإِسْلَامُ is خَبَر إِنَّ in rafʿ, with عِنْدَ اللَّهِ an adverbial before it. (My analysis.)
-- Bu exercise 1(ز) (p.43): مَا زَالَ الطَّالِبُ مُجِدًّا. الطَّالِبُ is اسْم مَا زَالَ in rafʿ; مُجِدًّا is its khabar in naṣb. (My analysis.)
+- إِنَّ زَيْدًا قَائِمٌ: زَيْدًا is اسْم إِنَّ in naṣb; قَائِمٌ is خَبَر إِنَّ in rafʿ. ^[Bu p.41.]
+- إِنَّ فِي الدَّارِ زَيْدًا: the adverbial خَبَر comes before the اسْم, which is allowed only for an adverbial. ^[Bu p.41.]
+- كَانَ زَيْدٌ قَائِمًا: زَيْدٌ is اسْم كَانَ in rafʿ; قَائِمًا is خَبَر كَانَ in naṣb. ^[Bu p.41.]
+- كَانَ قَائِمًا زَيْدٌ، وَقَائِمًا كَانَ زَيْدٌ: the خَبَر put before the اسْم, and before the verb. ^[Bu p.42.]
+- مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ أَفْضَلَ مِنْكَ: the اسْم after مَا and لَا when they resemble لَيْسَ. ^[Bu p.42.]
+- صَارَ العَجِينُ خُبْزًا: العَجِينُ is اسْم صَارَ in rafʿ; خُبْزًا is its خَبَر in naṣb. ^[Bu p.43, exercise 1(ب); iʿrāb not given in the book.]
+- إِنَّ الدِّينَ عِنْدَ اللَّهِ الْإِسْلَامُ: الدِّينَ is اسْم إِنَّ in naṣb; الْإِسْلَامُ is خَبَر إِنَّ in rafʿ, with عِنْدَ اللَّهِ an adverbial before it. ^[Bu p.43, exercise 1(ج); iʿrāb not given in the book.]
+- مَا زَالَ الطَّالِبُ مُجِدًّا: الطَّالِبُ is اسْم مَا زَالَ in rafʿ; مُجِدًّا is its خَبَر in naṣb. ^[Bu p.43, exercise 1(ز); iʿrāb not given in the book.]
 
 ## Common confusions
 - **The particles and the verbs act in opposite ways.** إِنَّ puts the subject in naṣb and keeps the khabar in rafʿ; كَانَ keeps the subject in rafʿ and puts the khabar in naṣb.
 - **The khabar of لَا is rafʿ.** Do not confuse لَا that denies the class with لَا like لَيْسَ, whose ism is the one in rafʿ.
 - **Fronting the khabar is not free.** For إِنَّ it is allowed only for an adverbial; for كَانَ it is allowed, even before the verb, but not with the verbs that begin with مَا.
-- **Not every one of the four has its own khulāṣah.** The book's khulāṣah here is a four-line list of headings, not definitions.
+- **The khulāṣah here is only a list.** It gives four headings, not definitions.
 
 ## From the ḥāshiyah
-- **The sisters of إِنَّ and the rule for its khabar.** The sisters are five, and their khabar follows the same rules as the khabar of the mubtadaʾ: a single word or a clause, definite or indefinite, with a returning pronoun if it is a clause (Ḥ p.44, notes 1-2).
-- **Fronting is banned for إِنَّ except for the adverbial.** The note says the ban holds at all times; the adverbial is allowed because adverbials have latitude (Ḥ p.44, notes 3-4).
-- **Fronting for كَانَ and its sisters.** The khabar may be put before the ism for all of them, and before the verbs themselves for the first nine, but not for those beginning with مَا; the note records that لَيْسَ is disputed (Ḥ p.45, notes 3-4).
-- **Why لَا is restricted to the indefinite.** لَا is less like لَيْسَ, and it is for denying the class, so its effect is limited to indefinites; مَا is a plain negative like لَيْسَ and covers both (Ḥ p.45, note 5).
+- **The sisters of إِنَّ and the rule for its khabar.** The sisters are five, and their خَبَر follows the same rules as the خَبَر of the مُبْتَدَأ: a single word or a clause, definite or indefinite, with a returning pronoun if it is a clause. ^[Ḥ p.44, notes 1-2.]
+- **Fronting is banned for إِنَّ except for the adverbial.** The note says the ban holds at all times; the adverbial is allowed because adverbials have latitude. ^[Ḥ p.44, notes 3-4.]
+- **Fronting for كَانَ and its sisters.** The خَبَر may be put before the اسْم for all of them, and before the verbs themselves for the first nine, but not for those beginning with مَا; the note records that لَيْسَ is disputed. ^[Ḥ p.45, notes 3-4.]
+- **Why لَا is restricted to the indefinite.** لَا is less like لَيْسَ, and it is for denying the class, so its effect is limited to indefinites; مَا is a plain negative like لَيْسَ and covers both. ^[Ḥ p.45, note 5.]
 
 ## Khulāṣah
-(بَقِيَّةُ المَرْفُوعَاتِ) ١- اسْمُ كَانَ وَأَخَوَاتِهَا = (اسْمُ الأَفْعَالِ النَّاقِصَةِ). ٢- خَبَرُ إِنَّ وَأَخَوَاتِهَا = (خَبَرُ الحُرُوفِ المُشَبَّهَةِ بِالفِعْلِ). ٣- اسْمُ «مَا وَلَا» المُشَبَّهَتَيْنِ بِلَيْسَ. ٤- خَبَرُ «لَا» النَّافِيَةِ لِلجِنْسِ. (Bu p.42; the book prints a list of headings here, not definitions.)
+(بَقِيَّةُ المَرْفُوعَاتِ) ١- اسْمُ كَانَ وَأَخَوَاتِهَا = (اسْمُ الأَفْعَالِ النَّاقِصَةِ). ٢- خَبَرُ إِنَّ وَأَخَوَاتِهَا = (خَبَرُ الحُرُوفِ المُشَبَّهَةِ بِالفِعْلِ). ٣- اسْمُ «مَا وَلَا» المُشَبَّهَتَيْنِ بِلَيْسَ. ٤- خَبَرُ «لَا» النَّافِيَةِ لِلجِنْسِ. ^[Bu p.42; the book prints a list of headings here, not definitions.]
 
 ## Check yourself
 :::question
-How does إِنَّ change the mubtadaʾ and khabar, and how does كَانَ change them? Give the book's example for each. (Bu p.43, questions 1 and 4)
+How does إِنَّ change the mubtadaʾ and khabar, and how does كَانَ change them? Give the book's example for each. ^[Bu p.43, questions 1 and 4]
 
 إِنَّ puts the mubtadaʾ in naṣb (اسْم إِنَّ) and keeps the khabar in rafʿ: إِنَّ زَيْدًا قَائِمٌ. كَانَ keeps the mubtadaʾ in rafʿ (اسْم كَانَ) and puts the khabar in naṣb: كَانَ زَيْدٌ قَائِمًا.
 :::
 
 :::question
-May the khabar of إِنَّ come before its ism? (Bu p.43, question 3)
+May the khabar of إِنَّ come before its ism? ^[Bu p.43, question 3]
 
 No, except when it is an adverbial: إِنَّ فِي الدَّارِ زَيْدًا.
 :::

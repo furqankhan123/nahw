@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 2 (p.121): define the feminine noun and name its kinds with an example.",
+   "q": "Define the feminine noun and name its kinds with an example.",
    "model_answer": "What has the sign of the feminine in wording or in thought. Real: it has a male counterpart among animals (امْرَأَة، نَاقَة). In wording only: the rest (ظُلْمَة، عَيْن).",
    "explanation": "The matn: فَالمُؤَنَّثُ: مَا فِيهِ عَلَامَةُ التَّأْنِيثِ لَفْظًا أَوْ تَقْدِيرًا ... حَقِيقِيٌّ ... وَلَفْظِيٌّ.",
    "ref": "HN p.73; Bu p.119; Bu p.121 (question 2)"
@@ -37,7 +37,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.121): how is the three-radical maqṣūr whose alif comes from a wāw made dual?",
+   "q": "How is the three-radical maqṣūr whose alif comes from a wāw made dual?",
    "choices": [
     "The alif turns to yāʾ",
     "It returns to its origin: عَصًا becomes عَصَوَانِ",
@@ -50,14 +50,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 5 (p.121): when does the hamzah stay in the dual of a mamdūd?",
+   "q": "When does the hamzah stay in the dual of a mamdūd?",
    "model_answer": "When it is original, as in قُرَّاءٌ becoming قُرَّاءَانِ.",
    "explanation": "The matn: فَإِنْ كَانَتْ هَمْزَتُهُ أَصْلِيَّةً، تَثْبُتُ.",
    "ref": "HN p.74; Bu p.120; Bu p.121 (question 5)"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 2 (p.121), adapted: what happens to the last letter in the dual?",
+   "q": "What happens to the last letter in the dual?",
    "categories": [
     "Becomes wāw (the hamzah of the feminine)",
     "Becomes yāʾ",
@@ -90,7 +90,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3(هـ) (p.121), adapted: why does يَوْمَاهُ in مَنْ تَسَاوَى يَوْمَاهُ have no nūn?",
+   "q": "Why does يَوْمَاهُ in مَنْ تَسَاوَى يَوْمَاهُ have no nūn?",
    "choices": [
     "The nūn is dropped because the dual is annexed",
     "It is a plural",

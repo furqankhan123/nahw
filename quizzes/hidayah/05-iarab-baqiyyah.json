@@ -46,7 +46,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 3 (p.19): what is the vowel of the dual nūn and of the sound-plural nūn?",
+   "q": "What is the vowel of the dual nūn and of the sound-plural nūn?",
    "choices": [
     "Both kasrah",
     "Dual: kasrah; plural: fatḥah",
@@ -59,28 +59,28 @@
   },
   {
    "type": "short",
-   "q": "Bu question 4 (p.19): when do the two nūns drop? Give an example.",
-   "model_answer": "They drop with annexation (الإِضَافَة), e.g. مُسْلِمُو اللهِ for مُسْلِمُونَ (my example, not the book's).",
+   "q": "When do the nūn of the dual and the nūn of the sound plural drop?",
+   "model_answer": "They drop with annexation (الإِضَافَة).",
    "explanation": "The matn: وَهُمَا تَسْقُطَانِ عِنْدَ الإِضَافَةِ.",
    "ref": "Bu p.19 (question 4); HN p.15"
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.19): define the اسْم مَنْقُوص and give the signs of its iʿrāb with examples.",
+   "q": "Define the اسْم مَنْقُوص and give the signs of its iʿrāb with examples.",
    "model_answer": "A noun ending in a yāʾ preceded by a kasrah (القَاضِي). Rafʿ and jarr by an implied ḍammah and kasrah (جَاءَنِي القَاضِي، مَرَرْتُ بِالقَاضِي); naṣb by a pronounced fatḥah (رَأَيْتُ القَاضِيَ).",
    "explanation": "Kind 8.",
    "ref": "Bu p.19 (question 6); HN p.16"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 7 (p.19): the sound masculine plural annexed to the speaker's yāʾ takes an implied wāw in rafʿ and a yāʾ in naṣb and jarr.",
+   "q": "The sound masculine plural annexed to the speaker's yāʾ takes an implied wāw in rafʿ and a yāʾ in naṣb and jarr.",
    "answer": true,
    "explanation": "Kind 9: مُسْلِمِيَّ, from the underlying form مُسْلِمُوي.",
    "ref": "Bu p.19 (question 7); HN p.16-17"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(و), Bu p.19: in عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ, how is مُوسَى in naṣb?",
+   "q": "In عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ, how is مُوسَى in naṣb?",
    "choices": [
     "With a pronounced fatḥah",
     "With an implied fatḥah",

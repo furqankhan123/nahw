@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.207-208), adapted: which particle, and so which time, is in each sentence?",
+   "q": "Which particle, and so which time, is in each sentence?",
    "categories": [
     "إِنْ: the future",
     "لَوْ: the past"
@@ -40,12 +40,12 @@
      "category": 1
     }
    ],
-   "explanation": "The sentences are exercise 1 (أ), (ب), (هـ), (و). The matn: إِنْ is for the future even with a past verb, and لَوْ is for the past. My analysis for the sorting; the book prints no answer.",
+   "explanation": "The sentences are exercise 1 (أ), (ب), (هـ), (و). The matn: إِنْ is for the future even with a past verb, and لَوْ is for the past. The sorting is not given in the book, which prints no answer.",
    "ref": "Bu p.204; Bu p.207-208 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.207): when an oath is first and comes before the condition, what must the verb that the conditional particle enters be?",
+   "q": "When an oath is first and comes before the condition, what must the verb that the conditional particle enters be?",
    "choices": [
     "Past in wording or in meaning",
     "Present only",
@@ -58,7 +58,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1 (ج) (p.207), adapted: in «تَاللهِ إِنْ جِئْتَنِي لَأَكْرَمْتُكَ», why does the lām enter the second sentence?",
+   "q": "In «تَاللهِ إِنْ جِئْتَنِي لَأَكْرَمْتُكَ», why does the lām enter the second sentence?",
    "choices": [
     "Because the second sentence is the answer to the oath",
     "Because إِنْ is for the past",
@@ -78,14 +78,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 8 (p.207): what must the answer of أَمَّا have?",
+   "q": "What must the answer of أَمَّا have?",
    "model_answer": "Three things: the fā', the first part being the cause of the second, and the dropping of its verb of condition.",
    "explanation": "The matn: «وَيَجِبُ فِي جَوَابِهَا الفَاءُ، وَأَنْ يَكُونَ الأَوَّلُ سَبَبًا لِلثَّانِي، وَأَنْ يُحْذَفَ فِعْلُهَا».",
    "ref": "HN p.123-126; Bu p.205; Bu p.206 (الخلاصة); Bu p.207 (question 8)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 9 (p.207): why is the verb of the condition dropped after أَمَّا?",
+   "q": "Why is the verb of the condition dropped after أَمَّا?",
    "choices": [
     "To show that what is meant is the ruling on the noun after أَمَّا",
     "Because the verb is past",

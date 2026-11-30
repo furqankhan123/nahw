@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.96): what is اسْم الإِشَارَة? Give an example.",
+   "q": "What is اسْم الإِشَارَة? Give an example.",
    "model_answer": "A noun put to point to what is pointed at (مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ), for example ذَا or هَؤُلَاءِ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.93; Bu p.95 (khulāṣah); Bu p.96 (question 1)"
   },
   {
    "type": "classify",
-   "q": "Bu question 2 (p.96): to whom does each demonstrative point?",
+   "q": "To whom does each demonstrative point?",
    "categories": [
     "Masculine",
     "Feminine",
@@ -44,7 +44,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3 (p.97): which demonstrative fits «.... الكِتَابُ لَا رَيْبَ فِيهِ» (البقرة: ٢)?",
+   "q": "Which demonstrative fits «.... الكِتَابُ لَا رَيْبَ فِيهِ» (البقرة: ٢)?",
    "choices": [
     "ذَلِكَ (for the far)",
     "هَؤُلَاءِ",
@@ -52,19 +52,19 @@
     "تَيْنِ"
    ],
    "answer": 0,
-   "explanation": "The verse reads ﴿ذَلِكَ الكِتَابُ لَا رَيْبَ فِيهِ﴾; the book gives ذَلِكَ for the far. The other choices do not agree with a masculine singular noun. (My analysis for the answer.)",
+   "explanation": "The verse reads ﴿ذَلِكَ الكِتَابُ لَا رَيْبَ فِيهِ﴾; the book gives ذَلِكَ for the far. The other choices do not agree with a masculine singular noun.",
    "ref": "Bu p.95 (khulāṣah); Bu p.97 (exercise 3)"
   },
   {
    "type": "short",
-   "q": "Bu question 3 (p.96): define the relative and give an example.",
+   "q": "Define the relative and give an example.",
    "model_answer": "A noun that is not a complete part of a sentence unless a clause follows it (the ṣilah, a statement), with a returning word in the clause: جَاءَ الَّذِي أَبُوهُ قَائِمٌ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.93; Bu p.95 (khulāṣah); Bu p.96 (question 3)"
   },
   {
    "type": "classify",
-   "q": "Bu questions 4-6 (p.96): classify each relative.",
+   "q": "Classify each relative.",
    "categories": [
     "Masculine singular",
     "Feminine singular",
@@ -102,14 +102,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 7 (p.96): أَيّ is always built.",
+   "q": "أَيّ is always built.",
    "answer": false,
    "explanation": "It is variable except when the start of its ṣilah is dropped, as in ﴿أَيُّهُمْ أَشَدُّ﴾.",
    "ref": "Bu p.94; Bu p.96 (question 7)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 10 (p.96): when may the returning word be dropped from the ṣilah?",
+   "q": "When may the returning word be dropped from the ṣilah?",
    "choices": [
     "When it is an object",
     "When it is the doer",
@@ -122,7 +122,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 4(هـ) (p.97): in ﴿قَدْ أَفْلَحَ المُؤْمِنُونَ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾, which word is the relative?",
+   "q": "In ﴿قَدْ أَفْلَحَ المُؤْمِنُونَ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾, which word is the relative?",
    "choices": [
     "الَّذِينَ",
     "هُمْ",
@@ -130,7 +130,7 @@
     "المُؤْمِنُونَ"
    ],
    "answer": 0,
-   "explanation": "الَّذِينَ is the plural masculine relative; هُمْ returns to it inside the ṣilah. (My analysis.)",
+   "explanation": "الَّذِينَ is the plural masculine relative; هُمْ returns to it inside the ṣilah.",
    "ref": "Bu p.94; Bu p.97 (exercise 4)"
   },
   {

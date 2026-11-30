@@ -17,7 +17,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.210): someone says «اضْرِبْ زَيْدًا» and you answer «كَلَّا». What do you mean?",
+   "q": "Someone says «اضْرِبْ زَيْدًا» and you answer «كَلَّا». What do you mean?",
    "choices": [
     "I will never do this",
     "Truly",
@@ -37,7 +37,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 3 (p.211), adapted: is the silent tā' moved with kasrah or left silent?",
+   "q": "Is the silent tā' moved with kasrah or left silent?",
    "categories": [
     "Left silent",
     "Moved with kasrah"
@@ -60,12 +60,12 @@
      "category": 1
     }
    ],
-   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a silent letter after the tā' makes it move with kasrah; in (ج) a vowelled letter follows, so it stays silent. My analysis for the sorting and the vowels; the book prints no answer.",
+   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a silent letter after the tā' makes it move with kasrah; in (ج) a vowelled letter follows, so it stays silent. The sorting and the vowels are not given in the book, which prints no answer.",
    "ref": "HN p.126-128; Bu p.209; Bu p.211 (التمارين 3)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 7 (p.210): why can one not say «رَمَاتِ المَرْأَةُ»?",
+   "q": "Why can one not say «رَمَاتِ المَرْأَةُ»?",
    "choices": [
     "The movement of the tā' is accidental and does not bring back the dropped letter",
     "The tā' is a pronoun",
@@ -78,7 +78,7 @@
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.210): what happens to the silent tā' when a silent letter meets it after it? Give the matn's example and reason.",
+   "q": "What happens to the silent tā' when a silent letter meets it after it? Give the matn's example and reason.",
    "model_answer": "It must be moved with a kasrah, because a silent letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
    "explanation": "The matn: «وَإِذَا لَقِيَهَا سَاكِنٌ بَعْدَهَا، وَجَبَ تَحْرِيكُهَا بِالكَسْرِ؛ لِأَنَّ السَّاكِنَ إِذَا حُرِّكَ، حُرِّكَ بِالكَسْرِ».",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 6)"
@@ -105,7 +105,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1 (ب) (p.211), adapted: in «هَلْ ذَهَبْتَ إِلَى المَلْعَبِ؟ كَلَّا», what does كَلَّا give?",
+   "q": "In «هَلْ ذَهَبْتَ إِلَى المَلْعَبِ؟ كَلَّا», what does كَلَّا give?",
    "choices": [
     "A reply of denial, «no»",
     "The sense of «truly»",
@@ -113,7 +113,7 @@
     "An oath"
    ],
    "answer": 0,
-   "explanation": "كَلَّا here answers a question by turning it back. My analysis; the matn names its use after a statement and after a command, and the book prints no answer to the exercise.",
+   "explanation": "كَلَّا here answers a question by turning it back. The matn names its use after a statement and after a command, and the book prints no answer to the exercise.",
    "ref": "Bu p.209; Bu p.211 (التمارين 1 ب)"
   },
   {

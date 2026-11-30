@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 3 (p.147): what is the first sentence called after a word of requital, and what is the second?",
+   "q": "What is the first sentence called after a word of requital, and what is the second?",
    "choices": [
     "The result, then the condition",
     "The condition, then the result",
@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 2 (p.148), adapted: what is the rule of jazm in each sentence?",
+   "q": "What is the rule of jazm in each sentence?",
    "categories": [
     "jazm is a must in both",
     "no work in the wording",
@@ -42,12 +42,12 @@
      "category": 3
     }
    ],
-   "explanation": "Two present verbs: both in jazm. Two past verbs: no sign. A past result alone: jazm in the condition. A past condition alone: both ways in the result. This is my analysis.",
+   "explanation": "Two present verbs: both in jazm. Two past verbs: no sign. A past result alone: jazm in the condition. A past condition alone: both ways in the result. The book does not give this classification.",
    "ref": "HN p.90; Bu p.144; Bu p.148 (التمارين 2)"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 3 (p.148), adapted: what is the rule of the fā' in the result?",
+   "q": "What is the rule of the fā' in the result?",
    "categories": [
     "a must",
     "allowed or not (both ways)",
@@ -75,12 +75,12 @@
      "category": 1
     }
    ],
-   "explanation": "A past result without قَدْ forbids the fā'; an affirmative present, or one negated by لَا, allows both ways; a past with قَدْ, a present negated by لَنْ, a nominal sentence and a sentence that is not a statement need it. This is my analysis.",
+   "explanation": "A past result without قَدْ forbids the fā'; an affirmative present, or one negated by لَا, allows both ways; a past with قَدْ, a present negated by لَنْ, a nominal sentence and a sentence that is not a statement need it. The book does not give this classification.",
    "ref": "HN p.91-92; Bu p.144-145; Bu p.146 (الخلاصة); Bu p.148 (التمارين 3)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.147): when may the fā' not enter the result?",
+   "q": "When may the fā' not enter the result?",
    "choices": [
     "When it is a nominal sentence",
     "When it is a past verb without قَدْ",
@@ -93,7 +93,7 @@
   },
   {
    "type": "short",
-   "q": "Bu question 12 (p.147): after which kinds of sentence is an إِنْ understood? Give an example of one.",
+   "q": "After which kinds of sentence is an إِنْ understood? Give an example of one.",
    "model_answer": "After the command (تَعَلَّمْ تَنْجُ), the prohibition (لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ), the question (هَلْ تَزُورُنَا نُكْرِمْكَ), the wish (لَيْتَكَ عِنْدِي أَخْدُمْكَ) and the offer (أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا); the matn adds the negation in some places.",
    "explanation": "The meaning of تَعَلَّمْ تَنْجُ is إِنْ تَتَعَلَّمْ تَنْجُ, which requires that the first be the cause of the second.",
    "ref": "HN p.92-93; Bu p.145-146; Bu p.147 (question 12)"
@@ -140,7 +140,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 29): أَيْنَ and مَتَى may carry the sense of a condition, as in أَيْنَ تَجْلِسْ أَجْلِسْ.",
+   "q": "Review (lesson 29): أَيْنَ and مَتَى may carry the sense of a condition.",
    "answer": true,
    "explanation": "Lesson 29 gave أَيْنَ، أَنَّى and مَتَى as built adverbs that may mean a question or a condition; this lesson uses such words as words of requital.",
    "ref": "HN p.67-69 (lesson 29); Bu p.108-109"

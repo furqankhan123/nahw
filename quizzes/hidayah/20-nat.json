@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu questions 1-2 (p.75): what is a follower (تَابِع), and how many kinds are there?",
+   "q": "What is a follower (تَابِع), and how many kinds are there?",
    "model_answer": "A noun whose case follows the case of what precedes it. Five kinds: النَّعْت، العَطْف بِالحُرُوف، عَطْف البَيَان، التَّأْكِيد، البَدَل.",
    "explanation": "The khulāṣah: التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ; the matn lists five.",
    "ref": "Bu p.73-74; Bu p.75 (questions 1-2)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 3 (p.75): what is the naʿt also called?",
+   "q": "What is the naʿt also called?",
    "choices": [
     "صِفَة",
     "خَبَر",
@@ -24,7 +24,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.75): in how many things does a naʿt that shows a meaning in the noun itself follow it?",
+   "q": "In how many things does a naʿt that shows a meaning in the noun itself follow it?",
    "choices": [
     "Ten",
     "Five",
@@ -37,7 +37,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.75): in how many things does a naʿt that shows a meaning in what belongs to the noun follow it?",
+   "q": "In how many things does a naʿt that shows a meaning in what belongs to the noun follow it?",
    "choices": [
     "Five",
     "Ten",
@@ -50,7 +50,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu question 6 (p.75): what is the use of the naʿt in each example?",
+   "q": "What is the use of the naʿt in each example?",
    "categories": [
     "Narrowing (تَخْصِيص)",
     "Clarifying (تَوْضِيح)",
@@ -75,14 +75,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 7 (p.75): a pronoun is described and may describe.",
+   "q": "A pronoun is described and may describe.",
    "answer": false,
    "explanation": "The matn: وَالمُضْمَرُ لَا يُوصَفُ وَلَا يُوصَفُ بِهِ.",
    "ref": "Bu p.74; Bu p.75 (question 7)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(ب) (p.75): in الطِّفْلُ الصَّغِيرُ مَحْبُوبٌ, which word is the naʿt?",
+   "q": "In الطِّفْلُ الصَّغِيرُ مَحْبُوبٌ, which word is the naʿt?",
    "choices": [
     "الصَّغِيرُ",
     "الطِّفْلُ",
@@ -90,14 +90,14 @@
     "None"
    ],
    "answer": 0,
-   "explanation": "الصَّغِيرُ follows الطِّفْلُ in rafʿ and definiteness. (My analysis for the example.)",
+   "explanation": "الصَّغِيرُ follows الطِّفْلُ in rafʿ and definiteness.",
    "ref": "Bu p.73; Bu p.75 (exercise 1)"
   },
   {
    "type": "short",
-   "q": "Bu exercise 4(د) (p.76): give the iʿrāb of المُؤْمِنُ العَامِلُ يَنْتَصِرُ.",
+   "q": "Give the iʿrāb of المُؤْمِنُ العَامِلُ يَنْتَصِرُ.",
    "model_answer": "المُؤْمِنُ: subject in rafʿ; العَامِلُ: its naʿt in rafʿ; يَنْتَصِرُ: the predicate.",
-   "explanation": "(My analysis.) The naʿt follows its noun in case and definiteness.",
+   "explanation": " The naʿt follows its noun in case and definiteness.",
    "ref": "Bu p.73; Bu p.76 (exercise 4)"
   },
   {

@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.125), adapted: what kind of plural is the word in each sentence?",
+   "q": "What kind of plural is the word in each sentence?",
    "categories": [
     "Broken plural",
     "Sound masculine plural",
@@ -16,19 +16,19 @@
     {"text": "التَّلَامِيذِ (عَدَدٌ كَثِيرٌ مِنَ التَّلَامِيذِ)", "category": 0},
     {"text": "مُهَذَّبَاتٌ (هَؤُلَاءِ نِسْوَةٌ مُهَذَّبَاتٌ)", "category": 2}
    ],
-   "explanation": "The sound masculine plural has the yāʾ and nūn (here in naṣb); the sound feminine plural has the alif and tāʾ; الكُتُب and التَّلَامِيذ change the form of the singular, so they are broken. This is my analysis from the definitions.",
+   "explanation": "The sound masculine plural has the yāʾ and nūn (here in naṣb); the sound feminine plural has the alif and tāʾ; الكُتُب and التَّلَامِيذ change the form of the singular, so they are broken.",
    "ref": "HN p.76-77; Bu p.122-123; Bu p.125 (التمارين 1)"
   },
   {
    "type": "short",
-   "q": "Bu question 3 (p.124): how is the sound masculine plural made, and what are its conditions?",
+   "q": "How is the sound masculine plural made, and what are its conditions?",
    "model_answer": "A wāw with ḍammah before it and a fatḥah nūn (or a yāʾ with kasrah before it and a nūn) is added to the sound noun. The singular must not be أَفْعَل with feminine فَعْلَاء, nor فَعْلَان with feminine فُعْلَى, nor فَعِيل in the sense of مَفْعُول, nor فَعُول in the sense of فَاعِل. The nūn drops in annexation (مُسْلِمُو مِصْرَ).",
    "explanation": "These are the conditions the matn lists after the anomalous forms سِنُون وَأَرَضُون وَثُبُون وَقُلُون.",
    "ref": "HN p.76; Bu p.122-123; Bu p.124 (question 3)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.125), adapted: how is the sound feminine plural made?",
+   "q": "How is the sound feminine plural made?",
    "choices": [
     "By adding a wāw and a nūn",
     "By adding an alif and a tāʾ to the end",
@@ -74,14 +74,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.125): when is a plural of fewness used in the place of abundance? Give the example of the matn.",
+   "q": "When is a plural of fewness used in the place of abundance? Give the example of the matn.",
    "model_answer": "When a clue is present; each may stand for the other by borrowing, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾ although the plural of fewness أَقْرَاء exists.",
    "explanation": "The Khulāṣah says it is when a clue exists (قَرِينَة); the matn gives the verse of Baqarah 228.",
    "ref": "HN p.77-78; Bu p.123; Bu p.124; Bu p.125 (question 6)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 4(د) (p.125): why has مُوَظَّفُو in مُوَظَّفُو الجَمَارِكِ يُفَتِّشُونَ no nūn?",
+   "q": "Why has مُوَظَّفُو in مُوَظَّفُو الجَمَارِكِ يُفَتِّشُونَ no nūn?",
    "choices": [
     "It is a dual",
     "The nūn of the sound plural drops because the word is annexed",

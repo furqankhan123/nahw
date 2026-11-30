@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.50): define the مُنَادَى.",
+   "q": "Define the مُنَادَى.",
    "model_answer": "A noun called by a particle of calling that is pronounced, as in يَا عَبْدَ اللهِ (the verb «أَدْعُو» is hidden).",
    "explanation": "The matn: وَهُوَ اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ لَفْظًا.",
    "ref": "Bu p.48; Bu p.50 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.50): how many particles of calling does the book list?",
+   "q": "How many particles of calling does the book list?",
    "choices": [
     "Three",
     "Four",
@@ -24,7 +24,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu questions 3-5 (p.50): is the vocative built or in naṣb?",
+   "q": "Is the vocative built or in naṣb?",
    "categories": [
     "Built on the sign of rafʿ",
     "In naṣb"
@@ -56,7 +56,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.50): which particle belongs only to the lamented one?",
+   "q": "Which particle belongs only to the lamented one?",
    "choices": [
     "يَا",
     "وَا",
@@ -69,14 +69,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.50): what is التَّرْخِيم and when is the vocative shortened?",
+   "q": "What is التَّرْخِيم and when is the vocative shortened?",
    "model_answer": "Dropping the end of the vocative for lightness (مَالِكٌ to يَا مَالِ); allowed for a proper name not annexed, with more than three letters, or a feminine ending in the feminine tāʾ.",
    "explanation": "The matn: حَذْفٌ فِي آخِرِهِ لِلتَّخْفِيفِ; the condition is from the Bu khulāṣah.",
    "ref": "Bu p.48; Bu p.49 (khulāṣah); Bu p.50 (question 6)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 9 (p.50): what is understood in يَا عَبْدَ اللهِ?",
+   "q": "What is understood in يَا عَبْدَ اللهِ?",
    "choices": [
     "أَدْعُو",
     "أَكْتُبُ",
@@ -89,14 +89,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu exercise 2(هـ) (p.50): يَا حَارُ is a shortened form of حَارِث.",
+   "q": "يَا حَارُ is a shortened form of حَارِث.",
    "answer": true,
    "explanation": "The matn gives حَارِث becoming يَا حَارُ or يَا حَارِ.",
    "ref": "Bu p.48; Bu p.50 (exercise 2)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3(ج) (p.51): in وَا مُحَمَّدَاهْ the noun is:",
+   "q": "In وَا مُحَمَّدَاهْ the noun is:",
    "choices": [
     "A vocative of calling",
     "The lamented one",
@@ -104,7 +104,7 @@
     "A khabar"
    ],
    "answer": 1,
-   "explanation": "وَا belongs only to the lament. (My analysis.)",
+   "explanation": "وَا belongs only to the lament. The book does not give the iʿrāb.",
    "ref": "Bu p.49; Bu p.51 (exercise 3)"
   },
   {

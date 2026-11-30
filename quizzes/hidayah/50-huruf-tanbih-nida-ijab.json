@@ -37,7 +37,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.193), adapted: which are the particles of calling for the near one?",
+   "q": "Which are the particles of calling for the near one?",
    "choices": [
     "أَيَا وَهَيَا",
     "أَيْ وَالهَمْزَة",
@@ -50,7 +50,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 2 (p.193), adapted: which particle of affirmation, and for what?",
+   "q": "Which particle of affirmation, and for what?",
    "categories": [
     "confirming a statement (نَعَمْ)",
     "affirming what was negated (بَلَى)",
@@ -75,12 +75,12 @@
      "category": 3
     }
    ],
-   "explanation": "These are exercise 2 (هـ), (د), (و) and (ب). My analysis for the sorting; in (د) the answer بَلَى shows the question is negative.",
+   "explanation": "These are exercise 2 (هـ), (د), (و) and (ب). In (د) the answer بَلَى shows the question is negative. The sorting is not given in the book.",
    "ref": "HN p.118; Bu p.192; Bu p.193 (التمارين 2)"
   },
   {
    "type": "short",
-   "q": "Bu question 9 (p.193): to what is بَلَى confined? Give an example.",
+   "q": "To what is بَلَى confined? Give an example.",
    "model_answer": "Affirming what was negated, in a question or a statement: ﴿أَلَسْتُ بِرَبِّكُمْ﴾ — بَلَى; or «لَمْ يَقُمْ زَيْدٌ» — بَلَى, meaning «he did stand».",
    "explanation": "The matn: «بَلَى تَخْتَصُّ بِإِيجَابِ مَا نُفِيَ اسْتِفْهَامًا ... أَوْ خَبَرًا».",
    "ref": "HN p.118; Bu p.192; Bu p.193 (question 9)"

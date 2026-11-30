@@ -25,18 +25,16 @@
 
 **الفَصْلُ الرَّابِعُ: فِي المُثَنَّى:** المُثَنَّى: اسْمٌ أُلْحِقَ بِآخِرِهِ أَلِفٌ أَوْ يَاءٌ مَفْتُوحٌ مَا قَبْلَهَا، وَنُونٌ مَكْسُورَةٌ؛ لِيَدُلَّ عَلَى أَنَّ مَعَهُ آخَرَ مِثْلَهُ (أَيْ: مَا يُمَاثِلُهُ فِي الوَحْدَةِ وَالجِنْسِ جَمِيعًا) نَحْوُ: «رَجُلَانِ» وَ«رَجُلَيْنِ» هَذَا فِي الصَّحِيحِ.
 
-أَمَّا المَقْصُورُ، فَإِنْ كَانَتْ أَلِفُهُ مُنْقَلِبَةً عَنْ وَاوٍ وَكَانَ ثُلَاثِيًّا، رُدَّ إِلَى أَصْلِهِ، كَـ«عَصَوَانِ» فِي «عَصًا»، وَإِنْ كَانَتْ عَنْ يَاءٍ أَوْ وَاوٍ وَهُوَ أَكْثَرُ مِنَ الثُّلَاثِيِّ، أَوْ لَيْسَتْ مُنْقَلِبَةً عَنْ شَيْءٍ، تُقْلَبُ يَاءً، كَـ«رَحَيَانِ» فِي «رَحًى» وَ«مُلْهَيَانِ» فِي «مُلْهًى» وَ«حُبَارَيَانِ» فِي «حُبَارَى» وَ«حُبْلَيَانِ» فِي «حُبْلَى».
+أَمَّا المَقْصُورُ، فَإِنْ كَانَتْ أَلِفُهُ مُنْقَلِبَةً عَنْ وَاوٍ وَكَانَ ثُلَاثِيًّا، رُدَّ إِلَى أَصْلِهِ، كَـ«عَصَوَانِ» فِي «عَصًا»، وَإِنْ كَانَتْ عَنْ يَاءٍ أَوْ وَاوٍ وَهُوَ أَكْثَرُ مِنَ الثُّلَاثِيِّ، أَوْ لَيْسَتْ مُنْقَلِبَةً عَنْ شَيْءٍ، تُقْلَبُ يَاءً، كَـ«رَحَيَانِ» فِي «رَحًى» وَ«مُلْهَيَانِ» ^[The digest of the dual examples (⚑) read «مُلهيسان» and «حباريان»; the image prints «مُلْهَيَان» (the kashida between the letters looked like extra letters), «حُبَارَيَان» and «حُبْلَيَان». Bu p.119.] فِي «مُلْهًى» وَ«حُبَارَيَانِ» فِي «حُبَارَى» وَ«حُبْلَيَانِ» فِي «حُبْلَى».
 
-وَأَمَّا المَمْدُودُ، فَإِنْ كَانَتْ هَمْزَتُهُ أَصْلِيَّةً، تَثْبُتُ، كَـ«قُرَّاءَانِ» فِي «قُرَّاءٍ»، وَإِنْ كَانَتْ لِلتَّأْنِيثِ، تُقْلَبُ وَاوًا، كَـ«حَمْرَاوَانِ» فِي «حَمْرَاءَ»، وَإِنْ كَانَتْ بَدَلًا مِنْ أَصْلٍ وَاوًا أَوْ يَاءً، جَازَ فِيهِ الوَجْهَانِ، كَـ«كِسَاوَانِ» وَ«كِسَاءَانِ» وَ«رِدَاوَانِ» وَ«رِدَاءَانِ».
+وَأَمَّا المَمْدُودُ، فَإِنْ كَانَتْ هَمْزَتُهُ أَصْلِيَّةً، تَثْبُتُ، كَـ«قُرَّاءَانِ» ^[The digest read «قرّاء آن» with a gap and «كساوان / رداوان / رداءان» as unclear; the image has «قُرَّاءَان», «كِسَاوَان» و«كِسَاءَان» و«رِدَاوَان» و«رِدَاءَان». Bu p.119-120.] فِي «قُرَّاءٍ»، وَإِنْ كَانَتْ لِلتَّأْنِيثِ، تُقْلَبُ وَاوًا، كَـ«حَمْرَاوَانِ» فِي «حَمْرَاءَ»، وَإِنْ كَانَتْ بَدَلًا مِنْ أَصْلٍ وَاوًا أَوْ يَاءً ^[The digest garbled the condition as «بدلا من أصل واو أو ياء أو واو»; the image has «بَدَلًا مِنْ أَصْلٍ وَاوًا أَوْ يَاءً». Bu p.120.]، جَازَ فِيهِ الوَجْهَانِ، كَـ«كِسَاوَانِ» وَ«كِسَاءَانِ» وَ«رِدَاوَانِ» وَ«رِدَاءَانِ».
 
-وَيَجِبُ حَذْفُ نُونِهِ عِنْدَ الإِضَافَةِ، تَقُولُ: «جَاءَنِي غُلَامَا زَيْدٍ وَمُسْلِمَا مِصْرَ»، وَكَذَلِكَ تُحْذَفُ تَاءُ التَّأْنِيثِ فِي تَثْنِيَةِ «الخُصْيَةِ» وَ«الأَلْيَةِ» خَاصَّةً، تَقُولُ: «خُصْيَانِ» وَ«أَلْيَانِ» لِأَنَّهُمَا مُتَلَازِمَانِ، فَكَأَنَّهُمَا شَيْءٌ وَاحِدٌ. وَاعْلَمْ: أَنَّهُ إِذَا أُرِيدَ إِضَافَةُ مُثَنًّى إِلَى المُثَنَّى، يُعَبَّرُ عَنِ الأَوَّلِ بِلَفْظِ الجَمْعِ، كَقَوْلِهِ تَعَالَى: ﴿وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا﴾ (المائدة: ٣٨)؛ وَذَلِكَ لِكَرَاهَةِ اجْتِمَاعِ تَثْنِيَتَيْنِ فِيمَا تَأَكَّدَ الاتِّصَالُ بَيْنَهُمَا لَفْظًا وَمَعْنًى.
-
-**Flags (image against digest).** (1) The digest of the dual examples (⚑) read «مُلهيسان» and «حباريان»; the image prints «مُلْهَيَان» in «مُلْهًى» (the kashida between the letters looked like extra letters) and «حُبَارَيَان», «حُبْلَيَان». (2) On the mamdūd: the digest read «قرّاء آن» with a gap and «كساوان / رداوان / رداءان» as unclear; the image has «قُرَّاءَان», «كِسَاوَان» و«كِسَاءَان» و«رِدَاوَان» و«رِدَاءَان». The digest also garbled the condition as «بدلا من أصل واو أو ياء أو واو»; the image has «بَدَلًا مِنْ أَصْلٍ وَاوًا أَوْ يَاءً». (3) The two anomalous duals: the digest has «الخصيصة / الأليلة» and «حصيصان / أليان»; the image has «الخُصْيَة» و«الأَلْيَة» and «خُصْيَان» و«أَلْيَان». (4) The digest has «إذا أردت إضافة»; the image has «إذا أريد إضافة مثنّى إلى المثنّى». (5) The image has «ما بإزائه» (the digest copied a typo «يإزائه»). (6) The image's «ما فيه» is joined as «مافيه»; I wrote two words. (7) The Khulāṣah of the dual prints only «أَلِفٌ وَنُونٌ مَكْسُورَةٌ» and then «وَيُفْتَحُ مَا قَبْلَ اليَاءِ»; the matn says «أَلِفٌ أَوْ يَاءٌ». The vowelling is mine, following the grammar.
+وَيَجِبُ حَذْفُ نُونِهِ عِنْدَ الإِضَافَةِ، تَقُولُ: «جَاءَنِي غُلَامَا زَيْدٍ وَمُسْلِمَا مِصْرَ»، وَكَذَلِكَ تُحْذَفُ تَاءُ التَّأْنِيثِ فِي تَثْنِيَةِ «الخُصْيَةِ» وَ«الأَلْيَةِ» خَاصَّةً، تَقُولُ: «خُصْيَانِ» وَ«أَلْيَانِ» ^[The digest had «الخصيصة / الأليلة» and «حصيصان / أليان»; the image has «الخُصْيَة» و«الأَلْيَة» and «خُصْيَان» و«أَلْيَان». Bu p.120.] لِأَنَّهُمَا مُتَلَازِمَانِ، فَكَأَنَّهُمَا شَيْءٌ وَاحِدٌ. وَاعْلَمْ: أَنَّهُ إِذَا أُرِيدَ ^[The digest has «إذا أردت إضافة»; the image has «إذا أريد إضافة مثنّى إلى المثنّى». Bu p.120.] إِضَافَةُ مُثَنًّى إِلَى المُثَنَّى، يُعَبَّرُ عَنِ الأَوَّلِ بِلَفْظِ الجَمْعِ، كَقَوْلِهِ تَعَالَى: ﴿وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا﴾ (المائدة: ٣٨)؛ وَذَلِكَ لِكَرَاهَةِ اجْتِمَاعِ تَثْنِيَتَيْنِ فِيمَا تَأَكَّدَ الاتِّصَالُ بَيْنَهُمَا لَفْظًا وَمَعْنًى. ^[Two small digest typos are fixed: «مَا بِإِزَائِهِ» (the digest copied «يإزائه») and «مَا فِيهِ» (printed joined as «مافيه» in the image, written here as two words). The vowelling is supplied following the grammar.]
 
 ## Explanation
 **Masculine and feminine.** Every noun is masculine or feminine. The feminine is what has the sign of the feminine, in wording or in thought; the masculine is what lacks it. The signs are three: the tāʾ (طَلْحَة), the short alif (حُبْلَى), the long alif (حَمْرَاء). A sign that is only understood can only be the tāʾ, as in أَرْض and دَار, and the proof is their diminutives أُرَيْضَة and دُوَيْرَة, where the tāʾ appears.
 
-**The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in wording (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given (see lesson 8).
+**The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in wording (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given in lesson 8.
 
 **The dual.** The dual is a noun with an alif or a yāʾ (with fatḥah before it) and a kasrah nūn added to its end, showing that it has with it another like it, equal in unity and in kind: رَجُلَانِ, رَجُلَيْنِ. This is for the sound noun.
 
@@ -47,14 +45,14 @@
 **Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in wording and meaning.
 
 ## Worked examples
-- «طَلْحَة» (tāʾ), «حُبْلَى» (short alif), «حَمْرَاء» (long alif): the three signs (Bu p.119).
-- «أَرْض» ← «أُرَيْضَة»: the hidden tāʾ shows in the diminutive (Bu p.119).
-- «امْرَأَة، نَاقَة» real feminine; «ظُلْمَة، عَيْن» feminine in wording (Bu p.119).
-- «عَصًا» ← «عَصَوَانِ»; «رَحًى» ← «رَحَيَانِ»; «حُبْلَى» ← «حُبْلَيَانِ» (Bu p.119).
-- «قُرَّاء» ← «قُرَّاءَانِ»; «حَمْرَاء» ← «حَمْرَاوَانِ»; «كِسَاء» ← «كِسَاوَانِ / كِسَاءَانِ» (Bu p.119-120).
-- Bu exercise 2 (p.121): حَمْرَاء ← حَمْرَاوَانِ; خَضْرَاء ← خَضْرَاوَانِ; صَحْرَاء ← صَحْرَاوَانِ; حَلْوَاء ← حَلْوَاوَانِ (the hamzah is the feminine sign); مُصْطَفَى ← مُصْطَفَيَانِ; صُغْرَى ← صُغْرَيَانِ (more than three letters, so yāʾ); بِنَاء ← بِنَاءَانِ or بِنَاوَانِ and ثَنَاء ← ثَنَاءَانِ or ثَنَاوَانِ (the hamzah is a substitute, so both forms). (My analysis, from the matn rules.)
-- Bu exercise 3(هـ) (p.121): مَنْ تَسَاوَى يَوْمَاهُ فَهُوَ مَغْبُونٌ. يَوْمَاهُ is the subject (فَاعِل) in rafʿ with the alif; its nūn dropped because it is annexed to the pronoun هُ. (My analysis.)
-- Bu exercise 3(د) (p.121): فِي البَيْتِ سَاحَةٌ خَضْرَاءُ. سَاحَةٌ is the delayed مُبْتَدَأ in rafʿ; خَضْرَاءُ is its adjective in rafʿ and is not given the tanwīn (feminine long alif). (My analysis.)
+- «طَلْحَة» (tāʾ), «حُبْلَى» (short alif), «حَمْرَاء» (long alif): the three signs. ^[Bu p.119.]
+- «أَرْض» ← «أُرَيْضَة»: the hidden tāʾ shows in the diminutive. ^[Bu p.119.]
+- «امْرَأَة، نَاقَة» real feminine; «ظُلْمَة، عَيْن» feminine in wording. ^[Bu p.119.]
+- «عَصًا» ← «عَصَوَانِ»; «رَحًى» ← «رَحَيَانِ»; «حُبْلَى» ← «حُبْلَيَانِ». ^[Bu p.119.]
+- «قُرَّاء» ← «قُرَّاءَانِ»; «حَمْرَاء» ← «حَمْرَاوَانِ»; «كِسَاء» ← «كِسَاوَانِ / كِسَاءَانِ». ^[Bu p.119-120.]
+- حَمْرَاء ← حَمْرَاوَانِ; خَضْرَاء ← خَضْرَاوَانِ; صَحْرَاء ← صَحْرَاوَانِ; حَلْوَاء ← حَلْوَاوَانِ (the hamzah is the feminine sign); مُصْطَفَى ← مُصْطَفَيَانِ; صُغْرَى ← صُغْرَيَانِ (more than three letters, so yāʾ); بِنَاء ← بِنَاءَانِ or بِنَاوَانِ and ثَنَاء ← ثَنَاءَانِ or ثَنَاوَانِ (the hamzah is a substitute, so both forms). ^[Bu p.121, exercise 2; the answers are worked from the matn rules and are not given in the book.]
+- مَنْ تَسَاوَى يَوْمَاهُ فَهُوَ مَغْبُونٌ: يَوْمَاهُ is the subject (فَاعِل) in rafʿ with the alif; its nūn dropped because it is annexed to the pronoun هُ. ^[Bu p.121, exercise 3(هـ); iʿrāb not given in the book.]
+- فِي البَيْتِ سَاحَةٌ خَضْرَاءُ: سَاحَةٌ is the delayed مُبْتَدَأ in rafʿ; خَضْرَاءُ is its adjective in rafʿ and is not given the tanwīn (feminine long alif). ^[Bu p.121, exercise 3(د); iʿrāb not given in the book.]
 
 ## Common confusions
 - **Not every feminine has a visible sign.** أَرْض and دَار have an understood tāʾ; the diminutive shows it.
@@ -64,23 +62,24 @@
 - **Two duals annexed.** The first becomes plural (أَيْدِيَهُمَا), not dual.
 
 ## From the ḥāshiyah
-- **Why the masculine is named first.** It is first in rank, and it is defined by the absence of a feminine sign, and absence comes before presence (Ḥ p.96, note 1).
-- **Why only the tāʾ is understood.** The two alifs are always visible, so only the tāʾ can be hidden (Ḥ p.96, note 5; the digest marks the note as compressed).
-- **What «ثُلَاثِيًّا» means.** It is trilateral in the lexical sense (stripped and of three radicals), not a word of three letters; the quadrilateral is excluded (Ḥ p.97, note 2; partly compressed).
-- **Why the feminine hamzah becomes wāw.** The note says the sign of the feminine may not stand in the middle, so it turns to wāw; the dropping of the tāʾ in خُصْيَان and أَلْيَان is an anomaly (شَاذّ), though keeping it is accepted by consensus (Ḥ p.97, notes 4 and 6; compressed).
+- **Why the masculine is named first.** It is first in rank, and it is defined by the absence of a feminine sign, and absence comes before presence. ^[Ḥ p.96, note 1.]
+- **Why only the tāʾ is understood.** The two alifs are always visible, so only the tāʾ can be hidden. ^[Ḥ p.96, note 5; the digest marks the note as compressed.]
+- **What «ثُلَاثِيًّا» means.** It is trilateral in the lexical sense (stripped and of three radicals), not a word of three letters; the quadrilateral is excluded. ^[Ḥ p.97, note 2; partly compressed.]
+- **Why the feminine hamzah becomes wāw.** The note says the sign of the feminine may not stand in the middle, so it turns to wāw; the dropping of the tāʾ in خُصْيَان and أَلْيَان is an anomaly (شَاذّ), though keeping it is accepted by consensus. ^[Ḥ p.97, notes 4 and 6; compressed.]
 
 ## Khulāṣah
-الخُلَاصَةُ: الاسْمُ المُؤَنَّثُ: مَا فِيهِ عَلَامَةُ التَّأْنِيثِ لَفْظًا أَوْ تَقْدِيرًا، وَيُشَارُ إِلَيْهِ بِـ «هَذِهِ»، وَالمُذَكَّرُ: مَا هُوَ بِخِلَافِهِ، وَيُشَارُ إِلَيْهِ بِـ «هَذَا». الاسْمُ المُثَنَّى: اسْمٌ أُلْحِقَ بِآخِرِهِ أَلِفٌ وَنُونٌ مَكْسُورَةٌ، وَيُفْتَحُ مَا قَبْلَ اليَاءِ؛ لِلْفَرْقِ بَيْنَهُ وَبَيْنَ الجَمْعِ. وَيَجِبُ حَذْفُ نُونِ التَّثْنِيَةِ عِنْدَ الإِضَافَةِ. (Bu p.120; the Khulāṣah says nothing of the maqṣūr, the mamdūd or the two anomalous duals.)
+الخُلَاصَةُ: الاسْمُ المُؤَنَّثُ: مَا فِيهِ عَلَامَةُ التَّأْنِيثِ لَفْظًا أَوْ تَقْدِيرًا، وَيُشَارُ إِلَيْهِ بِـ «هَذِهِ»، وَالمُذَكَّرُ: مَا هُوَ بِخِلَافِهِ، وَيُشَارُ إِلَيْهِ بِـ «هَذَا». الاسْمُ المُثَنَّى: اسْمٌ أُلْحِقَ بِآخِرِهِ أَلِفٌ وَنُونٌ مَكْسُورَةٌ، وَيُفْتَحُ مَا قَبْلَ اليَاءِ؛ لِلْفَرْقِ بَيْنَهُ وَبَيْنَ الجَمْعِ. وَيَجِبُ حَذْفُ نُونِ التَّثْنِيَةِ عِنْدَ الإِضَافَةِ. ^[Bu p.120. The khulāṣah of the dual prints only «أَلِفٌ وَنُونٌ مَكْسُورَةٌ» and then «وَيُفْتَحُ مَا قَبْلَ اليَاءِ», while the matn says «أَلِفٌ أَوْ يَاءٌ»; it says nothing of the maqṣūr, the mamdūd or the two anomalous duals.]
 
 ## Check yourself
 :::question
-Define the feminine noun and give the three signs of the feminine with an example of each. (Bu p.121, question 2)
+Define the feminine noun and give the three signs of the feminine with an example of each. ^[Bu p.121, question 2]
 
 The feminine is what has the sign of the feminine in wording or in thought. The signs are the tāʾ (طَلْحَة), the short alif (حُبْلَى) and the long alif (حَمْرَاء).
 :::
 
 :::question
-What happens to the dual nūn in annexation, and how is a dual annexed to a dual expressed? (Bu p.120)
+What happens to the dual nūn in annexation, and how is a dual annexed to a dual expressed? ^[Bu p.120]
+
 
 The nūn must be dropped (غُلَامَا زَيْدٍ). When one dual is annexed to another, the first is put in the plural (فَاقْطَعُوا أَيْدِيَهُمَا).
 :::

@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.109): for what meanings are أَيْنَ وَأَنَّى used? Give examples.",
+   "q": "For what meanings are أَيْنَ وَأَنَّى used? Give examples.",
    "model_answer": "For place, with the sense of a question (أَيْنَ تَمْشِي؟، أَنَّى تَقْعُدُ؟) or of a condition (أَيْنَ تَجْلِسْ أَجْلِسْ، أَنَّى تَقُمْ أَقُمْ).",
    "explanation": "The matn.",
    "ref": "Bu p.108; Bu p.109 (question 1)"
   },
   {
    "type": "classify",
-   "q": "Bu question 2 (p.109): classify each adverb by what it asks about or points to.",
+   "q": "Classify each adverb by what it asks about or points to.",
    "categories": [
     "Place",
     "Time",
@@ -44,7 +44,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 3 (p.109): in مَا رَأَيْتُهُ مُنْذُ يَوْمَانِ, what does مُنْذُ mean?",
+   "q": "In مَا رَأَيْتُهُ مُنْذُ يَوْمَانِ, what does مُنْذُ mean?",
    "choices": [
     "The whole period",
     "The start of the period",
@@ -57,7 +57,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.110): what is the difference between لَدَى and عِنْدَ?",
+   "q": "What is the difference between لَدَى and عِنْدَ?",
    "choices": [
     "لَدَى needs the thing to be present; عِنْدَ does not",
     "عِنْدَ needs the thing to be present; لَدَى does not",
@@ -70,7 +70,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu question 6 (p.110): which adverb is used for each?",
+   "q": "Which adverb is used in each sentence?",
    "categories": [
     "قَطُّ",
     "عَوْضُ"
@@ -93,26 +93,26 @@
      "category": 1
     }
    ],
-   "explanation": "The matn: قَطُّ for the negated past, عَوْضُ for the negated future. The first two sentences are the matn's; the others are Bu exercise 1(و) and 1(هـ) (p.110). (My analysis for the last two.)",
+   "explanation": "The matn: قَطُّ for the negated past, عَوْضُ for the negated future. The first two sentences are the matn's; the others come from the exercises 1(و) and 1(هـ).",
    "ref": "Bu p.109; Bu p.110 (question 6, exercise 1)"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 7 (p.110): an adverb annexed to a sentence may be built on fatḥ.",
+   "q": "An adverb annexed to a sentence may be built on fatḥ.",
    "answer": true,
    "explanation": "The matn: جَازَ بِنَاؤُهَا عَلَى الفَتْحِ, as in يَوْمَئِذٍ and حِينَئِذٍ. It is allowed, not required.",
    "ref": "Bu p.109; Bu p.110 (question 7)"
   },
   {
    "type": "short",
-   "q": "Bu question 8 (p.110): what is the rule of مِثْل and غَيْر with ما, أَنْ and أَنَّ?",
+   "q": "What is the rule of مِثْل and غَيْر with ما, أَنْ and أَنَّ?",
    "model_answer": "They may be built on fatḥ, like an adverb annexed to a sentence: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، وَغَيْرَ أَنْ ضَرَبَ زَيْدٌ.",
    "explanation": "The matn, with the ḥāshiyah (the building is allowed, not required).",
    "ref": "Bu p.109; Ḥ p.90; Bu p.110 (question 8)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 3(ب) (p.110): which adverb fills «مَا سَمِعْتُهُ ........»?",
+   "q": "Which adverb fills «مَا سَمِعْتُهُ ........»?",
    "choices": [
     "قَطُّ",
     "عَوْضُ",
@@ -120,7 +120,7 @@
     "كَيْفَ"
    ],
    "answer": 0,
-   "explanation": "The verb is past and negated; the matn gives قَطُّ for that. (My analysis for the answer.)",
+   "explanation": "The verb is past and negated; the matn gives قَطُّ for that.",
    "ref": "Bu p.109; Bu p.110 (exercise 3)"
   },
   {

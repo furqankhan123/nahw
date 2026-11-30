@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.53): define the المَفْعُول فِيهِ.",
+   "q": "Define the المَفْعُول فِيهِ.",
    "model_answer": "The noun in which the doer's act took place, of time or place; it is called ظَرْف.",
    "explanation": "The matn: وَهُوَ اسْمُ مَا وَقَعَ فِيهِ فِعْلُ الفَاعِلِ مِنَ الزَّمَانِ وَالمَكَانِ، وَيُسَمَّى ظَرْفًا.",
    "ref": "Bu p.52; Bu p.53 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.53): what is implied in the naṣb of صُمْتُ دَهْرًا?",
+   "q": "What is implied in the naṣb of صُمْتُ دَهْرًا?",
    "choices": [
     "فِي",
     "لِ",
@@ -24,7 +24,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu questions 3-4 (p.53-54): classify each adverbial:",
+   "q": "Classify each adverbial:",
    "categories": [
     "Vague (مُبْهَم)",
     "Limited (مَحْدُود)"
@@ -56,7 +56,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.54): which places must have «فِي» pronounced?",
+   "q": "Which places must have «فِي» pronounced?",
    "choices": [
     "Vague places such as خَلْفَكَ",
     "Limited places such as الدَّارِ",
@@ -69,14 +69,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 7 (p.54): what is implied in the naṣb of the المَفْعُول لَهُ?",
+   "q": "What is implied in the naṣb of the المَفْعُول لَهُ?",
    "model_answer": "The lām: ضَرَبْتُهُ تَأْدِيبًا means «لِلتَّأْدِيبِ».",
    "explanation": "The matn: وَيُنْصَبُ بِتَقْدِيرِ اللَّامِ.",
    "ref": "Bu p.52; Bu p.54 (question 7)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(هـ) (p.54): وَقَفْتُ احْتِرَامًا لِأَبِي. What is احْتِرَامًا?",
+   "q": "In وَقَفْتُ احْتِرَامًا لِأَبِي, what is احْتِرَامًا?",
    "choices": [
     "Object in it",
     "Object for it",
@@ -84,12 +84,12 @@
     "Absolute object"
    ],
    "answer": 1,
-   "explanation": "It gives the reason for standing. (My analysis from the matn definition.)",
+   "explanation": "It gives the reason for standing. The book does not give the iʿrāb.",
    "ref": "Bu p.52; Bu p.54 (exercise 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 9 (p.54): جِئْتُ وَزَيْدًا. Which is allowed for زَيْدًا?",
+   "q": "In جِئْتُ وَزَيْدًا, which is allowed for زَيْدًا?",
    "choices": [
     "Rafʿ only",
     "Naṣb only, since ʿaṭf is not allowed",
@@ -102,7 +102,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 9 (p.54): مَا لِزَيْدٍ وَعَمْرٍو. Which is fixed?",
+   "q": "In مَا لِزَيْدٍ وَعَمْرٍو, which is fixed?",
    "choices": [
     "Naṣb",
     "ʿAṭf",
@@ -115,9 +115,9 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu exercise 1(ح) (p.54): in جِئْتُ أَنَا وَخَالِدًا both naṣb and rafʿ are allowed for خَالِدًا.",
+   "q": "In جِئْتُ أَنَا وَخَالِدًا both naṣb and rafʿ are allowed for خَالِدًا.",
    "answer": true,
-   "explanation": "The matn: جِئْتُ أَنَا وَزَيْدًا، وَزَيْدٌ. (My application to the exercise.)",
+   "explanation": "The matn: جِئْتُ أَنَا وَزَيْدًا، وَزَيْدٌ. The book does not give the iʿrāb of the exercise.",
    "ref": "Bu p.53; Bu p.54 (exercise 1)"
   },
   {

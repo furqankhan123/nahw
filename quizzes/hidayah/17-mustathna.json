@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu questions 1-2 (p.63): what is the mustathná, and into how many kinds is it divided?",
+   "q": "What is the mustathná, and into how many kinds is it divided?",
    "model_answer": "A word mentioned after إِلَّا or its sisters, so that it is known that what was said of the words before is not ascribed to it. Two kinds: connected (مُتَّصِل) and cut off (مُنْقَطِع).",
    "explanation": "The matn: لَفْظٌ يُذْكَرُ بَعْدَ إِلَّا وَأَخَوَاتِهَا ... وَهُوَ عَلَى قِسْمَيْنِ: مُتَّصِلٌ وَمُنْقَطِعٌ.",
    "ref": "Bu p.61; Bu p.63 (questions 1-2)"
   },
   {
    "type": "classify",
-   "q": "Bu question 2 (p.63): classify each example.",
+   "q": "Classify each example.",
    "categories": [
     "Connected (مُتَّصِل)",
     "Cut off (مُنْقَطِع)"
@@ -35,7 +35,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.63): which is a positive sentence (كَلَام مُوجَب)?",
+   "q": "Which is a positive sentence (كَلَام مُوجَب)?",
    "choices": [
     "A sentence with no negation, prohibition or question at its start",
     "A sentence with a negation",
@@ -43,12 +43,12 @@
     "A sentence with a prohibition"
    ],
    "answer": 0,
-   "explanation": "The matn (Bu p.61): كُلُّ كَلَامٍ لَا يَكُونُ فِي أَوَّلِهِ نَفْيٌ وَلَا نَهْيٌ وَلَا اسْتِفْهَامٌ.",
+   "explanation": "The matn: كُلُّ كَلَامٍ لَا يَكُونُ فِي أَوَّلِهِ نَفْيٌ وَلَا نَهْيٌ وَلَا اسْتِفْهَامٌ.",
    "ref": "Bu p.61; Bu p.63 (question 5)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 10 (p.64): when is naṣb obligatory? Choose the case in which it is NOT obligatory.",
+   "q": "When is naṣb obligatory? Choose the case in which it is NOT obligatory.",
    "choices": [
     "مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا / إِلَّا زَيْدٌ",
     "جَاءَنِي القَوْمُ إِلَّا زَيْدًا",
@@ -61,14 +61,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 9 (p.64): rafʿ of the mustathná is allowed in مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدٌ (as a badal).",
+   "q": "Rafʿ of the mustathná is allowed in مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدٌ (as a badal).",
    "answer": true,
    "explanation": "The matn: يَجُوزُ فِيهِ الوَجْهَانِ: النَّصْبُ وَالبَدَلُ عَمَّا قَبْلَهَا.",
    "ref": "Bu p.61; Bu p.64 (question 9)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.63): which sentence contains an emptied (مُفَرَّغ) exception?",
+   "q": "Which sentence contains an emptied (مُفَرَّغ) exception?",
    "choices": [
     "مَا جَاءَنِي إِلَّا زَيْدٌ",
     "جَاءَنِي القَوْمُ إِلَّا زَيْدًا",
@@ -81,7 +81,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.64): what is the case of the noun after غَيْر، سِوَى، سَوَاء and حَاشَا (according to most)?",
+   "q": "What is the case of the noun after غَيْر، سِوَى، سَوَاء and حَاشَا (according to most)?",
    "choices": [
     "Jarr",
     "Naṣb",
@@ -94,7 +94,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(ب) (p.64): in جَاءَ المُسَافِرُونَ عَدَا سَعِيدًا, what is the case of سَعِيدًا?",
+   "q": "In جَاءَ المُسَافِرُونَ عَدَا سَعِيدًا, what is the case of سَعِيدًا?",
    "choices": [
     "Naṣb",
     "Jarr",
@@ -102,12 +102,12 @@
     "Built"
    ],
    "answer": 0,
-   "explanation": "After عَدَا the matn gives naṣb (according to most). (My analysis for the example.)",
+   "explanation": "After عَدَا the matn gives naṣb (according to most).",
    "ref": "Bu p.62; Bu p.64 (exercise 1)"
   },
   {
    "type": "short",
-   "q": "Bu question 7 (p.64): what is the difference between إِلَّا and غَيْر?",
+   "q": "What is the difference between إِلَّا and غَيْر?",
    "model_answer": "إِلَّا is set for the exception and may be used for the adjective; غَيْر is set for the adjective and may be used for the exception (لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ means «other than Allah»).",
    "explanation": "The matn: لَفْظَةُ غَيْرٍ مَوْضُوعَةٌ لِلصِّفَةِ ... وَلَفْظَةُ إِلَّا مَوْضُوعَةٌ لِلِاسْتِثْنَاءِ.",
    "ref": "Bu p.62; Bu p.63 (question 7)"

@@ -24,57 +24,52 @@
 
 وَقَدْ يَكُونُ عَنْ غَيْرِ مِقْدَارٍ، نَحْوُ: «هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا» وَالخَفْضُ فِيهِ أَكْثَرُ، نَحْوُ: «خَاتَمُ حَدِيدٍ».
 
-وَقَدْ يَقَعُ التَّمْيِيزُ بَعْدَ الجُمْلَةِ؛ لِرَفْعِ الإِبْهَامِ عَنْ نِسْبَتِهَا، نَحْوُ: «طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا».
-
-**Flags (image against digest).** (1) Exercise 6(هـ) on Bu p.60: the digest reads «كرم علمٌ أدبا»; the image reads «كرم عليّ أدبا» (the name عَلِيّ, not عِلْم). I vowel it كَرُمَ عَلِيٌّ أَدَبًا (My analysis: a verb, then the doer, then a specifier of the relation). (2) Question 4 (Bu p.59): the digest prints «في ست»; the image reads «كَمْ نَوْعًا مِنَ التَّمْيِيزِ دَرَسْتَ؟» (how many kinds of tamyīz have you studied?). (3) Exercise 2 (Bu p.60): the digest numbers the measures «٤- مقدار د- كيل»; the image numbers them 1-5 (وَزْن، مِقْيَاس، عَدَد، مِقْدَار، كَيْل). (4) Exercise 5(هـ): the digest's «أحدت» is a typo for «أَخَذْتُ». The matn digest agrees with the image on the three matn paragraphs.
+وَقَدْ يَقَعُ التَّمْيِيزُ بَعْدَ الجُمْلَةِ؛ لِرَفْعِ الإِبْهَامِ عَنْ نِسْبَتِهَا، نَحْوُ: «طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا». ^[Bu p.59. The matn digest agrees with the image on the three matn paragraphs; small typos in the Bu digest were corrected against the image.]
 
 ## Explanation
-**What it is.** The تَمْيِيز is an indefinite noun that is mentioned after a measure and removes the ambiguity in it. The measure may be a number (عِشْرُونَ), a measure of capacity (قَفِيزَانِ), a weight (مَنَوَانِ), an area (جَرِيبَانِ), or "anything else that has ambiguity". The khulāṣah puts it in one line: it removes the ambiguity «عَنِ المُفْرَدِ أَوِ النِّسْبَةِ» (from a single word or from the relation).
+**What it is.** The تَمْيِيز is an indefinite noun mentioned after a measure, which removes the ambiguity in that measure. The measure may be a number, a measure of capacity, a weight, an area, or anything else that carries ambiguity. In one line, the khulāṣah says it removes the ambiguity «عَنِ المُفْرَدِ أَوِ النِّسْبَةِ», that is, from a single word or from a relation.
 
-**After a measure.** عِنْدِي عِشْرُونَ is incomplete in meaning: twenty of what? دِرْهَمًا answers, and it is in naṣb. The same holds for قَفِيزَانِ بُرًّا (two qafīz of wheat), مَنَوَانِ سَمْنًا (two manā of ghee) and جَرِيبَانِ قُطْنًا (two jarīb of cotton). The matn also gives مَا فِي السَّمَاءِ قَدْرُ رَاحَةٍ سَحَابًا (in the sky there is not a palm's measure of cloud) and عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا (on the date is its like of butter).
+**After a measure.** The book gives these examples: عِنْدِي عِشْرُونَ دِرْهَمًا, وَقَفِيزَانِ بُرًّا (two qafīz of wheat), وَمَنَوَانِ سَمْنًا (two manā of ghee) and وَجَرِيبَانِ قُطْنًا (two jarīb of cotton). In each, the measure alone leaves a question open, and the indefinite noun in naṣb after it answers it. The book also gives مَا فِي السَّمَاءِ قَدْرُ رَاحَةٍ سَحَابًا (in the sky there is not a palm's measure of cloud) and عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا (on the date is its like of butter).
 
-**After a non-measure.** It may also come where there is no measure: هَذَا خَاتَمٌ حَدِيدًا, وَسِوَارٌ ذَهَبًا. The book adds that the jarr form is commoner here: خَاتَمُ حَدِيدٍ. This is the annexation met again in lesson 19, where خَاتَمُ فِضَّةٍ is an annexation with the sense of مِنْ.
+**After a non-measure.** It may also come where no measure is involved: هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا. The book adds that the jarr form is more common here: خَاتَمُ حَدِيدٍ.
 
-**After a clause.** The tamyīz may follow a whole sentence to remove the ambiguity in its relation: طَابَ زَيْدٌ نَفْسًا. Here «good» is said of Zayd, but the sentence does not say in what; نَفْسًا, عِلْمًا or أَبًا says it.
+**After a clause.** The تَمْيِيز may also follow a whole sentence, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا. The sentence says that Zayd is good; the word after it says in what respect.
 
-**How to tell it from nearby nouns.** (My analysis.) The tamyīz and the حَال are both indefinite and both in naṣb. The حَال shows the state of the doer or the object (جَاءَنِي زَيْدٌ رَاكِبًا: how Zayd was when he came); the tamyīz removes ambiguity about a quantity, a kind or a relation (عِشْرُونَ دِرْهَمًا, طَابَ زَيْدٌ نَفْسًا). The question «of what?» usually picks out the tamyīz; the question «in what state?» picks out the حَال.
-
-**Where the ambiguity lies.** The ḥāshiyah says the ambiguity is in the counted or weighed item, not in the unit (below). So in عِشْرُونَ دِرْهَمًا it is the thing counted that needs naming.
+**Where the ambiguity lies.** According to the ḥāshiyah, the ambiguity is in the counted or weighed item, not in the unit itself (see below).
 
 ## Worked examples
-- عِنْدِي عِشْرُونَ دِرْهَمًا: عِشْرُونَ is the specified (it is in rafʿ with the wāw); دِرْهَمًا is the tamyīz in naṣb (Bu p.59). (My analysis for the case of عِشْرُونَ.)
-- وَقَفِيزَانِ بُرًّا: بُرًّا is the tamyīz of a measure of capacity (Bu p.59).
-- مَنَوَانِ سَمْنًا: the tamyīz of a weight (Bu p.59).
-- جَرِيبَانِ قُطْنًا: the tamyīz of an area (Bu p.59).
-- هَذَا خَاتَمٌ حَدِيدًا: the tamyīz after a non-measure; the commoner form is the annexation خَاتَمُ حَدِيدٍ (Bu p.59).
-- طَابَ زَيْدٌ نَفْسًا: the tamyīz after a clause, removing the ambiguity about the relation (Bu p.59).
-- Bu exercise 1(ج) (p.60): زَارَنِي عِشْرُونَ صَدِيقًا. صَدِيقًا is the tamyīz; عِشْرُونَ is the specified, the doer of زَارَ. (My analysis.)
-- Bu exercise 6(ب) (p.60): عِنْدِي ثَلَاثُونَ دَفْتَرًا. ثَلَاثُونَ is the specified (in rafʿ with the wāw), دَفْتَرًا is the tamyīz in naṣb. (My analysis.)
+- عِنْدِي عِشْرُونَ دِرْهَمًا: عِشْرُونَ is the specified; دِرْهَمًا is the تَمْيِيز in naṣb. ^[Bu p.59; the case of عِشْرُونَ is not given in the book.]
+- وَقَفِيزَانِ بُرًّا: بُرًّا is the تَمْيِيز of a measure of capacity. ^[Bu p.59.]
+- مَنَوَانِ سَمْنًا: the تَمْيِيز of a weight. ^[Bu p.59.]
+- جَرِيبَانِ قُطْنًا: the تَمْيِيز of an area. ^[Bu p.59.]
+- هَذَا خَاتَمٌ حَدِيدًا: the تَمْيِيز after a non-measure; the commoner form is the annexation خَاتَمُ حَدِيدٍ. ^[Bu p.59.]
+- طَابَ زَيْدٌ نَفْسًا: the تَمْيِيز after a clause, removing the ambiguity about the relation. ^[Bu p.59.]
+- زَارَنِي عِشْرُونَ صَدِيقًا: صَدِيقًا is the تَمْيِيز; عِشْرُونَ is the specified, the doer of زَارَ. ^[Bu p.60, exercise 1(ج); iʿrāb not given in the book.]
+- عِنْدِي ثَلَاثُونَ دَفْتَرًا: ثَلَاثُونَ is the specified, دَفْتَرًا is the تَمْيِيز in naṣb. ^[Bu p.60, exercise 6(ب); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Tamyīz is not ḥāl.** Both are indefinite and in naṣb, but the ḥāl shows a state and the tamyīz removes an ambiguity (My analysis).
-- **The tamyīz is not always after a number.** The matn lists capacity, weight, area, "anything else", and even a clause.
-- **The jarr form is allowed.** After a non-measure the matn says khafḍ is more common: خَاتَمُ حَدِيدٍ.
-- **In وَجَدْتُ أَحَدَ عَشَرَ كِتَابًا مُفِيدًا** (Bu p.60, exercise 1(هـ)) the tamyīz is كِتَابًا; مُفِيدًا describes it (My analysis).
+- **The تَمْيِيز is not always after a number.** The matn lists capacity, weight, area, "anything else", and even a clause.
+- **The jarr form is allowed.** After a non-measure the matn says the jarr form is more common: خَاتَمُ حَدِيدٍ.
+- **In وَجَدْتُ أَحَدَ عَشَرَ كِتَابًا مُفِيدًا** the تَمْيِيز is كِتَابًا; مُفِيدًا describes it. ^[Bu p.60, exercise 1(هـ); iʿrāb not given in the book.]
 
 ## From the ḥāshiyah
-- **Why the tamyīz is indefinite.** The basic form of the tamyīz is indefiniteness. The note adds that the Kufans allow it to be made definite (with examples such as عَيْن رَأْيِهِ and سَفِهَ نَفْسَهُ) and records a Basran reading of these forms (Ḥ p.55, note 4; the digest marks the Basran reading as compressed).
-- **Where the ambiguity lies.** The tamyīz removes the ambiguity about the quantity, but the ambiguity is in the counted or weighed item, not in the unit itself (Ḥ p.55, note 5).
-- **Why the jarr form is commoner.** The خَاتَم is ambiguous in its kind, so the tamyīz names the kind by annexation. The note gives two reasons for the khafḍ form: clarification with lightness, and non-measures do not call for a tamyīz as measures do (Ḥ p.56, notes 2-3; the digest marks the second reason as compressed).
-- **Tamyīz after a clause.** The note divides the three examples (نَفْسًا، عِلْمًا، أَبًا) by whether the tamyīz belongs to the subject itself or to something connected with it (Ḥ p.56, note 4; compressed in the image, treat as a summary).
+- **Why the tamyīz is indefinite.** The basic form of the تَمْيِيز is indefiniteness. The note adds that the Kufans allow it to be made definite (with examples such as عَيْن رَأْيِهِ and سَفِهَ نَفْسَهُ) and records a Basran reading of these forms. ^[Ḥ p.55, note 4; the digest marks the Basran reading as compressed.]
+- **Where the ambiguity lies.** The تَمْيِيز removes the ambiguity about the quantity, but the ambiguity is in the counted or weighed item, not in the unit itself. ^[Ḥ p.55, note 5.]
+- **Why the jarr form is commoner.** The خَاتَم is ambiguous in its kind, so the تَمْيِيز names the kind by annexation. The note gives two reasons for the jarr form: clarification with lightness, and non-measures do not call for a تَمْيِيز as measures do. ^[Ḥ p.56, notes 2-3; the digest marks the second reason as compressed.]
+- **Tamyīz after a clause.** The note divides the three examples (نَفْسًا، عِلْمًا، أَبًا) by whether the تَمْيِيز belongs to the subject itself or to something connected with it. ^[Ḥ p.56, note 4; compressed in the image, treat as a summary.]
 
 ## Khulāṣah
-التَّمْيِيزُ: اسْمٌ نَكِرَةٌ يُرْفَعُ بِهِ الإِبْهَامُ عَنِ المُفْرَدِ أَوِ النِّسْبَةِ. (Bu p.59)
+التَّمْيِيزُ: اسْمٌ نَكِرَةٌ يُرْفَعُ بِهِ الإِبْهَامُ عَنِ المُفْرَدِ أَوِ النِّسْبَةِ. ^[Bu p.59.]
 
 ## Check yourself
 :::question
-Define the tamyīz and give an example. (Bu p.59, question 1)
+Define the tamyīz and give an example. ^[Bu p.59, question 1]
 
 An indefinite noun that removes ambiguity from a single word or from a relation: عِنْدِي عِشْرُونَ دِرْهَمًا.
 :::
 
 :::question
-Does the tamyīz come after a clause? Give an example. (Bu p.59, question 3)
+Does the tamyīz come after a clause? Give an example. ^[Bu p.59, question 3]
 
 Yes, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا.
 :::

@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.186) and the matn, adapted: which use is it?",
+   "q": "Which use is it?",
    "categories": [
     "joining with no order (الوَاو)",
     "order, no gap (الفَاء)",
@@ -42,12 +42,12 @@
      "category": 3
     }
    ],
-   "explanation": "The first and the third are Bu exercise 1 (أ) and (ج); the second is the matn's example; the fourth is exercise 1 (و). My analysis for the sorting.",
+   "explanation": "The second is the matn's example; the others come from the book's exercise.",
    "ref": "HN p.113; Bu p.184; Bu p.186 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 2(هـ) (p.186), adapted: which pair of particles fits «يَا سَعِيدُ، ........ أَنْ تَكْتُبَ ........ تَقْرَأَ»?",
+   "q": "Which pair of particles fits «يَا سَعِيدُ، ........ أَنْ تَكْتُبَ ........ تَقْرَأَ»?",
    "choices": [
     "ثُمَّ ... ثُمَّ",
     "إِمَّا ... أَوْ",
@@ -55,12 +55,12 @@
     "حَتَّى ... فَـ"
    ],
    "answer": 1,
-   "explanation": "The matn allows إِمَّا to come before أَوْ (زَيْدٌ إِمَّا كَاتِبٌ أَوْ أُمِّيٌّ). My analysis for the filling.",
+   "explanation": "The matn allows إِمَّا to come before أَوْ (زَيْدٌ إِمَّا كَاتِبٌ أَوْ أُمِّيٌّ).",
    "ref": "HN p.114; Bu p.185; Bu p.186 (التمارين 2)"
   },
   {
    "type": "short",
-   "q": "Bu question 4 (p.185): how does حَتَّى differ from ثُمَّ in joining? Give the matn's two examples.",
+   "q": "How does حَتَّى differ from ثُمَّ in joining? Give the matn's two examples.",
    "model_answer": "حَتَّى is like ثُمَّ in order and gap, but its gap is shorter, and its joined noun must be part of the noun it follows; it adds strength (مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ) or weakness (قَدِمَ الحَاجُّ حَتَّى المُشَاةُ).",
    "explanation": "The matn: «حَتَّى كَثُمَّ فِي التَّرْتِيبِ وَالمُهْلَةِ، إِلَّا أَنَّ مُهْلَتَهَا أَقَلُّ مِنْ مُهْلَةِ ثُمَّ»، with the condition that the joined noun be inside the first.",
    "ref": "HN p.113; Bu p.184; Bu p.185 (question 4)"

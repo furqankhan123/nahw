@@ -10,7 +10,7 @@
 | هَاء التَّنْبِيه | hāʾ at-tanbīh | the hā of alert that may be put before a demonstrative (هَذَا) |
 | حَرْف الخِطَاب | ḥarf al-khiṭāb | the particle of address: the kāf joined to the end of a demonstrative (ذَاكَ) |
 | الاسْم المَوْصُول | al-ism al-mawṣūl | the relative: a noun that is not a complete part of a sentence unless a clause follows it |
-| الصِّلَة | aṣ-ṣilah | the clause that completes the relative: it must be a statement |
+| الصِّلَة | aṣ-صِلَة | the clause that completes the relative: it must be a statement |
 | جُمْلَة خَبَرِيَّة | jumlah khabariyyah | a statement sentence (not a command, a question or a wish) |
 | العَائِد | al-ʿāʾid | the word in the clause that returns to the relative (usually a pronoun) |
 | المَبْنِيّ | al-mabnī | the fixed word (its ending does not vary) |
@@ -19,64 +19,63 @@
 | الضَّمِير المُنْفَصِل | aḍ-ḍamīr al-munfaṣil | the detached pronoun (أَنَا، أَنْتَ) |
 
 ## Matn
-**النَّوْعُ الثَّانِي: أَسْمَاءُ الإِشَارَةِ:** اسْمُ الإِشَارَةِ: مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ، وَهِيَ خَمْسَةُ أَلْفَاظٍ لِسِتَّةِ مَعَانٍ، وَذَلِكَ «ذَا» لِلْمُذَكَّرِ، وَ«ذَانِ» وَ«ذَيْنِ» لِمُثَنَّاهُ، وَ«تَا» وَ«تِي» وَ«ذِي» وَ«تِهْ» وَ«ذِهْ» وَ«تِهِي» وَ«ذِهِي» لِلْمُؤَنَّثِ، وَ«تَانِ» وَ«تَيْنِ» لِمُثَنَّاهُ، وَ«أُولَاءِ» بِالمَدِّ وَالقَصْرِ لِجَمْعِهِمَا. وَقَدْ يَلْحَقُ بِأَوَائِلِهَا هَاءُ التَّنْبِيهِ، نَحْوُ: هَذَا وَهَذَانِ وَهَؤُلَاءِ. وَيَتَّصِلُ بِأَوَاخِرِهَا حَرْفُ الخِطَابِ، وَهُوَ أَيْضًا خَمْسَةُ أَلْفَاظٍ لِسِتَّةِ مَعَانٍ، نَحْوُ: كَ، كُمَا، كُمْ، كِ، كُنَّ، فَذَلِكَ خَمْسَةٌ وَعِشْرُونَ، الحَاصِلُ مِنْ ضَرْبِ خَمْسَةٍ فِي خَمْسَةٍ، وَهِيَ «ذَاكَ» إِلَى «ذَاكُنَّ» وَ«ذَانِكَ» إِلَى «ذَانِكُنَّ» وَكَذَلِكَ البَوَاقِي. وَاعْلَمْ: أَنَّ «ذَا» لِلْقَرِيبِ، وَ«ذَلِكَ» لِلْبَعِيدِ، وَ«ذَاكَ» لِلْمُتَوَسِّطِ.
+**النَّوْعُ الثَّانِي: أَسْمَاءُ الإِشَارَةِ:** اسْمُ الإِشَارَةِ: مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ، وَهِيَ خَمْسَةُ أَلْفَاظٍ لِسِتَّةِ مَعَانٍ، وَذَلِكَ «ذَا» لِلْمُذَكَّرِ، وَ«ذَانِ» وَ«ذَيْنِ» لِمُثَنَّاهُ، وَ«تَا» وَ«تِي» وَ«ذِي» وَ«تِهْ» وَ«ذِهْ» وَ«تِهِي» ^[The image has «وَ تِهِي وَ ذِهِي»; the digest dropped the wāw before «تِهِي». Bu p.93.] وَ«ذِهِي» لِلْمُؤَنَّثِ، وَ«تَانِ» وَ«تَيْنِ» لِمُثَنَّاهُ، وَ«أُولَاءِ» بِالمَدِّ وَالقَصْرِ لِجَمْعِهِمَا. وَقَدْ يَلْحَقُ بِأَوَائِلِهَا هَاءُ التَّنْبِيهِ، نَحْوُ: هَذَا وَهَذَانِ وَهَؤُلَاءِ. وَيَتَّصِلُ بِأَوَاخِرِهَا حَرْفُ الخِطَابِ، وَهُوَ أَيْضًا خَمْسَةُ أَلْفَاظٍ لِسِتَّةِ مَعَانٍ، نَحْوُ: كَ، كُمَا، كُمْ، كِ، كُنَّ ^[The image prints «كَ، كُمَا، كُمْ، كِ، كُنَّ», five forms as the ḥāshiyah calls them; the Bu digest had «لَكَ» and «لِكِ». Bu p.93.]، فَذَلِكَ خَمْسَةٌ وَعِشْرُونَ، الحَاصِلُ مِنْ ضَرْبِ خَمْسَةٍ فِي خَمْسَةٍ، وَهِيَ «ذَاكَ» إِلَى «ذَاكُنَّ» وَ«ذَانِكَ» إِلَى «ذَانِكُنَّ» وَكَذَلِكَ البَوَاقِي. وَاعْلَمْ: أَنَّ «ذَا» لِلْقَرِيبِ، وَ«ذَلِكَ» لِلْبَعِيدِ، وَ«ذَاكَ» لِلْمُتَوَسِّطِ.
 
 **النَّوْعُ الثَّالِثُ: الاسْمُ المَوْصُولُ:** المَوْصُولُ: اسْمٌ لَا يَصْلُحُ أَنْ يَكُونَ جُزْءًا تَامًّا مِنْ جُمْلَةٍ إِلَّا بِصِلَةٍ بَعْدَهُ، وَالصِّلَةُ جُمْلَةٌ خَبَرِيَّةٌ. وَلَا بُدَّ مِنْ عَائِدٍ فِيهَا يَعُودُ إِلَى المَوْصُولِ، مِثَالُهُ: «الَّذِي» فِي قَوْلِنَا: «جَاءَ الَّذِي أَبُوهُ قَائِمٌ» أَوْ «قَامَ أَبُوهُ». وَ«الَّذِي» لِلْمُذَكَّرِ، وَ«اللَّذَانِ» وَ«اللَّذَيْنِ» لِمُثَنَّاهُ، وَ«الَّتِي» لِلْمُؤَنَّثِ، وَ«اللَّتَانِ» وَ«اللَّتَيْنِ» لِمُثَنَّاهَا، وَ«الَّذِينَ» وَ«الأُلَى» لِجَمْعِ المُذَكَّرِ، وَ«اللَّاتِي» وَ«اللَّوَاتِي» وَ«اللَّاءِ» وَ«اللَّائِي» لِجَمْعِ المُؤَنَّثِ، وَ«مَا» وَ«مَنْ» وَ«أَيٌّ» وَ«أَيَّةٌ»، وَ«ذُو» بِمَعْنَى «الَّذِي» فِي لُغَةِ بَنِي طَيِّئٍ، كَقَوْلِ الشَّاعِرِ:
 فَإِنَّ المَاءَ مَاءُ أَبِي وَجَدِّي ... وَبِئْرِي ذُو حَفَرْتُ وَذُو طَوَيْتُ
-أَيْ الَّذِي حَفَرْتُهُ وَالَّذِي طَوَيْتُهُ. وَالأَلِفُ وَاللَّامُ بِمَعْنَى «الَّذِي»، وَصِلَتُهُ اسْمُ الفَاعِلِ وَاسْمُ المَفْعُولِ، نَحْوُ: «جَاءَنِي الضَّارِبُ زَيْدًا» أَيْ الَّذِي يَضْرِبُ زَيْدًا، وَ«جَاءَنِي المَضْرُوبُ غُلَامُهُ». وَيَجُوزُ حَذْفُ العَائِدِ مِنَ اللَّفْظِ إِنْ كَانَ مَفْعُولًا، نَحْوُ: «قَامَ الَّذِي ضَرَبْتُ» أَيْ الَّذِي ضَرَبْتُهُ. وَاعْلَمْ: أَنَّ «أَيًّا» وَ«أَيَّةً» مُعْرَبَةٌ إِلَّا إِذَا حُذِفَ صَدْرُ صِلَتِهَا، كَقَوْلِهِ تَعَالَى: ﴿ثُمَّ لَنَنْزِعَنَّ مِنْ كُلِّ شِيعَةٍ أَيُّهُمْ أَشَدُّ عَلَى الرَّحْمَنِ عِتِيًّا﴾ (مريم: ٦٩) أَيْ هُوَ أَشَدُّ.
+أَيْ الَّذِي حَفَرْتُهُ وَالَّذِي طَوَيْتُهُ. وَالأَلِفُ وَاللَّامُ بِمَعْنَى «الَّذِي»، وَصِلَتُهُ اسْمُ الفَاعِلِ وَاسْمُ المَفْعُولِ، نَحْوُ: «جَاءَنِي الضَّارِبُ زَيْدًا» أَيْ الَّذِي يَضْرِبُ زَيْدًا، وَ«جَاءَنِي المَضْرُوبُ غُلَامُهُ». وَيَجُوزُ حَذْفُ العَائِدِ مِنَ اللَّفْظِ إِنْ كَانَ مَفْعُولًا، نَحْوُ: «قَامَ الَّذِي ضَرَبْتُ» أَيْ الَّذِي ضَرَبْتُهُ. وَاعْلَمْ: أَنَّ «أَيًّا» وَ«أَيَّةً» مُعْرَبَةٌ إِلَّا إِذَا حُذِفَ صَدْرُ صِلَتِهَا، كَقَوْلِهِ تَعَالَى: ﴿ثُمَّ لَنَنْزِعَنَّ مِنْ كُلِّ شِيعَةٍ أَيُّهُمْ أَشَدُّ عَلَى الرَّحْمَنِ عِتِيًّا﴾ (مريم: ٦٩) أَيْ هُوَ أَشَدُّ. ^[Exercise 2(ب), Bu p.96: the image prints the verse ﴿هَذَا مِنْ فَضْلِ﴾ (النمل: ٤٠) cut short, copied as printed.]
 
-**Flags (image against digest).** (1) The particle of address (Bu p.93): the Bu digest reads «لَكَ، كُمَا، كُمْ، لِكِ، كُنَّ»; the image prints «كَ، كُمَا، كُمْ، كِ، كُنَّ», five forms, as the ḥāshiyah calls them. (2) The seven feminine forms (Bu p.93): the digest drops the wāw before «تِهِي»; the image has «وَ تِهِي وَ ذِهِي». (3) Exercise 2(ب) (Bu p.96): the image prints the verse cut short, ﴿هَذَا مِنْ فَضْلِ﴾ (النمل: ٤٠), as the digest warns; I copy it as printed. (4) The khulāṣah (Bu p.95) and the exercise texts agree with the digest.
 
 ## Explanation
-**The demonstrative.** The matn defines it as a noun put to point to what is pointed at. It has five forms for six meanings: the singular, dual and plural, each masculine or feminine, with one plural form shared. The masculine is ذَا, its dual ذَانِ and ذَيْنِ. The feminine has the seven forms تَا، تِي، ذِي، تِهْ، ذِهْ، تِهِي، ذِهِي, and the dual تَانِ and تَيْنِ. أُولَاءِ, long or short, is for both plurals. The هَاء التَّنْبِيه may come at the front (هَذَا، هَذَانِ، هَؤُلَاءِ), and the حَرْف الخِطَاب at the end (ذَاكَ to ذَاكُنَّ). Five by five make twenty-five. The khulāṣah adds the distance: ذَا for the near, ذَلِكَ for the far, ذَاكَ for the middle.
+**The demonstrative.** The author defines the demonstrative as a noun put to point to something. It has five forms covering six meanings: singular, dual and plural, each masculine or feminine, with a single plural form shared by both genders. The masculine is ذَا, with the dual ذَانِ and ذَيْنِ. The feminine has seven forms (تَا، تِي، ذِي، تِهْ، ذِهْ، تِهِي، ذِهِي) and the dual تَانِ and تَيْنِ. أُولَاءِ, with a long or short ending, serves for both plurals. A هَاء التَّنْبِيه may be added at the front (هَذَا، هَذَانِ، هَؤُلَاءِ), and a حَرْف الخِطَاب attached at the end (ذَاكَ up to ذَاكُنَّ). Five forms multiplied by five particles give twenty-five. As for distance, ذَا is for what is near, ذَلِكَ for what is far, and ذَاكَ for what is in between.^[HN matn; Bu p.93, p.95.]
 
-**The relative.** A relative is not a complete part of a sentence unless a clause follows it. That clause, the صِلَة, must be a statement, and it must hold a returning word, the عَائِد, which is a pronoun in the book's example: جَاءَ الَّذِي أَبُوهُ قَائِمٌ, where the هُ of أَبُوهُ returns to الَّذِي. The forms are:
-1. For the masculine: الَّذِي, its dual اللَّذَانِ and اللَّذَيْنِ, its plural الَّذِينَ and الأُلَى.
-2. For the feminine: الَّتِي, its dual اللَّتَانِ and اللَّتَيْنِ, its plural اللَّاتِي، اللَّوَاتِي، اللَّاءِ، اللَّائِي.
-3. مَنْ and مَا for both genders; مَنْ is for the rational, and مَا is shared by the rational and others (the khulāṣah).
+**The relative.** A relative is a noun that cannot be a complete part of a sentence unless a clause follows it. That clause, the صِلَة, must be a statement, and it must contain a word returning to the relative, the عَائِد. In the book's example, جَاءَ الَّذِي أَبُوهُ قَائِمٌ, the هُ of أَبُوهُ returns to الَّذِي.^[Bu p.93.] The relatives are:
+1. For the masculine: الَّذِي, with the dual اللَّذَانِ and اللَّذَيْنِ and the plural الَّذِينَ and الأُلَى.
+2. For the feminine: الَّتِي, with the dual اللَّتَانِ and اللَّتَيْنِ and the plural اللَّاتِي، اللَّوَاتِي، اللَّاءِ، اللَّائِي.
+3. مَنْ and مَا, the same for both genders; مَنْ is for the rational, while مَا is shared by the rational and other things.^[Bu p.95, khulāṣah.]
 4. أَيّ and أَيَّة.
-5. الأَلِف وَاللَّام, and ذُو in the speech of Ṭayyiʾ, with the sense of الَّذِي.
+5. الأَلِف وَاللَّام, and ذُو in the speech of Ṭayyiʾ, both with the sense of الَّذِي.
 
-**Details.** With الأَلِف وَاللَّام the ṣilah is an active or passive participle: جَاءَنِي الضَّارِبُ زَيْدًا. The عَائِد may be dropped from the wording if it is an object: قَامَ الَّذِي ضَرَبْتُ. أَيّ and أَيَّة are variable (مُعْرَب) except when the start of their ṣilah is dropped, then they are built: ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
-
+**Further points.** After الأَلِف وَاللَّام the صِلَة is an active or passive participle, as in جَاءَنِي الضَّارِبُ زَيْدًا. The عَائِد may be left out of the wording when it is an object: قَامَ الَّذِي ضَرَبْتُ. أَيّ and أَيَّة are variable (مُعْرَب) unless the first part of their صِلَة is dropped; then they are built, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
 ## Worked examples
-- جَاءَ الَّذِي أَبُوهُ قَائِمٌ: الَّذِي is a relative, built; the ṣilah is the sentence أَبُوهُ قَائِمٌ and the عَائِد is the هُ of أَبُوهُ (Bu p.93).
-- قَامَ الَّذِي ضَرَبْتُ: the عَائِد, an object, is dropped from the wording; it is ضَرَبْتُهُ (Bu p.94).
-- جَاءَنِي الضَّارِبُ زَيْدًا: الـ with the active participle has the sense of الَّذِي يَضْرِبُ زَيْدًا (Bu p.94).
-- ﴿أَيُّهُمْ أَشَدُّ﴾: أَيّ is built because the first part of its ṣilah, هُوَ, is dropped (Bu p.94).
-- Bu exercise 2(د) (p.97): ﴿ذَلِكَ مِنْ أَنْبَاءِ الغَيْبِ﴾. ذَلِكَ is the demonstrative for the far. (My analysis.)
-- Bu exercise 2(هـ) (p.97): هَاتَانِ البِنْتَانِ عَامِلَتَانِ. هَاتَانِ is the feminine dual demonstrative with the hā of alert. (My analysis.)
-- Bu exercise 4(أ) (p.97): هَذَا الَّذِي تَعْرِفُ البَطْحَاءُ وَطْأَتَهُ. هَذَا is a demonstrative, الَّذِي a relative, and the عَائِد is the هُ of وَطْأَتَهُ. (My analysis.)
-- Bu exercise 4(د) (p.97): ﴿لَا أَعْبُدُ مَا تَعْبُدُونَ﴾. مَا is a relative; its عَائِد, an object, is dropped. (My analysis.)
+- جَاءَ الَّذِي أَبُوهُ قَائِمٌ: الَّذِي is a relative, built; the صِلَة is the sentence أَبُوهُ قَائِمٌ and the عَائِد is the هُ of أَبُوهُ. ^[Bu p.93.]
+- قَامَ الَّذِي ضَرَبْتُ: the عَائِد, an object, is dropped from the wording; it is ضَرَبْتُهُ. ^[Bu p.94.]
+- جَاءَنِي الضَّارِبُ زَيْدًا: الـ with the active participle has the sense of الَّذِي يَضْرِبُ زَيْدًا. ^[Bu p.94.]
+- ﴿أَيُّهُمْ أَشَدُّ﴾: أَيّ is built because the first part of its صِلَة, هُوَ, is dropped. ^[Bu p.94.]
+- ﴿ذَلِكَ مِنْ أَنْبَاءِ الغَيْبِ﴾: ذَلِكَ is the demonstrative for the far. ^[Bu p.97, exercise 2(د); iʿrāb not given in the book.]
+- هَاتَانِ البِنْتَانِ عَامِلَتَانِ: هَاتَانِ is the feminine dual demonstrative with the هَاء التَّنْبِيه. ^[Bu p.97, exercise 2(هـ); iʿrāb not given in the book.]
+- هَذَا الَّذِي تَعْرِفُ البَطْحَاءُ وَطْأَتَهُ: هَذَا is a demonstrative, الَّذِي a relative, and the عَائِد is the هُ of وَطْأَتَهُ. ^[Bu p.97, exercise 4(أ); iʿrāb not given in the book.]
+- ﴿لَا أَعْبُدُ مَا تَعْبُدُونَ﴾: مَا is a relative; its عَائِد, an object, is dropped. ^[Bu p.97, exercise 4(د); iʿrāb not given in the book.]
 
 ## Common confusions
 - **Five forms, six meanings.** The sixth meaning is not a new form: the plural form is shared by both genders.
-- **The kāf is not the ending of the noun.** It is a particle of address that shows the person addressed (Ḥ p.79).
-- **The ṣilah is not any sentence.** It must be a statement and must hold a returning word.
+- **The kāf is not the ending of the noun.** It is a particle of address that shows the person addressed. ^[Ḥ p.79.]
+- **The صِلَة is not any sentence.** It must be a statement and must hold a returning word.
 - **Not every relative has one form.** مَنْ and مَا do not change for gender; الَّذِي and الَّتِي do.
-- **أَيّ is usually variable.** It is built only when the beginning of its ṣilah is dropped.
+- **أَيّ is usually variable.** It is built only when the beginning of its صِلَة is dropped.
 - **The dropped عَائِد is only an object.** The matn limits the dropping to the object.
 
 ## From the ḥāshiyah
-- **Five forms for six meanings.** The referent is singular, dual or plural, masculine or feminine; the plural is shared, which gives the sixth meaning (Ḥ p.79, note 1; the digest marks the wording as partly compressed).
-- **The kāf is a particle.** It is not a noun, since no apparent noun can be put in its place; it shows the number and gender of the addressee (Ḥ p.79, note 5).
-- **Why the ṣilah is a statement.** A sentence that only asks or commands has no stable truth of its own, and attaching a clause to a thing presupposes that the clause is already established (Ḥ p.80, note 2).
-- **The returning word.** It is usually a pronoun but may rarely be a noun in its place; the note records the objection that the matn should say عَائِد, not ضَمِير (Ḥ p.80, note 3).
+- **Five forms for six meanings.** The referent is singular, dual or plural, masculine or feminine; the plural is shared, which gives the sixth meaning ^[Ḥ p.79, note 1; the digest marks the wording as partly compressed.]
+- **The kāf is a particle.** It is not a noun, since no apparent noun can be put in its place; it shows the number and gender of the addressee. ^[Ḥ p.79, note 5.]
+- **Why the صِلَة is a statement.** A sentence that only asks or commands has no stable truth of its own, and attaching a clause to a thing presupposes that the clause is already established. ^[Ḥ p.80, note 2.]
+- **The returning word.** It is usually a pronoun but may rarely be a noun in its place; the note records the objection that the matn should say عَائِد, not ضَمِير. ^[Ḥ p.80, note 3.]
 
 ## Khulāṣah
-From Bu p.95. اسْمُ الإِشَارَةِ: اسْمٌ يُشَارُ بِهِ إِلَى مُسَمًّى مَحْسُوسٍ، وَأَلْفَاظُ اسْمِ الإِشَارَةِ هِيَ: ذَا، وَذَانِ، وَذَيْنِ لِلْمُفْرَدِ المُذَكَّرِ وَمُثَنَّاهُ. تَا، وَتَانِ، وَتَيْنِ لِلْمُفْرَدِ المُؤَنَّثِ وَمُثَنَّاهُ. أُولَاءِ بِالمَدِّ وَالقَصْرِ لِلْجَمْعِ المُذَكَّرِ وَالمُؤَنَّثِ، وَيُسْتَعْمَلُ ذَا لِلْقَرِيبِ، وَذَلِكَ لِلْبَعِيدِ، وَذَاكَ لِلْمُتَوَسِّطِ. الاسْمُ المَوْصُولُ: اسْمٌ يَحْتَاجُ إِلَى جُمْلَةٍ تُفَسِّرُهُ، وَفِيهَا ضَمِيرٌ يَعُودُ إِلَيْهِ. وَالأَسْمَاءُ المَوْصُولَةُ هِيَ: ١- الَّذِي وَاللَّذَانِ وَاللَّذَيْنِ وَالأُلَى لِلْمُفْرَدِ المُذَكَّرِ، وَتَثْنِيَتِهِ، وَجَمْعِهِ عَلَى التَّوَالِي. ٢- الَّتِي وَاللَّتَانِ وَاللَّتَيْنِ وَاللَّوَاتِي وَاللَّاءِ وَاللَّائِي وَاللَّاتِي لِلْمُفْرَدِ المُؤَنَّثِ، وَتَثْنِيَتِهِ، وَجَمْعِهِ. ٣- مَنْ وَمَا وَيَسْتَوِي فِيهِمَا المُذَكَّرُ وَالمُؤَنَّثُ، وَمَنْ تَخْتَصُّ بِالعَاقِلِ، وَمَا يَشْتَرِكُ فِيهِ العَاقِلُ وَغَيْرُهُ. ٤- أَيٌّ وَأَيَّةٌ وَهُمَا مُعْرَبَانِ إِلَّا إِذَا حُذِفَ صَدْرُ صِلَتِهِمَا، فَيُبْنَيَانِ. ٥- الأَلِفُ وَاللَّامُ وَذُو بِمَعْنَى الَّذِي.
+اسْمُ الإِشَارَةِ: اسْمٌ يُشَارُ بِهِ إِلَى مُسَمًّى مَحْسُوسٍ، وَأَلْفَاظُ اسْمِ الإِشَارَةِ هِيَ: ذَا، وَذَانِ، وَذَيْنِ لِلْمُفْرَدِ المُذَكَّرِ وَمُثَنَّاهُ. تَا، وَتَانِ، وَتَيْنِ لِلْمُفْرَدِ المُؤَنَّثِ وَمُثَنَّاهُ. أُولَاءِ بِالمَدِّ وَالقَصْرِ لِلْجَمْعِ المُذَكَّرِ وَالمُؤَنَّثِ، وَيُسْتَعْمَلُ ذَا لِلْقَرِيبِ، وَذَلِكَ لِلْبَعِيدِ، وَذَاكَ لِلْمُتَوَسِّطِ. الاسْمُ المَوْصُولُ: اسْمٌ يَحْتَاجُ إِلَى جُمْلَةٍ تُفَسِّرُهُ، وَفِيهَا ضَمِيرٌ يَعُودُ إِلَيْهِ. وَالأَسْمَاءُ المَوْصُولَةُ هِيَ: ١- الَّذِي وَاللَّذَانِ وَاللَّذَيْنِ وَالأُلَى لِلْمُفْرَدِ المُذَكَّرِ، وَتَثْنِيَتِهِ، وَجَمْعِهِ عَلَى التَّوَالِي. ٢- الَّتِي وَاللَّتَانِ وَاللَّتَيْنِ وَاللَّوَاتِي وَاللَّاءِ وَاللَّائِي وَاللَّاتِي لِلْمُفْرَدِ المُؤَنَّثِ، وَتَثْنِيَتِهِ، وَجَمْعِهِ. ٣- مَنْ وَمَا وَيَسْتَوِي فِيهِمَا المُذَكَّرُ وَالمُؤَنَّثُ، وَمَنْ تَخْتَصُّ بِالعَاقِلِ، وَمَا يَشْتَرِكُ فِيهِ العَاقِلُ وَغَيْرُهُ. ٤- أَيٌّ وَأَيَّةٌ وَهُمَا مُعْرَبَانِ إِلَّا إِذَا حُذِفَ صَدْرُ صِلَتِهِمَا، فَيُبْنَيَانِ. ٥- الأَلِفُ وَاللَّامُ وَذُو بِمَعْنَى الَّذِي. ^[Bu p.95.]
+
 
 ## Check yourself
 :::question
-What is the returning word of a relative, and when may it be dropped? (Bu p.96, questions 8 and 10)
+What is the returning word of a relative, and when may it be dropped? ^[Bu p.96, questions 8 and 10]
 
-It is the word in the ṣilah that returns to the relative, usually a pronoun (جَاءَ الَّذِي أَبُوهُ قَائِمٌ, the هُ). It may be dropped from the wording if it is an object: قَامَ الَّذِي ضَرَبْتُ, meaning ضَرَبْتُهُ.
+It is the word in the صِلَة that returns to the relative, usually a pronoun (جَاءَ الَّذِي أَبُوهُ قَائِمٌ, the هُ). It may be dropped from the wording if it is an object: قَامَ الَّذِي ضَرَبْتُ, meaning ضَرَبْتُهُ.
 :::
 
 :::question
-When is أَيّ variable and when is it built? (Bu p.96, question 7)
+When is أَيّ variable and when is it built? ^[Bu p.96, question 7]
 
-It is variable, except when the beginning of its ṣilah is dropped; then it is built, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
+It is variable, except when the beginning of its صِلَة is dropped; then it is built, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
 :::
 
 ## Sources

@@ -23,58 +23,56 @@
 ## Matn
 **الرَّابِعُ (مِمَّا يُحْذَفُ فِعْلُهُ وُجُوبًا): المُنَادَى:** وَهُوَ اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ لَفْظًا، نَحْوُ: «يَا عَبْدَ اللهِ!» أَيْ أَدْعُو عَبْدَ اللهِ، وَحَرْفُ النِّدَاءِ قَائِمٌ مَقَامَ «أَدْعُو وَأَطْلُبُ». وَحُرُوفُ النِّدَاءِ خَمْسَةٌ: «يَا» وَ«أَيَا» وَ«هَيَا» وَ«أَيْ» وَالهَمْزَةُ المَفْتُوحَةُ. وَقَدْ يُحْذَفُ حَرْفُ النِّدَاءِ لَفْظًا، نَحْوُ قَوْلِهِ تَعَالَى: ﴿يُوسُفُ أَعْرِضْ عَنْ هَذَا﴾ (يوسف: ٢٩).
 
-وَاعْلَمْ: أَنَّ المُنَادَى عَلَى أَقْسَامٍ: فَإِنْ كَانَ مُفْرَدًا مَعْرِفَةً، يُبْنَى عَلَى عَلَامَةِ الرَّفْعِ، كَالضَّمَّةِ وَنَحْوِهَا، نَحْوُ: «يَا زَيْدُ!» وَ«يَا رَجُلُ!» وَ«يَا زَيْدَانِ!» وَ«يَا زَيْدُونَ!». وَيُخْفَضُ بِلَامِ الاسْتِغَاثَةِ، نَحْوُ: «يَا لَزَيْدٍ!»، وَيُفْتَحُ بِإِلْحَاقِ أَلِفِهَا، نَحْوُ: «يَا زَيْدَاهْ!». وَيُنْصَبُ إِنْ كَانَ مُضَافًا، نَحْوُ: «يَا عَبْدَ اللهِ!» أَوْ مُشَابِهًا لِلمُضَافِ، نَحْوُ: «يَا طَالِعًا جَبَلًا!» أَوْ نَكِرَةً غَيْرَ مُعَيَّنَةٍ، نَحْوُ قَوْلِ الأَعْمَى: «يَا رَجُلًا! خُذْ بِيَدِي». وَإِنْ كَانَ مُعَرَّفًا بِاللَّامِ، قِيلَ: «يَا أَيُّهَا الرَّجُلُ!» وَ«يَا أَيَّتُهَا المَرْأَةُ!».
+وَاعْلَمْ: أَنَّ المُنَادَى عَلَى أَقْسَامٍ: فَإِنْ كَانَ مُفْرَدًا مَعْرِفَةً، يُبْنَى عَلَى عَلَامَةِ الرَّفْعِ، كَالضَّمَّةِ وَنَحْوِهَا، نَحْوُ: «يَا زَيْدُ!» وَ«يَا رَجُلُ!» وَ«يَا زَيْدَانِ!» وَ«يَا زَيْدُونَ!» ^[The Bu digest prints «يا يزيدان / يا يزيدون» with an extra letter; the image has «يَا زَيْدَانِ» and «يَا زَيْدُونَ», as the matn digest also has.]. وَيُخْفَضُ بِلَامِ الاسْتِغَاثَةِ، نَحْوُ: «يَا لَزَيْدٍ!»، وَيُفْتَحُ بِإِلْحَاقِ أَلِفِهَا، نَحْوُ: «يَا زَيْدَاهْ!». وَيُنْصَبُ إِنْ كَانَ مُضَافًا، نَحْوُ: «يَا عَبْدَ اللهِ!» أَوْ مُشَابِهًا لِلمُضَافِ، نَحْوُ: «يَا طَالِعًا جَبَلًا!» أَوْ نَكِرَةً غَيْرَ مُعَيَّنَةٍ، نَحْوُ قَوْلِ الأَعْمَى: «يَا رَجُلًا! خُذْ بِيَدِي». وَإِنْ كَانَ مُعَرَّفًا بِاللَّامِ، قِيلَ: «يَا أَيُّهَا الرَّجُلُ!» وَ«يَا أَيَّتُهَا المَرْأَةُ!».
 
-وَيَجُوزُ تَرْخِيمُ المُنَادَى، وَهُوَ حَذْفٌ فِي آخِرِهِ لِلتَّخْفِيفِ، كَمَا تَقُولُ فِي «مَالِكٍ»: «يَا مَالِ!» وَفِي «مَنْصُورٍ»: «يَا مَنْصُ!» وَفِي «عُثْمَانَ»: «يَا عُثْمُ!». وَيَجُوزُ فِي آخِرِ المُنَادَى المُرَخَّمِ الضَّمَّةُ وَالحَرَكَةُ الأَصْلِيَّةُ، كَمَا تَقُولُ فِي «حَارِثٍ»: «يَا حَارُ!» وَ«يَا حَارِ!».
+وَيَجُوزُ تَرْخِيمُ المُنَادَى، وَهُوَ حَذْفٌ فِي آخِرِهِ لِلتَّخْفِيفِ، كَمَا تَقُولُ فِي «مَالِكٍ»: «يَا مَالِ!» وَفِي «مَنْصُورٍ»: «يَا مَنْصُ!» وَفِي «عُثْمَانَ»: «يَا عُثْمُ!» ^[The vowel on the last letter of «عثم» is hard to read on the scan; the ḍammah of the matn digest is kept.]. وَيَجُوزُ فِي آخِرِ المُنَادَى المُرَخَّمِ الضَّمَّةُ وَالحَرَكَةُ الأَصْلِيَّةُ، كَمَا تَقُولُ فِي «حَارِثٍ»: «يَا حَارُ!» وَ«يَا حَارِ!».
 
-وَاعْلَمْ: أَنَّ «يَا» مِنْ حُرُوفِ النِّدَاءِ، وَقَدْ تُسْتَعْمَلُ فِي المَنْدُوبِ أَيْضًا، وَهُوَ المُتَفَجَّعُ عَلَيْهِ بِـ«يَا» أَوْ «وَا» كَمَا يُقَالُ: «يَا زَيْدَاهْ» وَ«وَا زَيْدَاهْ»، فَـ«وَا» مُخْتَصَّةٌ بِالمَنْدُوبِ، وَ«يَا» مُشْتَرَكَةٌ بَيْنَ النِّدَاءِ وَالمَنْدُوبِ. وَحُكْمُهُ فِي الإِعْرَابِ وَالبِنَاءِ مِثْلُ حُكْمِ المُنَادَى.
-
-**Flags (image against digest).** (1) The Bu digest prints «يا يزيدان / يا يزيدون» with an extra letter; the image has «يَا زَيْدَانِ» and «يَا زَيْدُونَ», as the matn digest also has. (2) The vowel on the last letter of «عثم» is hard to read on the scan; I kept the ḍammah of the matn digest.
+وَاعْلَمْ: أَنَّ «يَا» مِنْ حُرُوفِ النِّدَاءِ، وَقَدْ تُسْتَعْمَلُ فِي المَنْدُوبِ أَيْضًا، وَهُوَ المُتَفَجَّعُ عَلَيْهِ بِـ«يَا» أَوْ «وَا» كَمَا يُقَالُ: «يَا زَيْدَاهْ» وَ«وَا زَيْدَاهْ»، فَـ«وَا» مُخْتَصَّةٌ بِالمَنْدُوبِ، وَ«يَا» مُشْتَرَكَةٌ بَيْنَ النِّدَاءِ وَالمَنْدُوبِ. وَحُكْمُهُ فِي الإِعْرَابِ وَالبِنَاءِ مِثْلُ حُكْمِ المُنَادَى. ^[Bu p.48-49.]
 
 ## Explanation
-**What it is.** The المُنَادَى is a noun called by a particle of calling that is pronounced. In يَا عَبْدَ اللهِ the meaning is «أَدْعُو عَبْدَ اللهِ» (I call ʿAbd Allāh); the particle stands in the place of «أَدْعُو» and «أَطْلُبُ», so the verb is hidden and cannot be pronounced. This is the fourth place where the verb of the direct object is necessarily dropped (see lesson 12). There are five particles: يَا، أَيَا، هَيَا، أَيْ and the hamzah with fatḥah. The particle itself may be dropped when the sense is clear, as in ﴿يُوسُفُ أَعْرِضْ عَنْ هَذَا﴾.
+**What it is.** The المُنَادَى is a noun that is called by a particle of calling, which is pronounced. In يَا عَبْدَ اللهِ the meaning is «أَدْعُو عَبْدَ اللهِ» (I call ʿAbd Allāh): the particle stands in place of «أَدْعُو» and «أَطْلُبُ». This is the fourth place where the verb of the direct object must be dropped (see lesson 12). There are five particles of calling: يَا، أَيَا، هَيَا، أَيْ and the hamzah with fatḥah. The particle itself may sometimes be dropped, as in ﴿يُوسُفُ أَعْرِضْ عَنْ هَذَا﴾.
 
-**The four kinds, and which take naṣb.** The Bu khulāṣah lists four: (1) the single definite noun, which is built on the sign of rafʿ, such as the ḍammah: يَا زَيْدُ، يَا رَجُلُ، يَا زَيْدَانِ، يَا زَيْدُونَ; (2) the annexed noun: يَا عَبْدَ اللهِ; (3) the noun resembling the annexed: يَا طَالِعًا جَبَلًا; (4) the indefinite not aimed at someone: يَا رَجُلًا خُذْ بِيَدِي, said by a blind man. The last three are in naṣb. The book adds that with the lām of calling for help the noun takes kasrah (يَا لَزَيْدٍ), and with an alif added it takes fatḥah (يَا زَيْدَاهْ). If the noun carries الـ, the book says: يَا أَيُّهَا الرَّجُلُ and يَا أَيَّتُهَا المَرْأَةُ.
+**The four kinds, and which take naṣb.** The vocative falls into four kinds:^[The list of four is from the khulāṣah, Bu p.49.] the single definite noun, which is built on the sign of rafʿ, such as the ḍammah (يَا زَيْدُ، يَا رَجُلُ، يَا زَيْدَانِ، يَا زَيْدُونَ); the annexed noun (يَا عَبْدَ اللهِ); the noun resembling the annexed (يَا طَالِعًا جَبَلًا); and the indefinite noun not aimed at anyone in particular (يَا رَجُلًا خُذْ بِيَدِي, the words of a blind man). The last three are in naṣb. The book adds that with the lām of calling for help the noun takes kasrah (يَا لَزَيْدٍ), and with an alif added to it, fatḥah (يَا زَيْدَاهْ). If the noun is made definite by الـ, one says يَا أَيُّهَا الرَّجُلُ and يَا أَيَّتُهَا المَرْأَةُ.
 
-**Shortening.** The vocative may be shortened by dropping its end, for lightness: مَالِكٌ becomes يَا مَالِ, مَنْصُورٌ becomes يَا مَنْصُ, عُثْمَانُ becomes يَا عُثْمُ. The remaining letter may keep ḍammah or its original vowel: يَا حَارُ or يَا حَارِ. The Bu khulāṣah gives the condition: the name must be a proper name that is not annexed and has more than three letters, or a feminine ending in the tāʾ of the feminine.
+**Shortening.** The vocative may be shortened by dropping something at its end, for lightness: مَالِكٌ becomes يَا مَالِ, مَنْصُورٌ becomes يَا مَنْصُ, and عُثْمَانُ becomes يَا عُثْمُ. The last remaining letter may take a ḍammah or its original vowel, so حَارِثٌ gives يَا حَارُ or يَا حَارِ. The khulāṣah states the condition: the name must be a proper name that is not annexed and has more than three letters, or a feminine noun ending in the tāʾ of the feminine.^[Bu p.49.]
 
-**The lamented one.** The المَنْدُوب is the one lamented with يَا or وَا: يَا زَيْدَاهْ, وَا زَيْدَاهْ. وَا belongs only to the lament; يَا is shared between calling and lament. Its rule of case and building is that of the vocative.
+**The lamented one.** The المَنْدُوب is the one lamented with يَا or وَا, as in يَا زَيْدَاهْ and وَا زَيْدَاهْ. وَا belongs only to the lament, while يَا is shared between calling and lament. Its rule of case and building is the same as the vocative's.
 
 ## Worked examples
-- يَا عَبْدَ اللهِ: the vocative annexed, in naṣb; the verb «أَدْعُو» is hidden (Bu p.48).
-- يَا زَيْدُ: the single definite noun, built on ḍammah (Bu p.48).
-- يَا طَالِعًا جَبَلًا: resembling the annexed, in naṣb (Bu p.48).
-- يَا رَجُلًا خُذْ بِيَدِي: indefinite, not aimed at a particular man, in naṣb (Bu p.48).
-- Bu exercise 2(أ) (p.50): يَا خَيْرَ الرَّازِقِينَ. خَيْرَ is annexed to الرَّازِقِينَ, so it is in naṣb. (My analysis.)
-- Bu exercise 2(هـ) (p.50): يَا حَارُ is the shortened form of حَارِث, with ḍammah kept. (My analysis.)
-- Bu exercise 3(ج) (p.51): وَا مُحَمَّدَاهْ. A lament with وَا; its rule is that of the vocative. (My analysis.)
-- Bu exercise 3(د) (p.51): ﴿يَا نَارُ كُونِي بَرْدًا وَسَلَامًا﴾. نَارُ is a single definite noun, built on ḍammah. (My analysis.)
+- يَا عَبْدَ اللهِ: the vocative is annexed, so it is in naṣb; the verb «أَدْعُو» is hidden. ^[Bu p.48.]
+- يَا زَيْدُ: the single definite noun, built on ḍammah. ^[Bu p.48.]
+- يَا طَالِعًا جَبَلًا: resembling the annexed, in naṣb. ^[Bu p.48.]
+- يَا رَجُلًا خُذْ بِيَدِي: indefinite, not aimed at a particular man, in naṣb. ^[Bu p.48.]
+- يَا خَيْرَ الرَّازِقِينَ: خَيْرَ is annexed to الرَّازِقِينَ, so it is in naṣb. ^[Bu p.50, exercise 2(أ); iʿrāb not given in the book.]
+- يَا حَارُ: the shortened form of حَارِث, with the ḍammah kept. ^[Bu p.50, exercise 2(هـ); iʿrāb not given in the book.]
+- وَا مُحَمَّدَاهْ: a lament with وَا; its rule is that of the vocative. ^[Bu p.51, exercise 3(ج); iʿrāb not given in the book.]
+- ﴿يَا نَارُ كُونِي بَرْدًا وَسَلَامًا﴾: نَارُ is a single definite noun, built on ḍammah. ^[Bu p.51, exercise 3(د); iʿrāb not given in the book.]
 
 ## Common confusions
 - **The vocative is not always in naṣb.** Only the annexed, the resembling and the indefinite-unaimed are; the single definite noun is built.
 - **Built is not the same as naṣb.** يَا زَيْدُ ends with ḍammah, yet the ḍammah is the sign of building here, not of rafʿ.
 - **وَا is not a particle of calling.** It belongs only to the lamented one.
-- **Not every name can be shortened.** The Bu khulāṣah requires a proper name, not annexed, with more than three letters, or one ending in the feminine tāʾ.
+- **Not every name can be shortened.** The khulāṣah requires a proper name, not annexed, with more than three letters, or a feminine noun ending in the feminine tāʾ.
 - **A noun with الـ.** The book says يَا أَيُّهَا الرَّجُلُ, not يَا الرَّجُلُ.
 
 ## From the ḥāshiyah
-- **What «مَدْعُوّ» means.** It stands for its person by metonymy; calling mountains, land or the sky (يَا جِبَالًا، يَا أَرْضُ، يَا سَمَاءُ) is metaphor (Ḥ p.49, note 2).
-- **Why «أَدْعُو» is dropped.** Because it is used constantly, and so that the substitute and what it replaces are not joined. Sībawayh makes the verb govern; al-Mubarrad makes the particle govern, and then it is not a case of necessary deletion (Ḥ p.49, note 4; the digest marks the last clause as compressed in the image).
-- **When the particle may be dropped.** With a clue (جَوَازًا), but not with a generic noun, a demonstrative, the one called for help, or the lamented one (Ḥ p.49, note 5).
-- **Shortening.** It may drop one letter and sometimes two; outside the vocative it is allowed only out of necessity (Ḥ p.50, note 2).
+- **What «مَدْعُوّ» means.** It stands for its person by metonymy; calling mountains, land or the sky (يَا جِبَالًا، يَا أَرْضُ، يَا سَمَاءُ) is metaphor. ^[Ḥ p.49, note 2.]
+- **Why «أَدْعُو» is dropped.** Because it is used constantly, and so that the substitute and what it replaces are not joined. Sībawayh makes the verb govern; al-Mubarrad makes the particle govern, and then it is not a case of necessary deletion. ^[Ḥ p.49, note 4; the digest marks the last clause as compressed in the image.]
+- **When the particle may be dropped.** With a clue, but not with a generic noun, a demonstrative, the one called for help, or the lamented one. ^[Ḥ p.49, note 5.]
+- **Shortening.** It may drop one letter and sometimes two; outside the vocative it is allowed only out of necessity. ^[Ḥ p.50, note 2.]
 
 ## Khulāṣah
-المُنَادَى: اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ، وَحُرُوفُ النِّدَاءِ هِيَ: يَا، أَيَا، هَيَا، أَيْ، وَالهَمْزَةُ المَفْتُوحَةُ. أَقْسَامُ المُنَادَى: ١- المُفْرَدُ المَعْرِفَةُ، وَيُبْنَى عَلَى عَلَامَةِ الرَّفْعِ. ٢- المُضَافُ. ٣- المُشَابِهُ لِلمُضَافِ. ٤- النَّكِرَةُ غَيْرُ المَقْصُودَةِ. وَيُنْصَبُ المُنَادَى فِي الأَقْسَامِ: ٢، ٣، ٤. تَرْخِيمُ المُنَادَى: يُرَخَّمُ المُنَادَى بِحَذْفٍ فِي آخِرِهِ لِلتَّخْفِيفِ إِذَا كَانَ عَلَمًا غَيْرَ مُضَافٍ، زَائِدًا عَلَى ثَلَاثَةِ أَحْرُفٍ، أَوْ مُؤَنَّثًا مَخْتُومًا بِتَاءِ التَّأْنِيثِ. المَنْدُوبُ: وَهُوَ المُتَفَجَّعُ عَلَيْهِ بِـ«يَا» أَوْ «وَا»، وَ«يَا» مُشْتَرَكَةٌ بَيْنَ النِّدَاءِ وَالمَنْدُوبِ، وَ«وَا» مُخْتَصَّةٌ بِالمَنْدُوبِ. (Bu p.49)
+المُنَادَى: اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ، وَحُرُوفُ النِّدَاءِ هِيَ: يَا، أَيَا، هَيَا، أَيْ، وَالهَمْزَةُ المَفْتُوحَةُ. أَقْسَامُ المُنَادَى: ١- المُفْرَدُ المَعْرِفَةُ، وَيُبْنَى عَلَى عَلَامَةِ الرَّفْعِ. ٢- المُضَافُ. ٣- المُشَابِهُ لِلمُضَافِ. ٤- النَّكِرَةُ غَيْرُ المَقْصُودَةِ. وَيُنْصَبُ المُنَادَى فِي الأَقْسَامِ: ٢، ٣، ٤. تَرْخِيمُ المُنَادَى: يُرَخَّمُ المُنَادَى بِحَذْفٍ فِي آخِرِهِ لِلتَّخْفِيفِ إِذَا كَانَ عَلَمًا غَيْرَ مُضَافٍ، زَائِدًا عَلَى ثَلَاثَةِ أَحْرُفٍ، أَوْ مُؤَنَّثًا مَخْتُومًا بِتَاءِ التَّأْنِيثِ. المَنْدُوبُ: وَهُوَ المُتَفَجَّعُ عَلَيْهِ بِـ«يَا» أَوْ «وَا»، وَ«يَا» مُشْتَرَكَةٌ بَيْنَ النِّدَاءِ وَالمَنْدُوبِ، وَ«وَا» مُخْتَصَّةٌ بِالمَنْدُوبِ. ^[Bu p.49.]
 
 ## Check yourself
 :::question
-Which kinds of vocative are in naṣb? Give an example of each. (Bu p.50, question 5)
+Which kinds of vocative are in naṣb? Give an example of each. ^[Bu p.50, question 5]
 
 The annexed (يَا عَبْدَ اللهِ), the one resembling the annexed (يَا طَالِعًا جَبَلًا), and the indefinite not aimed at someone (يَا رَجُلًا خُذْ بِيَدِي).
 :::
 
 :::question
-Which particle belongs only to the lamented one, and which is shared? (Bu p.50, question 8)
+Which particle belongs only to the lamented one, and which is shared? ^[Bu p.50, question 8]
 
 وَا belongs only to the lamented one; يَا is shared between calling and lament (وَا زَيْدَاهْ, يَا زَيْدَاهْ).
 :::

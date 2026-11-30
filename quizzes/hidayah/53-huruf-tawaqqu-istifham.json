@@ -30,7 +30,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.203), adapted: what does قَدْ show in each sentence?",
+   "q": "What does قَدْ show in each sentence?",
    "categories": [
     "Bringing near (past verb)",
     "Fewness (present verb)",
@@ -54,12 +54,12 @@
      "category": 1
     }
    ],
-   "explanation": "The sentences are exercise 1 (أ), (ج), (ب), (هـ). My analysis for the sorting; the book asks and prints no answer. In (ب) the verb is past, so it also has nearness; the item sorts by the feature that stands out.",
+   "explanation": "The sentences are exercise 1 (أ), (ج), (ب), (هـ). The sorting is not given in the book, which asks and prints no answer. In (ب) the verb is past, so it also has nearness; the item sorts by the feature that stands out.",
    "ref": "Bu p.201; Bu p.203 (التمارين 1)"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 2 (p.203), adapted: which question particle is in each sentence?",
+   "q": "Which question particle is in each sentence?",
    "categories": [
     "الهَمْزَة",
     "هَلْ"
@@ -107,7 +107,7 @@
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.203): when may the verb after قَدْ be dropped? Give the matn's example.",
+   "q": "When may the verb after قَدْ be dropped? Give the matn's example.",
    "model_answer": "When a clue shows it. The matn's verse ends «وَكَأَنْ قَدْ زَالَتْ», where the verb زَالَتْ is understood after قَدْ.",
    "explanation": "The matn: «وَقَدْ يُحْذَفُ الفِعْلُ بَعْدَ قَدْ عِنْدَ القَرِينَةِ».",
    "ref": "HN p.121-123; Bu p.201; Bu p.203 (question 6)"
@@ -127,7 +127,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The ḥāshiyah says that when a verb follows the hamzah, the noun after the hamzah is better taken as a doer of an implied verb than as a mubtadaʾ.",
+   "q": "The ḥāshiyah says that when a verb follows the hamzah, the noun after the hamzah is better taken as a doer of an implied verb than as a مُبْتَدَأ.",
    "answer": true,
    "explanation": "The note on the head of the speech adds this, with the example «أَزَيْدٌ قَائِمٌ».",
    "ref": "HN p.121-123; Bu p.201; Ḥ p.146 (note 3)"

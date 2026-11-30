@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.59): define the تَمْيِيز and give an example.",
+   "q": "Define the تَمْيِيز and give an example.",
    "model_answer": "An indefinite noun that removes ambiguity from a single word or from the relation in a sentence: عِنْدِي عِشْرُونَ دِرْهَمًا.",
    "explanation": "The khulāṣah: اسْمٌ نَكِرَةٌ يُرْفَعُ بِهِ الإِبْهَامُ عَنِ المُفْرَدِ أَوِ النِّسْبَةِ.",
    "ref": "Bu p.59; Bu p.59 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.59): after what does the tamyīz come?",
+   "q": "After what does the tamyīz come?",
    "choices": [
     "After a number, a measure of capacity, a weight or an area",
     "Only after a verb",
@@ -24,14 +24,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 3 (p.59): the tamyīz may come after a whole clause, to remove the ambiguity about its relation.",
+   "q": "The tamyīz may come after a whole clause, to remove the ambiguity about its relation.",
    "answer": true,
    "explanation": "The matn: وَقَدْ يَقَعُ التَّمْيِيزُ بَعْدَ الجُمْلَةِ؛ لِرَفْعِ الإِبْهَامِ عَنْ نِسْبَتِهَا، نَحْوُ: طَابَ زَيْدٌ نَفْسًا.",
    "ref": "Bu p.59; Bu p.59 (question 3)"
   },
   {
    "type": "classify",
-   "q": "Bu question 4 (p.59): classify each example by the kind of measure it follows.",
+   "q": "Classify each example by the kind of measure it follows.",
    "categories": [
     "Number (عَدَد)",
     "Capacity (كَيْل)",
@@ -61,7 +61,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(ج) (p.60): in زَارَنِي عِشْرُونَ صَدِيقًا, which word is the tamyīz?",
+   "q": "In زَارَنِي عِشْرُونَ صَدِيقًا, which word is the tamyīz?",
    "choices": [
     "صَدِيقًا",
     "عِشْرُونَ",
@@ -69,12 +69,12 @@
     "There is none"
    ],
    "answer": 0,
-   "explanation": "صَدِيقًا names what is counted and removes the ambiguity of عِشْرُونَ. (My analysis.)",
-   "ref": "Bu p.59; Bu p.60 (exercise 1)"
+   "explanation": "صَدِيقًا names what is counted and removes the ambiguity of عِشْرُونَ. The book does not give the iʿrāb.",
+   "ref": "Bu p.59; Bu p.60 (exercise 1(ج))"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(هـ) (p.60): in وَجَدْتُ أَحَدَ عَشَرَ كِتَابًا مُفِيدًا, which word is the tamyīz?",
+   "q": "In وَجَدْتُ أَحَدَ عَشَرَ كِتَابًا مُفِيدًا, which word is the tamyīz?",
    "choices": [
     "كِتَابًا",
     "مُفِيدًا",
@@ -82,19 +82,19 @@
     "وَجَدْتُ"
    ],
    "answer": 0,
-   "explanation": "كِتَابًا follows the number and removes its ambiguity; مُفِيدًا describes it. (My analysis.)",
+   "explanation": "كِتَابًا follows the number and removes its ambiguity; مُفِيدًا describes it. The book does not give the iʿrāb.",
    "ref": "Bu p.59; Bu p.60 (exercise 1)"
   },
   {
    "type": "truefalse",
-   "q": "Bu exercise 6(د) (p.60): after a non-measure such as خَاتَم, the matn says the naṣb form (خَاتَمٌ حَدِيدًا) is commoner than the jarr form (خَاتَمُ حَدِيدٍ).",
+   "q": "After a non-measure such as خَاتَم, the matn says the naṣb form (خَاتَمٌ حَدِيدًا) is commoner than the jarr form (خَاتَمُ حَدِيدٍ).",
    "answer": false,
    "explanation": "The matn says the opposite: وَالخَفْضُ فِيهِ أَكْثَرُ، نَحْوُ: خَاتَمُ حَدِيدٍ.",
    "ref": "Bu p.59; Bu p.60 (exercise 6)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 4(ج) (p.60): which tamyīz fits طَابَ بِلَالٌ ...?",
+   "q": "Which tamyīz fits طَابَ بِلَالٌ ...?",
    "choices": [
     "نَفْسًا",
     "نَفْسٌ",
@@ -107,16 +107,16 @@
   },
   {
    "type": "short",
-   "q": "Bu exercise 6(ب) (p.60): give the iʿrāb of عِنْدِي ثَلَاثُونَ دَفْتَرًا.",
+   "q": "Give the iʿrāb of عِنْدِي ثَلَاثُونَ دَفْتَرًا.",
    "model_answer": "ثَلَاثُونَ is the specified, in rafʿ with the wāw; دَفْتَرًا is the tamyīz in naṣb.",
-   "explanation": "A tamyīz is an indefinite noun in naṣb after the number. (My analysis.)",
+   "explanation": "A tamyīz is an indefinite noun in naṣb after the number. The book does not give the iʿrāb.",
    "ref": "Bu p.59; Bu p.60 (exercise 6)"
   },
   {
    "type": "truefalse",
    "q": "Review (lesson 15): the ḥāl is always indefinite.",
    "answer": true,
-   "explanation": "The matn of lesson 15: وَالحَالُ نَكِرَةٌ أَبَدًا. The tamyīz is indefinite too, which is why the two must be told apart by meaning.",
+   "explanation": "The matn of lesson 15: وَالحَالُ نَكِرَةٌ أَبَدًا. The tamyīz is indefinite as well.",
    "ref": "Bu p.56 (lesson 15)"
   }
  ]

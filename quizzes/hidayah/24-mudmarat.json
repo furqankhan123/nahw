@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.91): define الاسْم المَبْنِيّ.",
+   "q": "Define الاسْم المَبْنِيّ.",
    "model_answer": "A noun whose ending does not vary with the governors (مَا لَا يَخْتَلِفُ آخِرُهُ بِاخْتِلَافِ العَوَامِلِ), for example هَؤُلَاءِ or ذَا.",
    "explanation": "The khulāṣah and the matn; the examples ذَا and هَؤُلَاءِ are the matn's.",
    "ref": "Bu p.88; Bu p.90 (khulāṣah); Bu p.91 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.91): which of these is one of the cases of the built noun in the khulāṣah?",
+   "q": "Which of these is one of the cases of the built noun in the khulāṣah?",
    "choices": [
     "What is on fewer than three letters",
     "What is annexed to another noun",
@@ -24,7 +24,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu question 5 (p.91): classify each pronoun.",
+   "q": "Classify each pronoun.",
    "categories": [
     "Attached",
     "Detached"
@@ -52,7 +52,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 6 (p.91): in which of these is the marfūʿ pronoun hidden?",
+   "q": "In which of these is the marfūʿ pronoun hidden?",
    "choices": [
     "ضَرَبَ (the absent man)",
     "ضَرَبْتُ",
@@ -65,14 +65,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 7 (p.91): the detached pronoun may be used wherever the speaker likes.",
+   "q": "The detached pronoun may be used wherever the speaker likes.",
    "answer": false,
    "explanation": "The matn: it is used only when the attached one is impossible (إِلَّا عِنْدَ تَعَذُّرِ المُتَّصِلِ).",
    "ref": "Bu p.89; Bu p.91 (question 7)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(ج) (p.92): what is إِيَّاكَ in ﴿إِيَّاكَ نَعْبُدُ﴾?",
+   "q": "What is إِيَّاكَ in ﴿إِيَّاكَ نَعْبُدُ﴾?",
    "choices": [
     "A detached pronoun in naṣb, put before its verb",
     "An attached pronoun in rafʿ",
@@ -80,12 +80,12 @@
     "A pronoun of separation"
    ],
    "answer": 0,
-   "explanation": "The matn gives this verse as the case where the attached pronoun is impossible, and the ḥāshiyah names fronting as the cause. (My analysis for the label.)",
+   "explanation": "The matn gives this verse as the case where the attached pronoun is impossible, and the ḥāshiyah names fronting as the cause.",
    "ref": "Bu p.89; Ḥ p.78; Bu p.92 (exercise 1)"
   },
   {
    "type": "classify",
-   "q": "Bu questions 8-10 (p.91): classify the pronoun in each example.",
+   "q": "Classify the pronoun in each example.",
    "categories": [
     "Pronoun of the matter",
     "Pronoun of the story",
@@ -114,7 +114,7 @@
   },
   {
    "type": "short",
-   "q": "Bu question 10 (p.91): what is ضَمِير الفَصْل and when is it used?",
+   "q": "What is ضَمِير الفَصْل and when is it used?",
    "model_answer": "A detached marfūʿ pronoun matching the mubtadaʾ that enters between the mubtadaʾ and the khabar, when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا, to show that what follows is a khabar, not an adjective: زَيْدٌ هُوَ القَائِمُ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.89; Bu p.91 (khulāṣah, question 10)"

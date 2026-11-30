@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 1-2 (p.43): in إِنَّ زَيْدًا قَائِمٌ, which noun is in rafʿ?",
+   "q": "In إِنَّ زَيْدًا قَائِمٌ, which noun is in rafʿ?",
    "choices": ["زَيْدًا, the ism of إِنَّ", "قَائِمٌ, the khabar of إِنَّ", "Both", "Neither"],
    "answer": 1,
    "explanation": "إِنَّ puts the mubtadaʾ in naṣb (اسْم إِنَّ) and keeps the khabar in rafʿ (خَبَر إِنَّ).",
@@ -12,7 +12,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu question 1 (p.43): place each particle or verb by what it does to the subject:",
+   "q": "Place each particle or verb by what it does to the subject:",
    "categories": [
     "Puts the subject in naṣb",
     "Keeps the subject in rafʿ and puts the khabar in naṣb"
@@ -24,18 +24,18 @@
     {"text": "أَصْبَحَ", "category": 1}
    ],
    "explanation": "إِنَّ and its sisters enter the nominal sentence and put the subject in naṣb; كَانَ and its sisters keep the subject in rafʿ and put the khabar in naṣb.",
-   "ref": "Bu p.41"
+   "ref": "Bu p.41; Bu p.43 (question 1)"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 3 (p.43): the khabar of إِنَّ may come before its ism only when it is an adverbial.",
+   "q": "The khabar of إِنَّ may come before its ism only when it is an adverbial.",
    "answer": true,
    "explanation": "إِنَّ فِي الدَّارِ زَيْدًا is allowed because adverbials have latitude; otherwise the fronting is barred.",
    "ref": "Bu p.41; Bu p.43 (question 3); Ḥ p.44"
   },
   {
    "type": "mcq",
-   "q": "Bu question 7 (p.43): for which of these may the khabar be placed before the verb itself?",
+   "q": "For which of these may the khabar be placed before the verb itself?",
    "choices": ["مَا زَالَ", "كَانَ", "مَا بَرِحَ", "مَا انْفَكَّ"],
    "answer": 1,
    "explanation": "The book allows this from كَانَ to رَاحَ, but not for those beginning with مَا (قَائِمًا مَا زَالَ زَيْدٌ is not said).",
@@ -43,32 +43,32 @@
   },
   {
    "type": "short",
-   "q": "Bu question 5 (p.43): what is the difference between the khabar of لَا that denies the class and the ism of لَا like لَيْسَ?",
+   "q": "What is the difference between the khabar of لَا that denies the class and the ism of لَا like لَيْسَ?",
    "model_answer": "After لَا that denies the class, the khabar is the attributed word (لَا رَجُلَ قَائِمٌ); لَا like لَيْسَ works on an ism (the subject) after it (لَا رَجُلٌ أَفْضَلَ مِنْكَ) and is limited to indefinite nouns.",
    "explanation": "The book gives the two examples under sections 7 and 8; it says only that لَا like لَيْسَ is restricted to the indefinite, while مَا takes both.",
    "ref": "Bu p.42; Bu p.43 (question 5)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(ب) (p.43): in صَارَ العَجِينُ خُبْزًا, what is العَجِينُ?",
+   "q": "In صَارَ العَجِينُ خُبْزًا, what is العَجِينُ?",
    "choices": ["The khabar of صَارَ, in naṣb", "The ism of صَارَ, in rafʿ", "The doer of an active verb in naṣb", "The ism of إِنَّ"],
    "answer": 1,
-   "explanation": "صَارَ is one of the sisters of كَانَ: its ism is in rafʿ and its khabar (خُبْزًا) in naṣb. (My analysis.)",
+   "explanation": "صَارَ is one of the sisters of كَانَ: its ism is in rafʿ and its khabar (خُبْزًا) in naṣb. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 1)"
   },
   {
    "type": "short",
-   "q": "Bu exercise 2(ب) (p.43): parse إِنَّ الجِهَادَ بَابٌ مِنْ أَبْوَابِ الجَنَّةِ.",
+   "q": "Parse إِنَّ الجِهَادَ بَابٌ مِنْ أَبْوَابِ الجَنَّةِ.",
    "model_answer": "الجِهَادَ is the ism of إِنَّ, in naṣb; بَابٌ is the khabar of إِنَّ, in rafʿ; مِنْ أَبْوَابِ الجَنَّةِ describes it.",
-   "explanation": "إِنَّ puts its ism in naṣb and keeps its khabar in rafʿ. (My analysis; the prepositional phrase belongs to later lessons.)",
+   "explanation": "إِنَّ puts its ism in naṣb and keeps its khabar in rafʿ. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 2)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 2(هـ) (p.43): in وَمَا رَبُّكَ بِظَلَّامٍ لِلْعَبِيدِ, which word is the ism of مَا?",
+   "q": "In وَمَا رَبُّكَ بِظَلَّامٍ لِلْعَبِيدِ, which word is the ism of مَا?",
    "choices": ["رَبُّكَ", "ظَلَّامٍ", "العَبِيدِ", "بِ"],
    "answer": 0,
-   "explanation": "مَا works like لَيْسَ, so the noun right after it, رَبُّكَ, is its ism, in rafʿ. (My analysis.)",
+   "explanation": "مَا works like لَيْسَ, so the noun right after it, رَبُّكَ, is its ism, in rafʿ. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 2)"
   },
   {

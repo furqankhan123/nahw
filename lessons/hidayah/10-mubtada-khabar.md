@@ -32,55 +32,53 @@
 وَقَدْ يَتَقَدَّمُ الخَبَرُ عَلَى المُبْتَدَأِ، نَحْوُ: «فِي الدَّارِ زَيْدٌ». وَيَجُوزُ لِلمُبْتَدَأِ الوَاحِدِ أَخْبَارٌ كَثِيرَةٌ، نَحْوُ: «زَيْدٌ عَالِمٌ فَاضِلٌ عَاقِلٌ». وَاعْلَمْ: أَنَّ لَهُمْ قِسْمًا آخَرَ مِنَ المُبْتَدَأِ لَيْسَ مُسْنَدًا إِلَيْهِ، وَهُوَ صِفَةٌ وَقَعَتْ بَعْدَ حَرْفِ النَّفْيِ، نَحْوُ: «مَا قَائِمٌ زَيْدٌ»، أَوْ بَعْدَ حَرْفِ الاسْتِفْهَامِ، نَحْوُ: «أَقَائِمٌ زَيْدٌ؟» وَ«هَلْ قَائِمٌ زَيْدٌ؟»، بِشَرْطِ أَنْ تَرْفَعَ تِلْكَ الصِّفَةُ اسْمًا ظَاهِرًا، نَحْوُ: «مَا قَائِمٌ الزَّيْدَانِ» وَ«أَقَائِمٌ الزَّيْدَانِ»، بِخِلَافِ «مَا قَائِمَانِ الزَّيْدَانِ».
 
 ## Explanation
-**The two nouns.** The مُبْتَدَأ and the خَبَر are two nouns free of verbal operators. The first is the noun attributed to (المُسْنَد إِلَيْهِ) and is called the mubtadaʾ; the second is what is attributed (المُسْنَد) and is called the khabar: زَيْدٌ قَائِمٌ. Their operator is not a heard word but an abstract one, الابْتِدَاء, the fact that the two stand free of verbal operators. Both are in rafʿ.
+**The two nouns.** The مُبْتَدَأ and the خَبَر are two nouns free of verbal operators. One is the noun that something is attributed to (المُسْنَد إِلَيْهِ), and it is called the مُبْتَدَأ; the other is what is attributed (المُسْنَد), and it is called the خَبَر, as in زَيْدٌ قَائِمٌ. Their operator is not a heard word but an abstract one, الابْتِدَاء, which is simply their standing free of verbal operators. Both are in rafʿ.
 
-**Definite and indefinite.** The origin is a definite mubtadaʾ and an indefinite khabar. An indefinite noun may be a mubtadaʾ when it has been described (وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ) or specified another way (فِي الدَّارِ رَجُلٌ). If one noun is definite and the other indefinite, the definite one is the mubtadaʾ without exception. If both are definite, you may take either as the mubtadaʾ (اللهُ إِلَهُنَا).
+**Definite and indefinite.** Normally the مُبْتَدَأ is definite and the خَبَر indefinite. An indefinite noun may still be a مُبْتَدَأ once it has been described (وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ) or specified in some other way (فِي الدَّارِ رَجُلٌ). If one of the two nouns is definite and the other indefinite, the definite one is always the مُبْتَدَأ. If both are definite, you may take either as the مُبْتَدَأ (اللهُ إِلَهُنَا).
 
-**Kinds of khabar.** The khabar may be a single word, or a clause: nominal (زَيْدٌ أَبُوهُ قَائِمٌ), verbal (زَيْدٌ قَامَ أَبُوهُ), conditional (زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ), or adverbial (زَيْدٌ خَلْفَكَ). The book adds that the adverbial is attached to a clause, most often «اسْتَقَرَّ», so زَيْدٌ فِي الدَّارِ is understood as زَيْدٌ اسْتَقَرَّ فِي الدَّارِ.
+**Kinds of khabar.** The خَبَر may be a single word or a clause: nominal (زَيْدٌ أَبُوهُ قَائِمٌ), verbal (زَيْدٌ قَامَ أَبُوهُ), conditional (زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ) or adverbial (زَيْدٌ خَلْفَكَ). The book adds that most grammarians take the adverbial to be attached to a clause such as «اسْتَقَرَّ», so that زَيْدٌ فِي الدَّارِ means زَيْدٌ اسْتَقَرَّ فِي الدَّارِ.
 
-**The returning pronoun.** A clause as khabar must contain a pronoun that returns to the mubtadaʾ (the هُ in أَبُوهُ). It may be dropped when a clue shows it, as in السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, meaning «مِنْهُ» is understood.
+**The returning pronoun.** A clause that serves as خَبَر must contain a pronoun that returns to the مُبْتَدَأ, like the هُ in أَبُوهُ. The pronoun may be dropped when a clue shows what it is, as in السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, where «مِنْهُ» is understood.
 
-**Why the clause needs a pronoun.** A single-word khabar is tied to the mubtadaʾ by being about it; a clause is a sentence with its own parts, so something inside it must point back to the mubtadaʾ. In زَيْدٌ قَامَ أَبُوهُ the هُ of أَبُوهُ does this, and it is what makes the whole clause a statement about زَيْدٌ (my explanation of the book's rule).
+**Order and number.** The خَبَر may come before the مُبْتَدَأ (فِي الدَّارِ زَيْدٌ), and one مُبْتَدَأ may have several خَبَر (زَيْدٌ عَالِمٌ فَاضِلٌ عَاقِلٌ).
 
-**Order and number.** The khabar may come first (فِي الدَّارِ زَيْدٌ), and one mubtadaʾ may have several khabars (زَيْدٌ عَالِمٌ فَاضِلٌ عَاقِلٌ).
-
-**The second kind of mubtadaʾ.** There is a mubtadaʾ that is not attributed to: a description after a negative or interrogative particle, provided it raises an overt noun: مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ, but not مَا قَائِمَانِ الزَّيْدَانِ.
+**The second kind of mubtadaʾ.** There is another kind of مُبْتَدَأ that nothing is attributed to: a descriptive word that follows a negative or interrogative particle, as long as it raises an overt noun. So مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ qualify, but مَا قَائِمَانِ الزَّيْدَانِ does not.
 
 ## Worked examples
-- زَيْدٌ قَائِمٌ: زَيْدٌ is the mubtadaʾ in rafʿ, قَائِمٌ its khabar in rafʿ, the operator being الابْتِدَاء (the book's example, Bu p.37).
-- زَيْدٌ أَبُوهُ قَائِمٌ: زَيْدٌ the first mubtadaʾ; أَبُوهُ the second mubtadaʾ; قَائِمٌ the khabar of the second; the nominal clause is the khabar of the first, and the هُ returns to زَيْدٌ (this parsing is the one recorded in the matn digest as the book's own).
-- زَيْدٌ قَامَ أَبُوهُ: the khabar is a verbal clause, with the pronoun in أَبُوهُ.
-- زَيْدٌ خَلْفَكَ and عَمْرٌو فِي الدَّارِ: adverbial khabars.
-- فِي الدَّارِ رَجُلٌ: the khabar is first, and the indefinite رَجُلٌ is allowed as mubtadaʾ because it has been specified by the preceding adverbial (Bu p.37).
-- Bu exercise 1(ج) (p.39): قِرَاءَةُ القُرْآنِ تَزِيدُ الإِيمَانَ. قِرَاءَةُ is the mubtadaʾ; تَزِيدُ الإِيمَانَ is a verbal clause as khabar. (My analysis.)
-- Bu exercise 1(و) (p.39): الطِّفْلُ يَلْعَبُ فِي البَيْتِ. الطِّفْلُ is the mubtadaʾ and يَلْعَبُ فِي البَيْتِ is a verbal clause as khabar. (My analysis.)
-- Bu exercise 3(أ) (p.40): القَنَاعَةُ مَالٌ لَا يَنْفَدُ. القَنَاعَةُ mubtadaʾ; مَالٌ khabar; لَا يَنْفَدُ is a description of مَالٌ. (My analysis.)
+- زَيْدٌ قَائِمٌ: زَيْدٌ is the مُبْتَدَأ in rafʿ, قَائِمٌ its خَبَر in rafʿ, the operator being الابْتِدَاء. ^[Bu p.37.]
+- زَيْدٌ أَبُوهُ قَائِمٌ: زَيْدٌ is the first مُبْتَدَأ; أَبُوهُ is the second مُبْتَدَأ; قَائِمٌ is the خَبَر of the second; the nominal clause is the خَبَر of the first, and the هُ returns to زَيْدٌ. ^[This parsing is the one recorded in the matn digest as the book's own.]
+- زَيْدٌ قَامَ أَبُوهُ: the خَبَر is a verbal clause, with the pronoun in أَبُوهُ.
+- زَيْدٌ خَلْفَكَ، وَعَمْرٌو فِي الدَّارِ: adverbial خَبَر.
+- فِي الدَّارِ رَجُلٌ: the خَبَر comes first, and the indefinite رَجُلٌ is allowed as مُبْتَدَأ because the preceding adverbial specifies it. ^[Bu p.37.]
+- قِرَاءَةُ القُرْآنِ تَزِيدُ الإِيمَانَ: قِرَاءَةُ is the مُبْتَدَأ; تَزِيدُ الإِيمَانَ is a verbal clause as خَبَر. ^[Bu p.39, exercise 1(ج); iʿrāb not given in the book.]
+- الطِّفْلُ يَلْعَبُ فِي البَيْتِ: الطِّفْلُ is the مُبْتَدَأ and يَلْعَبُ فِي البَيْتِ is a verbal clause as خَبَر. ^[Bu p.39, exercise 1(و); iʿrāb not given in the book.]
+- القَنَاعَةُ مَالٌ لَا يَنْفَدُ: القَنَاعَةُ is the مُبْتَدَأ; مَالٌ is the خَبَر; لَا يَنْفَدُ describes مَالٌ. ^[Bu p.40, exercise 3(أ); iʿrāb not given in the book.]
 
 ## Common confusions
 - **The operator is not a word.** The ibtidāʾ is abstract, so nothing in the sentence is the operator.
 - **An indefinite mubtadaʾ is not free.** It needs a description or another specification.
-- **The adverbial khabar is not a plain word.** It is attached to a clause, usually «اسْتَقَرَّ». (This is the book's wording.)
+- **The adverbial khabar is not a plain word.** It is attached to a clause, usually «اسْتَقَرَّ».
 - **A clause khabar needs the returning pronoun.** Without it the clause is not tied to the mubtadaʾ; it may be dropped only with a clue.
 - **The second kind of mubtadaʾ has no musnad ilayh.** It is a description that raises an overt noun, so مَا قَائِمَانِ الزَّيْدَانِ is excluded.
 
 ## From the ḥāshiyah
-- **What «مُجَرَّدَانِ عَنِ العَوَامِلِ» means.** It means free of verbal operators, whether heard or analogical in kind (Ḥ p.40, note 5).
-- **Why the two are treated together.** Each needs the other, and their operator is the same abstract one, the ibtidāʾ (Ḥ p.40, note 4).
-- **Why the mubtadaʾ is presumed definite.** It is the thing judged, and judging a thing follows knowing it. The author follows the majority of the grammarians here (Ḥ p.41, note 1).
-- **How the pronoun is elided.** In السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, مَنَوَانِ is a second mubtadaʾ and بِدِرْهَمٍ its khabar; the whole clause is the khabar of the first, and the pronoun «مِنْهُ» is dropped because a clue shows it (Ḥ p.42, notes 7-8).
+- **What «مُجَرَّدَانِ عَنِ العَوَامِلِ» means.** It means free of verbal operators, whether heard or analogical in kind. ^[Ḥ p.40, note 5.]
+- **Why the two are treated together.** Each needs the other, and their operator is the same abstract one, الابْتِدَاء. ^[Ḥ p.40, note 4.]
+- **Why the mubtadaʾ is presumed definite.** It is the thing judged, and judging a thing follows knowing it; the author follows the majority of the grammarians here. ^[Ḥ p.41, note 1.]
+- **How the pronoun is elided.** In السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, مَنَوَانِ is a second مُبْتَدَأ and بِدِرْهَمٍ its خَبَر; the whole clause is the خَبَر of the first, and the pronoun «مِنْهُ» is dropped because a clue shows it. ^[Ḥ p.42, notes 7-8.]
 
 ## Khulāṣah
-المُبْتَدَأُ وَالخَبَرُ: اسْمَانِ تَأَلَّفَ مِنْهُمَا جُمْلَةٌ مُفِيدَةٌ، وَلَا تَدْخُلُ عَلَيْهِمَا العَوَامِلُ اللَّفْظِيَّةُ. وَلَا يُبْتَدَأُ بِالنَّكِرَةِ إِلَّا إِذَا تَخَصَّصَتْ بِوَصْفٍ أَوْ نَحْوِهِ. الخَبَرُ: مُفْرَدٌ وَجُمْلَةٌ اسْمِيَّةٌ، فِعْلِيَّةٌ، ظَرْفِيَّةٌ، شَرْطِيَّةٌ، وَلَا بُدَّ فِي الخَبَرِ الجُمْلَةِ مِنْ ضَمِيرٍ يَعُودُ عَلَى المُبْتَدَأِ. وَقَدْ يَتَعَدَّدُ الخَبَرُ لِمُبْتَدَأٍ وَاحِدٍ. وَقَدْ يَكُونُ المُبْتَدَأُ صِفَةً وَاقِعَةً بَعْدَ النَّفْيِ وَالاسْتِفْهَامِ، رَافِعًا اسْمًا ظَاهِرًا بَعْدَهُ. (Bu p.38)
+المُبْتَدَأُ وَالخَبَرُ: اسْمَانِ تَأَلَّفَ مِنْهُمَا جُمْلَةٌ مُفِيدَةٌ، وَلَا تَدْخُلُ عَلَيْهِمَا العَوَامِلُ اللَّفْظِيَّةُ. وَلَا يُبْتَدَأُ بِالنَّكِرَةِ إِلَّا إِذَا تَخَصَّصَتْ بِوَصْفٍ أَوْ نَحْوِهِ. الخَبَرُ: مُفْرَدٌ وَجُمْلَةٌ اسْمِيَّةٌ، فِعْلِيَّةٌ، ظَرْفِيَّةٌ، شَرْطِيَّةٌ، وَلَا بُدَّ فِي الخَبَرِ الجُمْلَةِ مِنْ ضَمِيرٍ يَعُودُ عَلَى المُبْتَدَأِ. وَقَدْ يَتَعَدَّدُ الخَبَرُ لِمُبْتَدَأٍ وَاحِدٍ. وَقَدْ يَكُونُ المُبْتَدَأُ صِفَةً وَاقِعَةً بَعْدَ النَّفْيِ وَالاسْتِفْهَامِ، رَافِعًا اسْمًا ظَاهِرًا بَعْدَهُ. ^[Bu p.38.]
 
 ## Check yourself
 :::question
-When may an indefinite noun be a mubtadaʾ? Give an example. (Bu p.39, question 4)
+When may an indefinite noun be a mubtadaʾ? Give an example. ^[Bu p.39, question 4]
 
 When it has been described or otherwise specified, e.g. وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ, or فِي الدَّارِ رَجُلٌ.
 :::
 
 :::question
-Name the kinds of khabar with an example of each. (Bu p.39, question 5)
+Name the kinds of khabar with an example of each. ^[Bu p.39, question 5]
 
 A single word (زَيْدٌ قَائِمٌ); a nominal clause (زَيْدٌ أَبُوهُ قَائِمٌ); a verbal clause (زَيْدٌ قَامَ أَبُوهُ); a conditional clause (زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ); an adverbial (زَيْدٌ خَلْفَكَ).
 :::

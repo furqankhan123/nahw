@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "classify",
-   "q": "Bu exercise 1 (pp.175-176), adapted: which particle or use is it?",
+   "q": "Which particle or use is it?",
    "categories": [
     "oath-wāw",
     "oath-tāʾ",
@@ -34,12 +34,12 @@
      "category": 4
     }
    ],
-   "explanation": "The wāw enters the apparent noun, the tāʾ the name of God, the bāʾ the apparent noun or the pronoun; عَنْ is for passing beyond (رَمَيْتُ السَّهْمَ عَنِ القَوْسِ); the كَاف compares (زَيْدٌ كَعَمْرٍو). My analysis.",
+   "explanation": "The wāw enters the apparent noun, the tāʾ the name of God, the bāʾ the apparent noun or the pronoun; عَنْ is for passing beyond (رَمَيْتُ السَّهْمَ عَنِ القَوْسِ); the كَاف compares (زَيْدٌ كَعَمْرٍو).",
    "ref": "HN p.108-109; Bu p.172-173; Bu p.175-176 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 3 (p.174): the oath-tāʾ is confined to what?",
+   "q": "The oath-tāʾ is confined to what?",
    "choices": [
     "Any apparent noun",
     "The name of God alone",
@@ -52,14 +52,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 2 (p.174): the oath-wāw may enter a pronoun, so one may say «وَكَ».",
+   "q": "The oath-wāw may enter a pronoun, so one may say «وَكَ».",
    "answer": false,
    "explanation": "The wāw is confined to the apparent noun, so «وَكَ» is not said; the oath-bāʾ is the one that enters the pronoun (بِكَ).",
    "ref": "HN p.108; Bu p.172; Bu p.174 (الخلاصة, question 2)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 7 (p.174): what must enter a negative answer to the oath?",
+   "q": "What must enter a negative answer to the oath?",
    "choices": [
     "The lām",
     "مَا or لَا",
@@ -72,14 +72,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 11 (p.175): when are عَنْ and عَلَى nouns? Give the matn's meanings and examples.",
+   "q": "When are عَنْ and عَلَى nouns? Give the matn's meanings and examples.",
    "model_answer": "When مِنْ enters them. Then عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ).",
    "explanation": "The matn: «وَقَدْ يَكُونُ عَنْ وَعَلَى اسْمَيْنِ إِذَا دَخَلَ عَلَيْهِمَا مِنْ»; the khulāṣah repeats it.",
    "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة); Bu p.175 (question 11)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 13 (p.175): for what are مُذْ and مُنْذُ used, according to the khulāṣah?",
+   "q": "For what are مُذْ and مُنْذُ used, according to the khulāṣah?",
    "choices": [
     "The start of time in the past",
     "Exception",

@@ -13,7 +13,7 @@
    ],
    "answer": 1,
    "explanation": "The matn: مَا لَيْسَ فِيهِ سَبَبَانِ أَوْ وَاحِدٌ يَقُومُ مَقَامَهُمَا.",
-   "ref": "HN p.17; Bu p.20 (question 2)"
+   "ref": "HN p.17; Bu p.20, question 2"
   },
   {
    "type": "classify",
@@ -45,10 +45,10 @@
   },
   {
    "type": "short",
-   "q": "Bu question 3 (p.22): define the diptote and list the nine causes.",
+   "q": "Define the diptote and list the nine causes.",
    "model_answer": "A noun with two of the nine causes, or one that stands for two; the nine: العَدْل، الوَصْف، التَّأْنِيث، المَعْرِفَة، العُجْمَة، الجَمْع، التَّرْكِيب، الأَلِف وَالنُّون الزَّائِدَتَان، وَزْن الفِعْل.",
    "explanation": "The matn's definition and list.",
-   "ref": "Bu p.22 (question 3); HN p.17-18"
+   "ref": "Bu p.22, question 3; HN p.17-18"
   },
   {
    "type": "mcq",
@@ -65,7 +65,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.22): with which causes can deviation (العَدْل) combine?",
+   "q": "With which causes can deviation (العَدْل) combine?",
    "choices": [
     "The verb's weight",
     "Proper-nameness and the adjective",
@@ -74,18 +74,18 @@
    ],
    "answer": 1,
    "explanation": "It never combines with the verb's weight; it combines with proper-nameness (عُمَر) and the adjective (ثُلَاث).",
-   "ref": "Bu p.22 (question 5); HN p.18"
+   "ref": "Bu p.22, question 5; HN p.18"
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.22): what condition must the adjective meet to block ṣarf? Give an example.",
+   "q": "What condition must the adjective meet to block ṣarf? Give an example.",
    "model_answer": "It must be an adjective in the original placing of the word: أَسْوَد and أَرْقَم stay blocked even as names of a snake; أَرْبَع in نِسْوَةٍ أَرْبَعٍ is a triptote because the adjective is not original in it.",
    "explanation": "The matn's condition.",
-   "ref": "Bu p.22 (question 6); HN p.18"
+   "ref": "Bu p.22, question 6; HN p.18"
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.22): a feminine proper name that is a triliteral with a silent middle letter and not foreign (هِنْد):",
+   "q": "A feminine proper name that is a triliteral with a silent middle letter and not foreign (هِنْد) is treated as follows:",
    "choices": [
     "Must be blocked",
     "May be given ṣarf or not",
@@ -94,18 +94,18 @@
    ],
    "answer": 1,
    "explanation": "For lightness and the two causes present, ṣarf may be given or withheld; otherwise it must be blocked (زَيْنَب، سَقَر).",
-   "ref": "Bu p.22 (question 8); HN p.18-19"
+   "ref": "Bu p.22, question 8; HN p.18-19"
   },
   {
    "type": "short",
-   "q": "Bu question 10 (p.22): why is ṣarf blocked for the feminine with the alif maqṣūra and mamdūda?",
+   "q": "Why is ṣarf blocked for the feminine with the alif maqṣūra and mamdūda?",
    "model_answer": "Because the alif stands in the place of the two causes: femininity and its permanence.",
    "explanation": "From the matn.",
-   "ref": "Bu p.22 (question 10); HN p.19"
+   "ref": "Bu p.22, question 10; HN p.19"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1, Bu p.22 (my analysis): the feminine alif in each:",
+   "q": "Which feminine alif does each word end in?",
    "categories": [
     "الأَلِف المَقْصُورَة",
     "الأَلِف المَمْدُودَة"
@@ -129,7 +129,7 @@
     }
    ],
    "explanation": "A final ـى is the alif maqṣūra; ـاء is the alif mamdūda.",
-   "ref": "Bu p.22 (التمارين 1)"
+   "ref": "Bu p.22, exercise 1"
   },
   {
    "type": "truefalse",

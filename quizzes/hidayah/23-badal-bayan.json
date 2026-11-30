@@ -4,14 +4,14 @@
  "items": [
   {
    "type": "short",
-   "q": "Bu question 1 (p.86): define البَدَل and give an example.",
+   "q": "Define البَدَل and give an example.",
    "model_answer": "A follower to which is ascribed what was ascribed to the word it follows, and it alone is meant by the ascription: جَاءَنِي زَيْدٌ أَخُوكَ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.85; Bu p.86 (question 1)"
   },
   {
    "type": "classify",
-   "q": "Bu question 3 (p.86): classify each substitute.",
+   "q": "Classify each substitute.",
    "categories": [
     "Whole for the whole",
     "Part for the whole",
@@ -41,7 +41,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.86): what is required for an indefinite substitute of a definite noun?",
+   "q": "What is required for an indefinite substitute of a definite noun?",
    "choices": [
     "That it is described",
     "That it is in jarr",
@@ -54,14 +54,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 4 (p.86): give the book's verse for it.",
+   "q": "Give the book's verse for it.",
    "model_answer": "﴿بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ﴾ (العلق: ١٦): نَاصِيَةٍ is an indefinite substitute described by كَاذِبَةٍ.",
    "explanation": "The matn.",
    "ref": "Bu p.85; Bu p.86 (question 4)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.86): what is عَطْف البَيَان?",
+   "q": "What is عَطْف البَيَان?",
    "choices": [
     "A follower that is not an adjective and makes the followed word clear; it is the better known of the two names",
     "A follower joined by a particle",
@@ -74,7 +74,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(ج) (p.87): in مَا أَعْظَمَ خِلَافَةَ أَبِي حَفْصٍ عُمَرَ, what is عُمَرَ?",
+   "q": "In مَا أَعْظَمَ خِلَافَةَ أَبِي حَفْصٍ عُمَرَ, what is عُمَرَ?",
    "choices": [
     "Explaining conjunction on أَبِي حَفْصٍ",
     "Substitute of the slip",
@@ -82,12 +82,12 @@
     "Predicate"
    ],
    "answer": 0,
-   "explanation": "The matn gives قَامَ أَبُو حَفْصٍ عُمَرُ, with the ḥāshiyah naming أَبُو حَفْصٍ as the nickname of ʿUmar. (My analysis for the example.)",
+   "explanation": "The matn gives قَامَ أَبُو حَفْصٍ عُمَرُ, with the ḥāshiyah naming أَبُو حَفْصٍ as the nickname of ʿUmar.",
    "ref": "Bu p.85; Ḥ p.74; Bu p.87 (exercise 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 1(هـ) (p.87): which kind of substitute is أَعْجَبَنِي أَبُوكَ عِلْمُهُ?",
+   "q": "Which kind of substitute is أَعْجَبَنِي أَبُوكَ عِلْمُهُ?",
    "choices": [
     "Inclusion",
     "Whole for the whole",
@@ -95,12 +95,12 @@
     "Part for the whole"
    ],
    "answer": 0,
-   "explanation": "Knowledge belongs to the father. (My analysis for the example.)",
+   "explanation": "Knowledge belongs to the father.",
    "ref": "Bu p.85; Bu p.87 (exercise 1)"
   },
   {
    "type": "truefalse",
-   "q": "Bu question 3 (p.86): in the substitute, the followed word is the one meant, not the substitute.",
+   "q": "In the substitute, the followed word is the one meant, not the substitute.",
    "answer": false,
    "explanation": "The matn: وَهُوَ المَقْصُودُ بِالنِّسْبَةِ، دُونَ مَتْبُوعِهِ.",
    "ref": "Bu p.85; Bu p.86 (question 3)"

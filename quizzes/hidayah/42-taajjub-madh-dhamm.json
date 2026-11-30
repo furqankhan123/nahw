@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.162): what are the two forms of the verb of wonder?",
+   "q": "What are the two forms of the verb of wonder?",
    "choices": [
     "نِعْمَ and بِئْسَ",
     "مَا أَفْعَلَهُ and أَفْعِلْ بِهِ",
@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.163), adapted: which verb is it?",
+   "q": "Which verb is it?",
    "categories": [
     "wonder",
     "praise",
@@ -49,7 +49,7 @@
      "category": 2
     }
    ],
-   "explanation": "مَا أَفْعَلَهُ is wonder; نِعْمَ and حَبَّذَا are praise; بِئْسَ and سَاءَ are blame. My analysis.",
+   "explanation": "مَا أَفْعَلَهُ is wonder; نِعْمَ and حَبَّذَا are praise; بِئْسَ and سَاءَ are blame.",
    "ref": "HN p.101-103; Bu p.161-162; Bu p.163 (التمارين 1)"
   },
   {
@@ -74,14 +74,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 4 (p.162): may the verb of wonder be fronted, delayed or separated?",
+   "q": "May the verb of wonder be fronted, delayed or separated?",
    "model_answer": "No. Neither form may be fronted, delayed or separated; al-Māzinī allowed a separation by an adverbial (مَا أَحْسَنَ اليَوْمَ زَيْدًا).",
    "explanation": "The matn: «لَا يَجُوزُ التَّصَرُّفُ فِيهِمَا بِتَقْدِيمٍ وَلَا تَأْخِيرٍ وَلَا فَصْلٍ».",
    "ref": "HN p.101-102; Bu p.161; Bu p.162 (question 4)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 10 (p.163): what may stand before or after the one praised of حَبَّذَا?",
+   "q": "What may stand before or after the one praised of حَبَّذَا?",
    "choices": [
     "Only a doer",
     "A specifier or a ḥāl",
@@ -107,9 +107,9 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu exercise 3 (p.163), adapted: in «نِعْمَ الفَاكِهَةُ العِنَبُ» the doer is العِنَبُ.",
+   "q": "In «نِعْمَ الفَاكِهَةُ العِنَبُ» the doer is العِنَبُ.",
    "answer": false,
-   "explanation": "The doer is الفَاكِهَةُ; العِنَبُ is the one praised. My analysis.",
+   "explanation": "The doer is الفَاكِهَةُ; العِنَبُ is the one praised.",
    "ref": "HN p.102; Bu p.161; Bu p.163 (التمارين 3)"
   },
   {

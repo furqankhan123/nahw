@@ -24,10 +24,10 @@
   },
   {
    "type": "short",
-   "q": "Bu question 1: define the اسْم مُعْرَب and give an example.",
+   "q": "Define the اسْم مُعْرَب and give an example.",
    "model_answer": "Every noun compounded with another word that does not resemble a primary fixed word (the particle, the present-addressed imperative, the past verb), e.g. زَيْدٌ in قَامَ زَيْدٌ.",
    "explanation": "The matn's definition, with its example and the two counter-examples.",
-   "ref": "Bu p.15 (question 1); HN p.11"
+   "ref": "Bu p.15, question 1; HN p.11"
   },
   {
    "type": "mcq",
@@ -44,7 +44,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu question 4/5 (p.15): classify each by what it is in قَامَ زَيْدٌ:",
+   "q": "Classify each by what it is in قَامَ زَيْدٌ:",
    "categories": [
     "العَامِل",
     "مَحَلّ الإِعْرَاب",
@@ -65,7 +65,7 @@
     }
    ],
    "explanation": "The book's example: قَامَ is the operator, the ḍammah is the case sign, the last letter is its place.",
-   "ref": "Bu p.15 (questions 3-5); HN p.12"
+   "ref": "Bu p.15, questions 3-5; HN p.12"
   },
   {
    "type": "mcq",
@@ -77,19 +77,19 @@
     "أَخُوكَ"
    ],
    "answer": 2,
-   "explanation": "عُمَرُ is a diptote (kind 3): ḍammah in rafʿ, fatḥah in naṣb and jarr. مُسْلِمَات takes the kasrah in both.",
-   "ref": "HN p.13; Bu p.15 (question 10)"
+   "explanation": "The diptote (kind 3) takes the ḍammah in rafʿ and the fatḥah in naṣb and jarr; the sound feminine plural takes the kasrah in both naṣb and jarr.",
+   "ref": "HN p.13; Bu p.16, question 10"
   },
   {
    "type": "short",
-   "q": "Bu question 11: name the six nouns and give the signs of their iʿrāb.",
-   "model_answer": "أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُوكَ، فُوكَ، ذُو مَالٍ: rafʿ with the wāw, naṣb with the alif, jarr with the yāʾ (e.g. جَاءَنِي أَخُوكَ، رَأَيْتُ أَخَاكَ، مَرَرْتُ بِأَخِيكَ), when singular, not diminutive and not annexed to the speaker's yāʾ.",
+   "q": "Name the six nouns and give the signs of their iʿrāb.",
+   "model_answer": "أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُوكَ، فُوكَ، ذُو مَالٍ: rafʿ with the wāw, naṣb with the alif, jarr with the yāʾ, when singular, not diminutive and not annexed to the speaker's yāʾ.",
    "explanation": "The fourth kind of iʿrāb.",
-   "ref": "Bu p.16 (question 11); HN p.13"
+   "ref": "Bu p.16, question 11; HN p.13"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1(د), Bu p.16: جَاءَ أَبُو حَسَنٍ مِنْ دِمَشْقَ. Choose the case sign of each noun:",
+   "q": "In جَاءَ أَبُو حَسَنٍ مِنْ دِمَشْقَ, choose the case sign of each noun:",
    "categories": [
     "الواو (rafʿ)",
     "الكَسْرَة (jarr)",
@@ -109,8 +109,8 @@
      "category": 2
     }
    ],
-   "explanation": "أَبُو is one of the six nouns; حَسَنٍ takes the kasrah after being annexed to; دِمَشْقَ is read as a diptote (my analysis, from lessons 06-07).",
-   "ref": "Bu p.16 (التمارين 1)"
+   "explanation": "أَبُو is one of the six nouns; حَسَنٍ takes the kasrah after being annexed to; دِمَشْقَ is not parsed in the book (iʿrāb not given in the book); here it is treated as a diptote.",
+   "ref": "Bu p.16, exercise 1(د)"
   },
   {
    "type": "mcq",

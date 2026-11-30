@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.214), adapted: which kind of tanwin is on the underlined word?",
+   "q": "Which kind of tanwin is on the underlined word?",
    "categories": [
     "التَّمَكُّن",
     "العِوَض",
@@ -42,7 +42,7 @@
      "category": 3
     }
    ],
-   "explanation": "The sentences are exercise 1 (ب), (د), (ج), (ه). My analysis for the sorting; the book asks and prints no answer.",
+   "explanation": "The sentences are exercise 1 (ب), (د), (ج), (ه). The sorting is not given in the book, which asks and prints no answer.",
    "ref": "HN p.128-129; Bu p.212; Bu p.214 (التمارين 1)"
   },
   {
@@ -54,14 +54,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 6 (p.214): what is the tanwin of exchange? Give the matn's examples.",
+   "q": "What is the tanwin of exchange? Give the matn's examples.",
    "model_answer": "The tanwin that stands in place of the dropped second noun of an annexation: حِينَئِذٍ، سَاعَتَئِذٍ، يَوْمَئِذٍ, meaning «at the time when such a thing was».",
    "explanation": "The matn: «وَهُوَ: مَا يَكُونُ عِوَضًا عَنِ المُضَافِ إِلَيْهِ».",
    "ref": "HN p.128-129; Bu p.212; Bu p.214 (question 6)"
   },
   {
    "type": "short",
-   "q": "Bu question 7 (p.214): what is the tanwin of counterpart, and what is it set against?",
+   "q": "What is the tanwin of counterpart, and what is it set against?",
    "model_answer": "The tanwin of the sound feminine plural (مُسْلِمَاتٌ), set against the nūn of the sound masculine plural (مُسْلِمِينَ).",
    "explanation": "The matn: «وَهُوَ: التَّنْوِينُ الَّذِي فِي جَمْعِ المُؤَنَّثِ السَّالِمِ ... لِيُقَابِلَ نُونَ جَمْعِ المُذَكَّرِ السَّالِمِ».",
    "ref": "HN p.128-129; Bu p.212; Bu p.214 (question 7); Ḥ p.152 (note 9)"
@@ -109,7 +109,7 @@
    "type": "truefalse",
    "q": "In the verse «وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ» the tanwin of singing stands on a verb.",
    "answer": true,
-   "explanation": "أَصَابَنْ is a past verb, and the fifth kind is the one the khulāṣah and the ḥāshiyah say joins the verb. My analysis for reading the verse as an example of this.",
+   "explanation": "أَصَابَنْ is a past verb, and the fifth kind is the one the khulāṣah and the ḥāshiyah say joins the verb. Reading this verse as an example of it is not stated in the book.",
    "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة); Bu p.214 (التمارين 3 ه); Ḥ p.153 (note 1)"
   },
   {

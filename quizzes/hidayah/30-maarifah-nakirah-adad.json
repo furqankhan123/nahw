@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.114): how many roots of number does the book list?",
+   "q": "How many roots of number does the book list?",
    "choices": [
     "Ten",
     "Eleven",
@@ -17,14 +17,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 2 (p.114): define المَعْرِفَة and name its six kinds.",
+   "q": "Define المَعْرِفَة and name its six kinds.",
    "model_answer": "A noun set for one particular thing. Its kinds: the pronouns, the proper names, the vague ones (demonstratives and relatives), the noun with الـ, the noun annexed to one of these in meaning, and the called noun.",
    "explanation": "The matn: المَعْرِفَةُ: اسْمٌ وُضِعَ لِشَيْءٍ مُعَيَّنٍ، وَهِيَ سِتَّةُ أَقْسَامٍ.",
    "ref": "HN p.69; Bu p.112; Bu p.114 (question 2)"
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.115), adapted: definite or indefinite?",
+   "q": "Definite or indefinite?",
    "categories": [
     "Definite (المَعْرِفَة)",
     "Indefinite (النَّكِرَة)"
@@ -73,7 +73,7 @@
   },
   {
    "type": "mcq",
-   "q": "Bu question 5 (p.114): how do you say «two women» by the book's rule for one and two?",
+   "q": "How do you say «two women» by the book's rule for one and two?",
    "choices": [
     "اثْنَانِ",
     "اثْنَتَانِ",
@@ -86,14 +86,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 6 (p.114): «ثَلَاثُ نِسْوَةٍ» is correct, because from three to ten the number goes against the rule: without tāʾ for the feminine.",
+   "q": "«ثَلَاثُ نِسْوَةٍ» is correct, because from three to ten the number goes against the rule: without tāʾ for the feminine.",
    "answer": true,
    "explanation": "With the masculine the number takes the tāʾ (ثَلَاثَةُ رِجَالٍ); with the feminine it does not.",
    "ref": "HN p.70; Bu p.113; Bu p.114 (question 6)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 2 (p.115), adapted: how do you write «١٦ قلم»?",
+   "q": "How do you write «١٦ قلم»?",
    "choices": [
     "سِتَّ عَشْرَةَ قَلَمًا",
     "سِتَّةَ عَشَرَ قَلَمًا",
@@ -106,7 +106,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Bu question 8 (p.114): from twenty to ninety the number has a different form for the masculine and for the feminine.",
+   "q": "From twenty to ninety the number has a different form for the masculine and for the feminine.",
    "answer": false,
    "explanation": "The tens are the same for both: عِشْرُونَ رَجُلًا and عِشْرُونَ امْرَأَةً (the unit in 21-99 keeps its own pattern).",
    "ref": "HN p.70-71; Bu p.113; Bu p.114 (question 8)"

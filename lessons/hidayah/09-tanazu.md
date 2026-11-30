@@ -23,59 +23,57 @@
 
 فَإِنْ أَعْمَلْتَ الثَّانِيَ، فَانْظُرْ: إِنْ كَانَ الفِعْلُ الأَوَّلُ يَقْتَضِي الفَاعِلَ أَضْمَرْتَهُ فِي الأَوَّلِ، كَمَا تَقُولُ فِي المُتَوَافِقَيْنِ: «ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ، وَضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ، وَضَرَبُونِي وَأَكْرَمَنِي الزَّيْدُونَ»، وَفِي المُتَخَالِفَيْنِ: «ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا، وَضَرَبَانِي وَأَكْرَمْتُ الزَّيْدَيْنِ، وَضَرَبُونِي وَأَكْرَمْتُ الزَّيْدِينَ». وَإِنْ كَانَ الفِعْلُ الأَوَّلُ يَقْتَضِي المَفْعُولَ وَلَمْ يَكُنِ الفِعْلَانِ مِنْ أَفْعَالِ القُلُوبِ، حَذَفْتَ المَفْعُولَ مِنَ الفِعْلِ، كَمَا تَقُولُ فِي المُتَوَافِقَيْنِ: «ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا، وَضَرَبْتُ وَأَكْرَمْتُ الزَّيْدَيْنِ، وَضَرَبْتُ وَأَكْرَمْتُ الزَّيْدِينَ»، وَفِي المُتَخَالِفَيْنِ: «ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ، وَضَرَبْتُ وَأَكْرَمَنِي الزَّيْدَانِ، وَضَرَبْتُ وَأَكْرَمَنِي الزَّيْدُونَ». وَإِنْ كَانَ الفِعْلَانِ مِنْ أَفْعَالِ القُلُوبِ يَجِبُ إِظْهَارُ المَفْعُولِ لِلفِعْلِ الأَوَّلِ، كَمَا تَقُولُ: «حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا»، إِذْ لَا يَجُوزُ حَذْفُ المَفْعُولِ مِنْ أَفْعَالِ القُلُوبِ وَإِضْمَارُ المَفْعُولِ قَبْلَ الذِّكْرِ؛ هَذَا هُوَ مَذْهَبُ البَصْرِيِّينَ.
 
-وَأَمَّا إِنْ أَعْمَلْتَ الفِعْلَ الأَوَّلَ عَلَى مَذْهَبِ الكُوفِيِّينَ، فَانْظُرْ: إِنْ كَانَ الفِعْلُ الثَّانِي يَقْتَضِي الفَاعِلَ أَضْمَرْتَ الفَاعِلَ فِي الفِعْلِ الثَّانِي، كَمَا تَقُولُ فِي المُتَوَافِقَيْنِ: «ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ، وَضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ، وَضَرَبَنِي وَأَكْرَمُونِي الزَّيْدُونَ». وَفِي المُتَخَالِفَيْنِ: «ضَرَبْتُ وَأَكْرَمَنِي زَيْدًا، وَضَرَبْتُ وَأَكْرَمَانِي الزَّيْدَيْنِ، وَضَرَبْتُ وَأَكْرَمُونِي الزَّيْدِينَ». وَإِنْ كَانَ الفِعْلُ الثَّانِي يَقْتَضِي المَفْعُولَ وَلَمْ يَكُنِ الفِعْلَانِ مِنْ أَفْعَالِ القُلُوبِ جَازَ فِيهِ الوَجْهَانِ: حَذْفُ المَفْعُولِ وَالإِضْمَارُ، وَالثَّانِي هُوَ المُخْتَارُ لِيَكُونَ المَلْفُوظُ مُطَابِقًا لِلمُرَادِ. [The book then gives forms for the deletion and the pronoun, and explains the verbs of the heart (Bu p.34-35).]
-
-(Note: the forms above are quoted as printed in the scan, read from the page images of Bu p.32-35; the vowelling is my own. A few printed forms look irregular (for example the Kufan forms of the mismatched pair, where the noun after the second verb is shown in naṣb), and I have not corrected them.)
+وَأَمَّا إِنْ أَعْمَلْتَ الفِعْلَ الأَوَّلَ عَلَى مَذْهَبِ الكُوفِيِّينَ، فَانْظُرْ: إِنْ كَانَ الفِعْلُ الثَّانِي يَقْتَضِي الفَاعِلَ أَضْمَرْتَ الفَاعِلَ فِي الفِعْلِ الثَّانِي، كَمَا تَقُولُ فِي المُتَوَافِقَيْنِ: «ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ، وَضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ، وَضَرَبَنِي وَأَكْرَمُونِي الزَّيْدُونَ». وَفِي المُتَخَالِفَيْنِ: «ضَرَبْتُ وَأَكْرَمَنِي زَيْدًا، وَضَرَبْتُ وَأَكْرَمَانِي الزَّيْدَيْنِ، وَضَرَبْتُ وَأَكْرَمُونِي الزَّيْدِينَ». وَإِنْ كَانَ الفِعْلُ الثَّانِي يَقْتَضِي المَفْعُولَ وَلَمْ يَكُنِ الفِعْلَانِ مِنْ أَفْعَالِ القُلُوبِ جَازَ فِيهِ الوَجْهَانِ: حَذْفُ المَفْعُولِ وَالإِضْمَارُ، وَالثَّانِي هُوَ المُخْتَارُ لِيَكُونَ المَلْفُوظُ مُطَابِقًا لِلمُرَادِ. ^[Bu p.32-35. The book then gives forms for the deletion and the pronoun, and explains the verbs of the heart (Bu p.34-35). The forms are quoted as printed in the scan, read from the page images; the vowelling is added. A few printed forms look irregular (for example the Kufan forms of the mismatched pair, where the noun after the second verb is shown in naṣb) and have not been corrected.]
 
 ## Explanation
-**What the conflict is.** Two verbs stand side by side and one overt noun stands after both. Each verb would like to govern that noun, so they "conflict" over it. The book limits the topic to two verbs, and the ḥāshiyah says why below.
+**What the conflict is.** Two verbs stand side by side, and one overt noun comes after both. Each verb wants to govern that noun, so they "conflict" over it. The book limits the topic to two verbs; the ḥāshiyah below says why.
 
-**The four forms.** (1) both verbs want the noun as doer: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. (2) both want it as object: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. (3) the first wants a doer and the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. (4) the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. Forms 1 and 2 are the مُتَوَافِقَان (the verbs ask for the same role); forms 3 and 4 are the مُتَخَالِفَان.
+**The four forms.** In the first, both verbs want the noun as doer: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. In the second, both want it as object: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. In the third, the first verb wants a doer and the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. The fourth is the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. The first two are the مُتَوَافِقَان (the two verbs ask for the same role); the last two are the مُتَخَالِفَان.
 
-**Either verb may work.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in forms 1 and 3: he holds that only the first verb may work, because working the second would force either deleting the first verb's doer or a pronoun before its noun, and both are forbidden.
+**Either verb may work.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may work, because letting the second work would force either deleting the first verb's doer or placing a pronoun before its noun, and both are forbidden.
 
-**What is preferred.** The Basrans prefer the second verb (nearness); the Kufans prefer the first (precedence and entitlement). The book gives the consequences of each choice. These are my summary of its rules.
+**What is preferred.** Beyond what is permitted, the Basrans prefer the second verb, out of regard for nearness and adjacency; the Kufans prefer the first, out of regard for precedence and entitlement. The book then says what follows from each choice.
 
-*If the second verb works (Basran):* a first verb that needs a doer takes a pronoun doer (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). A first verb that needs an object has the object deleted (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both are verbs of the heart.
+*If the second verb works (the Basran view):* look at the first verb. If it needs a doer, you put a pronoun doer in it (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). If it needs an object, you delete the object from it (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both verbs are verbs of the heart.
 
-*If the first verb works (Kufan):* a second verb that needs a doer takes a pronoun doer. A second verb that needs an object may either delete it or take a pronoun; the book says the pronoun is the preferred of the two, so that what is said matches what is meant.
+*If the first verb works (the Kufan view):* look at the second verb. If it needs a doer, you put a pronoun doer in it. If it needs an object, you may either delete the object or use a pronoun; the book says the pronoun is the one chosen, so that what is said matches what is meant.
 
-**Verbs of the heart.** When both verbs are verbs of the heart, the object must be shown on the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا. The reason given on Bu p.34-35: deleting it would leave a heart-verb with one of its two objects, which is not allowed; a singular pronoun would not match the dual object of the first verb; a dual pronoun would have to refer back to a singular word.
+**Verbs of the heart.** When both verbs are verbs of the heart, the object must be shown with the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا. The reason is that the object of a verb of the heart may be neither deleted nor replaced by a pronoun placed before its noun.^[Bu p.34-35.]
 
 ## Worked examples
-- ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ (the book's form 1, Bu p.32). Second verb working: زَيْدٌ is the doer of أَكْرَمَنِي; the first verb has a pronoun doer, هُوَ. First verb working (Kufan): زَيْدٌ is the doer of ضَرَبَنِي and the second verb has the pronoun. (My parsing.)
-- ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا (form 2): زَيْدًا is the object; on the Basran view of the second verb, the first verb's object is deleted.
-- ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا (form 3): the first verb takes a doer, the second an object. زَيْدًا is the object of the second verb.
-- ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (form 4): the first verb takes an object, the second a doer. زَيْدٌ is the doer of the second.
-- Bu exercise 3(أ) (p.36): فَتَحْتُ وَتَلَوْتُ القُرْآنَ الكَرِيمَ: both verbs want القُرْآنَ as object, so this is form 2. (My analysis.)
-- Bu exercise 3(ب) (p.36): أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ: the first wants an object and the second a doer, so form 4. (My analysis.)
-- Bu exercise 1(د) (p.36): أَطْعَمَنِي وَسَقَانِي زَيْدٌ: the disputed noun is زَيْدٌ, wanted as doer by both verbs (form 1). (My analysis.)
+- ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ (the first form): if the second verb works, زَيْدٌ is the doer of أَكْرَمَنِي and the first verb has a pronoun doer; if the first verb works (Kufan), زَيْدٌ is the doer of ضَرَبَنِي and the second verb has the pronoun. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا (the second form): زَيْدًا is the object; on the Basran view of the second verb, the first verb's object is deleted. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا (the third form): the first verb takes a doer, the second an object; زَيْدًا is the object of the second verb. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (the fourth form): the first verb takes an object, the second a doer; زَيْدٌ is the doer of the second. ^[Bu p.32; iʿrāb not given in the book.]
+- فَتَحْتُ وَتَلَوْتُ القُرْآنَ الكَرِيمَ: both verbs want القُرْآنَ as object, so this is the second form. ^[Bu p.36, exercise 3(أ); iʿrāb not given in the book.]
+- أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ: the first wants an object and the second a doer, so this is the fourth form. ^[Bu p.36, exercise 3(ب); iʿrāb not given in the book.]
+- أَطْعَمَنِي وَسَقَانِي زَيْدٌ: the disputed noun is زَيْدٌ, wanted as doer by both verbs (the first form). ^[Bu p.36, exercise 1(د); iʿrāb not given in the book.]
 
 ## Common confusions
 - **Tanāzuʿ needs an overt noun after both verbs.** A hidden pronoun or a noun before the verbs does not make a conflict.
 - **"Either verb may work" is not the same as the preference.** Permission applies to all four forms; the Basran and Kufan preferences differ.
 - **The other verb is not left without a doer.** Whichever verb loses the noun gets a pronoun (a doer) or has its object deleted or replaced by a pronoun.
 - **The heart verbs differ.** The object cannot be deleted from them, so it is shown on the first.
-- **The book's printed forms can look odd.** I have kept them as printed and not corrected them; check the page image before relying on any single form.
+- **The book's printed forms can look odd.** They are kept as printed; check the page image before relying on any single form.
 
 ## From the ḥāshiyah
-- **Why two verbs.** Conflict can also happen with non-verbs (the note's example is زَيْدٌ مُعْطٍ وَمُكْرِمٌ عَمْرًا), but the author limits it to verbs because they are the basic case, and to two because two is the least number that can compete (Ḥ p.34, note 1).
-- **Al-Farrāʾ.** He disagrees in forms 1 and 3 and holds that only the first verb may work. The note says the report that he permits the second verb is not well known (Ḥ p.34, notes 6-7).
-- **His proof.** Working the second verb forces one of two things: deleting the first verb's doer, or a pronoun before its noun. Both are forbidden (Ḥ p.35, note 1).
-- **Basrans and Kufans.** The Basrans choose the second verb for nearness; the Kufans choose the first for precedence and entitlement, the point being to avoid a pronoun before its mention (Ḥ p.35, notes 4-5).
+- **Why two verbs.** Conflict can also happen with words other than verbs (the note's example is زَيْدٌ مُعْطٍ وَمُكْرِمٌ عَمْرًا), but the author limits it to verbs because they are the basic case, and to two because two is the least number that can compete. ^[Ḥ p.34, note 1.]
+- **Al-Farrāʾ.** He disagrees in the first and third forms and holds that only the first verb may work; the note says the report that he permits the second verb is not well known. ^[Ḥ p.34, notes 6-7.]
+- **His proof.** Letting the second verb work forces one of two things: deleting the first verb's doer, or a pronoun before its noun. Both are forbidden. ^[Ḥ p.35, note 1.]
+- **Basrans and Kufans.** The Basrans choose the second verb for nearness; the Kufans choose the first for precedence and entitlement, the point being to avoid a pronoun before its mention. ^[Ḥ p.35, notes 4-5.]
 
 ## Khulāṣah
-تَنَازُعُ الفِعْلَيْنِ: هُوَ أَنْ يَتَنَازَعَا فِي اسْمٍ ظَاهِرٍ بَعْدَهُمَا بِأَنْ يُرِيدَ كُلُّ وَاحِدٍ مِنَ الفِعْلَيْنِ أَنْ يَعْمَلَ فِي ذَلِكَ الاسْمِ. وَلَهُ أَرْبَعُ صُوَرٍ: الأَوَّلُ: أَنْ يَتَنَازَعَا فِي الفَاعِلِيَّةِ فَقَطْ، نَحْوُ: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. الثَّانِي: فِي المَفْعُولِيَّةِ فَقَطْ، نَحْوُ: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. الثَّالِثُ: فِي الفَاعِلِيَّةِ وَالمَفْعُولِيَّةِ، وَيَقْتَضِي الأَوَّلُ الفَاعِلَ وَالثَّانِي المَفْعُولَ، نَحْوُ: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. الرَّابِعُ: عَكْسُهُ، نَحْوُ: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. (Bu p.35)
+تَنَازُعُ الفِعْلَيْنِ: هُوَ أَنْ يَتَنَازَعَا فِي اسْمٍ ظَاهِرٍ بَعْدَهُمَا بِأَنْ يُرِيدَ كُلُّ وَاحِدٍ مِنَ الفِعْلَيْنِ أَنْ يَعْمَلَ فِي ذَلِكَ الاسْمِ. وَلَهُ أَرْبَعُ صُوَرٍ: الأَوَّلُ: أَنْ يَتَنَازَعَا فِي الفَاعِلِيَّةِ فَقَطْ، نَحْوُ: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. الثَّانِي: فِي المَفْعُولِيَّةِ فَقَطْ، نَحْوُ: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. الثَّالِثُ: فِي الفَاعِلِيَّةِ وَالمَفْعُولِيَّةِ، وَيَقْتَضِي الأَوَّلُ الفَاعِلَ وَالثَّانِي المَفْعُولَ، نَحْوُ: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. الرَّابِعُ: عَكْسُهُ، نَحْوُ: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. ^[Bu p.35.]
 
 ## Check yourself
 :::question
-Name the four forms of tanāzuʿ al-fiʿlayn with the book's example for each. (Bu p.36, question 2)
+Name the four forms of تَنَازُع الفِعْلَيْنِ (the conflict of two verbs) with the book's example for each. ^[Bu p.36, question 2]
 
 (1) over the doer only: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ; (2) over the object only: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا; (3) the first wants a doer, the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا; (4) the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ.
 :::
 
 :::question
-Which verb do the Basrans prefer to let work, and which do the Kufans? What reason does each have? (Bu p.36, question 5)
+Which verb do the Basrans prefer to let work, and which do the Kufans? What reason does each have? ^[Bu p.36, question 5]
 
 The Basrans prefer the second verb, for nearness and adjacency; the Kufans the first, for precedence and entitlement.
 :::

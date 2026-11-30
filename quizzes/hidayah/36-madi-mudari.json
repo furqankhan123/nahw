@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 2 (p.138): on what is the past verb built when a raised moving pronoun is attached, as in ضَرَبْتُ؟",
+   "q": "On what is the past verb built when a raised moving pronoun is attached, as in ضَرَبْتُ؟",
    "choices": [
     "fatḥah",
     "sukūn",
@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.138-139), adapted: what is the sign of rafʿ of each present verb?",
+   "q": "What is the sign of rafʿ of each present verb?",
    "categories": [
     "ḍammah",
     "staying of the nūn",
@@ -45,19 +45,19 @@
      "category": 2
     }
    ],
-   "explanation": "The sound singular takes ḍammah; the dual and the masculine plural take the staying of the nūn; the defective verbs (يَسْعَى، يَهْدِي) have an implied ḍammah. This is my analysis of the book's sentences.",
+   "explanation": "The sound singular takes ḍammah; the dual and the masculine plural take the staying of the nūn; the defective verbs (يَسْعَى، يَهْدِي) have an implied ḍammah. The book does not give this classification.",
    "ref": "HN p.85-86; Bu p.136-137; Bu p.138-139 (التمارين 1)"
   },
   {
    "type": "short",
-   "q": "Bu question 5 (p.138): why is the present verb called مُضَارِع?",
+   "q": "Why is the present verb called مُضَارِع?",
    "model_answer": "Because it resembles the noun by one of the letters أَتَيْنَ at its start, in wording (agreement of vowels and silent letters, the lām of emphasis, the same number of letters) and in meaning (it is shared between the present and the future, as the active participle is).",
    "explanation": "The Bu khulāṣah says the same in short: it resembles the noun by one of the letters أَتَيْنَ, and so it is called مُضَارِع.",
    "ref": "HN p.84-85; Bu p.135; Bu p.137 (الخلاصة); Bu p.138 (question 5)"
   },
   {
    "type": "mcq",
-   "q": "Bu question 8 (p.138): which forms take rafʿ by the staying of the nūn and naṣb and jazm by dropping it?",
+   "q": "Which forms take rafʿ by the staying of the nūn and naṣb and jazm by dropping it?",
    "choices": [
     "The sound singular",
     "The dual, the masculine plural and the addressed feminine singular",

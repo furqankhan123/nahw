@@ -82,14 +82,14 @@
   },
   {
    "type": "short",
-   "q": "Bu question 4: state the marks of the verb with an example for each.",
+   "q": "State the marks of the verb with an example for each.",
    "model_answer": "قَدْ ضَرَبَ؛ سَيَضْرِبُ؛ سَوْفَ يَضْرِبُ؛ لَمْ يَضْرِبْ (the jazm); conjugation into past/present; command and prohibition; overt nominative pronoun ضَرَبْتُ; silent tā ضَرَبَتْ; nūn of emphasis اِضْرِبَنَّ.",
    "explanation": "The marks are listed in the matn.",
-   "ref": "Bu p.9 (question 4); HN p.9"
+   "ref": "Bu p.9, question 4; HN p.9"
   },
   {
    "type": "classify",
-   "q": "Bu exercise (أ), Bu p.9: sort the words of ﴿قُلْ هُوَ اللهُ أَحَدٌ﴾ by kind:",
+   "q": "Sort the words of ﴿قُلْ هُوَ اللهُ أَحَدٌ﴾ by kind:",
    "categories": [
     "اسْم",
     "فِعْل"
@@ -109,7 +109,7 @@
     }
    ],
    "explanation": "قُلْ is a command (verb); اللهُ and أَحَدٌ are nouns.",
-   "ref": "Bu p.9 (التمارين أ)"
+   "ref": "Bu p.9, exercise (أ)"
   },
   {
    "type": "mcq",

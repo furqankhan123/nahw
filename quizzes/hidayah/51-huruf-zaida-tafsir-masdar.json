@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.196), adapted: which particle is extra?",
+   "q": "Which particle is extra?",
    "categories": [
     "إِنْ",
     "أَنْ",
@@ -42,12 +42,12 @@
      "category": 0
     }
    ],
-   "explanation": "The first three are exercise 1 (أ), (ب), (هـ); the last is the matn's example. My analysis for the sorting.",
+   "explanation": "The first three are exercise 1 (أ), (ب), (هـ); the last is the matn's example. The sorting is not given in the book.",
    "ref": "HN p.118-119; Bu p.194; Bu p.196 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "Bu exercise 4(د) (p.197), adapted: «رَأَيْتُ أَنَّ العَمَلَ وَاجِبٌ». What verbal noun do أَنَّ and its sentence stand for?",
+   "q": "In «رَأَيْتُ أَنَّ العَمَلَ وَاجِبٌ», what verbal noun do أَنَّ and its sentence stand for?",
    "choices": [
     "وُجُوبَ العَمَلِ",
     "العَمَلَ",
@@ -55,12 +55,12 @@
     "رُؤْيَةَ العَمَلِ"
    ],
    "answer": 0,
-   "explanation": "The matn's pattern is «عَلِمْتُ أَنَّكَ قَائِمٌ» أَيْ قِيَامُكَ; so here «وُجُوبَ العَمَلِ». My analysis; the book asks and prints no answer.",
+   "explanation": "The matn's pattern is «عَلِمْتُ أَنَّكَ قَائِمٌ» أَيْ قِيَامُكَ; so here «وُجُوبَ العَمَلِ». The book asks for it and prints no answer.",
    "ref": "HN p.120; Bu p.195; Bu p.197 (التمارين 4)"
   },
   {
    "type": "short",
-   "q": "Bu question 2 (p.196): when is أَنْ made extra? Give the matn's examples.",
+   "q": "When is أَنْ made extra? Give the matn's examples.",
    "model_answer": "After لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that came before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ).",
    "explanation": "The matn: «وَأَنْ تُزَادُ مَعَ لَمَّا ... وَبَيْنَ لَوْ وَالقَسَمِ المُتَقَدِّمِ عَلَيْهَا».",
    "ref": "HN p.118-119; Bu p.194; Bu p.196 (question 2)"

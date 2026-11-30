@@ -50,7 +50,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1, Bu p.12: classify the sentences by type:",
+   "q": "Classify the sentences by type:",
    "categories": [
     "جُمْلَة اسْمِيَّة",
     "جُمْلَة فِعْلِيَّة"
@@ -78,14 +78,14 @@
     }
    ],
    "explanation": "A verbal sentence starts with a verb; a nominal sentence is noun plus noun (إِنَّمَا is a particle before the nouns).",
-   "ref": "Bu p.12 (التمارين 1)"
+   "ref": "Bu p.12, exercise 1"
   },
   {
    "type": "short",
-   "q": "Bu question 4: from what is الكَلَام composed, and when can the speaker stop?",
+   "q": "From what is الكَلَام composed, and when can the speaker stop?",
    "model_answer": "From two nouns, or a verb and a noun; the speaker can stop when the benefit is complete.",
    "explanation": "The musnad and the musnad ilayhi are found together only in these.",
-   "ref": "Bu p.12 (question 4); HN p.11"
+   "ref": "Bu p.12, question 4; HN p.11"
   },
   {
    "type": "mcq",
@@ -102,10 +102,10 @@
   },
   {
    "type": "short",
-   "q": "Bu question 2: mention the uses of the particle, with an example.",
+   "q": "Mention the uses of the particle, with an example.",
    "model_answer": "Linking: two nouns (زَيْدٌ فِي الدَّارِ), two verbs (أُرِيدُ أَنْ تَضْرِبَ), noun and verb (ضَرَبْتُ بِالخَشَبَةِ), two sentences (إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ).",
    "explanation": "From the matn.",
-   "ref": "Bu p.12 (question 2); HN p.10"
+   "ref": "Bu p.12, question 2; HN p.10"
   },
   {
    "type": "classify",

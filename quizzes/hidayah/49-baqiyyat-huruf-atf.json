@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Bu question 4 (p.189), adapted: how is a question with أَمْ answered?",
+   "q": "How is a question with أَمْ answered?",
    "choices": [
     "With نَعَمْ or لَا",
     "By naming one of the two",
@@ -30,7 +30,7 @@
   },
   {
    "type": "classify",
-   "q": "Bu exercise 1 (p.189), adapted: which particle of joining is it?",
+   "q": "Which particle of joining is it?",
    "categories": [
     "أَمْ",
     "لَا",
@@ -55,12 +55,12 @@
      "category": 3
     }
    ],
-   "explanation": "These are the items of تمارين 1 (أ), (ج) and the two Qur'anic items; the digest labels the last two both (د), the image seems to show (د) and (هـ). My analysis for the sorting.",
+   "explanation": "These are the items of تمارين 1 (أ), (ج) and the two Qur'anic items. Each particle is the one that stands in the sentence: أَمْ after the hamzah, لَا denying the second, بَلْ turning away to the second statement, لَكِنْ after a negation. The sorting is not given in the book.",
    "ref": "HN p.115-117; Bu p.187-188; Bu p.189 (التمارين 1)"
   },
   {
    "type": "short",
-   "q": "Bu question 5 (p.189): what is the cut-off أَمْ? Explain with the matn's example.",
+   "q": "What is the cut-off أَمْ? Explain with the matn's example.",
    "model_answer": "It has the sense of بَلْ together with the hamzah: you say «they are camels», then doubt and say «أَمْ هِيَ شَاةٌ», turning from the first report and asking afresh; the sense is «بَلْ أَهِيَ شَاةٌ».",
    "explanation": "The matn: «مَا تَكُونُ بِمَعْنَى بَلْ مَعَ الهَمْزَةِ»، with the example of the shape seen from afar.",
    "ref": "HN p.116; Bu p.187; Bu p.189 (question 5)"

@@ -30,38 +30,29 @@
 فَإِنْ قِيلَ: قَدْ نُقِضَ بِالنِّدَاءِ، نَحْوَ: «يَا زَيْدُ!». قُلْنَا: حَرْفُ النِّدَاءِ قَائِمٌ مَقَامَ «أَدْعُو» وَ«أَطْلُبُ» وَهُوَ الفِعْلُ، فَلَا نَقْضَ عَلَيْهِ.
 
 ## Explanation
-**الحَرْف.** A particle is a word with no meaning in itself but a meaning in another word. The book's example is مِنْ: its meaning is "beginning (of a journey)", but it shows that meaning only after the starting point is named, as in سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ. Its mark is negative: it cannot be predicated about or with, and takes no mark of the noun or the verb.
+**الحَرْف.** A particle is a word that has no meaning in itself, only in another word. The book's example is مِنْ: it means "beginning", but it shows that meaning only once the starting point has been named, as in سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ. Its mark is negative: it can be neither spoken about nor used to say something, and it takes none of the marks of the noun or of the verb.
 
-The particle's uses are many; the book names linking (الرَّبْط): two nouns (زَيْدٌ فِي الدَّارِ), two verbs (أُرِيدُ أَنْ تَضْرِبَ), a noun and a verb (ضَرَبْتُ بِالخَشَبَةِ), or two sentences (إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ). The rest comes in the third part of the book. The name حَرْف means "edge" (طَرَف): it is not an aim in itself in speech, unlike the predicate and the subject.
+Particles have many uses. The book mentions linking (الرَّبْط): two nouns (زَيْدٌ فِي الدَّارِ), two verbs (أُرِيدُ أَنْ تَضْرِبَ), a noun and a verb (ضَرَبْتُ بِالخَشَبَةِ), or two sentences (إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ). The other uses are left to the third part of the book. The name حَرْف means "edge" (طَرَف): the particle is not an aim in itself in speech, unlike the predicate and the subject.
 
-**الكَلَام.** It is an utterance containing two words joined by الإِسْنَاد (one word attributed to the other), so that it gives the listener a complete benefit on which the speaker can stop (السُّكُوت). Examples: زَيْدٌ قَائِمٌ and قَامَ زَيْدٌ. It is also called جُمْلَة. Hence it arises only from:
+**الكَلَام.** It is an utterance made of two words joined by الإِسْنَاد (attributing one word to the other), so that the listener gets a complete benefit and the speaker can stop there (السُّكُوت). Examples: زَيْدٌ قَائِمٌ and قَامَ زَيْدٌ. It is also called جُمْلَة. It can therefore be made only from:
 
-- **two nouns**: جُمْلَة اسْمِيَّة, e.g. زَيْدٌ قَائِمٌ;
-- **a verb and a noun**: جُمْلَة فِعْلِيَّة, e.g. قَامَ زَيْدٌ.
+- **two nouns**: a جُمْلَة اسْمِيَّة, such as زَيْدٌ قَائِمٌ;
+- **a verb and a noun**: a جُمْلَة فِعْلِيَّة, such as قَامَ زَيْدٌ.
 
-The reason: the musnad and the musnad ilayhi are found together only in those, and a sentence cannot do without both. Objection: يَا زَيْدُ is a sentence but has only a noun and a particle. Reply: the vocative particle stands in for أَدْعُو or أَطْلُبُ, which is a verb, so the rule is not broken.
-
-## Worked examples
-The book gives no iʿrāb for these; they are classified by their parts.
-- سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ: سِرْتُ is a verb (it takes the pronoun تُ); مِنْ and إِلَى are particles; البَصْرَة and الكُوفَة are nouns (al- and jarr).
-- زَيْدٌ قَائِمٌ: two nouns, a nominal sentence.
-- قَامَ زَيْدٌ: verb then noun, a verbal sentence.
-- إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ: إِنْ links two sentences.
-- ضَرَبْتُ بِالخَشَبَةِ: بِـ links the verb to the noun.
-
+The reason given is that the musnad and the musnad ilayhi are found together only in these, and a sentence needs both. An objection: يَا زَيْدُ is a sentence, yet it has only a particle and a noun. The reply: the vocative particle stands in for أَدْعُو or أَطْلُبُ, which is a verb, so the rule holds.
 ## Common confusions
 - **A particle has a meaning**, but not "in itself": it needs the words it connects.
-- **Two words do not always make a sentence.** The benefit must be complete so that the speaker can stop: قَامَ زَيْدٌ gives it; غُلَامُ زَيْدٍ (a phrase, as in the next lesson's example) leaves the listener waiting for more.
+- **Two words do not always make a sentence.** The benefit must be complete so that the speaker can stop: قَامَ زَيْدٌ gives it; غُلَامُ زَيْدٍ (a phrase from the previous lesson) leaves the listener waiting for more.
 - **Not every sentence shows both musnad and musnad ilayhi openly**: يَا زَيْدُ hides the verb inside the vocative particle.
 
 ## From the ḥāshiyah
-- **The objection to "سِرْتُ مِنَ البَصْرَةِ".** The sentence implies that a particle shows meaning only after naming the thing it relates to. It is objected that the nouns of annexation also need their complements. Answer: the particle's maker made it a condition to name what it relates to when it was placed; the nouns do not carry that condition at placement (Ḥ p.11).
-- **"عَنْهُ وَلَا بِهِ" because both marks belong to the noun and the verb.** A thing being predicated about and with are marks of the noun and the verb, so lacking both marks the particle (Ḥ p.11).
-- **"أَيْ طَرَفًا".** The name حَرْف is explained as edge: in language, "جَلَسْتُ حَرْفَ الوَادِي" means at its edge. The particle only occurs at the edge of speech (Ḥ p.12).
-- **"إِذْ لَيْسَ مَقْصُودًا بِالذَّاتِ".** It is the answer to a question: is not the particle in the middle of speech, as فِي in زَيْدٌ فِي الدَّارِ? The author says "edge" means not being an aim in itself, like the predicate and the subject (Ḥ p.12).
+- **The objection to "سِرْتُ مِنَ البَصْرَةِ".** The sentence implies that a particle shows meaning only after naming the thing it relates to. It is objected that the nouns of annexation also need their complements. Answer: the particle's maker made it a condition to name what it relates to when it was placed; the nouns do not carry that condition at placement. ^[Ḥ p.11.]
+- **"عَنْهُ وَلَا بِهِ" because both marks belong to the noun and the verb.** A thing being predicated about and with are marks of the noun and the verb, so lacking both marks the particle. ^[Ḥ p.11.]
+- **"أَيْ طَرَفًا".** The name حَرْف is explained as edge: in language, "جَلَسْتُ حَرْفَ الوَادِي" means at its edge. The particle only occurs at the edge of speech. ^[Ḥ p.12.]
+- **"إِذْ لَيْسَ مَقْصُودًا بِالذَّاتِ".** It is the answer to a question: is not the particle in the middle of speech, as فِي in زَيْدٌ فِي الدَّارِ? The author says "edge" means not being an aim in itself, like the predicate and the subject. ^[Ḥ p.12.]
 
 ## Khulāṣah
-وَحَرْفٌ: وَهُوَ مَا لَا يَدُلُّ عَلَى مَعْنًى فِي نَفْسِهِ إِلَّا إِذَا رُكِّبَ مَعَ غَيْرِهِ، وَمِنْ فَوَائِدِهِ الرَّبْطُ بَيْنَ الكَلِمَاتِ. الكَلَامُ: هُوَ اللَّفْظُ المُفِيدُ فَائِدَةً يَصِحُّ السُّكُوتُ عَلَيْهَا، وَلَا يَحْصُلُ إِلَّا مِنِ اسْمَيْنِ، أَوِ اسْمٍ وَفِعْلٍ. (Bu p.11)
+وَحَرْفٌ: وَهُوَ مَا لَا يَدُلُّ عَلَى مَعْنًى فِي نَفْسِهِ إِلَّا إِذَا رُكِّبَ مَعَ غَيْرِهِ، وَمِنْ فَوَائِدِهِ الرَّبْطُ بَيْنَ الكَلِمَاتِ. الكَلَامُ: هُوَ اللَّفْظُ المُفِيدُ فَائِدَةً يَصِحُّ السُّكُوتُ عَلَيْهَا، وَلَا يَحْصُلُ إِلَّا مِنِ اسْمَيْنِ، أَوِ اسْمٍ وَفِعْلٍ. ^[Bu p.11.]
 
 ## Check yourself
 :::question
@@ -71,7 +62,7 @@ The vocative particle stands in the place of the verb أَدْعُو or أَطْ
 :::
 
 :::question
-Classify as nominal or verbal sentence: الصَّوْمُ جُنَّةٌ مِنَ النَّارِ and رَأَيْتُ الحَقَّ مُنْتَصِرًا (Bu p.12, exercises).
+Classify as nominal or verbal sentence: الصَّوْمُ جُنَّةٌ مِنَ النَّارِ and رَأَيْتُ الحَقَّ مُنْتَصِرًا ^[Bu p.12, exercises]
 
 الصَّوْمُ جُنَّةٌ مِنَ النَّارِ: nominal (it begins with a noun and has a noun as predicate). رَأَيْتُ الحَقَّ مُنْتَصِرًا: verbal (it begins with a verb, رَأَيْتُ).
 :::

@@ -710,7 +710,7 @@
  "الاشْتِغَال": {
   "arabic": "الاشْتِغَال",
   "translit": "al-ishtighāl",
-  "meaning": "the verb's being busy with the noun's pronoun instead of the noun itself (Bu question 8)",
+  "meaning": "the verb's being busy with the noun's pronoun instead of the noun itself",
   "lesson": "12-maful-mutlaq-bih"
  },
  "المُنَادَى": {
@@ -1255,7 +1255,7 @@
  },
  "الصِّلَة": {
   "arabic": "الصِّلَة",
-  "translit": "aṣ-ṣilah",
+  "translit": "aṣ-صِلَة",
   "meaning": "the clause that completes the relative: it must be a statement",
   "lesson": "25-ishara-mawsul"
  },
