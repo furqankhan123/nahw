@@ -26,3 +26,11 @@ td .ar,th .ar{font-size:1.45em}
 .rtl-block .lt{unicode-bidi:isolate;font-size:.8em;opacity:.8}
 .rtl-block table{direction:rtl}
 .lesson td.ar-only,.lesson th.ar-only{text-align:right}
+sup.fn{font-size:.7em;line-height:0;vertical-align:super;unicode-bidi:isolate;direction:ltr}
+sup.fn a{color:#6200EE;cursor:pointer;text-decoration:none;padding:0 1px;font-family:system-ui,sans-serif}
+.v-theme--dark sup.fn a{color:#BB86FC}
+ol.notes{font-size:.85rem;opacity:.85;padding-left:1.6em}
+ol.notes li{margin:.2em 0;border-radius:4px;transition:background .3s}
+ol.notes .ar{font-size:1.15em}
+a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
+.fn-hit{background:#ffeb3b55}

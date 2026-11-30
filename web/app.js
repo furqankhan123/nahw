@@ -41,12 +41,39 @@ function callouts(md) {
     return `\n<div class="my-5" style="border-left:4px solid ${c};background:${c}18;padding:12px 16px;border-radius:6px;overflow:hidden"><i class="mdi ${ic}" style="color:${c};float:left;margin-right:10px;font-size:1.5em"></i>${html}</div>\n`;
   });
 }
-function renderLesson(md) {
+// ^[note] inline footnotes -> superscript number (hover shows the note) + numbered Notes list at the end.
+const FN = /\^\[((?:[^\[\]]|\[[^\]]*\])*)\]/g;
+function footnotes(md) {
+  const notes = [];
+  md = md.replace(FN, (_, t) => {
+    const n = notes.push(t.trim()), plain = t.replace(/[*_`]/g, "").replace(/"/g, "&quot;").trim();
+    return `<sup class="fn"><a id="fnref-${n}" data-fn="${n}" title="${plain}">${n}</a></sup>`;
+  });
+  return { md, notes };
+}
+function renderLesson(raw) {
+  const { md, notes } = footnotes(raw);
   let html = marked.parse(callouts(md));
   html = html.replace(/<p><strong>Objective:<\/strong>([\s\S]*?)<\/p>/, '<div class="objective"><strong>Objective:</strong>$1</div>');
   html = html.replace(/(<h2[^>]*>Sources<\/h2>)([\s\S]*)$/, '$1<div class="sources">$2</div>');
   html = html.replace(/(<h2[^>]*>(?:Matn|Khul[^<]*)<\/h2>)([\s\S]*?)(?=<h2|$)/g, '$1<div class="rtl-block" dir="rtl" lang="ar">$2</div>');
+  if (notes.length) html += `<h2 id="notes">Notes</h2><ol class="notes" dir="ltr">${notes.map((t, i) =>
+    `<li id="fn-${i + 1}">${marked.parseInline(t)} <a class="fnback" data-fnref="${i + 1}" title="Back to text">↩</a></li>`).join("")}</ol>`;
   return html;
+}
+// Footnote links: scroll instead of using #hash (the app routes on location.hash).
+function fnClick(e) {
+  const a = e.target.closest?.("a[data-fn],a[data-fnref]"); if (!a) return;
+  e.preventDefault();
+  const el = document.getElementById(a.dataset.fn ? "fn-" + a.dataset.fn : "fnref-" + a.dataset.fnref);
+  if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.add("fn-hit"); setTimeout(() => el.classList.remove("fn-hit"), 1500); }
+}
+// A run like "مُسْلِمُونَ، مُسْلِمِينَ" in English text is a list of terms, not a sentence: split it so each item
+// is isolated and the items read left to right. Clauses starting with وَ/فَ mean a sentence, which stays whole.
+const LSEP = /\s*،\s*/;
+function listItems(s) {
+  const it = s.split(LSEP);
+  return it.length > 1 && it.every(x => x && x.split(/\s+/).length <= 3 && !/^[وف]/.test(x)) ? it : null;
 }
 // Wrap Arabic runs in .ar spans; those matching a glossary term get tooltip data.
 // Inside RTL blocks, isolate runs of Latin/digits (refs like "(Bu p.18)") so they keep LTR order.
@@ -65,9 +92,14 @@ function styleArabic(root) {
     const f = document.createDocumentFragment(); let last = 0, m;
     while ((m = AR.exec(n.data))) {
       ltr(f, n.data.slice(last, m.index), rtl);
-      const s = document.createElement("span"); s.className = "ar"; s.lang = "ar"; s.dir = "rtl"; s.textContent = m[0];
-      const g = glossByPlain[strip(m[0])]; if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
-      f.append(s); last = m.index + m[0].length;
+      const items = (!rtl && listItems(m[0])) || [m[0]];
+      items.forEach((txt, i) => {
+        if (i) f.append("، ");
+        const s = document.createElement("span"); s.className = "ar"; s.lang = "ar"; s.dir = "rtl"; s.textContent = txt;
+        const g = glossByPlain[strip(txt)]; if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
+        f.append(s);
+      });
+      last = m.index + m[0].length;
     }
     ltr(f, n.data.slice(last), rtl); n.replaceWith(f);
   }
@@ -144,7 +176,7 @@ createApp({
       const t = e.target.closest?.(".gl"); if (!t) { tip.show = false; return; }
       const r = t.getBoundingClientRect(); tip.g = glossary[t.dataset.g]; tip.x = Math.min(r.left, innerWidth - 280); tip.y = r.bottom + 6; tip.show = !!tip.g;
     }
-    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, check, selfGrade, isOk, key, hover, bookName, bookDone };
+    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick };
   },
   template: `
 <v-app :theme="dark ? 'dark' : 'light'">
@@ -186,7 +218,7 @@ createApp({
         </section>
       </div>
       <div v-else-if="kind === 'lesson'" class="lesson">
-        <div v-html="lessonHtml"></div>
+        <div v-html="lessonHtml" @click="fnClick"></div>
         <v-btn v-if="cur" :href="'#/quiz/' + cur.id" color="primary" size="large" class="mt-6" prepend-icon="mdi-pencil">Test yourself</v-btn>
       </div>
       <div v-else class="lesson quiz">
