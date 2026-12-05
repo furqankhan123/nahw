@@ -1,4 +1,5 @@
 .ar{font-family:"Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif;font-size:1.3em;line-height:1.9;unicode-bidi:isolate;font-feature-settings:"liga","calt","kern"}
+.ar-short{white-space:nowrap}
 td .ar,th .ar{font-size:1.45em}
 .ar.gl{cursor:help;border-bottom:1px dotted #6200EE}
 .lesson{max-width:780px;margin:0 auto;padding:8px 4px 40px}

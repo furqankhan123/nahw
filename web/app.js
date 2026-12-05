@@ -75,6 +75,12 @@ function listItems(s) {
   const it = s.split(LSEP);
   return it.length > 1 && it.every(x => x && x.split(/\s+/).length <= 3 && !/^[وف]/.test(x)) ? it : null;
 }
+// In English text, a run with unbalanced parens (e.g. "لَمْ (قَامَ ... يَرْكَبْ" before a ")" outside it) is two
+// phrases joined by a paren: split it so the parens stay in the LTR text and each phrase gets its own RTL span.
+function parenPieces(s) {
+  if ((s.match(/\(/g) || []).length === (s.match(/\)/g) || []).length) return null;
+  return s.split(/(\s*[()]\s*)/).filter(Boolean);
+}
 // Wrap Arabic runs in .ar spans; those matching a glossary term get tooltip data.
 // Inside RTL blocks, isolate runs of Latin/digits (refs like "(Bu p.18)") so they keep LTR order.
 function ltr(f, t, rtl) {
@@ -92,13 +98,18 @@ function styleArabic(root) {
     const f = document.createDocumentFragment(); let last = 0, m;
     while ((m = AR.exec(n.data))) {
       ltr(f, n.data.slice(last, m.index), rtl);
-      const items = (!rtl && listItems(m[0])) || [m[0]];
-      items.forEach((txt, i) => {
-        if (i) f.append("، ");
-        const s = document.createElement("span"); s.className = "ar"; s.lang = "ar"; s.dir = "rtl"; s.textContent = txt;
-        const g = glossByPlain[strip(txt)]; if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
-        f.append(s);
-      });
+      const pieces = (!rtl && parenPieces(m[0])) || [m[0]];
+      for (const p of pieces) {
+        if (/^\s*[()]\s*$/.test(p)) { f.append(p); continue; }
+        const items = (!rtl && listItems(p)) || [p];
+        items.forEach((txt, i) => {
+          if (i) f.append("، ");
+          const s = document.createElement("span"); s.className = "ar"; s.lang = "ar"; s.dir = "rtl"; s.textContent = txt;
+          if (!rtl && txt.split(/\s+/).length <= 4) s.classList.add("ar-short");
+          const g = glossByPlain[strip(txt)]; if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
+          f.append(s);
+        });
+      }
       last = m.index + m[0].length;
     }
     ltr(f, n.data.slice(last), rtl); n.replaceWith(f);
