@@ -5,7 +5,7 @@
   {
    "type": "short",
    "q": "Define the مُنَادَى.",
-   "model_answer": "A noun called by a particle of calling that is pronounced, as in يَا عَبْدَ اللهِ (the verb «أَدْعُو» is hidden).",
+   "model_answer": "A noun called by a particle of calling that is pronounced, as in يَا عَبْدَ اللهِ (the verb «أَدْعُو» is implied).",
    "explanation": "The matn: وَهُوَ اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ لَفْظًا.",
    "ref": "Bu p.48; Bu p.50 (question 1)"
   },
@@ -24,9 +24,9 @@
   },
   {
    "type": "classify",
-   "q": "Is the vocative built or in naṣb?",
+   "q": "Is the vocative indeclinable or in naṣb?",
    "categories": [
-    "Built on the sign of rafʿ",
+    "Fixed on the sign of rafʿ",
     "In naṣb"
    ],
    "items": [
@@ -51,12 +51,12 @@
      "category": 1
     }
    ],
-   "explanation": "The single definite noun is built; the annexed, the one resembling the annexed and the indefinite-unaimed are in naṣb.",
+   "explanation": "The single definite noun is indeclinable; the annexed, the one resembling the annexed and the indefinite-unaimed are in naṣb.",
    "ref": "Bu p.48-49; Bu p.50 (questions 3-5)"
   },
   {
    "type": "mcq",
-   "q": "Which particle belongs only to the lamented one?",
+   "q": "Which particle belongs only to the lamented noun?",
    "choices": [
     "يَا",
     "وَا",
@@ -64,7 +64,7 @@
     "هَيَا"
    ],
    "answer": 1,
-   "explanation": "وَا is specific to the lamented one; يَا is shared between calling and lament.",
+   "explanation": "وَا is specific to the lamented noun; يَا is shared between calling and lament.",
    "ref": "Bu p.49; Bu p.50 (question 8)"
   },
   {
@@ -99,7 +99,7 @@
    "q": "In وَا مُحَمَّدَاهْ the noun is:",
    "choices": [
     "A vocative of calling",
-    "The lamented one",
+    "The lamented noun",
     "An absolute object",
     "A khabar"
    ],
@@ -116,7 +116,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): the doer of a verb is in which case?",
+   "q": "Review (lesson 8): the agent of a verb is in which case?",
    "choices": [
     "Naṣb",
     "Rafʿ",
@@ -124,7 +124,7 @@
     "It varies"
    ],
    "answer": 1,
-   "explanation": "The doer is one of the nouns in rafʿ (the first of the eight marfūʿāt).",
+   "explanation": "The agent is one of the nouns in rafʿ (the first of the eight marfūʿāt).",
    "ref": "Bu p.27 (lesson 8)"
   }
  ]

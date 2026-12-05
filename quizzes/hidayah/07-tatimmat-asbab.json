@@ -12,7 +12,7 @@
     "A word ending in alif"
    ],
    "answer": 0,
-   "explanation": "Examples: إِبْرَاهِيم, شَتَر; لِجَام is not a name in the foreign language, and نُوح has a silent middle letter.",
+   "explanation": "Examples: إِبْرَاهِيم, شَتَر; لِجَام is not a name in the foreign language, and نُوح has a vowelless middle letter.",
    "ref": "Bu p.25, questions 1-2; HN p.19-20"
   },
   {
@@ -40,7 +40,7 @@
      "category": 0
     }
    ],
-   "explanation": "مَسَاجِد: pattern of furthest plurals; نُوح: silent middle; عُثْمَان: a name with alif-nūn; سَعْدَان is not a name.",
+   "explanation": "مَسَاجِد: pattern of furthest plurals; نُوح: vowelless middle; عُثْمَان: a name with alif-nūn; سَعْدَان is not a name.",
    "ref": "HN p.20-21; Bu p.23-24"
   },
   {
@@ -72,7 +72,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which is a condition of the verb's weight if it is not exclusive to the verb?",
+   "q": "Which is a condition of the verbal pattern if it is not exclusive to the verb?",
    "choices": [
     "It begins with one of the letters أ ت ي ن and does not take the tā",
     "It ends in alif",

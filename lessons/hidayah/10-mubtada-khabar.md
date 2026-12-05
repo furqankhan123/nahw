@@ -1,6 +1,6 @@
 # 10. المُبْتَدَأ وَالخَبَر: the subject and the predicate of the nominal sentence
 
-**Objective:** Learn the definition of the مُبْتَدَأ and the خَبَر, their abstract operator, the rules on definite and indefinite, the kinds of khabar, the returning pronoun, and the second kind of mubtadaʾ.
+**Objective:** Learn the definition of the مُبْتَدَأ and the خَبَر, their abstract governing factor, the rules on definite and indefinite, the kinds of khabar, the returning pronoun, and the second kind of mubtadaʾ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -9,9 +9,9 @@
 | الخَبَر | al-khabar | the predicate of the nominal sentence: what is attributed to the mubtadaʾ |
 | المُسْنَد إِلَيْهِ | al-musnad ilayh | the subject (what it is attributed to) |
 | المُسْنَد | al-musnad | the predicate (what is attributed) |
-| الابْتِدَاء | al-ibtidāʾ | the abstract operator that raises mubtadaʾ and khabar: their being free of verbal operators |
-| العَوَامِل اللَّفْظِيَّة | al-ʿawāmil al-lafẓiyyah | the verbal operators (heard words that govern, such as verbs and particles) |
-| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| الابْتِدَاء | al-ibtidāʾ | the abstract governing factor that raises mubtadaʾ and khabar: their being free of verbal governing words |
+| العَوَامِل اللَّفْظِيَّة | al-ʿawāmil al-lafẓiyyah | the verbal governing words (heard words that govern, such as verbs and particles) |
+| العَامِل | al-ʿāmil | the governing word: what produces rafʿ, naṣb or jarr |
 | المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
 | النَّكِرَة | an-nakirah | the indefinite |
 | الجُمْلَة | al-jumlah | clause/sentence |
@@ -32,7 +32,7 @@
 وَقَدْ يَتَقَدَّمُ الخَبَرُ عَلَى المُبْتَدَأِ، نَحْوُ: «فِي الدَّارِ زَيْدٌ». وَيَجُوزُ لِلمُبْتَدَأِ الوَاحِدِ أَخْبَارٌ كَثِيرَةٌ، نَحْوُ: «زَيْدٌ عَالِمٌ فَاضِلٌ عَاقِلٌ». وَاعْلَمْ: أَنَّ لَهُمْ قِسْمًا آخَرَ مِنَ المُبْتَدَأِ لَيْسَ مُسْنَدًا إِلَيْهِ، وَهُوَ صِفَةٌ وَقَعَتْ بَعْدَ حَرْفِ النَّفْيِ، نَحْوُ: «مَا قَائِمٌ زَيْدٌ»، أَوْ بَعْدَ حَرْفِ الاسْتِفْهَامِ، نَحْوُ: «أَقَائِمٌ زَيْدٌ؟» وَ«هَلْ قَائِمٌ زَيْدٌ؟»، بِشَرْطِ أَنْ تَرْفَعَ تِلْكَ الصِّفَةُ اسْمًا ظَاهِرًا، نَحْوُ: «مَا قَائِمٌ الزَّيْدَانِ» وَ«أَقَائِمٌ الزَّيْدَانِ»، بِخِلَافِ «مَا قَائِمَانِ الزَّيْدَانِ».
 
 ## Explanation
-**The two nouns.** The مُبْتَدَأ and the خَبَر are two nouns free of verbal operators. One is the noun that something is attributed to (المُسْنَد إِلَيْهِ), and it is called the مُبْتَدَأ; the other is what is attributed (المُسْنَد), and it is called the خَبَر, as in زَيْدٌ قَائِمٌ. Their operator is not a heard word but an abstract one, الابْتِدَاء, which is simply their standing free of verbal operators. Both are in rafʿ.
+**The two nouns.** The مُبْتَدَأ and the خَبَر are two nouns free of verbal governing words. One is the noun that something is attributed to (المُسْنَد إِلَيْهِ), and it is called the مُبْتَدَأ; the other is what is attributed (المُسْنَد), and it is called the خَبَر, as in زَيْدٌ قَائِمٌ. Their governing word is not a heard word but an abstract one, الابْتِدَاء, which is simply their standing free of verbal governing words. Both are in rafʿ.
 
 **Definite and indefinite.** Normally the مُبْتَدَأ is definite and the خَبَر indefinite. An indefinite noun may still be a مُبْتَدَأ once it has been described (وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ) or specified in some other way (فِي الدَّارِ رَجُلٌ). If one of the two nouns is definite and the other indefinite, the definite one is always the مُبْتَدَأ. If both are definite, you may take either as the مُبْتَدَأ (اللهُ إِلَهُنَا).
 
@@ -45,7 +45,7 @@
 **The second kind of mubtadaʾ.** There is another kind of مُبْتَدَأ that nothing is attributed to: a descriptive word that follows a negative or interrogative particle, as long as it raises an overt noun. So مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ qualify, but مَا قَائِمَانِ الزَّيْدَانِ does not.
 
 ## Worked examples
-- زَيْدٌ قَائِمٌ: زَيْدٌ is the مُبْتَدَأ in rafʿ, قَائِمٌ its خَبَر in rafʿ, the operator being الابْتِدَاء. ^[Bu p.37.]
+- زَيْدٌ قَائِمٌ: زَيْدٌ is the مُبْتَدَأ in rafʿ, قَائِمٌ its خَبَر in rafʿ, the governing word being الابْتِدَاء. ^[Bu p.37.]
 - زَيْدٌ أَبُوهُ قَائِمٌ: زَيْدٌ is the first مُبْتَدَأ; أَبُوهُ is the second مُبْتَدَأ; قَائِمٌ is the خَبَر of the second; the nominal clause is the خَبَر of the first, and the هُ returns to زَيْدٌ. ^[This parsing is the one recorded in the matn digest as the book's own.]
 - زَيْدٌ قَامَ أَبُوهُ: the خَبَر is a verbal clause, with the pronoun in أَبُوهُ.
 - زَيْدٌ خَلْفَكَ، وَعَمْرٌو فِي الدَّارِ: adverbial خَبَر.
@@ -55,15 +55,15 @@
 - القَنَاعَةُ مَالٌ لَا يَنْفَدُ: القَنَاعَةُ is the مُبْتَدَأ; مَالٌ is the خَبَر; لَا يَنْفَدُ describes مَالٌ. ^[Bu p.40, exercise 3(أ); iʿrāb not given in the book.]
 
 ## Common confusions
-- **The operator is not a word.** The ibtidāʾ is abstract, so nothing in the sentence is the operator.
+- **The governing word is not a word.** The ibtidāʾ is abstract, so nothing in the sentence is the governing word.
 - **An indefinite mubtadaʾ is not free.** It needs a description or another specification.
 - **The adverbial khabar is not a plain word.** It is attached to a clause, usually «اسْتَقَرَّ».
 - **A clause khabar needs the returning pronoun.** Without it the clause is not tied to the mubtadaʾ; it may be dropped only with a clue.
 - **The second kind of mubtadaʾ has no musnad ilayh.** It is a description that raises an overt noun, so مَا قَائِمَانِ الزَّيْدَانِ is excluded.
 
 ## From the ḥāshiyah
-- **What «مُجَرَّدَانِ عَنِ العَوَامِلِ» means.** It means free of verbal operators, whether heard or analogical in kind. ^[Ḥ p.40, note 5.]
-- **Why the two are treated together.** Each needs the other, and their operator is the same abstract one, الابْتِدَاء. ^[Ḥ p.40, note 4.]
+- **What «مُجَرَّدَانِ عَنِ العَوَامِلِ» means.** It means free of verbal governing words, whether heard or analogical in kind. ^[Ḥ p.40, note 5.]
+- **Why the two are treated together.** Each needs the other, and their governing word is the same abstract one, الابْتِدَاء. ^[Ḥ p.40, note 4.]
 - **Why the mubtadaʾ is presumed definite.** It is the thing judged, and judging a thing follows knowing it; the author follows the majority of the grammarians here. ^[Ḥ p.41, note 1.]
 - **How the pronoun is elided.** In السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, مَنَوَانِ is a second مُبْتَدَأ and بِدِرْهَمٍ its خَبَر; the whole clause is the خَبَر of the first, and the pronoun «مِنْهُ» is dropped because a clue shows it. ^[Ḥ p.42, notes 7-8.]
 

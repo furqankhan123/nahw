@@ -1,6 +1,6 @@
 # 25. أَسْمَاء الإِشَارَة وَالاسْم المَوْصُول: the demonstratives and the relatives
 
-**Objective:** Learn the second and third kinds of built noun: the demonstratives with their forms, the particle of alert and the particle of address, and the relatives with their clause, their returning pronoun and the cases where أَيّ is variable.
+**Objective:** Learn the second and third kinds of indeclinable noun: the demonstratives with their forms, the particle of alert and the particle of address, and the relatives with their clause, their returning pronoun and the cases where أَيّ is declinable.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -13,10 +13,10 @@
 | الصِّلَة | aṣ-صِلَة | the clause that completes the relative: it must be a statement |
 | جُمْلَة خَبَرِيَّة | jumlah khabariyyah | a statement sentence (not a command, a question or a wish) |
 | العَائِد | al-ʿāʾid | the word in the clause that returns to the relative (usually a pronoun) |
-| المَبْنِيّ | al-mabnī | the fixed word (its ending does not vary) |
+| المَبْنِيّ | al-mabnī | the indeclinable word (its ending does not vary) |
 | القَرِينَة | al-qarīnah | the contextual clue that removes doubt |
 | الجُمْلَة | al-jumlah | clause/sentence |
-| الضَّمِير المُنْفَصِل | aḍ-ḍamīr al-munfaṣil | the detached pronoun (أَنَا، أَنْتَ) |
+| الضَّمِير المُنْفَصِل | aḍ-ḍamīr al-munfaṣil | the independent pronoun (أَنَا، أَنْتَ) |
 
 ## Matn
 **النَّوْعُ الثَّانِي: أَسْمَاءُ الإِشَارَةِ:** اسْمُ الإِشَارَةِ: مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ، وَهِيَ خَمْسَةُ أَلْفَاظٍ لِسِتَّةِ مَعَانٍ، وَذَلِكَ «ذَا» لِلْمُذَكَّرِ، وَ«ذَانِ» وَ«ذَيْنِ» لِمُثَنَّاهُ، وَ«تَا» وَ«تِي» وَ«ذِي» وَ«تِهْ» وَ«ذِهْ» وَ«تِهِي» ^[The image has «وَ تِهِي وَ ذِهِي»; the digest dropped the wāw before «تِهِي». Bu p.93.] وَ«ذِهِي» لِلْمُؤَنَّثِ، وَ«تَانِ» وَ«تَيْنِ» لِمُثَنَّاهُ، وَ«أُولَاءِ» بِالمَدِّ وَالقَصْرِ لِجَمْعِهِمَا. وَقَدْ يَلْحَقُ بِأَوَائِلِهَا هَاءُ التَّنْبِيهِ، نَحْوُ: هَذَا وَهَذَانِ وَهَؤُلَاءِ. وَيَتَّصِلُ بِأَوَاخِرِهَا حَرْفُ الخِطَابِ، وَهُوَ أَيْضًا خَمْسَةُ أَلْفَاظٍ لِسِتَّةِ مَعَانٍ، نَحْوُ: كَ، كُمَا، كُمْ، كِ، كُنَّ ^[The image prints «كَ، كُمَا، كُمْ، كِ، كُنَّ», five forms as the ḥāshiyah calls them; the Bu digest had «لَكَ» and «لِكِ». Bu p.93.]، فَذَلِكَ خَمْسَةٌ وَعِشْرُونَ، الحَاصِلُ مِنْ ضَرْبِ خَمْسَةٍ فِي خَمْسَةٍ، وَهِيَ «ذَاكَ» إِلَى «ذَاكُنَّ» وَ«ذَانِكَ» إِلَى «ذَانِكُنَّ» وَكَذَلِكَ البَوَاقِي. وَاعْلَمْ: أَنَّ «ذَا» لِلْقَرِيبِ، وَ«ذَلِكَ» لِلْبَعِيدِ، وَ«ذَاكَ» لِلْمُتَوَسِّطِ.
@@ -36,12 +36,12 @@
 4. أَيّ and أَيَّة.
 5. الأَلِف وَاللَّام, and ذُو in the speech of Ṭayyiʾ, both with the sense of الَّذِي.
 
-**Further points.** After الأَلِف وَاللَّام the صِلَة is an active or passive participle, as in جَاءَنِي الضَّارِبُ زَيْدًا. The عَائِد may be left out of the wording when it is an object: قَامَ الَّذِي ضَرَبْتُ. أَيّ and أَيَّة are variable (مُعْرَب) unless the first part of their صِلَة is dropped; then they are built, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
+**Further points.** After الأَلِف وَاللَّام the صِلَة is an active or passive participle, as in جَاءَنِي الضَّارِبُ زَيْدًا. The عَائِد may be left out of the wording when it is an object: قَامَ الَّذِي ضَرَبْتُ. أَيّ and أَيَّة are declinable (مُعْرَب) unless the first part of their صِلَة is dropped; then they are indeclinable, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
 ## Worked examples
-- جَاءَ الَّذِي أَبُوهُ قَائِمٌ: الَّذِي is a relative, built; the صِلَة is the sentence أَبُوهُ قَائِمٌ and the عَائِد is the هُ of أَبُوهُ. ^[Bu p.93.]
+- جَاءَ الَّذِي أَبُوهُ قَائِمٌ: الَّذِي is a relative, indeclinable; the صِلَة is the sentence أَبُوهُ قَائِمٌ and the عَائِد is the هُ of أَبُوهُ. ^[Bu p.93.]
 - قَامَ الَّذِي ضَرَبْتُ: the عَائِد, an object, is dropped from the wording; it is ضَرَبْتُهُ. ^[Bu p.94.]
 - جَاءَنِي الضَّارِبُ زَيْدًا: الـ with the active participle has the sense of الَّذِي يَضْرِبُ زَيْدًا. ^[Bu p.94.]
-- ﴿أَيُّهُمْ أَشَدُّ﴾: أَيّ is built because the first part of its صِلَة, هُوَ, is dropped. ^[Bu p.94.]
+- ﴿أَيُّهُمْ أَشَدُّ﴾: أَيّ is indeclinable because the first part of its صِلَة, هُوَ, is dropped. ^[Bu p.94.]
 - ﴿ذَلِكَ مِنْ أَنْبَاءِ الغَيْبِ﴾: ذَلِكَ is the demonstrative for the far. ^[Bu p.97, exercise 2(د); iʿrāb not given in the book.]
 - هَاتَانِ البِنْتَانِ عَامِلَتَانِ: هَاتَانِ is the feminine dual demonstrative with the هَاء التَّنْبِيه. ^[Bu p.97, exercise 2(هـ); iʿrāb not given in the book.]
 - هَذَا الَّذِي تَعْرِفُ البَطْحَاءُ وَطْأَتَهُ: هَذَا is a demonstrative, الَّذِي a relative, and the عَائِد is the هُ of وَطْأَتَهُ. ^[Bu p.97, exercise 4(أ); iʿrāb not given in the book.]
@@ -52,7 +52,7 @@
 - **The kāf is not the ending of the noun.** It is a particle of address that shows the person addressed. ^[Ḥ p.79.]
 - **The صِلَة is not any sentence.** It must be a statement and must hold a returning word.
 - **Not every relative has one form.** مَنْ and مَا do not change for gender; الَّذِي and الَّتِي do.
-- **أَيّ is usually variable.** It is built only when the beginning of its صِلَة is dropped.
+- **أَيّ is usually declinable.** It is fixed only when the beginning of its صِلَة is dropped.
 - **The dropped عَائِد is only an object.** The matn limits the dropping to the object.
 
 ## From the ḥāshiyah
@@ -73,9 +73,9 @@ It is the word in the صِلَة that returns to the relative, usually a pronoun
 :::
 
 :::question
-When is أَيّ variable and when is it built? ^[Bu p.96, question 7]
+When is أَيّ declinable and when is it indeclinable? ^[Bu p.96, question 7]
 
-It is variable, except when the beginning of its صِلَة is dropped; then it is built, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
+It is declinable, except when the beginning of its صِلَة is dropped; then it is indeclinable, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
 :::
 
 ## Sources

@@ -81,7 +81,7 @@
    "type": "truefalse",
    "q": "The urging particles may enter a noun directly.",
    "answer": false,
-   "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الفِعْلِ»; if a noun follows, a verb is hidden (هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا).",
+   "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الفِعْلِ»; if a noun follows, a verb is understood (هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا).",
    "ref": "HN p.120; Bu p.198; Bu p.199 (question 5); Ḥ p.144 (note 5)"
   },
   {
@@ -94,7 +94,7 @@
     "لَوْلَا زَيْدٌ"
    ],
    "answer": 0,
-   "explanation": "The matn: a hidden verb is understood, and زَيْدًا is its object in naṣb.",
+   "explanation": "The matn: an implied verb is understood, and زَيْدًا is its object in naṣb.",
    "ref": "HN p.120; Bu p.198; Ḥ p.145 (note 1)"
   },
   {

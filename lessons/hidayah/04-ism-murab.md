@@ -1,25 +1,25 @@
-# 04. الاسْم المُعْرَب: the variable noun, its rule and the first types of إِعْرَاب
+# 04. الاسْم المُعْرَب: the declinable noun, its rule and the first types of إِعْرَاب
 
 **Objective:** Define the اسْم مُعْرَب and its rule, define الإِعْرَاب with its terms (العَامِل, مَحَلّ الإِعْرَاب), and learn the first four of the nine kinds of noun إِعْرَاب.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| الاسْم المُعْرَب | al-ism al-muʿrab | the variable noun: a noun compounded with another word that does not resemble a primary fixed word |
-| المَبْنِيّ | al-mabnī | the fixed word (its ending does not vary) |
-| مَبْنِيّ الأَصْل | mabnī al-aṣl | primary fixed words: the particle, the imperative addressed to a present person, the past verb |
-| المُتَمَكِّن | al-mutamakkin | the firmly established noun (another name for the variable noun) |
-| الإِعْرَاب | al-iʿrāb | variable word endings (case) |
-| البِنَاء | al-bināʾ | fixed word endings |
+| الاسْم المُعْرَب | al-ism al-muʿrab | the declinable noun: a noun compounded with another word that does not resemble a word indeclinable by origin |
+| المَبْنِيّ | al-mabnī | the indeclinable word (its ending does not vary) |
+| مَبْنِيّ الأَصْل | mabnī al-aṣl | words indeclinable by origin: the particle, the imperative addressed to a present person, the past verb |
+| المُتَمَكِّن | al-mutamakkin | the fully declinable noun (another name for the declinable noun) |
+| الإِعْرَاب | al-iʿrāb | inflection (case endings) |
+| البِنَاء | al-bināʾ | indeclinability (fixed endings) |
 | الرَّفْع | ar-rafʿ | the nominative case (ḍammah ending) |
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
 | الجَرّ | al-jarr | the genitive case (kasrah ending) |
-| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| العَامِل | al-ʿāmil | the governing word: what produces rafʿ, naṣb or jarr |
 | مَحَلّ الإِعْرَاب | maḥall al-iʿrāb | the place of the case ending: the last letter of the noun |
 | لَفْظِيّ | lafẓī | overt (the ending is pronounced) |
 | تَقْدِيرِيّ | taqdīrī | implied (the ending is understood, not pronounced) |
 | الاسْم المُفْرَد الصَّحِيح | al-ism al-mufrad aṣ-ṣaḥīḥ | the sound singular noun: a noun with no weak letter at its end |
-| الجَارِي مَجْرَى الصَّحِيح | al-jārī majrā aṣ-ṣaḥīḥ | the noun treated as sound: ending in wāw or yāʾ preceded by a silent letter |
+| الجَارِي مَجْرَى الصَّحِيح | al-jārī majrā aṣ-ṣaḥīḥ | the noun treated as sound: ending in wāw or yāʾ preceded by a vowelless letter |
 | الجَمْع المُكَسَّر | al-jamʿ al-mukassar | the broken plural |
 | جَمْع المُؤَنَّث السَّالِم | jamʿ al-muʾannath as-sālim | the sound feminine plural (ending ـات) |
 | غَيْر المُنْصَرِف | ghayr al-munṣarif | the diptote (a noun that takes no kasrah and no tanwīn) |
@@ -37,15 +37,15 @@
 **الفَصْلُ الثَّالِثُ:** فِي أَصْنَافِ إِعْرَابِ الاسْمِ: وَهِيَ تِسْعَةُ أَصْنَافٍ. **الأَوَّلُ:** أَنْ يَكُونَ الرَّفْعُ بِالضَّمَّةِ، وَالنَّصْبُ بِالفَتْحَةِ، وَالجَرُّ بِالكَسْرَةِ، وَيَخْتَصُّ بِالاسْمِ المُفْرَدِ المُنْصَرِفِ الصَّحِيحِ، وَهُوَ عِنْدَ النُّحَاةِ: مَا لَا يَكُونُ فِي آخِرِهِ حَرْفُ عِلَّةٍ، وَبِالجَارِي مَجْرَى الصَّحِيحِ، وَهُوَ مَا يَكُونُ فِي آخِرِهِ وَاوٌ أَوْ يَاءٌ مَا قَبْلَهُمَا سَاكِنٌ، وَبِالجَمْعِ المُكَسَّرِ المُنْصَرِفِ. **الثَّانِي:** أَنْ يَكُونَ الرَّفْعُ بِالضَّمَّةِ، وَالنَّصْبُ وَالجَرُّ بِالكَسْرَةِ، وَيَخْتَصُّ بِجَمْعِ المُؤَنَّثِ السَّالِمِ. **الثَّالِثُ:** أَنْ يَكُونَ الرَّفْعُ بِالضَّمَّةِ، وَالنَّصْبُ وَالجَرُّ بِالفَتْحَةِ، وَيَخْتَصُّ بِغَيْرِ المُنْصَرِفِ. **الرَّابِعُ:** أَنْ يَكُونَ الرَّفْعُ بِالوَاوِ، وَالنَّصْبُ بِالأَلِفِ، وَالجَرُّ بِالياءِ، وَيَخْتَصُّ بِالأَسْمَاءِ السِّتَّةِ مُكَبَّرَةً مُوَحَّدَةً مُضَافَةً إِلَى غَيْرِ يَاءِ المُتَكَلِّمِ، وَهِيَ: أَخُوكَ، وَأَبُوكَ، وَحَمُوكَ، وَهَنُوكَ، وَفُوكَ، وَذُو مَالٍ.
 
 ## Explanation
-**The variable noun.** The اسْم مُعْرَب is any noun that is compounded with another word and does not resemble a مَبْنِيّ الأَصْل, that is, the particle, the imperative addressed to someone present, or the past verb. So two cases fall outside it. زَيْدٌ said on its own is not variable, because nothing has been compounded with it. هَؤُلَاءِ in قَامَ هَؤُلَاءِ is not variable either, because it resembles a fixed word. A variable noun is also called مُتَمَكِّن.
+**The declinable noun.** The اسْم مُعْرَب is any noun that is compounded with another word and does not resemble a مَبْنِيّ الأَصْل, that is, the particle, the imperative addressed to someone present, or the past verb. So two cases fall outside it. زَيْدٌ said on its own is not declinable, because nothing has been compounded with it. هَؤُلَاءِ in قَامَ هَؤُلَاءِ is not declinable either, because it resembles an indeclinable word. A declinable noun is also called مُتَمَكِّن.
 
-**Its rule.** The ending of a variable noun changes as the operators (العَوَامِل) acting on it change. The change is either لَفْظِيّ, pronounced (زَيْدٌ، زَيْدًا، زَيْدٍ), or تَقْدِيرِيّ, only understood, as in مُوسَى.
+**Its rule.** The ending of a declinable noun changes as the governing words (العَوَامِل) acting on it change. The change is either لَفْظِيّ, pronounced (زَيْدٌ، زَيْدًا، زَيْدٍ), or تَقْدِيرِيّ, only understood, as in مُوسَى.
 
-**The terms.** الإِعْرَاب is whatever makes the last letter of a variable word change: the ḍammah, fatḥah and kasrah, or the wāw, alif and yāʾ. A noun's إِعْرَاب has three kinds: الرَّفْع، النَّصْب and الجَرّ. The العَامِل is what brings about rafʿ, naṣb or jarr, and مَحَلّ الإِعْرَاب is the last letter of the noun. In قَامَ زَيْدٌ, قَامَ is the operator, زَيْدٌ is the variable noun, the ḍammah is the إِعْرَاب and the دَال is its place. In Arabic only the variable noun and the present verb (المُضَارِع) take إِعْرَاب; the verb is treated in the second part of the book.
+**The terms.** الإِعْرَاب is whatever makes the last letter of a declinable word change: the ḍammah, fatḥah and kasrah, or the wāw, alif and yāʾ. A noun's إِعْرَاب has three kinds: الرَّفْع، النَّصْب and الجَرّ. The العَامِل is what brings about rafʿ, naṣb or jarr, and مَحَلّ الإِعْرَاب is the last letter of the noun. In قَامَ زَيْدٌ, قَامَ is the governing word, زَيْدٌ is the declinable noun, the ḍammah is the إِعْرَاب and the دَال is its place. In Arabic only the declinable noun and the present verb (المُضَارِع) take إِعْرَاب; the verb is treated in the second part of the book.
 
 **The nine kinds.** The book lists nine kinds (أَصْنَاف) of noun إِعْرَاب. This lesson gives the first four:
 
-1. **ḍammah, fatḥah, kasrah.** For the sound singular that takes full declension (a noun with no weak letter at its end), for the noun treated as sound (ending in a wāw or yāʾ preceded by a silent letter), and for the broken plural that takes full declension.
+1. **ḍammah, fatḥah, kasrah.** For the sound singular that takes full declension (a noun with no weak letter at its end), for the noun treated as sound (ending in a wāw or yāʾ preceded by a vowelless letter), and for the broken plural that takes full declension.
 2. **ḍammah for rafʿ, kasrah for naṣb and jarr.** For the sound feminine plural.
 3. **ḍammah for rafʿ, fatḥah for naṣb and jarr.** For the diptote.
 4. **wāw, alif, yāʾ.** For the six nouns (أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُوكَ، فُوكَ، ذُو مَالٍ), provided they are not diminutive (مُكَبَّرَة), are singular (مُوَحَّدَة) and are annexed (مُضَافَة) to something other than the speaker's yāʾ.
@@ -53,32 +53,32 @@
 The other five kinds are in the next lesson.
 
 ## Worked examples
-- قَامَ زَيْدٌ: قَامَ is a past verb and the operator; زَيْدٌ is a variable noun in rafʿ, with the ḍammah as its sign (kind 1). ^[HN p.11; iʿrāb not given in the book.]
+- قَامَ زَيْدٌ: قَامَ is a past verb and the governing word; زَيْدٌ is a declinable noun in rafʿ, with the ḍammah as its sign (kind 1). ^[HN p.11; iʿrāb not given in the book.]
 - جَاءَنِي زَيْدٌ، وَرَأَيْتُ زَيْدًا، وَمَرَرْتُ بِزَيْدٍ: the same noun in rafʿ (ḍammah), naṣb (fatḥah) and jarr (kasrah), each pronounced. ^[HN p.12.]
 - جَاءَنِي مُوسَى، وَرَأَيْتُ مُوسَى، وَمَرَرْتُ بِمُوسَى: rafʿ, naṣb and jarr are all implied. ^[HN p.12.]
 - جَاءَ أَبُو حَسَنٍ مِنْ دِمَشْقَ: أَبُو is in rafʿ with the wāw (one of the six nouns, annexed to حَسَن); حَسَنٍ is in jarr by the kasrah. ^[Bu p.16, exercise 1(د); iʿrāb not given in the book; the case of دِمَشْقَ is left open here.]
 - هَذَا الأُسْتَاذُ ذُو عِلْمٍ بِالمَوْضُوعِ: ذُو is in rafʿ with the wāw, one of the six nouns, annexed to عِلْمٍ. ^[Bu p.16, exercise 1(هـ); iʿrāb not given in the book.]
 - المُمَرِّضَاتُ يَسْهَرْنَ عَلَى المَرْضَى: المُمَرِّضَاتُ is a sound feminine plural (kind 2), in rafʿ with the ḍammah. ^[Bu p.16, exercise 1(و); iʿrāb not given in the book.]
 ## Common confusions
-- **"Variable" is about the ending, not the meaning.** زَيْدٌ is variable only once it is compounded with another word; alone it is not.
+- **"Declinable" is about the ending, not the meaning.** زَيْدٌ is declinable only once it is compounded with another word; alone it is not.
 - **Two names for one thing.** المُتَمَكِّن and المُعْرَب here describe the same noun.
 - **The diptote has no kasrah.** In jarr it shows the fatḥah (kind 3), unlike the sound plural of feminines (kind 2), where the kasrah serves both naṣb and jarr.
-- **Letters versus marks.** The wāw, alif and yāʾ of the six nouns are case endings, not part of the stem, so they change with the operator.
+- **Letters versus marks.** The wāw, alif and yāʾ of the six nouns are case endings, not part of the stem, so they change with the governing word.
 
 ## From the ḥāshiyah
-- **Why the variable noun comes first.** The ḥāshiyah explains why the book defines the variable noun before the fixed one: words exist to show what is in the mind, and only إِعْرَاب shows it, for example which noun is the doer and which is the object. ^[Ḥ p.14, note 4.]
+- **Why the declinable noun comes first.** The ḥāshiyah explains why the book defines the declinable noun before the indeclinable one: words exist to show what is in the mind, and only إِعْرَاب shows it, for example which noun is the fāʿil (agent) and which is the object. ^[Ḥ p.14, note 4.]
 - **"كُلُّ" in the definition.** The word كُلّ is objectionable to logicians in definitions, but a definition must hold of every individual of what is defined, so it is needed here; the note's example is "الإِنْسَانُ حَيَوَانٌ نَاطِقٌ". ^[Ḥ p.14, note 5.]
-- **"الحَاضِر".** The qualifier excludes the absent-person imperative, which all agree is variable. ^[Ḥ p.15, note 1.]
-- **Why the ending change is only about the last letter.** "Change of the ending" means the last letter takes a mark it did not have; it excludes changes in other letters, such as the رَاء of اِمْرُؤٌ and the نُون of ابْنُم, which the note says are not part of the variable rule. ^[Ḥ p.15, note 4.] The note on the definition of الإِعْرَاب sets it beside a second definition whose wording is not confirmed on the page image. ^[Ḥ p.16, note 1; the wording of the second definition is not confirmed on the page image.]
+- **"الحَاضِر".** The qualifier excludes the third-person imperative, which all agree is declinable. ^[Ḥ p.15, note 1.]
+- **Why the ending change is only about the last letter.** "Change of the ending" means the last letter takes a mark it did not have; it excludes changes in other letters, such as the رَاء of اِمْرُؤٌ and the نُون of ابْنُم, which the note says are not part of the declinable rule. ^[Ḥ p.15, note 4.] The note on the definition of الإِعْرَاب sets it beside a second definition whose wording is not confirmed on the page image. ^[Ḥ p.16, note 1; the wording of the second definition is not confirmed on the page image.]
 
 ## Khulāṣah
 الاسْمُ المُعْرَبُ: هُوَ الاسْمُ الَّذِي تَخْتَلِفُ حَرَكَةُ آخِرِهِ بِاخْتِلَافِ العَوَامِلِ. الإِعْرَابُ: اخْتِلَافُ آخِرِ الكَلِمَةِ حَسَبَ مَوْقِعِهَا مِنَ الكَلَامِ. عَلَامَةُ إِعْرَابِ الاسْمِ: الضَّمَّةُ، وَالفَتْحَةُ، وَالكَسْرَةُ، وَالأَلِفُ، وَالوَاوُ، وَالياءُ. ^[No khulāṣah is printed in this dars; this one is from Bu p.18 (next dars).]
 
 ## Check yourself
 :::question
-What makes هَؤُلَاءِ in قَامَ هَؤُلَاءِ not a variable noun, though it is compounded with a verb?
+What makes هَؤُلَاءِ in قَامَ هَؤُلَاءِ not a declinable noun, though it is compounded with a verb?
 
-It resembles a primary fixed word (the particle), so it fails the second condition of the definition (the matn: لِوُجُودِ الشَّبَهِ).
+It resembles a word indeclinable by origin (the particle), so it fails the second condition of the definition (the matn: لِوُجُودِ الشَّبَهِ).
 :::
 
 :::question

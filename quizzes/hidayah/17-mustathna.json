@@ -30,7 +30,7 @@
      "category": 0
     }
    ],
-   "explanation": "A donkey is not inside the group «القَوْمُ», so it is cut off; Zayd is taken out of the group. The third is a connected exception in a non-positive sentence.",
+   "explanation": "A donkey is not inside the group «القَوْمُ», so it is cut off; Zayd is taken out of the group. The third is a genuine exception in a non-positive sentence.",
    "ref": "Bu p.61; Bu p.63 (question 2)"
   },
   {
@@ -56,7 +56,7 @@
     "مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ"
    ],
    "answer": 0,
-   "explanation": "Naṣb is obligatory for the connected exception in a positive sentence, the cut-off exception and the exception placed before the noun excepted from; in a non-positive sentence with the noun excepted from mentioned, naṣb or badal is allowed.",
+   "explanation": "Naṣb is obligatory for the genuine exception in a positive sentence, the exception of a different kind and the exception placed before the noun excepted from; in a non-positive sentence with the noun excepted from mentioned, naṣb or badal is allowed.",
    "ref": "Bu p.61; Bu p.64 (question 10)"
   },
   {
@@ -76,7 +76,7 @@
     "جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ"
    ],
    "answer": 0,
-   "explanation": "The emptied exception is in a non-positive sentence with no noun excepted from mentioned; its iʿrāb is by the operators.",
+   "explanation": "The mufarragh exception is in a non-positive sentence with no noun excepted from mentioned; its iʿrāb is by the governing words.",
    "ref": "Bu p.62; Bu p.63 (question 4)"
   },
   {
@@ -99,7 +99,7 @@
     "Naṣb",
     "Jarr",
     "Rafʿ",
-    "Built"
+    "Indeclinable"
    ],
    "answer": 0,
    "explanation": "After عَدَا the matn gives naṣb (according to most).",

@@ -1,19 +1,19 @@
-# 55. حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة: the particle of deterrence and the silent feminine tā
+# 55. حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة: the particle of deterrence and the vowelless feminine tā
 
-**Objective:** Learn كَلَّا as the particle of deterrence with its three uses, then the silent feminine tā: what it shows on the past verb, why it takes a kasrah before a silent letter, and why that movement does not bring back a dropped letter.
+**Objective:** Learn كَلَّا as the particle of deterrence with its three uses, then the vowelless feminine tā: what it shows on the past verb, why it takes a kasrah before a vowelless letter, and why that vowel does not bring back a dropped letter.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | حَرْف الرَّدْع | ḥarf ar-radʿ | the particle of deterrence: كَلَّا |
 | الرَّدْع وَالزَّجْر | ar-radʿ waz-zajr | deterrence and rebuke: turning the speaker back from what he said |
-| كَلَّا بِمَعْنَى حَقًّا | kallā bi-maʿnā ḥaqqan | كَلَّا in the sense of «truly»: then a built noun, not a particle |
-| الاسْم المَبْنِيّ | al-ism al-mabnī | the built noun: a noun whose ending does not vary with the governors |
-| تَاء التَّأْنِيث السَّاكِنَة | tāʾ at-taʾnīth as-sākinah | the silent feminine tā (ـتْ) |
+| كَلَّا بِمَعْنَى حَقًّا | kallā bi-maʿnā ḥaqqan | كَلَّا in the sense of «truly»: then an indeclinable noun, not a particle |
+| الاسْم المَبْنِيّ | al-ism al-mabnī | the indeclinable noun: a noun whose ending does not vary with the governing words |
+| تَاء التَّأْنِيث السَّاكِنَة | tāʾ at-taʾnīth as-sākinah | the vowelless feminine tā (ـتْ) |
 | الماضِي | al-māḍī | the past |
-| الفَاعِل | al-fāʿil | the doer: a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
-| التِقَاء السَّاكِنَيْنِ | iltiqāʾ as-sākinayn | the meeting of two silent letters |
-| الحَرَكَة العَارِضِيَّة | al-ḥarakah al-ʿāriḍiyyah | the accidental movement: a movement that comes only for a reason and is not original |
+| الفَاعِل | al-fāʿil | fāʿil (agent): a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
+| التِقَاء السَّاكِنَيْنِ | iltiqāʾ as-sākinayn | the meeting of two vowelless letters |
+| الحَرَكَة العَارِضِيَّة | al-ḥarakah al-ʿāriḍiyyah | the accidental vowel: a vowel that comes only for a reason and is not original |
 | عَلَامَة التَّثْنِيَة وَالجَمْع | ʿalāmat at-tathniyah wal-jamʿ | the sign of the dual and of the plural put on a verb (قَامَا، قَامُوا، قَمْنَ) |
 
 ## Matn
@@ -26,39 +26,39 @@
 ## Explanation
 **The particle of deterrence.** كَلَّا is set to rebuke the speaker and turn him back from what he said. In ﴿فَيَقُولُ رَبِّي أَهَانَنِ كَلَّا﴾ the sense is «let him not say this, for it is not so»; the matn adds that this is the use after a statement. It may also come after a command: if someone says «اضْرِبْ زَيْدًا» and you answer «كَلَّا», you mean «I will never do this». The khulāṣah adds that with this meaning it also gives denial and a notice of the mistake.
 
-**The other uses.** كَلَّا may mean «truly», as in ﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾. Then, the matn says, it is a noun and is built, because it resembles the particle كَلَّا. The matn also reports a saying (marked by «وَقِيلَ», it is said) that it can be a particle in the sense of إِنَّ, making the sentence sure: ﴿كَلَّا إِنَّ الإِنْسَانَ لَيَطْغَى﴾. The matn does not choose between the two.
+**The other uses.** كَلَّا may mean «truly», as in ﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾. Then, the matn says, it is a noun and is indeclinable, because it resembles the particle كَلَّا. The matn also reports a saying (marked by «وَقِيلَ», it is said) that it can be a particle in the sense of إِنَّ, making the sentence sure: ﴿كَلَّا إِنَّ الإِنْسَانَ لَيَطْغَى﴾. The matn does not choose between the two.
 
-**The silent feminine tā'.** The tā' joins the past verb to show that what the verb is attributed to is feminine: «ضُرِبَتْ هِنْدٌ». The matn does not repeat the places where it is required, and refers back to what the reader has already learned.
+**The vowelless feminine tā'.** The tā' joins the past verb to show that what the verb is attributed to is feminine: «ضُرِبَتْ هِنْدٌ». The matn does not repeat the places where it is required, and refers back to what the reader has already learned.
 
-**When a silent letter follows.** If a silent letter comes right after the tā', the tā' must be moved, and it takes a kasrah, because a silent letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ». This movement does not bring back what was dropped because of the tā''s silence. One does not say «رَمَاتِ المَرْأَةُ», because the movement is accidental, not original, and comes only to prevent two silent letters meeting. The dual form «المَرْأَتَانِ رَمَاتَا» is called weak.
+**When a vowelless letter follows.** If a vowelless letter comes right after the tā', the tā' must be moved, and it takes a kasrah, because a vowelless letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ». This vowel does not bring back what was dropped because of the tā''s silence. One does not say «رَمَاتِ المَرْأَةُ», because the vowel is accidental, not original, and comes only to prevent two vowelless letters meeting. The dual form «المَرْأَتَانِ رَمَاتَا» is called weak.
 
-**The signs of the dual and the plural.** Putting the sign of the dual, of the masculine plural or of the feminine plural on the verb is called weak: one does not say «قَامَا الزَّيْدَانِ»، «قَامُوا الزَّيْدُونَ»، «قَمْنَ النِّسَاءُ». If such a sign were put on, it would not be a pronoun, since then the pronoun would come before the noun it stands for; it would be a sign showing the state of the doer, like the tā'.
+**The signs of the dual and the plural.** Putting the sign of the dual, of the masculine plural or of the feminine plural on the verb is called weak: one does not say «قَامَا الزَّيْدَانِ»، «قَامُوا الزَّيْدُونَ»، «قَمْنَ النِّسَاءُ». If such a sign were put on, it would not be a pronoun, since then the pronoun would come before the noun it stands for; it would be a sign showing the state of the agent, like the tā'.
 
 ## Worked examples
-- ضُرِبَتْ هِنْدٌ: ضُرِبَتْ is a past verb with the silent tā'; هِنْدٌ is the deputy of the doer, in rafʿ, feminine, which is why the tā' is there. ^[Bu p.209; iʿrāb not given in the book. The Bu image prints «ضربت هند» without vowels; the vowels follow the matn digest.]
-- قَدْ قَامَتِ الصَّلَاةُ: قَدْ is the particle of expectation (lesson 53); قَامَتِ is a past verb whose tā' is moved to kasrah because the silent lām of الصَّلَاةُ follows; الصَّلَاةُ is the doer. ^[Bu p.209; iʿrāb not given in the book.]
+- ضُرِبَتْ هِنْدٌ: ضُرِبَتْ is a past verb with the vowelless tā'; هِنْدٌ is the subject of the passive verb (nāʾib al-fāʿil), in rafʿ, feminine, which is why the tā' is there. ^[Bu p.209; iʿrāb not given in the book. The Bu image prints «ضربت هند» without vowels; the vowels follow the matn digest.]
+- قَدْ قَامَتِ الصَّلَاةُ: قَدْ is the particle of expectation (lesson 53); قَامَتِ is a past verb whose tā' is moved to kasrah because the vowelless lām of الصَّلَاةُ follows; الصَّلَاةُ is the agent. ^[Bu p.209; iʿrāb not given in the book.]
 - هَلْ ذَهَبْتَ إِلَى المَلْعَبِ؟ كَلَّا: كَلَّا is a reply of denial. ^[Bu p.211, exercise 1 (ب); the book asks and prints no answer.]
 - إِنَّ سَعِيدًا كَاذِبٌ، كَلَّا: deterrence after a statement. ^[Bu p.211, exercise 1 (ج); the book asks and prints no answer.]
 - كَلَّا لَا أَعْمَلُ مَا تَعْمَلُونَ: a refusal, «no, I will not do what you do». ^[Bu p.211, exercise 1 (د); the book asks and prints no answer.]
 - ﴿قَالَ كَلَّا إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ﴾، ﴿كَلَّا لَا وَزَرَ إِلَى رَبِّكَ يَوْمَئِذٍ المُسْتَقَرُّ﴾، ﴿كَلَّا بَلْ تُكَذِّبُونَ بِالدِّينِ﴾: all deterrence, «not so». ^[Bu p.211, exercise 1 (هـ), (و), (ز); the book asks and prints no answer.]
-- هَيَّأَتْ، كَلَّمَتْ، قَامَتْ، جَاءَتْ، جَلَسَتْ، أَكَلَتْ: past verbs with the silent tā'. ^[Bu p.211, exercise 2; the book asks for the verbs in sentences, with the vowels marked.]
-- قَامَتِ البِنْتُ بِأَدَاءِ وَاجِبِهَا، جَلَسَتِ الأُمُّ تَخِيطُ ثَوْبَهَا، خَرَجَتِ الطِّفْلَةُ مِنَ البَيْتِ، ظَلَّتِ المُعَلِّمَةُ وَاقِفَةً: the tā' is moved with kasrah because a silent letter follows (the lām of the article). ^[Bu p.211, exercise 3 (أ), (ب), (د), (هـ); the book prints no answer.]
-- أَدَّتْ حَفْصَةُ مَا عَلَيْهَا: the tā' stays silent, because a vowelled letter follows. ^[Bu p.211, exercise 3 (ج); the book prints no answer.]
-- ﴿قَالَتِ الأَعْرَابُ آمَنَّا﴾: the tā' of قَالَتِ is moved before the silent lām; الأَعْرَابُ is the doer. ^[Bu p.211, exercise 4; the book prints no answer.]
-- ﴿قَالَتْ يَا أَيُّهَا المَلَأُ أَفْتُونِي فِي أَمْرِي﴾: the tā' stays silent before يَا. ^[Bu p.211, exercise 4; the book prints no answer.]
+- هَيَّأَتْ، كَلَّمَتْ، قَامَتْ، جَاءَتْ، جَلَسَتْ، أَكَلَتْ: past verbs with the vowelless tā'. ^[Bu p.211, exercise 2; the book asks for the verbs in sentences, with the vowels marked.]
+- قَامَتِ البِنْتُ بِأَدَاءِ وَاجِبِهَا، جَلَسَتِ الأُمُّ تَخِيطُ ثَوْبَهَا، خَرَجَتِ الطِّفْلَةُ مِنَ البَيْتِ، ظَلَّتِ المُعَلِّمَةُ وَاقِفَةً: the tā' is moved with kasrah because a vowelless letter follows (the lām of the article). ^[Bu p.211, exercise 3 (أ), (ب), (د), (هـ); the book prints no answer.]
+- أَدَّتْ حَفْصَةُ مَا عَلَيْهَا: the tā' stays vowelless, because a vowelled letter follows. ^[Bu p.211, exercise 3 (ج); the book prints no answer.]
+- ﴿قَالَتِ الأَعْرَابُ آمَنَّا﴾: the tā' of قَالَتِ is moved before the vowelless lām; الأَعْرَابُ is the agent. ^[Bu p.211, exercise 4; the book prints no answer.]
+- ﴿قَالَتْ يَا أَيُّهَا المَلَأُ أَفْتُونِي فِي أَمْرِي﴾: the tā' stays vowelless before يَا. ^[Bu p.211, exercise 4; the book prints no answer.]
 
 ## Common confusions
-- **كَلَّا with the meaning of «truly» is not a particle.** The matn calls it a noun, built because it resembles the particle.
+- **كَلَّا with the meaning of «truly» is not a particle.** The matn calls it a noun, indeclinable because it resembles the particle.
 - **The saying that it can be a particle meaning إِنَّ is only reported.** The matn marks it with «وَقِيلَ» and does not adopt it.
-- **The tā' is moved only to avoid two silent letters.** Its kasrah is accidental, so it does not bring back a dropped letter (one does not say رَمَاتِ المَرْأَةُ). ^[The correct form رَمَتِ المَرْأَةُ is not printed in the book.]
-- **The tā' is not a pronoun.** It is a letter on the past verb that shows the doer is feminine. ^[Ḥ p.151, note 7.]
+- **The tā' is moved only to avoid two vowelless letters.** Its kasrah is accidental, so it does not bring back a dropped letter (one does not say رَمَاتِ المَرْأَةُ). ^[The correct form رَمَتِ المَرْأَةُ is not printed in the book.]
+- **The tā' is not a pronoun.** It is a letter on the past verb that shows the agent is feminine. ^[Ḥ p.151, note 7.]
 - **The sign of the dual or plural on the verb is weak.** The book gives «قَامَا الزَّيْدَانِ» as an example of what is not said.
 
 ## From the ḥāshiyah
 - **A simple word or a joined one.** The note says that for most grammarians كَلَّا is a simple particle; Ibn Yaʿīsh holds that it is made of the kāf of comparison and لَا, and was stressed to take it away from comparison. ^[Ḥ p.150, note 1.]
-- **Why it is built when it means «truly».** The note says it is a noun and built because it resembles the particle كَلَّا in form and in sense: the particle is used to turn the addressee back from what he says, in order to make its opposite sure. ^[Ḥ p.150, note 6; the digest says the count of this note is approximate.]
-- **The movement of the tā'.** The tā' is moved only to avoid two consecutive silent letters, so the movement is accidental and not original, and it does not bring back the letter dropped for the silence. The note gives «رَمَاتِ المَرْأَةُ» as wrong and the dual «المَرْأَتَانِ رَمَاتَا» as weak. ^[Ḥ p.151, note 6.]
-- **Why the signs are weak.** The note says that adding the dual or plural sign repeats the form of the doer. The tā' is different: it is not a pronoun like the one in ضَرَبْتُ, but a letter put on the past verb to show that the doer is feminine. ^[Ḥ p.151, note 7.]
+- **Why it is indeclinable when it means «truly».** The note says it is a noun and indeclinable because it resembles the particle كَلَّا in form and in sense: the particle is used to turn the addressee back from what he says, in order to make its opposite sure. ^[Ḥ p.150, note 6; the digest says the count of this note is approximate.]
+- **The vowel of the tā'.** The tā' is moved only to avoid two consecutive vowelless letters, so the vowel is accidental and not original, and it does not bring back the letter dropped for the silence. The note gives «رَمَاتِ المَرْأَةُ» as wrong and the dual «المَرْأَتَانِ رَمَاتَا» as weak. ^[Ḥ p.151, note 6.]
+- **Why the signs are weak.** The note says that adding the dual or plural sign repeats the form of the agent. The tā' is different: it is not a pronoun like the one in ضَرَبْتُ, but a letter put on the past verb to show that the agent is feminine. ^[Ḥ p.151, note 7.]
 
 ## Khulāṣah
 كَلَّا حَرْفُ رَدْعٍ وَزَجْرٍ، وَيُفِيدُ مَعَ ذَلِكَ النَّفْيَ وَالتَّنْبِيهَ عَلَى الخَطَأِ. وَقَدْ يَأْتِي بِمَعْنَى حَقًّا فَيَكُونُ اسْمًا مَبْنِيًّا. تَاءُ التَّأْنِيثِ السَّاكِنَةِ: تَاءٌ تَلْحَقُ الفِعْلَ المَاضِيَ لِلدَّلَالَةِ عَلَى أَنَّ فَاعِلَهُ مُؤَنَّثٌ. وَإِذَا الْتَقَتْ مَعَ سَاكِنٍ بَعْدَهَا، حُرِّكَتْ بِالكَسْرِ، وَحَرَكَتُهَا لَا تُوجِبُ رَدَّ مَا حُذِفَ لِأَجْلِ سُكُونِهَا. ^[Bu p.210.]
@@ -73,7 +73,7 @@ Deterrence: the matn says it may come after a command and means «I will never d
 :::question
 Why can one not say «رَمَاتِ المَرْأَةُ»? ^[Bu p.210, question 7]
 
-Because the movement of the tā' is accidental, to avoid two silent letters, and it does not bring back the letter that was dropped for the tā''s silence; one says رَمَتِ المَرْأَةُ.
+Because the vowel of the tā' is accidental, to avoid two vowelless letters, and it does not bring back the letter that was dropped for the tā''s silence; one says رَمَتِ المَرْأَةُ.
 :::
 
 ## Sources

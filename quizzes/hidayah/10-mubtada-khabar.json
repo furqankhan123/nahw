@@ -5,13 +5,13 @@
   {
    "type": "short",
    "q": "Define the مُبْتَدَأ and the خَبَر and give an example.",
-   "model_answer": "Two nouns free of verbal operators: the first is attributed to (the mubtadaʾ), the second is what is attributed (the khabar), e.g. زَيْدٌ قَائِمٌ.",
+   "model_answer": "Two nouns free of verbal governing words: the first is attributed to (the mubtadaʾ), the second is what is attributed (the khabar), e.g. زَيْدٌ قَائِمٌ.",
    "explanation": "The matn: أَحَدُهُمَا مُسْنَدٌ إِلَيْهِ وَيُسَمَّى المُبْتَدَأَ، وَالثَّانِي مُسْنَدٌ بِهِ وَيُسَمَّى الخَبَرَ.",
    "ref": "Bu p.37; Bu p.39 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "What is the operator of the mubtadaʾ and the khabar?",
+   "q": "What is the governing word of the mubtadaʾ and the khabar?",
    "choices": [
     "A verb",
     "A particle",
@@ -19,7 +19,7 @@
     "The preceding noun"
    ],
    "answer": 2,
-   "explanation": "The operator in both is abstract (معنوي): the ibtidāʾ, being free of verbal operators.",
+   "explanation": "The governing word in both is abstract (معنوي): the ibtidāʾ, being free of verbal governing words.",
    "ref": "Bu p.37; Bu p.39 (questions 2-3); Ḥ p.40"
   },
   {
@@ -90,7 +90,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 08): a doer is in rafʿ and so is a mubtadaʾ.",
+   "q": "Review (lesson 08): an agent is in rafʿ and so is a mubtadaʾ.",
    "answer": true,
    "explanation": "Both are among the eight marfūʿ nouns.",
    "ref": "Bu p.27; Bu p.30 (question 1)"

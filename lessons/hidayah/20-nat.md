@@ -1,19 +1,19 @@
-# 20. التَّوَابِع وَالنَّعْت: the followers and the adjective
+# 20. التَّوَابِع وَالنَّعْت: the appositives and the adjective
 
-**Objective:** Learn what a تَابِع (follower) is, the five followers, and the first of them, the نَعْت (adjective): its two kinds, what it agrees with, and what it is for.
+**Objective:** Learn what a تَابِع (appositive) is, the five appositives, and the first of them, the نَعْت (adjective): its two kinds, what it agrees with, and what it is for.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| التَّابِع | at-tābiʿ | the follower: every second word that takes the case of the word before it, from one respect; also, a noun whose case follows the case of what precedes it |
-| المَتْبُوع | al-matbūʿ | the followed: the word whose case the follower takes |
-| التَّوَابِع | at-tawābiʿ | the followers: five kinds (النَّعْت، العَطْف بِالحُرُوف، التَّأْكِيد، البَدَل، عَطْف البَيَان) |
-| النَّعْت | an-naʿt | the adjective-follower: a follower that shows a meaning in the word it follows, or in what belongs to it; it is also called صِفَة |
+| التَّابِع | at-tābiʿ | the appositive: every second word that takes the case of the word before it, from one respect; also, a noun whose case follows the case of what precedes it |
+| المَتْبُوع | al-matbūʿ | the word it follows: the word whose case the appositive takes |
+| التَّوَابِع | at-tawābiʿ | the appositives: five kinds (النَّعْت، العَطْف بِالحُرُوف، التَّأْكِيد، البَدَل، عَطْف البَيَان) |
+| النَّعْت | an-naʿt | the adjective: an appositive that shows a meaning in the word it follows, or in what belongs to it; it is also called صِفَة |
 | الصِّفَة | aṣ-ṣifah | the adjective (the word that describes a noun) |
-| المَنْعُوت | al-manʿūt | the described noun: the noun that the naʿt describes |
+| المَنْعُوت | al-manʿūt | the qualified noun: the noun that the naʿt describes |
 | التَّخْصِيص | at-takhṣīṣ | specification (reducing the commonness of an indefinite) |
 | التَّوْضِيح | at-tawḍīḥ | clarifying: the use of the naʿt when both words are definite |
-| الإِعْرَاب | al-iʿrāb | variable word endings (case) |
+| الإِعْرَاب | al-iʿrāb | inflection (case endings) |
 
 ## Matn
 **الخَاتِمَةُ: فِي التَّوَابِعِ:** اعْلَمْ: أَنَّ الَّتِي مَرَّتْ مِنَ الأَسْمَاءِ المُعْرَبَةِ، كَانَ إِعْرَابُهَا بِالأَصَالَةِ، بِأَنْ دَخَلَتْهَا العَوَامِلُ مِنَ المَرْفُوعَاتِ وَالمَنْصُوبَاتِ وَالمَجْرُورَاتِ. فَقَدْ يَكُونُ إِعْرَابُ الاسْمِ بِتَبَعِيَّةِ مَا قَبْلَهُ، وَيُسَمَّى التَّابِعَ؛ لِأَنَّهُ يَتْبَعُ مَا قَبْلَهُ فِي الإِعْرَابِ، وَهُوَ كُلُّ ثَانٍ مُعْرَبٌ بِإِعْرَابِ سَابِقِهِ مِنْ جِهَةٍ وَاحِدَةٍ. وَالتَّوَابِعُ خَمْسَةُ أَقْسَامٍ: النَّعْتُ، وَالعَطْفُ بِالحُرُوفِ، وَالتَّأْكِيدُ، وَالبَدَلُ، وَعَطْفُ البَيَانِ.
@@ -25,43 +25,43 @@
 وَاعْلَمْ: أَنَّ النَّكِرَةَ تُوصَفُ بِالجُمْلَةِ الخَبَرِيَّةِ، نَحْوُ: «مَرَرْتُ بِرَجُلٍ^[The image (Bu p.74) gives «بِرَجُلٍ أَبُوهُ قَائِمٌ»; the ḥāshiyah digest quotes «أبوه عالم» in its lemma. قَائِمٌ is kept from the image.] أَبُوهُ قَائِمٌ»، أَوْ «قَامَ^[Digest and image both print «أوقام أبوه» as one run; read as two words, أَوْ قَامَ أَبُوهُ, a verbal sentence as the second example. The printing runs the words together.] أَبُوهُ».^[Bu p.73-74.] وَالمُضْمَرُ لَا يُوصَفُ وَلَا يُوصَفُ بِهِ.
 
 ## Explanation
-**The followers.** So far every noun has taken its case from an operator, by entering a position of rafʿ, naṣb or jarr. Here the book describes another way: the case of a noun may come from the word before it. Such a noun is called a تَابِع (follower), and the word it follows is the مَتْبُوع. The matn defines it as every second word that takes the case of its predecessor "from one respect"; the khulāṣah puts it shortly as a noun whose case follows the case of what precedes it. There are five followers: النَّعْت، العَطْف بِالحُرُوف، التَّأْكِيد، البَدَل and عَطْف البَيَان.^[Matn, Bu p.73; khulāṣah, Bu p.74.]
+**The appositives.** So far every noun has taken its case from a governing word, by entering a position of rafʿ, naṣb or jarr. Here the book describes another way: the case of a noun may come from the word before it. Such a noun is called a تَابِع (appositive), and the word it follows is the مَتْبُوع. The matn defines it as every second word that takes the case of its predecessor "from one respect"; the khulāṣah puts it shortly as a noun whose case follows the case of what precedes it. There are five appositives: النَّعْت، العَطْف بِالحُرُوف، التَّأْكِيد، البَدَل and عَطْف البَيَان.^[Matn, Bu p.73; khulāṣah, Bu p.74.]
 
-**The naʿt.** The first follower is the adjective, called النَّعْت or الصِّفَة. According to the matn, it shows a meaning in the word it follows (جَاءَنِي رَجُلٌ عَالِمٌ: the knowledge is in the man) or in something that belongs to that word (جَاءَنِي رَجُلٌ عَالِمٌ أَبُوهُ: the knowledge is in the man's father). The khulāṣah says it is what is mentioned after a noun to make clear some of its states, or the states of what belongs to it.
+**The naʿt.** The first appositive is the adjective, called النَّعْت or الصِّفَة. According to the matn, it shows a meaning in the word it follows (جَاءَنِي رَجُلٌ عَالِمٌ: the knowledge is in the man) or in something that belongs to that word (جَاءَنِي رَجُلٌ عَالِمٌ أَبُوهُ: the knowledge is in the man's father). The khulāṣah says it is what is mentioned after a noun to make clear some of its states, or the states of what belongs to it.
 
 **What it agrees with.** There are two kinds, with two rules. When the naʿt shows a meaning in the noun itself, it follows that noun in ten things: the three cases (rafʿ, naṣb, jarr), definite or indefinite, singular, dual or plural, and masculine or feminine (رَجُلَانِ عَالِمَانِ، رِجَالٌ عَالِمُونَ، امْرَأَةٌ عَالِمَةٌ). When it shows a meaning in what belongs to the noun, it follows only in the first five: the case, and definite or indefinite, as in القَرْيَةِ الظَّالِمِ أَهْلُهَا, where the naʿt is masculine singular beside a feminine noun.
 
-**What it is for.** It narrows the described noun when both are indefinite (رَجُلٌ عَالِمٌ), and clarifies it when both are definite (زَيْدٌ الفَاضِلُ). It may also serve only to praise (الرَّحْمَنِ الرَّحِيمِ), to blame (الرَّجِيمِ) or to confirm (نَفْخَةٌ وَاحِدَةٌ).
+**What it is for.** It narrows the qualified noun when both are indefinite (رَجُلٌ عَالِمٌ), and clarifies it when both are definite (زَيْدٌ الفَاضِلُ). It may also serve only to praise (الرَّحْمَنِ الرَّحِيمِ), to blame (الرَّجِيمِ) or to confirm (نَفْخَةٌ وَاحِدَةٌ).
 
 **Two notes.** An indefinite noun may be described by a statement sentence (أَبُوهُ قَائِمٌ). A pronoun is neither described nor used to describe.
 
 ## Worked examples
-- جَاءَنِي رَجُلٌ عَالِمٌ: رَجُلٌ is the doer in rafʿ; عَالِمٌ is a naʿt in rafʿ, indefinite, masculine and singular, agreeing in the ten things.^[Bu p.73.]
+- جَاءَنِي رَجُلٌ عَالِمٌ: رَجُلٌ is the fāʿil (agent) in rafʿ; عَالِمٌ is a naʿt in rafʿ, indefinite, masculine and singular, agreeing in the ten things.^[Bu p.73.]
 - زَيْدٌ العَالِمُ: العَالِمُ is a naʿt of زَيْدٌ in rafʿ, definite, clarifying.^[Bu p.73.]
-- مِنْ هَذِهِ القَرْيَةِ الظَّالِمِ أَهْلُهَا: القَرْيَةِ is in jarr after مِنْ; الظَّالِمِ is its naʿt in jarr, definite; أَهْلُهَا is the doer of الظَّالِمِ in rafʿ.^[Bu p.73.]
+- مِنْ هَذِهِ القَرْيَةِ الظَّالِمِ أَهْلُهَا: القَرْيَةِ is in jarr after مِنْ; الظَّالِمِ is its naʿt in jarr, definite; أَهْلُهَا is the agent of الظَّالِمِ in rafʿ.^[Bu p.73.]
 - هَذَا رَجُلٌ عَالِمٌ: عَالِمٌ is the naʿt of رَجُلٌ, both indefinite and in rafʿ.^[Bu p.75, exercise 1(أ); iʿrāb not given in the book.]
 - بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ: الرَّحْمَنِ is a naʿt of اللَّهِ in jarr, and الرَّحِيمِ a second one; the matn names this use «for praise».^[Bu p.75, exercise 1(د); iʿrāb not given in the book.]
 - الحِلْمُ عَطَاءٌ سَاتِرٌ: الحِلْمُ is the subject in rafʿ; عَطَاءٌ is the predicate; سَاتِرٌ is a naʿt of عَطَاءٌ in rafʿ.^[Bu p.76, exercise 4(ج); iʿrāb not given in the book.]
 - المُؤْمِنُ العَامِلُ يَنْتَصِرُ: العَامِلُ is the naʿt of المُؤْمِنُ in rafʿ, definite; يَنْتَصِرُ is the predicate.^[Bu p.76, exercise 4(د); iʿrāb not given in the book.]
 
 ## Common confusions
-- **The naʿt is not the khabar.** In جَاءَنِي رَجُلٌ عَالِمٌ the word عَالِمٌ is a follower inside one phrase; in زَيْدٌ عَالِمٌ it is a predicate.
+- **The naʿt is not the khabar.** In جَاءَنِي رَجُلٌ عَالِمٌ the word عَالِمٌ is an appositive inside one phrase; in زَيْدٌ عَالِمٌ it is a predicate.
 - **"Ten things" is not "ten cases".** The ten are 3 + 2 + 3 + 2: case, definiteness, number and gender.
 - **The second kind does not agree in everything.** When the naʿt describes what belongs to the noun, it agrees only in case and definiteness; in the example it stays masculine and singular beside a feminine noun.
 - **A pronoun cannot be described or describe.** The matn says it is neither described nor used to describe.
 
 ## From the ḥāshiyah
 - **The "one respect".** The first note says the phrase مِنْ جِهَةٍ وَاحِدَةٍ excludes the predicate of كَانَ and إِنَّ and the predicate of the subject, which also follow in case.^[Ḥ p.66, notes 6-7; the digest marks the gloss as compressed (⚑).]
-- **Why five followers.** The second note gives a tree of division: a follower confirms or it does not; the one that does not is either derived (naʿt) or not (عَطْف البَيَان); the rest are joined by a particle (عَطْف) or not (بَدَل).^[Ḥ p.66, notes 6-7.]
+- **Why five appositives.** The second note gives a tree of division: an appositive confirms or it does not; the one that does not is either derived (naʿt) or not (عَطْف البَيَان); the rest are joined by a particle (عَطْف) or not (بَدَل).^[Ḥ p.66, notes 6-7.]
 - **Why the naʿt comes first.** It is the closest to the noun, the most used and the most useful.^[Ḥ p.67, note 1.]
 - **Takhṣīṣ and tawḍīḥ.** Takhṣīṣ reduces what is common among indefinite nouns: رَجُلٌ is shared by every man, and عَالِمٌ narrows it to the knowing. Tawḍīḥ removes doubt among definite nouns.^[Ḥ p.68, notes 1-4.]
 
 ## Khulāṣah
-التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ. التَّوَابِعُ خَمْسَةُ أَقْسَامٍ: ١- النَّعْتُ ٢- العَطْفُ بِالحُرُوفِ ٣- عَطْفُ البَيَانِ ٤- التَّأْكِيدُ ٥- البَدَلُ. النَّعْتُ، وَيُسَمَّى صِفَةً أَيْضًا: هُوَ مَا يُذْكَرُ بَعْدَ اسْمٍ؛ لِيُبَيِّنَ بَعْضَ أَحْوَالِهِ أَوْ أَحْوَالِ المُتَعَلِّقِ بِهِ. وَالنَّعْتُ إِنْ كَانَ صِفَةً لِنَفْسِ المَنْعُوتِ، يَجِبُ أَنْ يُطَابِقَهُ فِي الإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ فَقَطْ.^[Bu p.74. The image reads three items for the naʿt of the noun itself, «فِي الإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ فَقَطْ»; the digest has an extra «والتذكير». Three items does not match the ten items of the matn for this kind; the khulāṣah wording agrees with the second kind.] وَفَائِدَةُ النَّعْتِ: تَخْصِيصُ المَنْعُوتِ إِذَا كَانَا نَكِرَتَيْنِ، وَتَوْضِيحُهُ إِذَا كَانَا مَعْرِفَتَيْنِ.^[Bu p.74.]
+التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ. التَّوَابِعُ خَمْسَةُ أَقْسَامٍ: ١- النَّعْتُ ٢- العَطْفُ بِالحُرُوفِ ٣- عَطْفُ البَيَانِ ٤- التَّأْكِيدُ ٥- البَدَلُ. النَّعْتُ، وَيُسَمَّى صِفَةً أَيْضًا: هُوَ مَا يُذْكَرُ بَعْدَ اسْمٍ؛ لِيُبَيِّنَ بَعْضَ أَحْوَالِهِ أَوْ أَحْوَالِ المُتَعَلِّقِ بِهِ. وَالنَّعْتُ إِنْ كَانَ صِفَةً لِنَفْسِ المَنْعُوتِ، يَجِبُ أَنْ يُطَابِقَهُ فِي الإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ فَقَطْ.^[Bu p.74. The image reads three items for the naʿt of the noun itself, «فِي الإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ فَقَطْ»; the digest has an additional «والتذكير». Three items does not match the ten items of the matn for this kind; the khulāṣah wording agrees with the second kind.] وَفَائِدَةُ النَّعْتِ: تَخْصِيصُ المَنْعُوتِ إِذَا كَانَا نَكِرَتَيْنِ، وَتَوْضِيحُهُ إِذَا كَانَا مَعْرِفَتَيْنِ.^[Bu p.74.]
 
 ## Check yourself
 :::question
-What is a follower (تَابِع), and how many kinds are there? ^[Bu p.75, questions 1-2]
+What is an appositive (تَابِع), and how many kinds are there? ^[Bu p.75, questions 1-2]
 
 A noun whose case follows the case of what precedes it. Five kinds: النَّعْت، العَطْف بِالحُرُوف، عَطْف البَيَان، التَّأْكِيد، البَدَل.
 :::

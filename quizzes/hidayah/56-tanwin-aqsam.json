@@ -12,7 +12,7 @@
     "Six"
    ],
    "answer": 2,
-   "explanation": "The matn: «وَهِيَ خَمْسَةُ أَقْسَامٍ». The khulāṣah numbers four and adds a fifth, the tanwin of singing.",
+   "explanation": "The matn: «وَهِيَ خَمْسَةُ أَقْسَامٍ». The khulāṣah numbers four and adds a fifth, the tanwin of rhyme.",
    "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة and question 3)"
   },
   {
@@ -54,14 +54,14 @@
   },
   {
    "type": "short",
-   "q": "What is the tanwin of exchange? Give the matn's examples.",
+   "q": "What is the tanwin of compensation? Give the matn's examples.",
    "model_answer": "The tanwin that stands in place of the dropped second noun of an annexation: حِينَئِذٍ، سَاعَتَئِذٍ، يَوْمَئِذٍ, meaning «at the time when such a thing was».",
    "explanation": "The matn: «وَهُوَ: مَا يَكُونُ عِوَضًا عَنِ المُضَافِ إِلَيْهِ».",
    "ref": "HN p.128-129; Bu p.212; Bu p.214 (question 6)"
   },
   {
    "type": "short",
-   "q": "What is the tanwin of counterpart, and what is it set against?",
+   "q": "What is the tanwin of correspondence, and what is it set against?",
    "model_answer": "The tanwin of the sound feminine plural (مُسْلِمَاتٌ), set against the nūn of the sound masculine plural (مُسْلِمِينَ).",
    "explanation": "The matn: «وَهُوَ: التَّنْوِينُ الَّذِي فِي جَمْعِ المُؤَنَّثِ السَّالِمِ ... لِيُقَابِلَ نُونَ جَمْعِ المُذَكَّرِ السَّالِمِ».",
    "ref": "HN p.128-129; Bu p.212; Bu p.214 (question 7); Ḥ p.152 (note 9)"
@@ -72,11 +72,11 @@
    "choices": [
     "The first four",
     "All five",
-    "Only the tanwin of singing",
-    "Only the tanwin of exchange"
+    "Only the tanwin of rhyme",
+    "Only the tanwin of compensation"
    ],
    "answer": 0,
-   "explanation": "The matn: «وَهَذِهِ الأَرْبَعَةُ تَخْتَصُّ بِالِاسْمِ»; the ḥāshiyah adds that the fifth, the tanwin of singing, is shared with the verb.",
+   "explanation": "The matn: «وَهَذِهِ الأَرْبَعَةُ تَخْتَصُّ بِالِاسْمِ»; the ḥāshiyah adds that the fifth, the tanwin of rhyme, is shared with the verb.",
    "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة and question 2); Ḥ p.153 (note 1)"
   },
   {
@@ -94,10 +94,10 @@
   },
   {
    "type": "mcq",
-   "q": "According to the ḥāshiyah, what does «منصرف» mean in the tanwin of firm standing?",
+   "q": "According to the ḥāshiyah, what does «منصرف» mean in the tanwin of full declension?",
    "choices": [
     "A noun that takes the case-signs, so this tanwin is also called the tanwin of ṣarf",
-    "A noun that is always built",
+    "A noun that is always indeclinable",
     "A verb that takes the tanwin",
     "An indefinite noun only"
    ],
@@ -107,7 +107,7 @@
   },
   {
    "type": "truefalse",
-   "q": "In the verse «وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ» the tanwin of singing stands on a verb.",
+   "q": "In the verse «وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ» the tanwin of rhyme stands on a verb.",
    "answer": true,
    "explanation": "أَصَابَنْ is a past verb, and the fifth kind is the one the khulāṣah and the ḥāshiyah say joins the verb. Reading this verse as an example of it is not stated in the book.",
    "ref": "HN p.128-129; Bu p.212; Bu p.213 (الخلاصة); Bu p.214 (التمارين 3 ه); Ḥ p.153 (note 1)"
@@ -116,7 +116,7 @@
    "type": "truefalse",
    "q": "Review (lesson 6): a triptote takes all three vowels with the tanwin.",
    "answer": true,
-   "explanation": "Lesson 6 names it المُنْصَرِف; this lesson's tanwin of firm standing is the tanwin that such a noun takes (زَيْدٌ).",
+   "explanation": "Lesson 6 names it المُنْصَرِف; this lesson's tanwin of full declension is the tanwin that such a noun takes (زَيْدٌ).",
    "ref": "Review: lesson 6; Bu p.25; Bu p.212"
   }
  ]

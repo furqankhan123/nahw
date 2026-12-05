@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "short",
-   "q": "What is a follower (تَابِع), and how many kinds are there?",
+   "q": "What is an appositive (تَابِع), and how many kinds are there?",
    "model_answer": "A noun whose case follows the case of what precedes it. Five kinds: النَّعْت، العَطْف بِالحُرُوف، عَطْف البَيَان، التَّأْكِيد، البَدَل.",
    "explanation": "The khulāṣah: التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ; the matn lists five.",
    "ref": "Bu p.73-74; Bu p.75 (questions 1-2)"

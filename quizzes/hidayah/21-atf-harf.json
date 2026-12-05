@@ -5,13 +5,13 @@
   {
    "type": "short",
    "q": "Define عَطْف النَّسَق and give an example.",
-   "model_answer": "A follower to which is ascribed what was ascribed to the word it follows, both being intended by it, with a particle of joining between them: قَامَ زَيْدٌ وَعَمْرٌو.",
+   "model_answer": "An appositive to which is ascribed what was ascribed to the word it follows, both being intended by it, with a conjunction between them: قَامَ زَيْدٌ وَعَمْرٌو.",
    "explanation": "The matn defines it and gives that example.",
    "ref": "Bu p.77; Bu p.78 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Which is a particle of joining?",
+   "q": "Which is a conjunction?",
    "choices": [
     "وَ",
     "مِنْ",
@@ -26,9 +26,9 @@
    "type": "mcq",
    "q": "What is required when you join to an attached pronoun in rafʿ?",
    "choices": [
-    "Confirm it with a detached pronoun, or separate them",
+    "Confirm it with an independent pronoun, or separate them",
     "Repeat the preposition",
-    "Put the joined noun in naṣb",
+    "Put the coordinated noun in naṣb",
     "Nothing"
    ],
    "answer": 0,
@@ -44,9 +44,9 @@
   },
   {
    "type": "classify",
-   "q": "Sort the sentences by what the joined noun needs.",
+   "q": "Sort the sentences by what the coordinated noun needs.",
    "categories": [
-    "Detached pronoun first",
+    "Independent pronoun first",
     "Preposition repeated"
    ],
    "items": [
@@ -73,15 +73,15 @@
     "Rafʿ, joined to زَيْدٌ",
     "Naṣb",
     "Jarr",
-    "Built"
+    "Indeclinable"
    ],
    "answer": 0,
-   "explanation": "The joined noun has the ruling of the noun it is joined to.",
+   "explanation": "The coordinated noun has the ruling of the noun it is joined to.",
    "ref": "Bu p.77; Bu p.78 (question 5)"
   },
   {
    "type": "short",
-   "q": "What are the views of Farrāʾ and Sībawayh on joining to the governed words of two different operators?",
+   "q": "What are the views of Farrāʾ and Sībawayh on joining to the governed words of two different governing words?",
    "model_answer": "Farrāʾ allows it with no condition; Sībawayh does not allow it at all. The book's own rule allows it when the one joined to is in jarr and put before the one in rafʿ.",
    "explanation": "The matn: يَجُوزُ مُطْلَقًا عِنْدَ الفَرَّاءِ، وَلَا يَجُوزُ مُطْلَقًا عِنْدَ سِيبَوَيْهِ.",
    "ref": "Bu p.78; Bu p.79 (question 6)"
@@ -103,7 +103,7 @@
    "type": "truefalse",
    "q": "Review (lesson 20): the naʿt follows its noun in case.",
    "answer": true,
-   "explanation": "The naʿt is a follower; it follows in case and definiteness.",
+   "explanation": "The naʿt is an appositive; it follows in case and definiteness.",
    "ref": "Bu p.73 (lesson 20)"
   }
  ]

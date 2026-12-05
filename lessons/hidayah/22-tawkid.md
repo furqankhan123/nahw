@@ -1,17 +1,17 @@
 # 22. التَّأْكِيد: confirmation
 
-**Objective:** Learn the third follower, the تَأْكِيد, its two kinds (by repeating the word and by fixed words), the words of the second kind, and the conditions on كُلّ، أَجْمَع and the confirmation of an attached pronoun.
+**Objective:** Learn the third appositive, the تَأْكِيد, its two kinds (by repeating the word and by set words), the words of the second kind, and the conditions on كُلّ، أَجْمَع and the confirmation of an attached pronoun.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| التَّأْكِيد | at-taʾkīd | emphasis: confirming a meaning (the first purpose of the absolute object; also the follower of lesson 22) |
-| التَّأْكِيد اللَّفْظِيّ | at-taʾkīd al-lafẓī | the confirmation by wording: repeating the first word itself (it is also allowed with particles) |
-| التَّأْكِيد المَعْنَوِيّ | at-taʾkīd al-maʿnawī | the confirmation by meaning: it is done with fixed words (النَّفْس، العَيْن، كِلَا، كِلْتَا، كُلّ، أَجْمَع and its sisters) |
+| التَّأْكِيد | at-taʾkīd | emphasis: confirming a meaning (the first purpose of the absolute object; also the appositive of lesson 22) |
+| التَّأْكِيد اللَّفْظِيّ | at-taʾkīd al-lafẓī | the verbal emphasis: repeating the first word itself (it is also allowed with particles) |
+| التَّأْكِيد المَعْنَوِيّ | at-taʾkīd al-maʿnawī | the semantic emphasis: it is done with set words (النَّفْس، العَيْن، كِلَا، كِلْتَا، كُلّ، أَجْمَع and its sisters) |
 | النَّفْس وَالعَيْن | an-nafs wal-ʿayn | the two words نَفْس and عَيْن, used to confirm the singular, the dual and the plural, with a change of form and of pronoun |
 | كِلَا وَكِلْتَا | kilā wa-kiltā | the two words for the dual only (كِلَا for the masculine, كِلْتَا for the feminine) |
 | أَجْمَع وَأَخَوَاتهَا | ajmaʿ wa-akhawātuhā | أَجْمَع, أَكْتَع, أَبْتَع, أَبْصَع: used (with كُلّ) for what is not dual |
-| الضَّمِير المُنْفَصِل | aḍ-ḍamīr al-munfaṣil | the detached pronoun (أَنَا، أَنْتَ) |
+| الضَّمِير المُنْفَصِل | aḍ-ḍamīr al-munfaṣil | the independent pronoun (أَنَا، أَنْتَ) |
 
 ## Matn
 **القِسْمُ الثَّالِثُ: التَّأْكِيدُ:** تَابِعٌ يَدُلُّ عَلَى تَقْرِيرِ المَتْبُوعِ فِيمَا نُسِبَ إِلَيْهِ، نَحْوُ: «جَاءَنِي زَيْدٌ نَفْسُهُ» أَوْ عَلَى شُمُولِ الحُكْمِ لِكُلِّ فَرْدٍ مِنْ أَفْرَادِ المَتْبُوعِ، مِثْلُ: ﴿فَسَجَدَ المَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ﴾ (الحجر: ٣٠).
@@ -21,7 +21,7 @@
 وَكُلٌّ وَأَجْمَعُ وَأَكْتَعُ وَأَبْتَعُ وَأَبْصَعُ لِغَيْرِ المُثَنَّى، بِاخْتِلَافِ الضَّمِيرِ فِي كُلٍّ وَالصِّيغَةِ فِي البَوَاقِي، تَقُولُ: «جَاءَنِي القَوْمُ كُلُّهُمْ أَجْمَعُونَ، أَكْتَعُونَ، أَبْتَعُونَ، أَبْصَعُونَ» وَ«قَامَتِ النِّسَاءُ كُلُّهُنَّ جُمَعُ، كُتَعُ، بُتَعُ، بُصَعُ»^[The matn digest marks this series ⚑ (OCR «كنع تع»); the image (Bu p.82) shows four words with a ḍammah on the first letter and the ʿayn, which is followed.]. وَإِذَا أَرَدْتَ تَأْكِيدَ الضَّمِيرِ المَرْفُوعِ المُتَّصِلِ بِالنَّفْسِ وَالعَيْنِ، يَجِبُ تَأْكِيدُهُ بِالضَّمِيرِ المُنْفَصِلِ، نَحْوُ: «ضَرَبْتَ أَنْتَ نَفْسُكَ»^[The digest marks this ⚑ («نفسَّك»); the image (Bu p.82) has a clean نَفْسُكَ, and the tāʾ with fatḥah as the example for the second person.]. وَلَا يُؤَكَّدُ بِكُلٍّ وَأَجْمَعَ إِلَّا مَا لَهُ أَجْزَاءٌ وَأَبْعَاضٌ يَصِحُّ افْتِرَاقُهَا حِسًّا، كَالقَوْمِ أَوْ حُكْمًا، كَمَا تَقُولُ: «اشْتَرَيْتُ العَبْدَ كُلَّهُ» وَلَا تَقُولُ: «أَكْرَمْتُ العَبْدَ كُلَّهُ». وَاعْلَمْ: أَنَّ أَكْتَعَ وَأَبْتَعَ وَأَبْصَعَ أَتْبَاعٌ لِأَجْمَعَ؛ إِذْ لَيْسَ لَهَا مَعْنًى بِدُونِهِ، فَلَا يَجُوزُ تَقْدِيمُهَا عَلَى أَجْمَعَ وَلَا ذِكْرُهَا بِدُونِهِ.^[Bu p.81-82.]
 
 ## Explanation
-**What it is.** The third follower is التَّأْكِيد, confirmation. According to the matn it does one of two things: it fixes the followed word firmly in what is ascribed to it (جَاءَنِي زَيْدٌ نَفْسُهُ), or it shows that the ruling covers every individual of the followed word (فَسَجَدَ المَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ). The khulāṣah defines it as fixing the meaning in the mind of the addressee and removing error from the understanding of what is meant.^[Matn, Bu p.81; khulāṣah, Bu p.82.]
+**What it is.** The third appositive is التَّأْكِيد, confirmation. According to the matn it does one of two things: it fixes the word it follows firmly in what is ascribed to it (جَاءَنِي زَيْدٌ نَفْسُهُ), or it shows that the ruling covers every individual of the word it follows (فَسَجَدَ المَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ). The khulāṣah defines it as fixing the meaning in the mind of the addressee and removing error from the understanding of what is meant.^[Matn, Bu p.81; khulāṣah, Bu p.82.]
 
 **Two kinds.**
 1. *By wording.* The first word itself is repeated: جَاءَنِي زَيْدٌ زَيْدٌ، جَاءَ جَاءَ زَيْدٌ. Particles may be repeated too: إِنَّ إِنَّ زَيْدًا قَائِمٌ.
@@ -31,7 +31,7 @@
    - كُلّ، أَجْمَع، أَكْتَع، أَبْتَع، أَبْصَع, for what is not dual. The pronoun changes in كُلّ (كُلُّهُمْ، كُلُّهُنَّ), and the form changes in the others.
 
 **Conditions.**
-- To confirm an attached pronoun in rafʿ with نَفْس or عَيْن, the detached pronoun must come first: ضَرَبْتَ أَنْتَ نَفْسُكَ.
+- To confirm an attached pronoun in rafʿ with نَفْس or عَيْن, the independent pronoun must come first: ضَرَبْتَ أَنْتَ نَفْسُكَ.
 - كُلّ and أَجْمَع confirm only what has parts that can really be separated, whether in fact (القَوْم) or in ruling. One says اشْتَرَيْتُ العَبْدَ كُلَّهُ, but not أَكْرَمْتُ العَبْدَ كُلَّهُ.
 - أَكْتَع، أَبْتَع، أَبْصَع follow أَجْمَع and have no meaning without it, so they are not put before it and are not mentioned without it.
 
@@ -39,22 +39,22 @@
 - جَاءَنِي زَيْدٌ نَفْسُهُ: نَفْسُهُ is a confirmation of زَيْدٌ in rafʿ, with the pronoun هُ.^[Bu p.81.]
 - قَامَ الرَّجُلَانِ كِلَاهُمَا: كِلَاهُمَا is a confirmation of الرَّجُلَانِ in rafʿ; كِلَا is a dual noun, in rafʿ with the alif.^[Bu p.81.]
 - جَاءَنِي القَوْمُ كُلُّهُمْ أَجْمَعُونَ: كُلُّهُمْ is a confirmation of القَوْمُ in rafʿ, and أَجْمَعُونَ a second confirmation in rafʿ with the wāw.^[Bu p.82.]
-- جَاءَ جَاءَ سَعِيدٌ: confirmation by wording, the verb being repeated.^[Bu p.84, exercise 1(ب); iʿrāb not given in the book.]
-- ذَهَبَ الطِّفْلَانِ كِلَاهُمَا: confirmation by meaning, with كِلَاهُمَا for the dual.^[Bu p.84, exercise 1(ز); iʿrāb not given in the book.]
+- جَاءَ جَاءَ سَعِيدٌ: verbal emphasis, the verb being repeated.^[Bu p.84, exercise 1(ب); iʿrāb not given in the book.]
+- ذَهَبَ الطِّفْلَانِ كِلَاهُمَا: semantic emphasis, with كِلَاهُمَا for the dual.^[Bu p.84, exercise 1(ز); iʿrāb not given in the book.]
 - وَعَلَّمَ آدَمَ الأَسْمَاءَ كُلَّهَا: كُلَّهَا is a confirmation of الأَسْمَاءَ in naṣb, with the pronoun هَا.^[Bu p.84, exercise 3(ج); iʿrāb not given in the book.]
 - أَنْتَ نَفْسُكَ لَمْ تُعْطِ أَخَاكَ حَقَّهُ: أَنْتَ is the subject and نَفْسُكَ confirms it, in rafʿ.^[Bu p.84, exercise 1(د); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Wording and meaning.** Repeating the word is the confirmation by wording; the fixed list of words is the confirmation by meaning.
+- **Wording and meaning.** Repeating the word is the verbal emphasis; the fixed list of words is the semantic emphasis.
 - **Not every noun takes كُلّ.** The thing confirmed must have parts that can be separated (القَوْم, or a thing that can be bought in parts).
 - **كِلَا is for the dual only.** For what is not dual the matn gives كُلّ and أَجْمَع with its sisters.
-- **The attached pronoun needs the detached one first.** The matn example is ضَرَبْتَ أَنْتَ نَفْسُكَ.
+- **The attached pronoun needs the independent one first.** The matn example is ضَرَبْتَ أَنْتَ نَفْسُكَ.
 
 ## From the ḥāshiyah
-- **Why after the joining.** The particles of joining can be added to the confirmation by wording, as in كَلَّا سَوْفَ تَعْلَمُونَ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ.^[Ḥ p.71, note 1.]
-- **The definition.** The note says the words «يدل على تقرير المتبوع» leave out العَطْف بِالحَرْف and البَدَل, which do not fix the followed word, and «فيما نسب إليه» leaves out the naʿt and عَطْف البَيَان.^[Ḥ p.71, notes 2-4.]
-- **Why the detached pronoun.** نَفْس and عَيْن often serve as doers, so confirming an attached rafʿ pronoun with them could be mistaken for the doer of the verb; for a pronoun in naṣb or jarr there is no doubt, as in ضَرَبْتُكَ نَفْسَكَ.^[Ḥ p.72, notes 3-4.]
-- **The followers of أَجْمَع.** أَكْتَع، أَبْتَع، أَبْصَع are used only as followers, since they show plurality only when joined to أَجْمَع.^[Ḥ p.73, notes 2-5.]
+- **Why after the coordination.** The conjunctions can be added to the verbal emphasis, as in كَلَّا سَوْفَ تَعْلَمُونَ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ.^[Ḥ p.71, note 1.]
+- **The definition.** The note says the words «يدل على تقرير المتبوع» leave out العَطْف بِالحَرْف and البَدَل, which do not fix the word it follows, and «فيما نسب إليه» leaves out the naʿt and عَطْف البَيَان.^[Ḥ p.71, notes 2-4.]
+- **Why the independent pronoun.** نَفْس and عَيْن often serve as the fāʿil (agent), so confirming an attached rafʿ pronoun with them could be mistaken for the agent of the verb; for a pronoun in naṣb or jarr there is no doubt, as in ضَرَبْتُكَ نَفْسَكَ.^[Ḥ p.72, notes 3-4.]
+- **The appositives of أَجْمَع.** أَكْتَع، أَبْتَع، أَبْصَع are used only as appositives, since they show plurality only when joined to أَجْمَع.^[Ḥ p.73, notes 2-5.]
 
 ## Khulāṣah
 التَّأْكِيدُ: تَمْكِينُ المَعْنَى فِي نَفْسِ المُخَاطَبِ، وَإِزَالَةُ الغَلَطِ عَنْ فَهْمِ المَقْصُودِ. التَّأْكِيدُ عَلَى قِسْمَيْنِ: ١- لَفْظِيٌّ: وَهُوَ تَكْرَارُ اللَّفْظِ الأَوَّلِ بِعَيْنِهِ، وَيَجُوزُ تَكْرَارُ الحُرُوفِ أَيْضًا. ٢- مَعْنَوِيٌّ: يَتَحَقَّقُ بِأَلْفَاظٍ مَخْصُوصَةٍ، وَهِيَ: ١- نَفْسٌ وَعَيْنٌ. ٢- كِلَا وَكِلْتَا. ٣- كُلٌّ، وَأَجْمَعُ وَأَخَوَاتُهَا. لَا يُؤَكَّدُ الضَّمِيرُ المُتَّصِلُ بِالنَّفْسِ وَالعَيْنِ إِلَّا بَعْدَ تَأْكِيدِهِ بِضَمِيرٍ مَرْفُوعٍ مُنْفَصِلٍ. وَشَرْطُ التَّأْكِيدِ بِلَفْظَيْ (كُلٍّ وَأَجْمَعَ)، صِحَّةُ افْتِرَاقِ أَجْزَاءِ المُؤَكَّدِ حِسًّا أَوْ حُكْمًا. وَلَا يَجُوزُ ذِكْرُ أَكْتَعَ وَأَخَوَاتِهَا فِي الكَلَامِ إِلَّا بَعْدَ ذِكْرِ أَجْمَعَ.^[Bu p.82-83. The khulāṣah agrees with the digest; its three groups match the matn.]
@@ -63,13 +63,13 @@
 :::question
 What are the two kinds of confirmation, and what are the words of the second? ^[Bu p.83, questions 2 and 4]
 
-By wording (repeating the first word itself, also with particles) and by meaning, with fixed words: نَفْس and عَيْن; كِلَا and كِلْتَا; كُلّ، أَجْمَع and its sisters.
+By wording (repeating the first word itself, also with particles) and by meaning, with set words: نَفْس and عَيْن; كِلَا and كِلْتَا; كُلّ، أَجْمَع and its sisters.
 :::
 
 :::question
 How do you confirm an attached pronoun in rafʿ with نَفْس or عَيْن? ^[Bu p.83, question 6]
 
-Confirm it first with a detached pronoun in rafʿ: ضَرَبْتَ أَنْتَ نَفْسُكَ.
+Confirm it first with an independent pronoun in rafʿ: ضَرَبْتَ أَنْتَ نَفْسُكَ.
 :::
 
 ## Sources

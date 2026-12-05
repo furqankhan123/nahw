@@ -1,21 +1,21 @@
 # 56. التَّنْوِين وَأَقْسَامُهُ: nunation and its five kinds
 
-**Objective:** Learn the definition of the nunation and its five kinds in the book (the tanwin of firm standing, of indefiniteness, of exchange, of counterpart and of singing), which four belong to the noun only, and when the tanwin is dropped from a proper name.
+**Objective:** Learn the definition of the nunation and its five kinds in the book (the tanwin of full declension, of indefiniteness, of compensation, of correspondence and of rhyme), which four belong to the noun only, and when the tanwin is dropped from a proper name.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | التَّنْوِين | at-tanwīn | nunation |
-| تَنْوِين التَّمَكُّن | tanwīn at-tamakkun | the tanwin of firm standing: it shows the noun is firmly established as a noun, that is, a triptote (زَيْدٌ) |
+| تَنْوِين التَّمَكُّن | tanwīn at-tamakkun | the tanwin of full declension: it shows the noun is fully declinable, that is, a triptote (زَيْدٌ) |
 | تَنْوِين التَّنْكِير | tanwīn at-tankīr | the tanwin of indefiniteness: it shows the noun is indefinite (صَهٍ) |
-| تَنْوِين العِوَض | tanwīn al-ʿiwaḍ | the tanwin of exchange: it stands in place of the dropped second noun of an annexation (حِينَئِذٍ) |
-| تَنْوِين المُقَابَلَة | tanwīn al-muqābalah | the tanwin of counterpart: the tanwin of the sound feminine plural, set against the nūn of the sound masculine plural (مُسْلِمَات) |
-| تَنْوِين التَّرَنُّم | tanwīn at-tarannum | the tanwin of singing: the one added at the end of lines and half-lines of verse |
+| تَنْوِين العِوَض | tanwīn al-ʿiwaḍ | the tanwin of compensation: it stands in place of the dropped second noun of an annexation (حِينَئِذٍ) |
+| تَنْوِين المُقَابَلَة | tanwīn al-muqābalah | the tanwin of correspondence: the tanwin of the sound feminine plural, set against the nūn of the sound masculine plural (مُسْلِمَات) |
+| تَنْوِين التَّرَنُّم | tanwīn at-tarannum | the tanwin of rhyme: the one added at the end of lines and half-lines of verse |
 | المُنْصَرِف | al-munṣarif | the triptote (a noun that takes all three vowels with tanwīn) |
 | النَّكِرَة | an-nakirah | the indefinite |
-| الاسْم المُتَمَكِّن | al-ism al-mutamakkin | the firmly established noun (another name for the variable noun) |
+| الاسْم المُتَمَكِّن | al-ism al-mutamakkin | the fully declinable noun (another name for the declinable noun) |
 | نُون جَمْع السَّلَامَة | nūn jamʿ as-salāmah | the nūn of the sound plural |
-| اسْم الفِعْل | ism al-fiʿl | the verb-noun: a noun with the meaning of a command or a past verb |
+| اسْم الفِعْل | ism al-fiʿl | the verb-like noun: a noun with the meaning of a command or a past verb |
 | العَلَم | al-ʿalam | the proper name: what is set for one particular thing and does not apply to others by a single imposition |
 
 ## Matn
@@ -26,57 +26,57 @@
 وَقَدْ يُحْذَفُ (التَّنْوِينُ) مِنَ العَلَمِ إِذَا كَانَ مَوْصُوفًا بِـ«ابْنٍ» أَوْ «ابْنَةٍ» مُضَافًا إِلَى عَلَمٍ آخَرَ، نَحْوُ: «جَاءَنِي زَيْدُ بْنُ عَمْرٍو» وَ«هِنْدُ ابْنَةُ بَكْرٍ».^[Bu p.212-213. The two glosses in brackets are printed in the text of Bu; the matn digest had them as marginal glosses («أَيْ رَاسِخ» and «أَيْ المَحْذُوف») that Bu does not print. In exercise 2 the digest's «حالد» is «خَالِد» on the image. The exercise sentences are printed without vowels, and exercise 3 (ب) is printed with broken spacing.]
 
 ## Explanation
-**The definition.** The matn defines the tanwin as a silent nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. The book then says there are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five.
+**The definition.** The matn defines the tanwin as a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. The book then says there are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five.
 
-**The tanwin of firm standing.** It shows that the noun is firmly established as a noun, that is, it is a triptote, a noun that takes the case vowels: زَيْدٌ.
+**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ.
 
 **The tanwin of indefiniteness.** It shows that the noun is indefinite. The matn's example is صَهٍ, which means «be silent at some time or other». With a sukūn, صَهْ means «be silent now». So the tanwin changes what the word means.
 
-**The tanwin of exchange.** It stands in place of the second noun of an annexation, which has been dropped: حِينَئِذٍ، سَاعَتَئِذٍ، يَوْمَئِذٍ, meaning «at the time when such a thing was».
+**The tanwin of compensation.** It stands in place of the second noun of an annexation, which has been dropped: حِينَئِذٍ، سَاعَتَئِذٍ، يَوْمَئِذٍ, meaning «at the time when such a thing was».
 
-**The tanwin of counterpart.** It is the tanwin of the sound feminine plural, مُسْلِمَاتٌ. The matn says it is set against the nūn of the sound masculine plural, مُسْلِمِينَ.
+**The tanwin of correspondence.** It is the tanwin of the sound feminine plural, مُسْلِمَاتٌ. The matn says it is set against the nūn of the sound masculine plural, مُسْلِمِينَ.
 
-**The tanwin of singing.** It comes at the end of lines and half-lines of verse. The matn's example is «أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ / وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ».
+**The tanwin of rhyme.** It comes at the end of lines and half-lines of verse. The matn's example is «أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ / وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ».
 
-**Noun only, and the fifth.** The matn says that the first four belong to the noun only, and does not say so of the fifth. The khulāṣah says that the tanwin of singing joins the noun and the verb in the needs of poetry, and the second line of the verse above ends with أَصَابَنْ, a verb.
+**Noun only, and the fifth.** The matn says that the first four belong to the noun only, and does not say so of the fifth. The khulāṣah says that the tanwin of rhyme joins the noun and the verb in the needs of poetry, and the second line of the verse above ends with أَصَابَنْ, a verb.
 
 **Dropping the tanwin.** The matn says the tanwin may be dropped from a proper name described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name: جَاءَنِي زَيْدُ بْنُ عَمْرٍو، هِنْدُ ابْنَةُ بَكْرٍ.
 
 ## Worked examples
-- هَذَا زَيْدٌ أَخُوكَ: زَيْدٌ takes the tanwin of firm standing; it is a triptote. ^[Bu p.214, exercise 1 (ب); the book asks and prints no answer.]
-- إِذَا وَصَلْتَ إِلَى البَيْتِ مَاذَا تَعْمَلُ حِينَئِذٍ؟: حِينَئِذٍ takes the tanwin of exchange. ^[Bu p.214, exercise 1 (أ); the book asks and prints no answer.]
-- هُنَّ مُسْلِمَاتٌ مُؤْمِنَاتٌ: مُسْلِمَاتٌ and مُؤْمِنَاتٌ take the tanwin of counterpart. ^[Bu p.214, exercise 1 (ج); the book asks and prints no answer.]
-- ﴿يُنَبَّأُ الإِنْسَانُ يَوْمَئِذٍ بِمَا قَدَّمَ وَأَخَّرَ﴾: يَوْمَئِذٍ takes the tanwin of exchange. ^[Bu p.214, exercise 1 (د); the book asks and prints no answer.]
-- أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ: العِتَابَنْ takes the tanwin of singing. ^[Bu p.214, exercise 1 (هـ); the book asks and prints no answer.]
+- هَذَا زَيْدٌ أَخُوكَ: زَيْدٌ takes the tanwin of full declension; it is a triptote. ^[Bu p.214, exercise 1 (ب); the book asks and prints no answer.]
+- إِذَا وَصَلْتَ إِلَى البَيْتِ مَاذَا تَعْمَلُ حِينَئِذٍ؟: حِينَئِذٍ takes the tanwin of compensation. ^[Bu p.214, exercise 1 (أ); the book asks and prints no answer.]
+- هُنَّ مُسْلِمَاتٌ مُؤْمِنَاتٌ: مُسْلِمَاتٌ and مُؤْمِنَاتٌ take the tanwin of correspondence. ^[Bu p.214, exercise 1 (ج); the book asks and prints no answer.]
+- ﴿يُنَبَّأُ الإِنْسَانُ يَوْمَئِذٍ بِمَا قَدَّمَ وَأَخَّرَ﴾: يَوْمَئِذٍ takes the tanwin of compensation. ^[Bu p.214, exercise 1 (د); the book asks and prints no answer.]
+- أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ: العِتَابَنْ takes the tanwin of rhyme. ^[Bu p.214, exercise 1 (هـ); the book asks and prints no answer.]
 - صَهٍ. إِنَّهُمْ قَادِمُونَ: صَهٍ takes the tanwin of indefiniteness. ^[Bu p.214, exercise 1 (و); the book asks and prints no answer.]
-- جَاءَ سَعِيدٌ مِنَ السُّوقِ: سَعِيدٌ takes the tanwin of firm standing. ^[Bu p.214, exercise 1 (ز); the book asks and prints no answer.]
-- مُعَلِّمَةٌ، يَوْمٌ، خَالِدٌ، لَيْلَةٌ take the tanwin of firm standing; صَهٍ takes the tanwin of indefiniteness. ^[Bu p.214, exercise 2; the book asks for sentences and prints no answer.]
-- ﴿فَهِيَ يَوْمَئِذٍ وَاهِيَةٌ﴾: يَوْمَئِذٍ takes the tanwin of exchange; وَاهِيَةٌ, firm standing. ^[Bu p.214, exercise 3 (ج); the book prints no answer.]
-- ﴿إِذَا جَاءَكُمُ المُؤْمِنَاتُ مُهَاجِرَاتٍ﴾: مُهَاجِرَاتٍ takes the tanwin of counterpart. ^[Bu p.214, exercise 3 (د); the book prints no answer.]
-- وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ: أَصَابَنْ takes the tanwin of singing, on a verb. ^[Bu p.214, exercise 3 (هـ); the book prints no answer.]
+- جَاءَ سَعِيدٌ مِنَ السُّوقِ: سَعِيدٌ takes the tanwin of full declension. ^[Bu p.214, exercise 1 (ز); the book asks and prints no answer.]
+- مُعَلِّمَةٌ، يَوْمٌ، خَالِدٌ، لَيْلَةٌ take the tanwin of full declension; صَهٍ takes the tanwin of indefiniteness. ^[Bu p.214, exercise 2; the book asks for sentences and prints no answer.]
+- ﴿فَهِيَ يَوْمَئِذٍ وَاهِيَةٌ﴾: يَوْمَئِذٍ takes the tanwin of compensation; وَاهِيَةٌ, full declension. ^[Bu p.214, exercise 3 (ج); the book prints no answer.]
+- ﴿إِذَا جَاءَكُمُ المُؤْمِنَاتُ مُهَاجِرَاتٍ﴾: مُهَاجِرَاتٍ takes the tanwin of correspondence. ^[Bu p.214, exercise 3 (د); the book prints no answer.]
+- وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ: أَصَابَنْ takes the tanwin of rhyme, on a verb. ^[Bu p.214, exercise 3 (هـ); the book prints no answer.]
 - جَاءَنِي سِيبَوَيْهِ وَسِيبَوَيْهٍ آخَرُ: the first name has no tanwin; the second is nunated for indefiniteness, meaning another man of that name. ^[Bu p.214, exercise 3 (ب); the book prints no answer; this reading comes from the ḥāshiyah's note that names the tanwin of indefiniteness with سِيبَوَيْهِ.]
 
 ## Common confusions
-- **Five kinds, not four.** The khulāṣah numbers four and says that there is a fifth, the tanwin of singing.
+- **Five kinds, not four.** The khulāṣah numbers four and says that there is a fifth, the tanwin of rhyme.
 - **صَهٍ and صَهْ.** With the tanwin it means silence at some time, with the sukūn silence now.
-- **Four are for the noun only.** The tanwin of singing is the one that is not. ^[Ḥ p.153, note 1.]
-- **The nūn of the sound plural is not a tanwin.** The tanwin of counterpart is set against it, not the same thing.
+- **Four are for the noun only.** The tanwin of rhyme is the one that is not. ^[Ḥ p.153, note 1.]
+- **The nūn of the sound plural is not a tanwin.** The tanwin of correspondence is set against it, not the same thing.
 - **The tanwin is not the emphatic nūn.** The definition sets aside the nūn that emphasizes a verb.
 
 ## From the ḥāshiyah
 - **What «triptote» means here.** The note says منصرف means a noun that takes the case-signs, and that this tanwin is called the tanwin of ṣarf, because it occurs only on a triptote, just as the tanwin of indefiniteness occurs only on an indefinite noun. ^[Ḥ p.152, note 3.]
-- **The definition.** The note says the tanwin is a silent nūn that is fixed in its original form, so its movement is not required by the meeting of two silent letters; it follows the vowel of the last word, which sets aside the nūn of words like مِنْ and the nūn of emphasis. ^[Ḥ p.152, note 1.]
-- **Noun and verb.** The note says the four kinds belong to the noun and that the fifth, the tanwin of singing, is not so but is shared with the verb. ^[Ḥ p.153, note 1.]
+- **The definition.** The note says the tanwin is a vowelless nūn that is fixed in its original form, so its vowel is not required by the meeting of two vowelless letters; it follows the vowel of the last word, which sets aside the nūn of words like مِنْ and the nūn of emphasis. ^[Ḥ p.152, note 1.]
+- **Noun and verb.** The note says the four kinds belong to the noun and that the fifth, the tanwin of rhyme, is not so but is shared with the verb. ^[Ḥ p.153, note 1.]
 - **Why it is dropped.** The note says dropping the tanwin in this case is to make the word light, since a proper name is heavy and used often. ^[Ḥ p.153, note 5; the digest says the count is from the image.]
 
 ## Khulāṣah
-التَّنْوِينُ: نُونٌ سَاكِنَةٌ تَلْحَقُ آخِرَ الاسْمِ، وَهِيَ خَمْسَةُ أَقْسَامٍ: ١- تَنْوِينُ التَّمَكُّنِ. ٢- تَنْوِينُ التَّنْكِيرِ. ٣- تَنْوِينُ العِوَضِ. ٤- تَنْوِينُ المُقَابَلَةِ. وَهُنَاكَ تَنْوِينٌ خَامِسٌ، يُسَمَّى تَنْوِينَ التَّرَنُّمِ، وَهُوَ يَلْحَقُ الاسْمَ وَالفِعْلَ فِي الضَّرُورَاتِ الشِّعْرِيَّةِ. ^[Bu p.213. The matn says only that the tanwin of singing comes at the end of lines and half-lines; the mention of noun and verb is in the khulāṣah.]
+التَّنْوِينُ: نُونٌ سَاكِنَةٌ تَلْحَقُ آخِرَ الاسْمِ، وَهِيَ خَمْسَةُ أَقْسَامٍ: ١- تَنْوِينُ التَّمَكُّنِ. ٢- تَنْوِينُ التَّنْكِيرِ. ٣- تَنْوِينُ العِوَضِ. ٤- تَنْوِينُ المُقَابَلَةِ. وَهُنَاكَ تَنْوِينٌ خَامِسٌ، يُسَمَّى تَنْوِينَ التَّرَنُّمِ، وَهُوَ يَلْحَقُ الاسْمَ وَالفِعْلَ فِي الضَّرُورَاتِ الشِّعْرِيَّةِ. ^[Bu p.213. The matn says only that the tanwin of rhyme comes at the end of lines and half-lines; the mention of noun and verb is in the khulāṣah.]
 
 ## Check yourself
 :::question
 How many kinds of tanwin does the book give, and which of them is not for the noun alone? ^[Bu p.213-214, questions 3 and 8]
 
-Five: firm standing, indefiniteness, exchange, counterpart and singing. The first four are for the noun only; the tanwin of singing is the one that is not.
+Five: full declension, indefiniteness, exchange, counterpart and singing. The first four are for the noun only; the tanwin of rhyme is the one that is not.
 :::
 
 :::question

@@ -9,16 +9,16 @@
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
 | المَفْعُول المُطْلَق | al-mafʿūl al-muṭlaq | the absolute object: a verbal noun with the sense of a verb mentioned before it |
 | المَصْدَر | al-maṣdar | the verbal noun (ضَرْبًا, جُلُوسًا) |
-| التَّأْكِيد | at-taʾkīd | emphasis: confirming a meaning (the first purpose of the absolute object; also the follower of lesson 22) |
+| التَّأْكِيد | at-taʾkīd | emphasis: confirming a meaning (the first purpose of the absolute object; also the appositive of lesson 22) |
 | بَيَان النَّوْع | bayān an-nawʿ | showing the kind of the act |
 | بَيَان العَدَد | bayān al-ʿadad | showing the number of times |
 | المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
-| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| العَامِل | al-ʿāmil | the governing word: what produces rafʿ, naṣb or jarr |
 | القَرِينَة | al-qarīnah | the contextual clue that removes doubt |
 | السَّمَاعِيّ | as-samāʿī | restricted to what is heard from the Arabs (Ḥ p.48) |
 | القِيَاسِيّ | al-qiyāsī | following a rule |
 | التَّحْذِير | at-taḥdhīr | warning: the second place where the object's verb is dropped (إِيَّاكَ وَالأَسَدَ) |
-| الاشْتِغَال | al-ishtighāl | the verb's being busy with the noun's pronoun instead of the noun itself |
+| الاشْتِغَال | al-ishtighāl | the verb's preoccupation with the noun's pronoun instead of the noun itself |
 
 ## Matn
 **المَقْصِدُ الثَّانِي فِي المَنْصُوبَاتِ:** الأَسْمَاءُ المَنْصُوبَةُ اثْنَا عَشَرَ قِسْمًا: المَفْعُولُ المُطْلَقُ، وَبِهِ، وَفِيهِ، وَلَهُ، وَمَعَهُ، وَالحَالُ، وَالتَّمْيِيزُ، وَالمُسْتَثْنَى، وَخَبَرُ «كَانَ» وَأَخَوَاتِهَا، وَاسْمُ «إِنَّ» وَأَخَوَاتِهَا، وَالمَنْصُوبُ بِـ«لَا» الَّتِي لِنَفْيِ الجِنْسِ، وَخَبَرُ «مَا» وَ«لَا» المُشَبَّهَتَيْنِ بِلَيْسَ. ^[Bu p.44. The list of twelve is partly smudged on the scan; the wording follows the digest.]
@@ -40,18 +40,18 @@
 
 **Dropping its verb.** The verb may be dropped, optionally, when a clue shows it: to someone arriving you say خَيْرَ مَقْدَمٍ, meaning "you have come, an arrival better than any arrival". In some expressions heard from the Arabs the verb must be dropped: سَقْيًا، شُكْرًا، حَمْدًا، رَعْيًا.
 
-**The direct object.** The المَفْعُول بِهِ is the noun that the doer's act falls on: ضَرَبَ زَيْدٌ عَمْرًا. It may come before the doer: ضَرَبَ عَمْرًا زَيْدٌ. Its verb, too, may be dropped when a clue shows it, as when you answer «مَنْ أَضْرِبُ؟» with «زَيْدًا».
+**The direct object.** The المَفْعُول بِهِ is the noun that the agent's act falls on: ضَرَبَ زَيْدٌ عَمْرًا. It may come before the fāʿil (agent): ضَرَبَ عَمْرًا زَيْدٌ. Its verb, too, may be dropped when a clue shows it, as when you answer «مَنْ أَضْرِبُ؟» with «زَيْدًا».
 
-**Where dropping the verb is obligatory.** The book gives four places where the verb of the direct object must be dropped. The first is by hearing (سَمَاعِيّ), as in امْرَأً وَنَفْسَهُ، انْتَهُوا خَيْرًا لَكُمْ، أَهْلًا وَسَهْلًا; the rest follow a rule (قِيَاسِيَّة). The second is warning (التَّحْذِير), where the noun depends on an understood «اتَّقِ», as in إِيَّاكَ وَالأَسَدَ, or where the thing warned against is repeated, as in الطَّرِيقَ الطَّرِيقَ. The third is a noun whose operator is hidden because the verb after it explains it: in زَيْدًا ضَرَبْتُهُ, the verb that is shown is busy with the pronoun, and زَيْدًا is in naṣb by a hidden «ضَرَبْتُ» that the shown verb explains. The fourth place is the vocative, which opens the next lesson.
+**Where dropping the verb is obligatory.** The book gives four places where the verb of the direct object must be dropped. The first is by hearing (سَمَاعِيّ), as in امْرَأً وَنَفْسَهُ، انْتَهُوا خَيْرًا لَكُمْ، أَهْلًا وَسَهْلًا; the rest follow a rule (قِيَاسِيَّة). The second is warning (التَّحْذِير), where the noun depends on an understood «اتَّقِ», as in إِيَّاكَ وَالأَسَدَ, or where the thing warned against is repeated, as in الطَّرِيقَ الطَّرِيقَ. The third is a noun whose governing word is implied because the verb after it explains it: in زَيْدًا ضَرَبْتُهُ, the verb that is shown is busy with the pronoun, and زَيْدًا is in naṣb by an implied «ضَرَبْتُ» that the shown verb explains. The fourth place is the vocative, which opens the next lesson.
 
 ## Worked examples
 - ضَرَبْتُ ضَرْبًا: ضَرْبًا is the absolute object in naṣb, for emphasis. ^[Bu p.44.]
 - جَلَسْتُ جِلْسَةَ القَارِي: جِلْسَةَ is the absolute object in naṣb, showing the kind. ^[Bu p.44.]
 - قَعَدْتُ جُلُوسًا: the maṣdar is from a different word than the verb. ^[Bu p.44.]
-- ضَرَبَ عَمْرًا زَيْدٌ: عَمْرًا is the direct object in naṣb, put first; زَيْدٌ is the doer in rafʿ. ^[Bu p.45.]
-- زَيْدًا ضَرَبْتُهُ: زَيْدًا is in naṣb by a hidden verb «ضَرَبْتُ» that the shown «ضَرَبْتُهُ» explains. ^[Bu p.45.]
+- ضَرَبَ عَمْرًا زَيْدٌ: عَمْرًا is the direct object in naṣb, put first; زَيْدٌ is the agent in rafʿ. ^[Bu p.45.]
+- زَيْدًا ضَرَبْتُهُ: زَيْدًا is in naṣb by an implied verb «ضَرَبْتُ» that the shown «ضَرَبْتُهُ» explains. ^[Bu p.45.]
 - ﴿وَرَتِّلِ القُرْآنَ تَرْتِيلًا﴾: تَرْتِيلًا is an absolute object for emphasis; القُرْآنَ is the direct object. ^[Bu p.47, exercise 1(أ); iʿrāb not given in the book.]
-- النَّارَ النَّارَ: the thing warned against is repeated, so this is warning (التَّحْذِير) and «اتَّقِ» is hidden. ^[Bu p.47, exercise 1(هـ); iʿrāb not given in the book.]
+- النَّارَ النَّارَ: the thing warned against is repeated, so this is warning (التَّحْذِير) and «اتَّقِ» is implied. ^[Bu p.47, exercise 1(هـ); iʿrāb not given in the book.]
 - أَبَاكَ أَكْرَمْتُهُ: the same pattern as زَيْدًا ضَرَبْتُهُ. ^[Bu p.47, exercise 1(و); iʿrāb not given in the book.]
 - أَدَّيْتُ وَاجِبِي أَدَاءً تَامًّا: وَاجِبِي is the direct object; أَدَاءً is an absolute object, and تَامًّا follows it. ^[Bu p.47, exercise 3(ب); iʿrāb not given in the book.]
 
@@ -59,7 +59,7 @@
 - **Emphasis, kind and number are three different purposes.** The same maṣdar may serve any one of them; ask what it adds.
 - **The absolute object need not repeat the verb's letters.** قَعَدْتُ جُلُوسًا is also an absolute object.
 - **Optional dropping is not obligatory dropping.** The verb is dropped optionally when a clue shows it, and necessarily in the four places.
-- **In زَيْدًا ضَرَبْتُهُ the shown verb does not govern زَيْدًا.** It is busy with the pronoun; a hidden verb does the governing.
+- **In زَيْدًا ضَرَبْتُهُ the shown verb does not govern زَيْدًا.** It is busy with the pronoun; an implied verb does the governing.
 - **This lesson gives only three of the four obligatory places.** The fourth is in the next lesson.
 
 ## From the ḥāshiyah
@@ -81,7 +81,7 @@ Emphasis (ضَرَبْتُ ضَرْبًا), the kind (جَلَسْتُ جِلْ�
 :::question
 Why is زَيْدًا in naṣb in زَيْدًا ضَرَبْتُهُ? ^[Bu p.46, question 8]
 
-A hidden verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْتُهُ» is busy with the pronoun and explains the hidden one.
+An implied verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْتُهُ» is busy with the pronoun and explains the implied one.
 :::
 
 ## Sources

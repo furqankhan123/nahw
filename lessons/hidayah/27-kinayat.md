@@ -1,6 +1,6 @@
 # 27. الكِنَايَات: كَمْ، كَذَا، كَيْتَ، ذَيْتَ
 
-**Objective:** Learn the seventh kind of built noun: the kināyāt, the two kinds of كَمْ and the case of the noun after each, when the noun after كَمْ may be dropped, and the three cases of كَمْ itself: naṣb, jarr and rafʿ.
+**Objective:** Learn the seventh kind of indeclinable noun: the kināyāt, the two kinds of كَمْ and the case of the noun after each, when the noun after كَمْ may be dropped, and the three cases of كَمْ itself: naṣb, jarr and rafʿ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -10,10 +10,10 @@
 | كَمْ الخَبَرِيَّة | kam al-khabariyyah | the reporting kam: it states a large number |
 | كَذَا | kadhā | a kināyah for a vague number |
 | كَيْتَ وَذَيْتَ | kayta wa-dhayta | the two kināyāt for a vague report |
-| التَّمْيِيز | at-tamyīz | the specifier: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation |
+| التَّمْيِيز | at-tamyīz | tamyīz (specifying accusative): an indefinite noun that removes the ambiguity from a single word or from a sentence's relation |
 | المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
 | المَفْعُول المُطْلَق | al-mafʿūl al-muṭlaq | the absolute object: a verbal noun with the sense of a verb mentioned before it |
-| المَفْعُول فِيهِ | al-mafʿūl fīhi | the object "in it": the noun in which the doer's act took place, of time or place; also called ẓarf |
+| المَفْعُول فِيهِ | al-mafʿūl fīhi | the adverb of time or place (mafʿūl fīhi): the noun in which the agent's act took place, of time or place; also called ẓarf |
 | المُبْتَدَأ | al-mubtadaʾ | the subject of the nominal sentence: the noun attributed to |
 | الخَبَر | al-khabar | the predicate of the nominal sentence: what is attributed to the mubtadaʾ |
 | الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
@@ -27,7 +27,7 @@
 وَاعْلَمْ: أَنَّ «كَمْ» فِي الوَجْهَيْنِ يَقَعُ مَنْصُوبًا، إِذَا كَانَ بَعْدَهُ فِعْلٌ غَيْرُ مُشْتَغِلٍ عَنْهُ بِضَمِيرِهِ، نَحْوُ: «كَمْ رَجُلًا ضَرَبْتَ؟» ^[The vowels of the verbs are small on the scan; the second person (ضَرَبْتَ، سِرْتَ) is read in the first of each pair of naṣb examples, as the matn digest also has it, where the Bu digest had the first person. Bu p.103.] وَ«كَمْ غُلَامٍ مَلَكْتُ» مَفْعُولًا بِهِ. وَنَحْوُ: «كَمْ ضَرْبَةً ضَرَبْتَ؟» وَ«كَمْ ضَرْبَةٍ ضَرَبْتُ» مَصْدَرًا. وَ«كَمْ يَوْمًا سِرْتَ؟» وَ«كَمْ يَوْمٍ صُمْتُ» مَفْعُولًا فِيهِ. وَمَجْرُورًا، إِذَا كَانَ قَبْلَهُ حَرْفُ جَرٍّ أَوْ مُضَافٌ، نَحْوُ: «بِكَمْ رَجُلًا مَرَرْتَ؟» وَ«عَلَى كَمْ رَجُلٍ حَكَمْتُ» وَ«غُلَامَ كَمْ رَجُلًا ضَرَبْتَ؟» وَ«مَالَ كَمْ رَجُلٍ سَلَبْتُ» ^[The image reads «سَلَبْتُ»; the digest had «سَلَيْتُ». Bu p.103.]. وَمَرْفُوعًا، إِذَا لَمْ يَكُنْ شَيْئًا مِنَ الأَمْرَيْنِ، مُبْتَدَأً إِنْ لَمْ يَكُنْ ظَرْفًا، نَحْوُ: «كَمْ رَجُلًا أَخُوكَ؟» ^[The image has «أَخُوكَ»; the Bu digest read «أَحُوكَ». Bu p.103.] وَ«كَمْ رَجُلٍ ضَرَبْتُهُ» وَخَبَرًا إِنْ كَانَ ظَرْفًا، نَحْوُ: «كَمْ يَوْمًا سَفَرُكَ؟» ^[The image has no extra «مَا» before «سَفَرُكَ», which the Bu digest had. Bu p.103.] وَ«كَمْ شَهْرٍ صَوْمِي».
 
 ## Explanation
-**What they are.** The kināyāt are nouns that point to something left vague: a vague number (كَمْ and كَذَا) or a vague report (كَيْتَ and ذَيْتَ).^[Bu p.102; Bu p.103, khulāṣah.] The ḥāshiyah adds that the word here is meant only for the built kināyāt, as explained below.
+**What they are.** The kināyāt are nouns that point to something left vague: a vague number (كَمْ and كَذَا) or a vague report (كَيْتَ and ذَيْتَ).^[Bu p.102; Bu p.103, khulāṣah.] The ḥāshiyah adds that the word here is meant only for the indeclinable kināyāt, as explained below.
 
 **The two kinds of كَمْ.** The questioning كَمْ asks about a number, and the noun after it is single and manṣūb, as a تَمْيِيز: كَمْ رَجُلًا عِنْدَكَ؟. The reporting كَمْ states that the number is large (التَّكْثِير), and the noun after it is majrūr, either single or plural: كَمْ مَالٍ أَنْفَقْتُهُ، كَمْ رِجَالٍ لَقِيتُهُمْ. In both kinds مِنْ may come before the noun: كَمْ مِنْ رَجُلٍ لَقِيتُهُ. The تَمْيِيز may be dropped when a clue shows what it is: كَمْ مَالُكَ means كَمْ دِينَارًا مَالُكَ, and كَمْ ضَرَبْتُ means كَمْ ضَرْبَةً ضَرَبْتُ.
 
@@ -57,7 +57,7 @@ The khulāṣah says the same: naṣb when a verb not occupied with its pronoun 
 - **مِنْ does not change the kind.** It may enter either kind of كَمْ.
 
 ## From the ḥāshiyah
-- **The sense of «كِنَايَات».** The word is not meant in its sense as a verbal noun but only for the built ones, since not all kināyāt are built: فُلَانٌ and فُلَانَةُ stand for names and are not built ^[Ḥ p.84, note 1.]
+- **The sense of «كِنَايَات».** The word is not meant in its sense as a verbal noun but only for the indeclinable ones, since not all kināyāt are indeclinable: فُلَانٌ and فُلَانَةُ stand for names and are not indeclinable ^[Ḥ p.84, note 1.]
 - **Dropping the تَمْيِيز.** It may be dropped when a clue shows it; the note adds that when the تَمْيِيز is a ẓarf, كَمْ is manṣūb as a ẓarf ^[Ḥ p.84, note 3; the digest marks it as partly compressed.]
 - **Naṣb after a verb not busy with a pronoun.** The note limits the rule to a following verb that is free of the pronoun, and sets apart cases like كَمْ رَجُلٍ ضَرَبْتَهُ, which fall under rafʿ ^[Ḥ p.84, note 5; the digest marks it as compressed.]
 - **Rafʿ.** It is joined to the jarr case: كَمْ is marfūʿ when neither jarr nor naṣb applies, as a mubtadaʾ when it is not a ẓarf (كَمْ رَجُلًا أَخُوكَ) and as a khabar when it is a ẓarf (كَمْ يَوْمًا سَفَرُكَ). ^[Ḥ p.85, note 2.]

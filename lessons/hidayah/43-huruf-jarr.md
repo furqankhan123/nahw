@@ -14,7 +14,7 @@
 | انْتِهَاء الغَايَة | intihāʾ al-ghāyah | the end point: the use of إِلَى, and of حَتَّى when it is like إِلَى |
 | التَّبْيِين | at-tabyīn | the explaining use: the use of مِنْ whose sign is that الَّذِي can stand in its place |
 | التَّبْعِيض | at-tabʿīḍ | the partitive use: the use of مِنْ whose sign is that the word بَعْض can stand in its place |
-| زَائِدَة | zāʾidah | extra: a particle whose dropping does not spoil the meaning |
+| زَائِدَة | zāʾidah | redundant: a particle whose dropping does not spoil the meaning |
 | الظَّرْفِيَّة | aẓ-ẓarfiyyah | containment: the use of فِي, for a thing being in what holds it |
 | الكَلَام المُوجَب | al-kalām al-mūjab | the positive sentence: a sentence with no negation, prohibition or question at its start |
 
@@ -36,7 +36,7 @@
 
 **Where this lesson stands.** Here the book begins its third part, the particles. It recalls that the particle is a word that has a meaning only together with another word, and then lists the kinds of particle, the prepositions being the first. The matn counts nineteen prepositions, but this lesson takes only the first four: مِنْ، إِلَى، حَتَّى، فِي.
 
-**مِنْ.** The matn gives مِنْ four uses and attaches a sign to each. For the starting point, the sign is that the end point can be set against it (سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ). For explaining, the sign is that الَّذِي can be put in its place, as in «avoid the filth that is the idols». For the partitive, the sign is that the word «some» can be put in its place: أَخَذْتُ مِنَ الدَّرَاهِمِ means «I took some of the dirhams». For the extra use, the sign is that dropping it does not spoil the meaning (مَا جَاءَنِي مِنْ أَحَدٍ). The matn adds that مِنْ is not made extra in the positive sentence, against the Kufans, and that a saying such as «قَدْ كَانَ مِنْ مَطَرٍ» has to be explained away.
+**مِنْ.** The matn gives مِنْ four uses and attaches a sign to each. For the starting point, the sign is that the end point can be set against it (سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ). For explaining, the sign is that الَّذِي can be put in its place, as in «avoid the filth that is the idols». For the partitive, the sign is that the word «some» can be put in its place: أَخَذْتُ مِنَ الدَّرَاهِمِ means «I took some of the dirhams». For the redundant use, the sign is that dropping it does not spoil the meaning (مَا جَاءَنِي مِنْ أَحَدٍ). The matn adds that مِنْ is not made redundant in the positive sentence, against the Kufans, and that a saying such as «قَدْ كَانَ مِنْ مَطَرٍ» has to be explained away.
 
 **إِلَى.** It is for the end point, as already seen under مِنْ. Rarely it has the sense of «with», as in the verse about washing the hands «up to the elbows».
 
@@ -47,20 +47,20 @@
 ## Worked examples
 - سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ: مِنْ is a preposition for the starting point and البَصْرَةِ is in jarr after it; إِلَى is for the end point and الكُوفَةِ is in jarr after it. ^[Bu p.164; iʿrāb not given in the book.]
 - أَخَذْتُ مِنَ الدَّرَاهِمِ: مِنْ is partitive (بَعْضَ الدَّرَاهِمِ); الدَّرَاهِمِ is in jarr. ^[Bu p.164; iʿrāb not given in the book.]
-- مَا جَاءَنِي مِنْ أَحَدٍ: مِنْ is extra; the meaning is the same without it; أَحَدٍ is the doer in meaning. ^[Bu p.164; iʿrāb not given in the book.]
+- مَا جَاءَنِي مِنْ أَحَدٍ: مِنْ is redundant; the meaning is the same without it; أَحَدٍ is the fāʿil (agent) in meaning. ^[Bu p.164; iʿrāb not given in the book.]
 - نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ: حَتَّى is like إِلَى; البَارِحَةَ is an adverbial of time in naṣb; الصَّبَاحِ is in jarr. ^[Bu p.165; iʿrāb not given in the book.]
-- (أ) جَاءَ الوَلَدُ مِنَ المَدْرَسَةِ: مِنْ for the starting point. (ب) احْذَرُوا الشَّرَّ مِنْ أَعْمَالِ السُّفَهَاءِ: the explaining use fits («the evil that is the deeds of the foolish»), though the starting point also fits. (ج) اشْتَرَيْتُ قِسْمًا مِنَ المَحَلَّاتِ: مِنْ is partitive. (د) مَا شَاهَدْتُ مِنْ أَحَدٍ: مِنْ is extra. (هـ) ذَهَبَ سَعِيدٌ إِلَى الصَّفِّ: إِلَى for the end point. (و) الزُّبْدُ فِي الثَّلَّاجَةِ: فِي for containment. (ز) سَهِرْتُ البَارِحَةَ حَتَّى الصَّبَاحِ: حَتَّى like إِلَى. (ح) رَأَيْتُ المُسَافِرِينَ حَتَّى أَمْتِعَتَهُمْ: the sense is «with» (they were seen together with their luggage); the print does not show the vowel of أَمْتِعَتَهُمْ, so whether it is in jarr or follows by joining is left open. ^[Bu p.166-167, exercise 1; iʿrāb not given in the book. The exercises are numbered 1, 3, 4 on the printed pages, with no ٢.]
+- (أ) جَاءَ الوَلَدُ مِنَ المَدْرَسَةِ: مِنْ for the starting point. (ب) احْذَرُوا الشَّرَّ مِنْ أَعْمَالِ السُّفَهَاءِ: the explaining use fits («the evil that is the deeds of the foolish»), though the starting point also fits. (ج) اشْتَرَيْتُ قِسْمًا مِنَ المَحَلَّاتِ: مِنْ is partitive. (د) مَا شَاهَدْتُ مِنْ أَحَدٍ: مِنْ is redundant. (هـ) ذَهَبَ سَعِيدٌ إِلَى الصَّفِّ: إِلَى for the end point. (و) الزُّبْدُ فِي الثَّلَّاجَةِ: فِي for containment. (ز) سَهِرْتُ البَارِحَةَ حَتَّى الصَّبَاحِ: حَتَّى like إِلَى. (ح) رَأَيْتُ المُسَافِرِينَ حَتَّى أَمْتِعَتَهُمْ: the sense is «with» (they were seen together with their luggage); the print does not show the vowel of أَمْتِعَتَهُمْ, so whether it is in jarr or follows by joining is left open. ^[Bu p.166-167, exercise 1; iʿrāb not given in the book. The exercises are numbered 1, 3, 4 on the printed pages, with no ٢.]
 - Possible fillings: (أ) خَرَجَ سَعِيدٌ مِنَ الصَّفِّ (starting point). (ج) سَافَرَ خَالِدٌ إِلَى مَكَّةَ (end point). (د) اشْتَرَيْتُ خَاتَمًا مِنْ ذَهَبٍ (explaining: a ring that is gold). (و) وَضَعْتُ الكُتُبَ فِي المِحْفَظَةِ (containment). ^[Bu p.167, exercise 3; the fillings and iʿrāb are not given in the book. The blanks are printed as «اشتريت خاتما ..... ... ذهب» in (د), with two groups of dots, and «أكثروا البرّ ... إعطاء المساكين» in (ب), with one short group.]
 
 ## Common confusions
 - **حَتَّى and إِلَى are not the same in every respect.** Both give the end point, but حَتَّى takes «with» often and إِلَى rarely, and حَتَّى never takes a pronoun.
-- **Extra does not mean useless in form.** The extra مِنْ still puts the noun after it in jarr, but it adds nothing to the meaning; and it is not made extra in a positive sentence (the Basran view the matn follows).
+- **Redundant does not mean useless in form.** The redundant مِنْ still puts the noun after it in jarr, but it adds nothing to the meaning; and it is not made redundant in a positive sentence (the Basran view the matn follows).
 - **The four uses of مِنْ are told apart by the sign, not by the sound.** Each sign is a substitution test.
 - **The preposition does not need a verb.** The matn's third example has no verb: the meaning of a verb is enough.
 
 ## From the ḥāshiyah
-- **Why the prepositions come first.** Logically the particles resembling verbs would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because they are original in their work (the others are derived) or because they are so frequent in speech. ^[Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read.]
-- **The extra مِنْ and the positive sentence.** The Basran rule the book follows is that مِنْ is extra only in a non-positive sentence, one with no negation and no question. The Kufans allow it in the positive and cite «يَغْفِرْ لَكُمْ مِنْ ذُنُوبِكُمْ» (الأحقاف: ٣١) and «إِنَّ اللهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا» (الزمر: ٥٣). The answer recorded is that the first verse is addressed to the people of Nūḥ, so «all» their sins cannot be meant for Muḥammad's nation, and مِنْ there is partitive. ^[Ḥ p.127, note 3.]
+- **Why the prepositions come first.** Logically the verb-like particles would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because they are original in their work (the others are derived) or because they are so frequent in speech. ^[Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read.]
+- **The redundant مِنْ and the positive sentence.** The Basran rule the book follows is that مِنْ is redundant only in a non-positive sentence, one with no negation and no question. The Kufans allow it in the positive and cite «يَغْفِرْ لَكُمْ مِنْ ذُنُوبِكُمْ» (الأحقاف: ٣١) and «إِنَّ اللهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا» (الزمر: ٥٣). The answer recorded is that the first verse is addressed to the people of Nūḥ, so «all» their sins cannot be meant for Muḥammad's nation, and مِنْ there is partitive. ^[Ḥ p.127, note 3.]
 - **The time example.** For the pair of starting and end point the note gives a time example, «صُمْتُ مِنْ يَوْمِ الجُمُعَةِ إِلَى يَوْمِ الخَمِيسِ». ^[Ḥ p.127, note 1.]
 - **Two kinds of containment.** The note divides it into real, where the thing before فِي is a container (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ), and by consideration (نَظَرْتُ فِي الكِتَابِ، النَّجَاةُ فِي الصِّدْقِ). ^[Ḥ p.128, note 1; the digest marks the closing wording as partly unread.]
 
@@ -71,7 +71,7 @@
 :::question
 Name the four uses of مِنْ with the sign of each. ^[Bu p.166, question 3]
 
-The starting point (the end point fits against it), explaining (الَّذِي can stand in its place), the partitive (the word «some» can stand in its place) and extra (dropping it does not spoil the meaning).
+The starting point (the end point fits against it), explaining (الَّذِي can stand in its place), the partitive (the word «some» can stand in its place) and redundant (dropping it does not spoil the meaning).
 :::
 
 :::question

@@ -4,9 +4,9 @@
  "items": [
   {
    "type": "truefalse",
-   "q": "The number is mentioned together with the specifier in one and two.",
+   "q": "The number is mentioned together with the tamyīz in one and two.",
    "answer": false,
-   "explanation": "The specifier itself shows the quantity for one and two (عِنْدِي رَجُلٌ وَرَجُلَانِ), so the number is not repeated.",
+   "explanation": "The tamyīz itself shows the quantity for one and two (عِنْدِي رَجُلٌ وَرَجُلَانِ), so the number is not repeated.",
    "ref": "HN p.71-72; Bu p.116; Bu p.117 (question 3)"
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "type": "classify",
-   "q": "What is the form of the specifier?",
+   "q": "What is the form of the tamyīz?",
    "categories": [
     "Plural in jarr",
     "Singular in naṣb",
@@ -54,12 +54,12 @@
      "category": 2
     }
    ],
-   "explanation": "Three to ten: plural in jarr, unless the specifier is مِائَة (singular in jarr). Eleven to ninety-nine: singular in naṣb. مِائَة، أَلْف, their duals and the plural of أَلْف: singular in jarr.",
+   "explanation": "Three to ten: plural in jarr, unless the tamyīz is مِائَة (singular in jarr). Eleven to ninety-nine: singular in naṣb. مِائَة، أَلْف, their duals and the plural of أَلْف: singular in jarr.",
    "ref": "HN p.72-73; Bu p.116-117; Bu p.118 (question 5)"
   },
   {
    "type": "short",
-   "q": "What is the form of the specifier after مِائَة? Give an example.",
+   "q": "What is the form of the tamyīz after مِائَة? Give an example.",
    "model_answer": "A singular in jarr, for example مِائَةُ رَجُلٍ; and three hundred is ثَلَاثُ مِائَةٍ, with the singular مِائَةٍ.",
    "explanation": "The matn: مَخْفُوضًا مُفْرَدًا، تَقُولُ: «ثَلَاثُ مِائَةٍ» وَ«تِسْعُ مِائَةٍ».",
    "ref": "HN p.72-73; Bu p.116-117; Bu p.118 (question 4)"
@@ -79,7 +79,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which specifier fits «سَلَّمْتُ عَلَى أَحَدَ عَشَرَ ...»?",
+   "q": "Which tamyīz fits «سَلَّمْتُ عَلَى أَحَدَ عَشَرَ ...»?",
    "choices": [
     "رَجُلًا",
     "رِجَالٍ",
@@ -87,12 +87,12 @@
     "رَجُلٍ"
    ],
    "answer": 0,
-   "explanation": "From eleven to ninety-nine the specifier is a singular in naṣb: أَحَدَ عَشَرَ رَجُلًا.",
+   "explanation": "From eleven to ninety-nine the tamyīz is a singular in naṣb: أَحَدَ عَشَرَ رَجُلًا.",
    "ref": "Bu p.118 (التمارين 3); Bu p.117"
   },
   {
    "type": "mcq",
-   "q": "Which specifier fits «شَاهَدْتُ أَلْفَيْ ...»?",
+   "q": "Which tamyīz fits «شَاهَدْتُ أَلْفَيْ ...»?",
    "choices": [
     "رَجُلٍ",
     "رِجَالٍ",
@@ -100,20 +100,20 @@
     "رِجَالًا"
    ],
    "answer": 0,
-   "explanation": "The specifier of مِائَة، أَلْف and their duals is a singular in jarr: أَلْفَا رَجُلٍ.",
+   "explanation": "The tamyīz of مِائَة، أَلْف and their duals is a singular in jarr: أَلْفَا رَجُلٍ.",
    "ref": "Bu p.118 (التمارين 3); Bu p.117"
   },
   {
    "type": "mcq",
    "q": "In ﴿رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا﴾, what is كَوْكَبًا?",
    "choices": [
-    "The specifier, in naṣb",
+    "The tamyīz, in naṣb",
     "The subject, in rafʿ",
-    "The specified, in jarr",
+    "The word it specifies, in jarr",
     "The adjective, in rafʿ"
    ],
    "answer": 0,
-   "explanation": "كَوْكَبًا is the singular specifier of eleven, in naṣb.",
+   "explanation": "كَوْكَبًا is the singular tamyīz of eleven, in naṣb.",
    "ref": "Bu p.118 (التمارين 4); Bu p.117"
   },
   {

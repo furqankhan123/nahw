@@ -5,21 +5,21 @@
   {
    "type": "short",
    "q": "Define الاسْم المَبْنِيّ.",
-   "model_answer": "A noun whose ending does not vary with the governors (مَا لَا يَخْتَلِفُ آخِرُهُ بِاخْتِلَافِ العَوَامِلِ), for example هَؤُلَاءِ or ذَا.",
+   "model_answer": "A noun whose ending does not vary with the governing words (مَا لَا يَخْتَلِفُ آخِرُهُ بِاخْتِلَافِ العَوَامِلِ), for example هَؤُلَاءِ or ذَا.",
    "explanation": "The khulāṣah and the matn; the examples ذَا and هَؤُلَاءِ are the matn's.",
    "ref": "Bu p.88; Bu p.90 (khulāṣah); Bu p.91 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Which of these is one of the cases of the built noun in the khulāṣah?",
+   "q": "Which of these is one of the cases of the indeclinable noun in the khulāṣah?",
    "choices": [
     "What is on fewer than three letters",
     "What is annexed to another noun",
-    "What is the doer of a verb",
+    "What is the agent of a verb",
     "What ends in tanwīn"
    ],
    "answer": 0,
-   "explanation": "The four cases: not compounded, resembling a primary built word, fewer than three letters, including the meaning of a particle.",
+   "explanation": "The four cases: not compounded, resembling a word indeclinable by origin, fewer than three letters, including the meaning of a particle.",
    "ref": "Bu p.90 (khulāṣah); Bu p.91 (question 2)"
   },
   {
@@ -27,7 +27,7 @@
    "q": "Classify each pronoun.",
    "categories": [
     "Attached",
-    "Detached"
+    "Independent"
    ],
    "items": [
     {
@@ -47,25 +47,25 @@
      "category": 0
     }
    ],
-   "explanation": "The attached pronoun is not used alone (the yāʾ of غُلَامِي, the هُنَّ of لَهُنَّ); the detached is used alone (أَنَا، إِيَّاكَ).",
+   "explanation": "The attached pronoun is not used alone (the yāʾ of غُلَامِي, the هُنَّ of لَهُنَّ); the independent is used alone (أَنَا، إِيَّاكَ).",
    "ref": "Bu p.89; Bu p.91 (question 5)"
   },
   {
    "type": "mcq",
-   "q": "In which of these is the marfūʿ pronoun hidden?",
+   "q": "In which of these is the marfūʿ pronoun implicit?",
    "choices": [
-    "ضَرَبَ (the absent man)",
+    "ضَرَبَ (the third-person man)",
     "ضَرَبْتُ",
     "ضَرَبْتَ",
     "ضَرَبْنَ"
    ],
    "answer": 0,
-   "explanation": "In the past it is hidden only for the absent man and woman; in the others it shows (تُ، تَ، نَ).",
+   "explanation": "In the past it is implicit only for the third-person man and woman; in the others it shows (تُ، تَ، نَ).",
    "ref": "Bu p.89; Bu p.90-91 (khulāṣah); Bu p.91 (question 6)"
   },
   {
    "type": "truefalse",
-   "q": "The detached pronoun may be used wherever the speaker likes.",
+   "q": "The independent pronoun may be used wherever the speaker likes.",
    "answer": false,
    "explanation": "The matn: it is used only when the attached one is impossible (إِلَّا عِنْدَ تَعَذُّرِ المُتَّصِلِ).",
    "ref": "Bu p.89; Bu p.91 (question 7)"
@@ -74,10 +74,10 @@
    "type": "mcq",
    "q": "What is إِيَّاكَ in ﴿إِيَّاكَ نَعْبُدُ﴾?",
    "choices": [
-    "A detached pronoun in naṣb, put before its verb",
+    "An independent pronoun in naṣb, put before its verb",
     "An attached pronoun in rafʿ",
-    "A hidden pronoun",
-    "A pronoun of separation"
+    "An implicit pronoun",
+    "A separating pronoun"
    ],
    "answer": 0,
    "explanation": "The matn gives this verse as the case where the attached pronoun is impossible, and the ḥāshiyah names fronting as the cause.",
@@ -87,9 +87,9 @@
    "type": "classify",
    "q": "Classify the pronoun in each example.",
    "categories": [
-    "Pronoun of the matter",
+    "Pronoun of the fact",
     "Pronoun of the story",
-    "Pronoun of separation"
+    "Separating pronoun"
    ],
    "items": [
     {
@@ -115,13 +115,13 @@
   {
    "type": "short",
    "q": "What is ضَمِير الفَصْل and when is it used?",
-   "model_answer": "A detached marfūʿ pronoun matching the mubtadaʾ that enters between the mubtadaʾ and the khabar, when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا, to show that what follows is a khabar, not an adjective: زَيْدٌ هُوَ القَائِمُ.",
+   "model_answer": "An independent marfūʿ pronoun matching the mubtadaʾ that enters between the mubtadaʾ and the khabar, when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا, to show that what follows is a khabar, not an adjective: زَيْدٌ هُوَ القَائِمُ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.89; Bu p.91 (khulāṣah, question 10)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 4): which of these is a primary built word (مَبْنِيّ الأَصْل)?",
+   "q": "Review (lesson 4): which of these is a word indeclinable by origin (مَبْنِيّ الأَصْل)?",
    "choices": [
     "The past verb",
     "The sound singular noun",
@@ -142,7 +142,7 @@
     "Five"
    ],
    "answer": 0,
-   "explanation": "The whole for the whole, a part for the whole, inclusion, and the slip.",
+   "explanation": "The whole for the whole, a part for the whole, inclusion, and error.",
    "ref": "Bu p.85-86 (lesson 23)"
   }
  ]

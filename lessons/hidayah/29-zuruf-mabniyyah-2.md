@@ -1,28 +1,28 @@
 # 29. الظُّرُوف المَبْنِيَّة (2): أَيْنَ، مَتَى، كَيْفَ، مُذْ، لَدَى، قَطُّ وَغَيْرُهَا
 
-**Objective:** Learn the rest of the built adverbs: أَيْنَ وَأَنَّى, مَتَى, كَيْفَ, أَيَّانَ, مُذْ وَمُنْذُ in their two senses, لَدَى وَلَدُنْ against عِنْدَ, قَطُّ and عَوْضُ, and when an adverb or مِثْل and غَيْر may be built on fatḥ.
+**Objective:** Learn the rest of the indeclinable adverbs: أَيْنَ وَأَنَّى, مَتَى, كَيْفَ, أَيَّانَ, مُذْ وَمُنْذُ in their two senses, لَدَى وَلَدُنْ against عِنْدَ, قَطُّ and عَوْضُ, and when an adverb or مِثْل and غَيْر may be fixed on fatḥ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| أَيْنَ وَأَنَّى | ayna wa-annā | built adverbs of place, with the sense of a question or of a condition |
-| مَتَى | matā | the built adverb of time, for a condition or a question |
-| كَيْفَ | kayfa | the built word that asks about the state |
-| أَيَّانَ | ayyāna | the built adverb of time, for a question only |
-| مُذْ وَمُنْذُ | mudh wa-mundhu | built adverbs of time: the start of the period, or the whole period |
-| لَدَى وَلَدُنْ | ladā wa-ladun | built adverbs with the sense of عِنْدَ, but needing the thing to be present |
-| قَطُّ | qaṭṭu | the built adverb for the past after a negation |
-| عَوْضُ | ʿawḍu | the built adverb for the future after a negation |
+| أَيْنَ وَأَنَّى | ayna wa-annā | indeclinable adverbs of place, with the sense of a question or of a condition |
+| مَتَى | matā | the indeclinable adverb of time, for a condition or a question |
+| كَيْفَ | kayfa | the indeclinable word that asks about the state |
+| أَيَّانَ | ayyāna | the indeclinable adverb of time, for a question only |
+| مُذْ وَمُنْذُ | mudh wa-mundhu | indeclinable adverbs of time: the start of the period, or the whole period |
+| لَدَى وَلَدُنْ | ladā wa-ladun | indeclinable adverbs with the sense of عِنْدَ, but needing the thing to be present |
+| قَطُّ | qaṭṭu | the indeclinable adverb for the past after a negation |
+| عَوْضُ | ʿawḍu | the indeclinable adverb for the future after a negation |
 | الشَّرْط | ash-sharṭ | the condition: the sense of «if», with a verb in the jussive after it |
 | الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
 | الجُمْلَة | al-jumlah | clause/sentence |
-| المَفْعُول فِيهِ | al-mafʿūl fīhi | the object "in it": the noun in which the doer's act took place, of time or place; also called ẓarf |
+| المَفْعُول فِيهِ | al-mafʿūl fīhi | the adverb of time or place (mafʿūl fīhi): the noun in which the agent's act took place, of time or place; also called ẓarf |
 
 ## Matn
 وَمِنْهَا: «أَيْنَ» وَ«أَنَّى» لِلْمَكَانِ بِمَعْنَى الِاسْتِفْهَامِ، نَحْوُ: «أَيْنَ تَمْشِي؟» وَ«أَنَّى تَقْعُدُ؟» وَبِمَعْنَى الشَّرْطِ، نَحْوُ: «أَيْنَ تَجْلِسْ أَجْلِسْ» وَ«أَنَّى تَقُمْ أَقُمْ». وَمِنْهَا: «مَتَى» لِلزَّمَانِ شَرْطًا أَوِ اسْتِفْهَامًا، نَحْوُ: «مَتَى تَصُمْ أَصُمْ» وَ«مَتَى تُسَافِرُ؟». وَمِنْهَا: «كَيْفَ» لِلِاسْتِفْهَامِ حَالًا، نَحْوُ: «كَيْفَ أَنْتَ؟» أَيْ فِي أَيِّ حَالٍ أَنْتَ؟ وَمِنْهَا: «أَيَّانَ» لِلزَّمَانِ اسْتِفْهَامًا، نَحْوُ: «أَيَّانَ يَوْمُ الدِّينِ؟». وَمِنْهَا: «مُذْ» وَ«مُنْذُ» بِمَعْنَى أَوَّلِ المُدَّةِ، إِنْ صَلَحَ جَوَابًا لِـ«مَتَى» نَحْوُ: «مَا رَأَيْتُهُ مُذْ أَوْ مُنْذُ يَوْمَ الجُمُعَةِ» ^[The Bu digest read «مَارَيْتُ مَذْ وَ مُنْذُ»; the image has «مَا رَأَيْتُهُ مُذْ أَوْ مُنْذُ يَوْمَ الجُمُعَةِ», as the matn digest. Bu p.108.] فِي جَوَابِ مَنْ قَالَ: «مَتَى مَا رَأَيْتَ زَيْدًا؟» أَيْ أَوَّلُ مُدَّةِ انْقِطَاعِ رُؤْيَتِي إِيَّاهُ يَوْمُ الجُمُعَةِ. وَبِمَعْنَى جَمِيعِ المُدَّةِ، إِنْ صَلَحَ جَوَابًا لِـ«كَمْ» نَحْوُ: «مَا رَأَيْتُهُ مُذْ أَوْ مُنْذُ يَوْمَانِ» فِي جَوَابِ مَنْ قَالَ: «كَمْ مُدَّةً مَا رَأَيْتَ زَيْدًا؟» أَيْ جَمِيعُ مُدَّةِ مَا رَأَيْتُهُ يَوْمَانِ. وَمِنْهَا: «لَدَى» وَ«لَدُنْ» بِمَعْنَى «عِنْدَ» نَحْوُ: «المَالُ لَدَيْكَ». وَالفَرْقُ بَيْنَهُمَا أَنَّ «عِنْدَ» لَا يُشْتَرَطُ فِيهِ الحُضُورُ، وَيُشْتَرَطُ ذَلِكَ فِي «لَدَى» وَ«لَدُنْ». وَجَاءَ فِيهِ لُغَاتٌ أُخَرُ: لَدُنِ، وَلُدْنُ، وَلَدَنْ، وَلَدْ، وَلُدْ، وَلُدُ. ^[The Bu digest gives five forms ending «لَدُو لُدُ»; the matn digest and the ḥāshiyah list six (لَدُنْ، لُدْن، لَدَنْ، لَدْ، لُدْ، لُدُ). The line is crowded on the scan and the reading could not be settled, so the six of the ḥāshiyah's note are given. Bu p.109.] وَمِنْهَا: «قَطُّ» لِلْمَاضِي المَنْفِيِّ، نَحْوُ: «مَا رَأَيْتُهُ قَطُّ». وَمِنْهَا: «عَوْضُ» لِلْمُسْتَقْبَلِ المَنْفِيِّ، نَحْوُ: «لَا أَضْرِبُهُ عَوْضُ». وَاعْلَمْ: أَنَّهُ إِذَا أُضِيفَ الظَّرْفُ إِلَى الجُمْلَةِ، أَوْ إِلَى «إِذْ» جَازَ بِنَاؤُهُ عَلَى الفَتْحِ، نَحْوُ قَوْلِهِ تَعَالَى: ﴿هَذَا يَوْمُ ^[The image prints «يَوْمُ» with ḍammah, while the ḥāshiyah lemma has «يَوْمَ» with fatḥah, the form the rule speaks of; the image is followed. Bu p.109.] يَنْفَعُ الصَّادِقِينَ صِدْقُهُمْ﴾ (المائدة: ١١٩) وَ«يَوْمَئِذٍ» وَ«حِينَئِذٍ» وَكَذَلِكَ «مِثْلُ» وَ«غَيْرُ» مَعَ «مَا» وَ«أَنْ» وَ«أَنَّ» تَقُولُ: «ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ» وَ«غَيْرَ أَنْ ضَرَبَ زَيْدٌ» وَ«قِيَامِي مِثْلَ أَنَّكَ تَقُومُ». ^[Exercise 2, Bu p.110: the image lists «مَتَى، كَيْفَ، مُنْذُ، لَدُنْ، قَطُّ، أَنَّى، أَيْنَ»; the digest had مُذْ for the third.]
 
 ## Explanation
-**Place, time, state.** The author goes through the remaining built adverbs one by one, saying what each is used for.^[Bu p.108-109.]
+**Place, time, state.** The author goes through the remaining indeclinable adverbs one by one, saying what each is used for.^[Bu p.108-109.]
 1. أَيْنَ and أَنَّى are adverbs of place, used for a question (أَيْنَ تَمْشِي؟) or for a condition (أَيْنَ تَجْلِسْ أَجْلِسْ).
 2. مَتَى is an adverb of time, used for a condition or a question: مَتَى تَصُمْ أَصُمْ، مَتَى تُسَافِرُ؟.
 3. كَيْفَ is used to ask about a state: كَيْفَ أَنْتَ؟ means «in what state are you?».
@@ -31,7 +31,7 @@
 6. لَدَى and لَدُنْ mean عِنْدَ (المَالُ لَدَيْكَ), but عِنْدَ does not require the thing to be present, while لَدَى and لَدُنْ do. The matn also lists other forms of لَدُنْ.
 7. قَطُّ is used for the past after a negation (مَا رَأَيْتُهُ قَطُّ), and عَوْضُ for the future after a negation (لَا أَضْرِبُهُ عَوْضُ).
 
-**Building on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be built on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The matn says «may», so the building is allowed rather than required.
+**Fixing on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be fixed on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The matn says «may», so fixing the ending is allowed rather than required.
 
 **The khulāṣah.** The book's khulāṣah here is only a list, numbered 5 to 12 to continue the four of the last lesson: أَيْنَ وَأَنَّى، مَتَى، كَيْفَ، أَيَّانَ، مُذْ وَمُنْذُ، لَدَى وَلَدُنْ، قَطُّ، عَوْضُ. It gives no definition.^[Bu p.109.]
 ## Worked examples
@@ -50,13 +50,13 @@
 - **عِنْدَ is not the same as لَدَى.** عِنْدَ does not need the thing to be present; لَدَى and لَدُنْ do.
 - **قَطُّ is not for the future.** It is for the past, with a negation; for the negated future use عَوْضُ.
 - **أَيَّانَ is not conditional.** It is for a question about time only; مَتَى can be both.
-- **Building on fatḥ is allowed, not required.** The matn says جَازَ.
+- **Fixing on fatḥ is allowed, not required.** The matn says جَازَ.
 
 ## From the ḥāshiyah
-- **The accusatives «شَرْطًا» and «اسْتِفْهَامًا».** They are either a specifier (in respect of the question and the condition) or a ḥāl, as in مَتَى تُسَافِرُ أُسَافِرْ. ^[Ḥ p.88, note 1.]
+- **The accusatives «شَرْطًا» and «اسْتِفْهَامًا».** They are either a tamyīz (in respect of the question and the condition) or a ḥāl, as in مَتَى تُسَافِرُ أُسَافِرْ. ^[Ḥ p.88, note 1.]
 - **Presence.** عِنْدَ may be said of money that is not in his hand, while لَدَى and لَدُنْ require it to be present ^[Ḥ p.89, note 1; the digest marks the examples as compressed.]
 - **قَطُّ.** It means «in none of the past times, from now back to any point», and is negated only with the past. ^[Ḥ p.89, note 3.]
-- **Building on fatḥ.** An adverb annexed to a sentence may be built on fatḥ, and يَوْمَئِذٍ and حِينَئِذٍ follow it; the building is for lightness ^[Ḥ p.89, notes 5-6; the digest marks the note as compressed.]
+- **Fixing on fatḥ.** An adverb annexed to a sentence may be fixed on fatḥ, and يَوْمَئِذٍ and حِينَئِذٍ follow it; the fixed ending is for lightness ^[Ḥ p.89, notes 5-6; the digest marks the note as compressed.]
 
 ## Khulāṣah
 (بَقِيَّةُ الظُّرُوفِ المَبْنِيَّةِ) ٥- أَيْنَ، أَنَّى ٦- مَتَى ٧- كَيْفَ ٨- أَيَّانَ ٩- مُذْ وَمُنْذُ ١٠- لَدَى وَلَدُنْ ١١- قَطُّ ١٢- عَوْضُ. ^[Bu p.109; this khulāṣah is a list only, with no definition, and continues the numbering of the last lesson.]

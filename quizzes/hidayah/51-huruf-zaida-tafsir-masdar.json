@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "How many extra particles does the matn count?",
+   "q": "How many redundant particles does the matn count?",
    "choices": [
     "Five",
     "Six",
@@ -17,7 +17,7 @@
   },
   {
    "type": "classify",
-   "q": "Which particle is extra?",
+   "q": "Which particle is redundant?",
    "categories": [
     "إِنْ",
     "أَنْ",
@@ -60,7 +60,7 @@
   },
   {
    "type": "short",
-   "q": "When is أَنْ made extra? Give the matn's examples.",
+   "q": "When is أَنْ made redundant? Give the matn's examples.",
    "model_answer": "After لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that came before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ).",
    "explanation": "The matn: «وَأَنْ تُزَادُ مَعَ لَمَّا ... وَبَيْنَ لَوْ وَالقَسَمِ المُتَقَدِّمِ عَلَيْهَا».",
    "ref": "HN p.118-119; Bu p.194; Bu p.196 (question 2)"
@@ -82,7 +82,7 @@
     "The negation"
    ],
    "answer": 0,
-   "explanation": "The matn: «أَيْ أَهْلَ القَرْيَةِ، كَأَنَّكَ تُفَسِّرُهُ». The ḥāshiyah adds that أَيْ explains a vague word, a noun or a sentence.",
+   "explanation": "The matn: «أَيْ أَهْلَ القَرْيَةِ، كَأَنَّكَ تُفَسِّرُهُ». The ḥāshiyah adds that أَيْ explains an unclear word, a noun or a sentence.",
    "ref": "HN p.119; Bu p.195; Ḥ p.143 (note 4)"
   },
   {
@@ -100,9 +100,9 @@
   },
   {
    "type": "truefalse",
-   "q": "«Extra» means that the particle is extra in every use.",
+   "q": "«Redundant» means that the particle is redundant in every use.",
    "answer": false,
-   "explanation": "The ḥāshiyah: it means that dropping the particle does not change the original meaning; where it is extra it is, and elsewhere it is not.",
+   "explanation": "The ḥāshiyah: it means that dropping the particle does not change the original meaning; where it is redundant it is, and elsewhere it is not.",
    "ref": "HN p.118; Bu p.194; Ḥ p.142 (note 1)"
   },
   {
@@ -118,11 +118,11 @@
    "choices": [
     "For the starting point",
     "Partitive",
-    "Extra",
+    "Redundant",
     "For explaining"
    ],
    "answer": 2,
-   "explanation": "The matn of lesson 43: dropping it does not spoil the meaning, so it is extra; this is one of the three extra particles the matn sends the reader back to.",
+   "explanation": "The matn of lesson 43: dropping it does not spoil the meaning, so it is redundant; this is one of the three redundant particles the matn sends the reader back to.",
    "ref": "Review: lesson 43; Bu p.164; Bu p.195"
   }
  ]

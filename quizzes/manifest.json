@@ -24,7 +24,7 @@
   {
    "id": "04-ism-murab",
    "book": "hidayah",
-   "title": "04. الاسْم المُعْرَب: the variable noun, its rule and the first types of إِعْرَاب",
+   "title": "04. الاسْم المُعْرَب: the declinable noun, its rule and the first types of إِعْرَاب",
    "lesson": "lessons/hidayah/04-ism-murab.md",
    "quiz": "quizzes/hidayah/04-ism-murab.json"
   },
@@ -52,7 +52,7 @@
   {
    "id": "08-fail-naib",
    "book": "hidayah",
-   "title": "08. الفَاعِل وَنَائِب الفَاعِل: the doer, its verb, and the noun that stands in for it",
+   "title": "08. الفَاعِل وَنَائِب الفَاعِل: the fāʿil (agent), its verb, and the noun that stands in for it",
    "lesson": "lessons/hidayah/08-fail-naib.md",
    "quiz": "quizzes/hidayah/08-fail-naib.json"
   },
@@ -108,7 +108,7 @@
   {
    "id": "16-tamyiz",
    "book": "hidayah",
-   "title": "16. التَّمْيِيز: the specifier",
+   "title": "16. التَّمْيِيز: the specifying accusative",
    "lesson": "lessons/hidayah/16-tamyiz.md",
    "quiz": "quizzes/hidayah/16-tamyiz.json"
   },
@@ -136,14 +136,14 @@
   {
    "id": "20-nat",
    "book": "hidayah",
-   "title": "20. التَّوَابِع وَالنَّعْت: the followers and the adjective",
+   "title": "20. التَّوَابِع وَالنَّعْت: the appositives and the adjective",
    "lesson": "lessons/hidayah/20-nat.md",
    "quiz": "quizzes/hidayah/20-nat.json"
   },
   {
    "id": "21-atf-harf",
    "book": "hidayah",
-   "title": "21. العَطْف بِالحَرْف: the conjunction with a particle",
+   "title": "21. العَطْف بِالحَرْف: the coordination with a conjunction",
    "lesson": "lessons/hidayah/21-atf-harf.md",
    "quiz": "quizzes/hidayah/21-atf-harf.json"
   },
@@ -157,14 +157,14 @@
   {
    "id": "23-badal-bayan",
    "book": "hidayah",
-   "title": "23. البَدَل وَعَطْف البَيَان: the substitute and the explaining conjunction",
+   "title": "23. البَدَل وَعَطْف البَيَان: the substitute and the explicative apposition",
    "lesson": "lessons/hidayah/23-badal-bayan.md",
    "quiz": "quizzes/hidayah/23-badal-bayan.json"
   },
   {
    "id": "24-mudmarat",
    "book": "hidayah",
-   "title": "24. المُضْمَرَات: the built noun and the pronouns",
+   "title": "24. المُضْمَرَات: the indeclinable noun and the pronouns",
    "lesson": "lessons/hidayah/24-mudmarat.md",
    "quiz": "quizzes/hidayah/24-mudmarat.json"
   },
@@ -178,7 +178,7 @@
   {
    "id": "26-asma-afal-aswat-murakkabat",
    "book": "hidayah",
-   "title": "26. أَسْمَاء الأَفْعَال وَالأَصْوَات وَالمُرَكَّبَات: verb-nouns, sound-words and compounds",
+   "title": "26. أَسْمَاء الأَفْعَال وَالأَصْوَات وَالمُرَكَّبَات: verb-like nouns, onomatopoeic words and compounds",
    "lesson": "lessons/hidayah/26-asma-afal-aswat-murakkabat.md",
    "quiz": "quizzes/hidayah/26-asma-afal-aswat-murakkabat.json"
   },
@@ -213,7 +213,7 @@
   {
    "id": "31-adad-tamyiz",
    "book": "hidayah",
-   "title": "31. بَقِيَّة أَسْمَاء العَدَد وَتَمْيِيز العَدَد: number words II and the specifier of numbers",
+   "title": "31. بَقِيَّة أَسْمَاء العَدَد وَتَمْيِيز العَدَد: number words II and the tamyīz of numbers",
    "lesson": "lessons/hidayah/31-adad-tamyiz.md",
    "quiz": "quizzes/hidayah/31-adad-tamyiz.json"
   },
@@ -262,7 +262,7 @@
   {
    "id": "38-kalimat-mujazah",
    "book": "hidayah",
-   "title": "38. كَلِمَة المُجَازَاة: the word of requital, the condition and its result",
+   "title": "38. كَلِمَة المُجَازَاة: the conditional word, the condition and its result",
    "lesson": "lessons/hidayah/38-kalimat-mujazah.md",
    "quiz": "quizzes/hidayah/38-kalimat-mujazah.json"
   },
@@ -283,7 +283,7 @@
   {
    "id": "41-afal-naqisa",
    "book": "hidayah",
-   "title": "41. الأَفْعَال النَّاقِصَة: the defective verbs and the verbs of nearness",
+   "title": "41. الأَفْعَال النَّاقِصَة: the incomplete verbs and the verbs of imminence",
    "lesson": "lessons/hidayah/41-afal-naqisa.md",
    "quiz": "quizzes/hidayah/41-afal-naqisa.json"
   },
@@ -318,28 +318,28 @@
   {
    "id": "46-huruf-mushabbaha-bil-fil",
    "book": "hidayah",
-   "title": "46. الحُرُوف المُشَبَّهَة بِالفِعْل: the particles resembling verbs (I): their work, the restraining مَا, the kasrah and the fatḥah of إِنَّ",
+   "title": "46. الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (I): their work, the restraining مَا, the kasrah and the fatḥah of إِنَّ",
    "lesson": "lessons/hidayah/46-huruf-mushabbaha-bil-fil.md",
    "quiz": "quizzes/hidayah/46-huruf-mushabbaha-bil-fil.json"
   },
   {
    "id": "47-baqiyyat-huruf-mushabbaha",
    "book": "hidayah",
-   "title": "47. بَقِيَّة الحُرُوف المُشَبَّهَة بِالفِعْل: the particles resembling verbs (II): the lightened إِنْ and أَنْ, كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ",
+   "title": "47. بَقِيَّة الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (II): the softened إِنْ and أَنْ, كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ",
    "lesson": "lessons/hidayah/47-baqiyyat-huruf-mushabbaha.md",
    "quiz": "quizzes/hidayah/47-baqiyyat-huruf-mushabbaha.json"
   },
   {
    "id": "48-huruf-atf",
    "book": "hidayah",
-   "title": "48. حُرُوف العَطْف: the particles of joining (الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا)",
+   "title": "48. حُرُوف العَطْف: the conjunctions (الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا)",
    "lesson": "lessons/hidayah/48-huruf-atf.md",
    "quiz": "quizzes/hidayah/48-huruf-atf.json"
   },
   {
    "id": "49-baqiyyat-huruf-atf",
    "book": "hidayah",
-   "title": "49. بَقِيَّة حُرُوف العَطْف: the rest of the particles of joining (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)",
+   "title": "49. بَقِيَّة حُرُوف العَطْف: the rest of the conjunctions (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)",
    "lesson": "lessons/hidayah/49-baqiyyat-huruf-atf.md",
    "quiz": "quizzes/hidayah/49-baqiyyat-huruf-atf.json"
   },
@@ -353,7 +353,7 @@
   {
    "id": "51-huruf-zaida-tafsir-masdar",
    "book": "hidayah",
-   "title": "51. الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر: the extra particles, the two particles of explaining and the particles of the verbal noun",
+   "title": "51. الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر: the redundant particles, the two particles of explaining and the particles of the verbal noun",
    "lesson": "lessons/hidayah/51-huruf-zaida-tafsir-masdar.md",
    "quiz": "quizzes/hidayah/51-huruf-zaida-tafsir-masdar.json"
   },
@@ -381,7 +381,7 @@
   {
    "id": "55-harf-radd-ta-sakinah",
    "book": "hidayah",
-   "title": "55. حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة: the particle of deterrence and the silent feminine tā",
+   "title": "55. حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة: the particle of deterrence and the vowelless feminine tā",
    "lesson": "lessons/hidayah/55-harf-radd-ta-sakinah.md",
    "quiz": "quizzes/hidayah/55-harf-radd-ta-sakinah.json"
   },

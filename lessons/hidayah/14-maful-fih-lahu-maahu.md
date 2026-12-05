@@ -1,16 +1,16 @@
 # 14. المَفْعُول فِيهِ وَلَهُ وَمَعَهُ: the objects "in it", "for it" and "with it"
 
-**Objective:** Learn the three objects that answer when, where, why and with whom: the المَفْعُول فِيهِ (time and place), the المَفْعُول لَهُ (the reason) and the المَفْعُول مَعَهُ (accompaniment), with the rules of the vague and the limited and of رفع or نصب after the wāw.
+**Objective:** Learn the three objects that answer when, where, why and with whom: the المَفْعُول فِيهِ (time and place), the المَفْعُول لَهُ (the reason) and the المَفْعُول مَعَهُ (accompaniment), with the rules of the unbounded and the bounded and of رفع or نصب after the wāw.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| المَفْعُول فِيهِ | al-mafʿūl fīhi | the object "in it": the noun in which the doer's act took place, of time or place; also called ẓarf |
+| المَفْعُول فِيهِ | al-mafʿūl fīhi | the adverb of time or place (mafʿūl fīhi): the noun in which the agent's act took place, of time or place; also called ẓarf |
 | الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
-| المُبْهَم | al-mubham | the vague: a time or place with no fixed limit (دَهْر، حِين، خَلْفَكَ) |
+| المُبْهَم | al-mubham | the unbounded: a time or place with no fixed limit (دَهْر، حِين، خَلْفَكَ) |
 | المَحْدُود | al-maḥdūd | the limited: a time or place with a fixed limit (يَوْم، لَيْلَة، فِي الدَّارِ) |
-| المَفْعُول لَهُ | al-mafʿūl lahu | the object "for it": the noun for whose sake the verb before it happens |
-| المَفْعُول مَعَهُ | al-mafʿūl maʿahu | the object "with it": a noun after the wāw that means «with», for its being together with the object of the verb |
+| المَفْعُول لَهُ | al-mafʿūl lahu | the object of purpose: the noun for whose sake the verb before it happens |
+| المَفْعُول مَعَهُ | al-mafʿūl maʿahu | the object of accompaniment: a noun after the wāw that means «with», for its being together with the object of the verb |
 | وَاو المَعِيَّة | wāw al-maʿiyyah | the wāw of accompaniment (it means مَعَ) |
 | العَطْف | al-ʿaṭf | joining a noun to what precedes it, so that it follows its case |
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
@@ -25,11 +25,11 @@
 **القِسْمُ الخَامِسُ: المَفْعُولُ مَعَهُ:** وَهُوَ مَا يُذْكَرُ بَعْدَ الوَاوِ لِمُصَاحَبَتِهِ مَعْمُولَ الفِعْلِ، بِمَعْنَى «مَعَ»، نَحْوُ: «جَاءَ البَرْدُ وَالجُبَّاتِ ^[The image shows «والجُبَّاتِ» with a vowelled جيم, which is kept.]، وَجِئْتُ أَنَا وَزَيْدًا»، أَيْ: مَعَ الجُبَّاتِ وَمَعَ زَيْدٍ. فَإِنْ كَانَ الفِعْلُ لَفْظًا، وَجَازَ العَطْفُ، يَجُوزُ فِيهِ الوَجْهَانِ: النَّصْبُ وَالرَّفْعُ، نَحْوُ: «جِئْتُ أَنَا وَزَيْدًا، وَزَيْدٌ» وَإِنْ لَمْ يَجُزِ العَطْفُ، تَعَيَّنَ النَّصْبُ، نَحْوُ: «جِئْتُ وَزَيْدًا». وَإِنْ كَانَ الفِعْلُ مَعْنًى وَجَازَ العَطْفُ، تَعَيَّنَ العَطْفُ، نَحْوُ: «مَا لِزَيْدٍ وَعَمْرٍو» ^[The Bu digest and matn digest print «ما لزيد وعمروٌ» (ḍammah); the image shows tanwīn under the last letter, which is the ʿaṭf on «زيد» in jarr, so «وَعَمْرٍو» is written, following the image.] وَإِنْ لَمْ يَجُزِ العَطْفُ، تَعَيَّنَ النَّصْبُ، نَحْوُ: «مَالُكَ وَزَيْدًا» وَ«مَا شَأْنُكَ وَعَمْرًا»؛ لِأَنَّ المَعْنَى: مَا تَصْنَعُ. ^[Bu p.52-53.]
 
 ## Explanation
-**The object "in it".** The المَفْعُول فِيهِ is the noun that names the time or place in which the doer's act took place, and it is also called ظَرْف. Times fall into two groups: the vague (مُبْهَم), which has no fixed limit (دَهْر، حِين), and the limited (مَحْدُود), which has one (يَوْم، لَيْلَة، شَهْر، سَنَة). All of them are in naṣb, with an implied «فِي»: صُمْتُ دَهْرًا and سَافَرْتُ شَهْرًا mean "in an age" and "in a month". Places are divided the same way. The vague ones are also in naṣb with an implied «فِي»: جَلَسْتُ خَلْفَكَ وَأَمَامَكَ. The limited ones are not put in naṣb by an implied «فِي»; the particle must be pronounced: جَلَسْتُ فِي الدَّارِ، وَفِي السُّوقِ، وَفِي المَسْجِدِ.
+**The adverb of time or place (mafʿūl fīhi).** The المَفْعُول فِيهِ is the noun that names the time or place in which the agent's act took place, and it is also called ظَرْف. Times fall into two groups: the unbounded (مُبْهَم), which has no fixed limit (دَهْر، حِين), and the limited (مَحْدُود), which has one (يَوْم، لَيْلَة، شَهْر، سَنَة). All of them are in naṣb, with an implied «فِي»: صُمْتُ دَهْرًا and سَافَرْتُ شَهْرًا mean "in an age" and "in a month". Places are divided the same way. The unbounded ones are also in naṣb with an implied «فِي»: جَلَسْتُ خَلْفَكَ وَأَمَامَكَ. The limited ones are not put in naṣb by an implied «فِي»; the particle must be pronounced: جَلَسْتُ فِي الدَّارِ، وَفِي السُّوقِ، وَفِي المَسْجِدِ.
 
-**The object "for it".** The المَفْعُول لَهُ is the noun for whose sake the verb before it takes place. It is put in naṣb with an implied lām: ضَرَبْتُهُ تَأْدِيبًا means "I struck him for discipline", and قَعَدْتُ عَنِ الحَرْبِ جُبْنًا means "I stayed away from the war out of cowardice". The book adds the view of al-Zajjāj, that it is a maṣdar: أَدَّبْتُهُ تَأْدِيبًا and جَبُنْتُ جُبْنًا.
+**The object of purpose.** The المَفْعُول لَهُ is the noun for whose sake the verb before it takes place. It is put in naṣb with an implied lām: ضَرَبْتُهُ تَأْدِيبًا means "I struck him for discipline", and قَعَدْتُ عَنِ الحَرْبِ جُبْنًا means "I stayed away from the war out of cowardice". The book adds the view of al-Zajjāj, that it is a maṣdar: أَدَّبْتُهُ تَأْدِيبًا and جَبُنْتُ جُبْنًا.
 
-**The object "with it".** The المَفْعُول مَعَهُ is a noun mentioned after a wāw meaning «مَعَ», because it accompanies what the verb acts on. In جَاءَ البَرْدُ وَالجُبَّاتِ the meaning is "the cold came with the winter garments". The rules depend on the verb. If the verb is pronounced and joining with ʿaṭf is possible, two forms are allowed, naṣb and rafʿ: جِئْتُ أَنَا وَزَيْدًا or وَزَيْدٌ. If ʿaṭf is not possible, naṣb is fixed: جِئْتُ وَزَيْدًا. If the verb is only in meaning and ʿaṭf is possible, ʿaṭf is fixed: مَا لِزَيْدٍ وَعَمْرٍو. If ʿaṭf is not possible, naṣb is fixed: مَالُكَ وَزَيْدًا and مَا شَأْنُكَ وَعَمْرًا, because the meaning is «مَا تَصْنَعُ».
+**The object of accompaniment.** The المَفْعُول مَعَهُ is a noun mentioned after a wāw meaning «مَعَ», because it accompanies what the verb acts on. In جَاءَ البَرْدُ وَالجُبَّاتِ the meaning is "the cold came with the winter garments". The rules depend on the verb. If the verb is pronounced and joining with ʿaṭf is possible, two forms are allowed, naṣb and rafʿ: جِئْتُ أَنَا وَزَيْدًا or وَزَيْدٌ. If ʿaṭf is not possible, naṣb is fixed: جِئْتُ وَزَيْدًا. If the verb is only in meaning and ʿaṭf is possible, ʿaṭf is fixed: مَا لِزَيْدٍ وَعَمْرٍو. If ʿaṭf is not possible, naṣb is fixed: مَالُكَ وَزَيْدًا and مَا شَأْنُكَ وَعَمْرًا, because the meaning is «مَا تَصْنَعُ».
 
 ## Worked examples
 - صُمْتُ دَهْرًا: دَهْرًا is a vague time in naṣb with an implied «فِي». ^[Bu p.52.]
@@ -44,7 +44,7 @@
 - جِئْتُ أَنَا وَخَالِدًا: خَالِدًا is the object with it, in naṣb; as in جِئْتُ أَنَا وَزَيْدًا، وَزَيْدٌ, rafʿ is also allowed. ^[Bu p.54, exercise 1(ح); iʿrāb not given in the book.]
 
 ## Common confusions
-- **A limited place needs «فِي» pronounced.** Only the vague places take naṣb alone.
+- **A limited place needs «فِي» pronounced.** Only unbounded places take naṣb alone.
 - **All times take implied «فِي»,** limited or vague (دَهْرًا and شَهْرًا alike).
 - **The wāw is not always the wāw of accompaniment.** If ʿaṭf is possible with a pronounced verb, rafʿ is also allowed.
 - **A verb "in meaning".** In مَا لِزَيْدٍ وَعَمْرٍو the word before the wāw is not a verb in form, and ʿaṭf is fixed.
@@ -53,7 +53,7 @@
 ## From the ḥāshiyah
 - **The word «فِعْل» in the definition.** It is the act in its lexical sense, as against noun and particle, so the definition includes the maṣdar and its noun, as in يَوْمُ الجُمُعَةِ حَسَنٌ. ^[Ḥ p.51, note 2.]
 - **What «مِنَ الزَّمَانِ وَالمَكَانِ» means.** مِنْ explains what is meant; time is what can answer «مَتَى» and place what can answer «أَيْنَ». ^[Ḥ p.51, note 3.]
-- **The two kinds of cause.** The note divides the cause into the aim the doer intends and the cause of the act's existing; تَأْدِيب is an aim, which is the kind that is the object for it. ^[Ḥ p.52, note 3; the digest marks the second half as compressed in the image, so it is not stated here.]
+- **The two kinds of cause.** The note divides the cause into the aim the agent intends and the cause of the act's existing; تَأْدِيب is an aim, which is the kind that is the object for it. ^[Ḥ p.52, note 3; the digest marks the second half as compressed in the image, so it is not stated here.]
 - **Why جِئْتُ وَزَيْدًا is naṣb.** The attached pronoun of the verb is not reinforced by a separate pronoun, so ʿaṭf is not allowed in the author's view, and naṣb is fixed. ^[Ḥ p.53, note 3.]
 
 ## Khulāṣah

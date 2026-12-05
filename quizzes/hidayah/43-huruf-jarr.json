@@ -21,7 +21,7 @@
    "categories": [
     "starting point (مِنْ)",
     "partitive (مِنْ)",
-    "extra (مِنْ)",
+    "redundant (مِنْ)",
     "end point (إِلَى or حَتَّى)"
    ],
    "items": [
@@ -46,7 +46,7 @@
      "category": 3
     }
    ],
-   "explanation": "The signs: the end point fits against the starting point; «some» fits for the partitive; dropping the extra مِنْ spoils nothing; إِلَى and حَتَّى give the end point.",
+   "explanation": "The signs: the end point fits against the starting point; «some» fits for the partitive; dropping the redundant مِنْ spoils nothing; إِلَى and حَتَّى give the end point.",
    "ref": "HN p.103-104; Bu p.164-165; Bu p.166-167 (التمارين 1)"
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn follows the view that مِنْ may be made extra in a positive sentence.",
+   "q": "The matn follows the view that مِنْ may be made redundant in a positive sentence.",
    "answer": false,
    "explanation": "The matn: «وَلَا تُزَادُ مِنْ فِي الكَلَامِ المُوجَبِ، خِلَافًا لِلكُوفِيِّينَ»; the Kufans allow it.",
    "ref": "HN p.104; Bu p.165; Ḥ p.127 (note 3)"

@@ -5,7 +5,7 @@
   {
    "type": "short",
    "q": "Define the المَفْعُول فِيهِ.",
-   "model_answer": "The noun in which the doer's act took place, of time or place; it is called ظَرْف.",
+   "model_answer": "The noun in which the agent's act took place, of time or place; it is called ظَرْف.",
    "explanation": "The matn: وَهُوَ اسْمُ مَا وَقَعَ فِيهِ فِعْلُ الفَاعِلِ مِنَ الزَّمَانِ وَالمَكَانِ، وَيُسَمَّى ظَرْفًا.",
    "ref": "Bu p.52; Bu p.53 (question 1)"
   },
@@ -122,7 +122,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 13): which vocative is built on ḍammah?",
+   "q": "Review (lesson 13): which vocative is fixed on ḍammah?",
    "choices": [
     "يَا عَبْدَ اللهِ",
     "يَا زَيْدُ",
@@ -130,12 +130,12 @@
     "يَا رَجُلًا خُذْ بِيَدِي"
    ],
    "answer": 1,
-   "explanation": "The single definite noun is built on the sign of rafʿ; the other three are in naṣb.",
+   "explanation": "The single definite noun is fixed on the sign of rafʿ; the other three are in naṣb.",
    "ref": "Bu p.48; Bu p.49 (lesson 13)"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 12): the direct object may come before the doer.",
+   "q": "Review (lesson 12): the direct object may come before the agent.",
    "answer": true,
    "explanation": "The matn: ضَرَبَ عَمْرًا زَيْدٌ.",
    "ref": "Bu p.45 (lesson 12)"

@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "Which noun is NOT a variable noun according to the definition?",
+   "q": "Which noun is NOT a declinable noun according to the definition?",
    "choices": [
     "زَيْدٌ in قَامَ زَيْدٌ",
     "هَؤُلَاءِ in قَامَ هَؤُلَاءِ",
@@ -12,12 +12,12 @@
     "رِجَالٌ in جَاءَنِي رِجَالٌ"
    ],
    "answer": 1,
-   "explanation": "هَؤُلَاءِ resembles a primary fixed word (the particle), so it is fixed.",
+   "explanation": "هَؤُلَاءِ resembles a word indeclinable by origin (the particle), so it is fixed.",
    "ref": "HN p.11; Bu p.13"
   },
   {
    "type": "truefalse",
-   "q": "زَيْدٌ said alone, with nothing compounded with it, is a variable noun.",
+   "q": "زَيْدٌ said alone, with nothing compounded with it, is a declinable noun.",
    "answer": false,
    "explanation": "The definition requires that the noun be compounded with another word (لِعَدَمِ التَّرْكِيبِ).",
    "ref": "HN p.11; Bu p.13"
@@ -25,7 +25,7 @@
   {
    "type": "short",
    "q": "Define the اسْم مُعْرَب and give an example.",
-   "model_answer": "Every noun compounded with another word that does not resemble a primary fixed word (the particle, the present-addressed imperative, the past verb), e.g. زَيْدٌ in قَامَ زَيْدٌ.",
+   "model_answer": "Every noun compounded with another word that does not resemble a word indeclinable by origin (the particle, the present-addressed imperative, the past verb), e.g. زَيْدٌ in قَامَ زَيْدٌ.",
    "explanation": "The matn's definition, with its example and the two counter-examples.",
    "ref": "Bu p.15, question 1; HN p.11"
   },
@@ -64,7 +64,7 @@
      "category": 2
     }
    ],
-   "explanation": "The book's example: قَامَ is the operator, the ḍammah is the case sign, the last letter is its place.",
+   "explanation": "The book's example: قَامَ is the governing word, the ḍammah is the case sign, the last letter is its place.",
    "ref": "Bu p.15, questions 3-5; HN p.12"
   },
   {
@@ -116,7 +116,7 @@
    "type": "mcq",
    "q": "Review (lesson 02): which mark proves that بِزَيْدٍ is a noun?",
    "choices": [
-    "The silent tā",
+    "The vowelless tā",
     "The jarr and tanwīn",
     "قَدْ before it",
     "It cannot be predicated about"

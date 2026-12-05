@@ -8,7 +8,7 @@
    "categories": [
     "carrying across (بِ)",
     "accompaniment (بِ)",
-    "extra (بِ)",
+    "redundant (بِ)",
     "tool (بِ)",
     "reason (لِ)"
    ],
@@ -52,7 +52,7 @@
   },
   {
    "type": "truefalse",
-   "q": "According to the matn, the extra بِ after a negation is regular, while with a word in rafʿ it is only heard.",
+   "q": "According to the matn, the redundant بِ after a negation is regular, while with a word in rafʿ it is only heard.",
    "answer": true,
    "explanation": "«زَائِدَةٌ قِيَاسًا فِي خَبَرِ النَّفْيِ ... وَسَمَاعًا فِي المَرْفُوعِ».",
    "ref": "HN p.105-106; Bu p.168; Bu p.170 (question 3); Ḥ p.128 (note 4)"
@@ -61,13 +61,13 @@
    "type": "mcq",
    "q": "In «رُبَّهُ رَجُلًا», what is رَجُلًا?",
    "choices": [
-    "The described noun in jarr",
+    "The qualified noun in jarr",
     "The indefinite noun in naṣb that specifies the pronoun",
-    "The doer",
+    "The agent",
     "The predicate"
    ],
    "answer": 1,
-   "explanation": "The matn: the hidden pronoun is «مُمَيَّزٌ بِنَكِرَةٍ مَنْصُوبَةٍ».",
+   "explanation": "The matn: the implicit pronoun is «مُمَيَّزٌ بِنَكِرَةٍ مَنْصُوبَةٍ».",
    "ref": "HN p.106-107; Bu p.169; Bu p.170 (question 5)"
   },
   {
@@ -87,7 +87,7 @@
     "Tool and accompaniment"
    ],
    "answer": 0,
-   "explanation": "The lām is for specification (المَالُ لِزَيْدٍ) and for the reason (ضَرَبْتُهُ لِلتَّأْدِيبِ); it is also extra, the sense of «about», and the oath for wonder.",
+   "explanation": "The lām is for specification (المَالُ لِزَيْدٍ) and for the reason (ضَرَبْتُهُ لِلتَّأْدِيبِ); it is also redundant, the sense of «about», and the oath for wonder.",
    "ref": "HN p.106; Bu p.168-169; Bu p.170 (question 4)"
   },
   {
@@ -99,11 +99,11 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 16): in «رُبَّهُ رَجُلًا» the word رَجُلًا is the specifier. What is the specifier?",
+   "q": "Review (lesson 16): in «رُبَّهُ رَجُلًا» the word رَجُلًا is the tamyīz. What is the tamyīz?",
    "choices": [
     "A definite noun in jarr",
     "An indefinite noun that removes the ambiguity from a word or from a sentence's relation",
-    "A noun showing the state of the doer",
+    "A noun showing the state of the agent",
     "A noun after إِلَّا"
    ],
    "answer": 1,

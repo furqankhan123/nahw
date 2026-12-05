@@ -1,6 +1,6 @@
 # 36. المَاضِي وَالمُضَارِع: the past verb and the present verb
 
-**Objective:** Learn the three kinds of verb, the past verb and how it is built, why the present verb resembles the noun and is therefore variable, and the four classes of its iʿrāb.
+**Objective:** Learn the three kinds of verb, the past verb and why it is indeclinable, why the present verb resembles the noun and is therefore declinable, and the four classes of its iʿrāb.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -13,13 +13,13 @@
 | المُضَارَعَة | al-muḍāraʿah | the resemblance of the present verb to the noun |
 | لَام التَّأْكِيد | lām at-taʾkīd | the lām of emphasis (إِنَّ زَيْدًا لَيَقُومُ) |
 | الرُّبَاعِيّ | ar-rubāʿī | the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) |
-| الإِعْرَاب | al-iʿrāb | variable word endings (case) |
-| البِنَاء | al-bināʾ | fixed word endings |
+| الإِعْرَاب | al-iʿrāb | inflection (case endings) |
+| البِنَاء | al-bināʾ | indeclinability (fixed endings) |
 | الجَزْم | al-jazm | the jussive: the third case of the present verb (a sukūn, or the dropping of a letter) |
 | ثُبُوت النُّون | thubūt an-nūn | the staying of the nūn: the sign of rafʿ in يَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلِينَ |
 | حَذْف النُّون | ḥadhf an-nūn | the dropping of the nūn: the sign of naṣb and jazm in those forms |
-| الفِعْل النَّاقِص | al-fiʿl an-nāqiṣ | the defective verb: a verb whose last letter is a weak letter (يَرْمِي، يَغْزُو، يَسْعَى) |
-| حَذْف اللَّام | ḥadhf al-lām | the dropping of the last letter of the defective verb: its sign of jazm |
+| الفِعْل النَّاقِص | al-fiʿl an-nāqiṣ | the final-weak verb: a verb whose last letter is a weak letter (يَرْمِي، يَغْزُو، يَسْعَى) |
+| حَذْف اللَّام | ḥadhf al-lām | the dropping of the last letter of the final-weak verb: its sign of jazm |
 | تَقْدِيرِيّ | taqdīrī | implied (the ending is understood, not pronounced) |
 
 ## Matn
@@ -40,28 +40,28 @@
 **الرَّابِعُ:** أَنْ يَكُونَ الرَّفْعُ بِتَقْدِيرِ الضَّمَّةِ، وَالنَّصْبُ بِتَقْدِيرِ الفَتْحَةِ، وَالجَزْمُ بِحَذْفِ اللَّامِ، وَيَخْتَصُّ بِالنَّاقِصِ الأَلِفِيِّ غَيْرِ تَثْنِيَةٍ وَجَمْعٍ وَمُخَاطَبَةٍ، نَحْوُ: «هُوَ يَسْعَى، وَلَنْ يَسْعَى، وَلَمْ يَسْعَ». ^[Bu p.135-137. In exercise 3 (د) and (هـ) the labels are cropped at the margin but the text is clear.]
 
 ## Explanation
-**The three kinds.** The verb has already been defined. It comes in three kinds: the past verb (مَاضِي), the present verb (مُضَارِع) and the command (أَمْر). The past verb shows a time before your own time. It is built on fatḥah when no raised moving pronoun and no wāw is attached to it (ضَرَبَ), on sukūn when a raised moving pronoun is attached (ضَرَبْتُ), and on ḍammah when the wāw is attached (ضَرَبُوا).
+**The three kinds.** The verb has already been defined. It comes in three kinds: the past verb (مَاضِي), the present verb (مُضَارِع) and the command (أَمْر). The past verb shows a time before your own time. It is fixed on fatḥah when no raised moving pronoun and no wāw is attached to it (ضَرَبَ), on sukūn when a raised moving pronoun is attached (ضَرَبْتُ), and on ḍammah when the wāw is attached (ضَرَبُوا).
 
-**The present verb.** It is a verb that resembles the noun through one of the letters أَتَيْنَ at its start. The resemblance has two sides. In wording, the vowels and silent letters agree (يَضْرِبُ is like ضَارِبٌ, and يَسْتَخْرِجُ is like مُسْتَخْرِجٌ), the lām of emphasis can enter the start of both (إِنَّ زَيْدًا لَيَقُومُ، إِنَّ زَيْدًا لَقَائِمٌ), and the two have the same number of letters. In meaning, the present verb is shared between the present time and the future, as the active participle is, and for this reason it was called مُضَارِع. The letters السِّين and سَوْف restrict it to the future (سَيَضْرِبُ، سَوْفَ يَضْرِبُ), and the open lām restricts it to the present (لَيَضْرِبُ). The letter of the present takes ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in all the others (يَضْرِبُ، يَسْتَخْرِجُ).
+**The present verb.** It is a verb that resembles the noun through one of the letters أَتَيْنَ at its start. The resemblance has two sides. In wording, the vowels and vowelless letters agree (يَضْرِبُ is like ضَارِبٌ, and يَسْتَخْرِجُ is like مُسْتَخْرِجٌ), the lām of emphasis can enter the start of both (إِنَّ زَيْدًا لَيَقُومُ، إِنَّ زَيْدًا لَقَائِمٌ), and the two have the same number of letters. In meaning, the present verb is shared between the present time and the future, as the active participle is, and for this reason it was called مُضَارِع. The letters السِّين and سَوْف restrict it to the future (سَيَضْرِبُ، سَوْفَ يَضْرِبُ), and the open lām restricts it to the present (لَيَضْرِبُ). The letter of the present takes ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in all the others (يَضْرِبُ، يَسْتَخْرِجُ).
 
-**Why it is variable.** The original state of the verb is building. The present verb is given case endings only because it resembles the noun, and the original state of the noun is to take case endings, so long as no nūn of emphasis and no nūn of the feminine plural is attached to it. Its iʿrāb has three kinds: rafʿ, naṣb and جَزْم (the jussive), as in هُوَ يَضْرِبُ، وَلَنْ يَضْرِبَ، وَلَمْ يَضْرِبْ.
+**Why it is declinable.** The original state of the verb is indeclinability. The present verb is given case endings only because it resembles the noun, and the original state of the noun is to take case endings, so long as no nūn of emphasis and no nūn of the feminine plural is attached to it. Its iʿrāb has three kinds: rafʿ, naṣb and جَزْم (the jussive), as in هُوَ يَضْرِبُ، وَلَنْ يَضْرِبَ، وَلَمْ يَضْرِبْ.
 
-**The four classes of iʿrāb.** (1) Rafʿ by ḍammah, naṣb by fatḥah and jazm by sukūn. This is for the sound singular, except the addressed feminine. (2) Rafʿ by the staying of the nūn, and naṣb and jazm by dropping it. This is for the dual, the masculine plural and the addressed feminine singular, whether sound or not (يَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلِينَ). (3) Rafʿ by an implied ḍammah, naṣb by a pronounced fatḥah, and jazm by dropping the last letter. This is for the defective verb ending in yāʾ or wāw, except the dual, the plural and the addressed feminine (يَرْمِي، يَغْزُو). (4) Rafʿ by an implied ḍammah, naṣb by an implied fatḥah, and jazm by dropping the last letter. This is for the defective verb ending in alif, with the same exceptions (يَسْعَى).
+**The four classes of iʿrāb.** (1) Rafʿ by ḍammah, naṣb by fatḥah and jazm by sukūn. This is for the sound singular, except the addressed feminine. (2) Rafʿ by the staying of the nūn, and naṣb and jazm by dropping it. This is for the dual, the masculine plural and the addressed feminine singular, whether sound or not (يَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلِينَ). (3) Rafʿ by an implied ḍammah, naṣb by a pronounced fatḥah, and jazm by dropping the last letter. This is for the final-weak verb ending in yāʾ or wāw, except the dual, the plural and the addressed feminine (يَرْمِي، يَغْزُو). (4) Rafʿ by an implied ḍammah, naṣb by an implied fatḥah, and jazm by dropping the last letter. This is for the final-weak verb ending in alif, with the same exceptions (يَسْعَى).
 
 ## Worked examples
 - «هُوَ يَضْرِبُ، وَلَنْ يَضْرِبَ، وَلَمْ يَضْرِبْ»: the first class, with ḍammah, fatḥah and sukūn. ^[Bu p.136.]
 - «هُمَا يَفْعَلَانِ» and «لَنْ يَفْعَلَا» and «لَمْ تَفْعَلَا»: the second class; the nūn stays for rafʿ and drops for naṣb and jazm. ^[Bu p.136.]
 - «هُوَ يَرْمِي» / «لَنْ يَرْمِيَ» / «لَمْ يَرْمِ»: the third class; rafʿ by an implied ḍammah, naṣb by a pronounced fatḥah, jazm by dropping the yāʾ. ^[Bu p.137.]
-- الأَوْلَادُ يَلْعَبُونَ فِي السَّاحَةِ: «يَلْعَبُونَ» is a present verb in rafʿ, and its sign is the staying of the nūn (class 2); the wāw is the doer. ^[Bu p.138, exercise 1(أ); iʿrāb not given in the book.]
+- الأَوْلَادُ يَلْعَبُونَ فِي السَّاحَةِ: «يَلْعَبُونَ» is a present verb in rafʿ, and its sign is the staying of the nūn (class 2); the wāw is the agent. ^[Bu p.138, exercise 1(أ); iʿrāb not given in the book.]
 - عَائِشَةُ لَمْ تَتْرُكْ كُتُبَهَا عَلَى المِنْضَدَةِ: «تَتْرُكْ» is a present verb in jazm after «لَمْ», and its sign is sukūn (class 1). ^[Bu p.138, exercise 1(ب); iʿrāb not given in the book.]
 - الطَّالِبُ يَسْعَى؛ كَيْ يَنْجَحَ فِي الِامْتِحَانِ: «يَسْعَى» is in rafʿ by an implied ḍammah (class 4); «يَنْجَحَ» is in naṣb after «كَيْ», with a fatḥah. ^[Bu p.138, exercise 1(ج); iʿrāb not given in the book.]
 - الإِسْلَامُ يَعْلُو وَلَا يُعْلَى عَلَيْهِ: «يَعْلُو» is in rafʿ by an implied ḍammah (class 3). «يُعْلَى» is a passive present verb (lesson 39) in rafʿ by an implied ḍammah (class 4). ^[Bu p.138, exercise 1(د); iʿrāb not given in the book.]
 - ﴿إِنَّ هَذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾: «يَهْدِي» is in rafʿ by an implied ḍammah (class 3). ^[Bu p.138, exercise 1(هـ), Al-Isrāʾ 9; iʿrāb not given in the book.]
 - الْبِنْتَانِ تَلْعَبَانِ فِي الْمَدْرَسَةِ: «تَلْعَبَانِ» is in rafʿ by the staying of the nūn (the dual, class 2). ^[Bu p.138, exercise 1(و); iʿrāb not given in the book.]
-- إِنْ تَدْرُسُوا تَنْجَحُوا؛ وَإِنْ تَكْسَلُوا تَرْسُبُوا: all four verbs are in jazm by dropping the nūn (class 2); the operator «إِنْ» belongs to lesson 38. ^[Bu p.138, exercise 1(ز); iʿrāb not given in the book.]
+- إِنْ تَدْرُسُوا تَنْجَحُوا؛ وَإِنْ تَكْسَلُوا تَرْسُبُوا: all four verbs are in jazm by dropping the nūn (class 2); the governing word «إِنْ» belongs to lesson 38. ^[Bu p.138, exercise 1(ز); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Variable does not mean original.** The verb's original state is building; the present verb is variable only through its resemblance to the noun (and it is built again if the nūn of emphasis or of the feminine plural joins it).
+- **Declinable does not mean original.** The verb's original state is to be indeclinable; the present verb is declinable only through its resemblance to the noun (and it is indeclinable again if the nūn of emphasis or of the feminine plural joins it).
 - **The prefix vowel.** The letter of the present has ḍammah in the four-letter verb (يُخْرِجُ) and fatḥah in the others (يَضْرِبُ).
 - **The addressed feminine is not class 1.** تَفْعَلِينَ belongs with the dual and the masculine plural, in class 2.
 - **Implied against pronounced.** In class 3 the naṣb fatḥah is pronounced (لَنْ يَرْمِيَ), in class 4 it is implied (لَنْ يَسْعَى).
@@ -69,18 +69,18 @@
 
 ## From the ḥāshiyah
 - **Why the verb has three kinds.** After the noun is finished, the note argues that a verb is either informative or constructive. If informative, a letter from أَتَيْنَ makes it present and without one it is past; if constructive, it is the command. ^[Ḥ p.108, note 1.]
-- **The two sides of the resemblance.** The note says the resemblance to the noun is in wording and in meaning, and that «لَفْظًا» in the matn names the side of agreement of vowels and silent letters. ^[Ḥ p.108, note 2; the digest marks its wording on the meaning side as compressed.]
+- **The two sides of the resemblance.** The note says the resemblance to the noun is in wording and in meaning, and that «لَفْظًا» in the matn names the side of agreement of vowels and vowelless letters. ^[Ḥ p.108, note 2; the digest marks its wording on the meaning side as compressed.]
 - **Why two examples are given.** The note says the first (ضَارِبٌ) has three vowels and one sukūn, while the second (مُسْتَخْرِجٌ) has four vowels and two sukūn, so the two cover both shapes of the resemblance. ^[Ḥ p.108, note 4; the digest marks the note's place as uncertain.]
-- **The original of the verb.** The note says the original of the verb is building, because the verb does not take the features that call for iʿrāb (being a doer, an object, an annexed noun); it is variable only through resembling the noun. ^[Ḥ p.109, note 2.]
+- **The original of the verb.** The note says the original of the verb is indeclinability, because the verb does not take the features that call for iʿrāb (being an agent, an object, an annexed noun); it is declinable only through resembling the noun. ^[Ḥ p.109, note 2.]
 
 ## Khulāṣah
 الفِعْلُ: كَلِمَةٌ تَدُلُّ عَلَى مَعْنًى يَقْتَرِنُ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ، وَيَنْقَسِمُ إِلَى المَاضِي وَالمُضَارِعِ وَالأَمْرِ. الفِعْلُ المَاضِي: فِعْلٌ يَدُلُّ عَلَى زَمَانٍ مَضَى وَانْقَضَى. الفِعْلُ المُضَارِعُ: فِعْلٌ يَدُلُّ عَلَى زَمَانِ الحَالِ وَالاسْتِقْبَالِ، وَيُشْبِهُ الاسْمَ بِأَحَدِ حُرُوفِ أَتَيْنَ وَلِذَلِكَ سُمِّيَ مُضَارِعًا، وَيَخْتَصُّ الفِعْلُ المُضَارِعُ بِالاسْتِقْبَالِ إِذَا دَخَلَتْ عَلَيْهِ السِّينُ أَوْ سَوْفَ، وَيَخْتَصُّ بِالحَالِ إِذَا دَخَلَتْ عَلَيْهِ اللَّامُ المَفْتُوحَةُ. وَيُعْرَبُ الفِعْلُ المُضَارِعُ؛ لِمُشَابَهَتِهِ الاسْمَ. ^[Bu p.137. The khulāṣah does not list the four classes of iʿrāb. The digest garbled the clause «ولذلك سمّي الفعل المضارع بالاستقبال»: the image reads «سُمِّيَ مُضَارِعًا» as the end of that clause, and «بِالاسْتِقْبَالِ» belongs to the next one.]
 
 ## Check yourself
 :::question
-Why is the present verb called مُضَارِع, and why is it variable although the original state of the verb is building? ^[Bu p.138, questions 3 and 5]
+Why is the present verb called مُضَارِع, and why is it declinable although the original state of the verb is indeclinability? ^[Bu p.138, questions 3 and 5]
 
-It resembles the noun by one of the letters أَتَيْنَ at its start: in wording (the vowels and silent letters agree, the lām of emphasis enters both, the number of letters is the same) and in meaning (it is shared between the present and the future, as the active participle is). It is variable because of this resemblance, and the original state of the noun is iʿrāb.
+It resembles the noun by one of the letters أَتَيْنَ at its start: in wording (the vowels and vowelless letters agree, the lām of emphasis enters both, the number of letters is the same) and in meaning (it is shared between the present and the future, as the active participle is). It is declinable because of this resemblance, and the original state of the noun is iʿrāb.
 :::
 
 :::question

@@ -12,8 +12,8 @@
 | المَقْصُور | al-maqṣūr | the noun ending in a fixed alif (عَصًا) |
 | المَنْقُوص | al-manqūṣ | the noun ending in a yāʾ preceded by a kasrah (القَاضِي) |
 | يَاء المُتَكَلِّم | yāʾ al-mutakallim | the speaker's yāʾ (my, ـِي) |
-| الاسْم المُعْرَب | al-ism al-muʿrab | the variable noun: a noun compounded with another word that does not resemble a primary fixed word |
-| الإِعْرَاب | al-iʿrāb | variable word endings (case) |
+| الاسْم المُعْرَب | al-ism al-muʿrab | the declinable noun: a noun compounded with another word that does not resemble a word indeclinable by origin |
+| الإِعْرَاب | al-iʿrāb | inflection (case endings) |
 | لَفْظِيّ | lafẓī | overt (the ending is pronounced) |
 | تَقْدِيرِيّ | taqdīrī | implied (the ending is understood, not pronounced) |
 | الإِضَافَة | al-iḍāfah | annexation (noun joined to a following noun) |
@@ -58,8 +58,8 @@
 - جَاءَنِي العَصَا وَغُلَامِي، وَرَأَيْتُ العَصَا وَغُلَامِي، وَمَرَرْتُ بِالعَصَا وَغُلَامِي: kind 7, all implied.
 - جَاءَنِي القَاضِي، وَرَأَيْتُ القَاضِيَ، وَمَرَرْتُ بِالقَاضِي: kind 8. The rafʿ is by an implied ḍammah, the naṣb by a pronounced fatḥah (القَاضِيَ), the jarr by an implied kasrah.
 - جَاءَنِي مُسْلِمِيَّ، وَرَأَيْتُ مُسْلِمِيَّ، وَمَرَرْتُ بِمُسْلِمِيَّ: kind 9, with the underlying form مُسْلِمُوي.
-- عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ: أَبُو is a doer in rafʿ with the wāw (one of the six nouns); مُوسَى is an object in naṣb, with the fatḥah implied (kind 7); القُرْآنَ is in naṣb with a pronounced fatḥah. ^[Bu p.19, exercise; iʿrāb not given in the book.]
-- سَأَلَ القَاضِي الجَانِيَ عَنْ جُرْمِهِ: القَاضِي is the doer, with an implied ḍammah; الجَانِيَ is the object, with a pronounced fatḥah; both are manqūṣ (kind 8). ^[Bu p.19, exercise; iʿrāb not given in the book.]
+- عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ: أَبُو is a fāʿil (agent) in rafʿ with the wāw (one of the six nouns); مُوسَى is an object in naṣb, with the fatḥah implied (kind 7); القُرْآنَ is in naṣb with a pronounced fatḥah. ^[Bu p.19, exercise; iʿrāb not given in the book.]
+- سَأَلَ القَاضِي الجَانِيَ عَنْ جُرْمِهِ: القَاضِي is the agent, with an implied ḍammah; الجَانِيَ is the object, with a pronounced fatḥah; both are manqūṣ (kind 8). ^[Bu p.19, exercise; iʿrāb not given in the book.]
 
 ## Common confusions
 - **The manqūṣ is the odd one.** Of its three states, only the naṣb is pronounced (القَاضِيَ); the rafʿ and jarr are implied.

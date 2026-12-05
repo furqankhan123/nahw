@@ -1,13 +1,13 @@
-# 38. كَلِمَة المُجَازَاة: the word of requital, the condition and its result
+# 38. كَلِمَة المُجَازَاة: the conditional word, the condition and its result
 
-**Objective:** Learn how the word of requital joins a condition and a result, when both verbs are in jazm, when the fā' joins the result, and after which five kinds of sentence an إِنْ is understood.
+**Objective:** Learn how the conditional word joins a condition and a result, when both verbs are in jazm, when the fā' joins the result, and after which five kinds of sentence an إِنْ is understood.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| كَلِمَات المُجَازَاة | kalimāt al-mujāzāh | the words of requital: the particles and nouns that join two sentences as condition and result |
+| كَلِمَات المُجَازَاة | kalimāt al-mujāzāh | conditional words: the particles and nouns that join two sentences as condition and result |
 | الشَّرْط | ash-sharṭ | the condition: the sense of «if», with a verb in the jussive after it |
-| فِعْل الشَّرْط | fiʿl ash-sharṭ | the condition-clause: the first sentence after the word of requital |
+| فِعْل الشَّرْط | fiʿl ash-sharṭ | the condition-clause: the first sentence after the conditional word |
 | جَزَاء الشَّرْط | jazāʾ ash-sharṭ | the result: the second sentence, which depends on the first |
 | الجَزْم | al-jazm | the jussive: the third case of the present verb (a sukūn, or the dropping of a letter) |
 | الفَاء فِي الجَزَاء | al-fāʾ fī al-jazāʾ | the fā' of the result: a fā' that may or must join the result to the condition |
@@ -29,11 +29,11 @@
 وَإِنَّمَا تُقَدَّرُ «إِنْ» بَعْدَ الأَفْعَالِ الخَمْسَةِ الَّتِي هِيَ الأَمْرُ، نَحْوُ: «تَعَلَّمْ تَنْجُ» ^[The image prints «تعلّمْ تنج» both times (p.145 and p.146), the verb being نَجَا with jazm by dropping the wāw, as the matn digest has it; the Bu digest's «تنجح» is a misreading.] وَالنَّهْيُ، نَحْوُ: «لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ» وَالاسْتِفْهَامُ، نَحْوُ: «هَلْ تَزُورُنَا نُكْرِمْكَ» وَالتَّمَنِّي، نَحْوُ: «لَيْتَكَ عِنْدِي أَخْدُمْكَ» وَالعَرْضُ، نَحْوُ: «أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا». وَبَعْدَ النَّفْيِ فِي بَعْضِ المَوَاضِعِ، نَحْوُ: «لَا تَفْعَلُ شَرًّا يَكُنْ خَيْرًا لَكَ» ^[The ḍammah on the verb is printed; the ḥāshiyah digest says the phrase «في بعض المواضع» is a slip in some copies. The Bu text is kept.]. وَذَلِكَ إِذَا قُصِدَ أَنَّ الأَوَّلَ سَبَبٌ لِلثَّانِي، كَمَا رَأَيْتَ فِي الأَمْثِلَةِ، فَإِنَّ مَعْنَى قَوْلِنَا: «تَعَلَّمْ تَنْجُ» هُوَ: إِنْ تَتَعَلَّمْ تَنْجُ؛ وَكَذَلِكَ البَوَاقِي، فَلِذَلِكَ امْتَنَعَ قَوْلُكَ: «لَا تَكْفُرْ تَدْخُلُ النَّارَ» لِامْتِنَاعِ السَّبَبِيَّةِ؛ إِذْ لَا يَصِحُّ أَنْ يُقَالَ: إِنْ لَا تَكْفُرْ تَدْخُلُ النَّارَ. ^[Bu p.144-146. In the exercises, question 10 reads «بِجُمَلٍ مُفِيدَةٍ» in the image, and the sentence of exercise 3(ي) is unclear in the image and is not used.]
 
 ## Explanation
-**What it is.** The words of requital, whether particles or nouns, enter two sentences to show that the first is the cause of the second. The first is called the condition and the second the result. These words were listed with the operators of jazm in lesson 37: إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى and the understood إِنْ.
+**What it is.** The conditional words, whether particles or nouns, enter two sentences to show that the first is the cause of the second. The first is called the condition and the second the result. These words were listed with the governing words of jazm in lesson 37: إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى and the understood إِنْ.
 
 **The work on the two verbs.** The matn gives four cases, according to the tense of the two verbs.
 - If the condition and the result are both present verbs, jazm is a must in both, in the wording (إِنْ تُكْرِمْنِي أُكْرِمْكَ).
-- If both are past, the word of requital does not work in them in the wording (إِنْ ضَرَبْتَ ضَرَبْتُ).
+- If both are past, the conditional word does not work in them in the wording (إِنْ ضَرَبْتَ ضَرَبْتُ).
 - If only the result is past, jazm is a must in the condition (إِنْ تَضْرِبْنِي ضَرَبْتُكَ).
 - If only the condition is past, both ways are allowed in the result, jazm or rafʿ (إِنْ جِئْتَنِي أُكْرِمُكَ).
 
@@ -43,7 +43,7 @@
 
 ## Worked examples
 - «إِنْ تُكْرِمْنِي أُكْرِمْكَ»: both verbs are present, so both are in jazm, with sukūn. ^[Bu p.144.]
-- «إِنْ ضَرَبْتَ ضَرَبْتُ»: both are past, so both are built and no sign shows. ^[Bu p.144.]
+- «إِنْ ضَرَبْتَ ضَرَبْتُ»: both are past, so both are indeclinable and no sign shows. ^[Bu p.144.]
 - «إِنْ تَضْرِبْنِي ضَرَبْتُكَ»: only the result is past, so jazm is a must in the condition «تَضْرِبْ». ^[Bu p.144.]
 - «مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا»: the result is a nominal sentence, so the fā' is a must. ^[Bu p.145.]
 - «تَعَلَّمْ تَنْجُ»: the command has an understood إِنْ; «تَنْجُ» is in jazm by dropping its last letter. ^[Bu p.145.]
@@ -51,7 +51,7 @@
 - إِنْ زُرْتَنِي زُرْتُكَ: the fā' may not enter (past without قَدْ). إِنْ تَحْتَرِمْنِي أَحْتَرِمْكَ: both ways (affirmative present). إِنْ تَشْتِمْنِي فَلَا أَضْرِبُكَ: both ways (present negated by لَا). ﴿إِنْ يَسْرِقْ فَقَدْ سَرَقَ أَخٌ لَهُ مِنْ قَبْلُ﴾: a must (past with قَدْ). ﴿فَلَنْ يُقْبَلَ مِنْهُ﴾: a must (present negated by لَنْ). إِنْ تَذْهَبْ فَهَلْ يَبْقَى أَحَدٌ هُنَا؟: a must (a question). ^[Bu p.148, exercise 3 (أ، ب، ج، د، و، ط); the ruling on each is not given in the book.]
 
 ## Common confusions
-- **Past verbs hide the work.** A built past verb shows no sign of jazm; the word of requital works in the wording only on a present verb.
+- **Past verbs hide the work.** An indeclinable past verb shows no sign of jazm; the conditional word works in the wording only on a present verb.
 - **The fā' and the past verb.** A past result takes the fā' only with قَدْ.
 - **لَا against the other negatives.** A result negated by لَا allows both ways; one negated by لَنْ or مَا needs the fā'.
 - **The understood إِنْ is a cause.** It is only understood when the first sentence can be the cause of the second (تَعَلَّمْ تَنْجُ, not لَا تَكْفُرْ تَدْخُلُ النَّارَ).
@@ -68,9 +68,9 @@
 
 ## Check yourself
 :::question
-When is jazm a must in both the condition and the result, and when does the word of requital show no work in the wording? Give an example of each. ^[Bu p.147, questions 4 and 5]
+When is jazm a must in both the condition and the result, and when does the conditional word show no work in the wording? Give an example of each. ^[Bu p.147, questions 4 and 5]
 
-Jazm is a must in both when both are present verbs (إِنْ تُكْرِمْنِي أُكْرِمْكَ). The word shows no work in the wording when both are past verbs, because they are built (إِنْ ضَرَبْتَ ضَرَبْتُ).
+Jazm is a must in both when both are present verbs (إِنْ تُكْرِمْنِي أُكْرِمْكَ). The word shows no work in the wording when both are past verbs, because they are indeclinable (إِنْ ضَرَبْتَ ضَرَبْتُ).
 :::
 
 :::question

@@ -15,7 +15,7 @@
 | العَلَمِيَّة | al-ʿalamiyyah | being a proper name |
 | الأَلِف المَقْصُورَة | al-alif al-maqṣūrah | the short feminine alif (ـى) |
 | الأَلِف المَمْدُودَة | al-alif al-mamdūdah | the long feminine alif (ـاء) |
-| الاسْم المُتَمَكِّن | al-ism al-mutamakkin | the firmly established noun (another name for the variable noun) |
+| الاسْم المُتَمَكِّن | al-ism al-mutamakkin | the fully declinable noun (another name for the declinable noun) |
 | التَّنْوِين | at-tanwīn | nunation |
 | الجَرّ | al-jarr | the genitive case (kasrah ending) |
 
@@ -33,15 +33,15 @@
 **أَمَّا المَعْرِفَةُ:** فَلَا يُعْتَبَرُ فِي مَنْعِ الصَّرْفِ بِهَا إِلَّا العَلَمِيَّةُ، فَتَجْتَمِعُ مَعَ غَيْرِ الوَصْفِ.
 
 ## Explanation
-**The two kinds.** The variable noun (الاسْم المُعْرَب) is of two kinds. The **مُنْصَرِف** is a noun that has fewer than two of the nine causes, or one cause that stands in for two. It is also called المُتَمَكِّن, and it takes all three vowels together with tanwīn. The **غَيْر مُنْصَرِف** has two of the nine causes, or one that stands in for two; it takes no kasrah and no tanwīn, and in the place of jarr it always ends with a fatḥah.
+**The two kinds.** The declinable noun (الاسْم المُعْرَب) is of two kinds. The **مُنْصَرِف** is a noun that has fewer than two of the nine causes, or one cause that stands in for two. It is also called المُتَمَكِّن, and it takes all three vowels together with tanwīn. The **غَيْر مُنْصَرِف** has two of the nine causes, or one that stands in for two; it takes no kasrah and no tanwīn, and in the place of jarr it always ends with a fatḥah.
 
 **The nine causes.** They are العَدْل، الوَصْف، التَّأْنِيث، المَعْرِفَة، العُجْمَة، الجَمْع، التَّرْكِيب، الأَلِف وَالنُّون الزَّائِدَتَان and وَزْن الفِعْل. This lesson covers the first four; the rest follow in the next lesson.
 
-**العَدْل.** This is a change of the word from its original form to another form, whether the change is actual (تَحْقِيق) or only understood (تَقْدِير). It never combines with the verb's weight. It does combine with proper-nameness (عُمَر، زُفَر) and with the adjective (ثُلَاث، مَثْلَث، أُخَر، جُمَع).
+**العَدْل.** This is a change of the word from its original form to another form, whether the change is actual (تَحْقِيق) or only understood (تَقْدِير). It never combines with the verbal pattern. It does combine with proper-nameness (عُمَر، زُفَر) and with the adjective (ثُلَاث، مَثْلَث، أُخَر، جُمَع).
 
-**الوَصْف.** It never combines with proper-nameness. The condition is that the word be an adjective from the start, in its original placing. So أَسْوَد and أَرْقَم stay diptote even when they become names for a snake, because the adjective is original in them. By contrast, أَرْبَع in "مَرَرْتُ بِنِسْوَةٍ أَرْبَعٍ" is a triptote, although it is an adjective and has the verb's weight, because the adjective is not original in it.
+**الوَصْف.** It never combines with proper-nameness. The condition is that the word be an adjective from the start, in its original placing. So أَسْوَد and أَرْقَم stay diptote even when they become names for a snake, because the adjective is original in them. By contrast, أَرْبَع in "مَرَرْتُ بِنِسْوَةٍ أَرْبَعٍ" is a triptote, although it is an adjective and has the verbal pattern, because the adjective is not original in it.
 
-**التَّأْنِيث.** There are three forms. The feminine with the tā (طَلْحَة) blocks ṣarf only if the word is a proper name, and so does the understood feminine (زَيْنَب). An understood feminine that is triliteral, with a silent middle letter and not foreign (هِنْد), may be given ṣarf or not, for lightness and because the two causes are present. Otherwise it must be blocked (زَيْنَب، سَقَر، مَاه، جُور). With the short alif (حُبْلَى) or the long alif (حَمْرَاء), ṣarf is always blocked, because that alif stands in for two causes: femininity and its permanence.
+**التَّأْنِيث.** There are three forms. The feminine with the tā (طَلْحَة) blocks ṣarf only if the word is a proper name, and so does the understood feminine (زَيْنَب). An understood feminine that is triliteral, with a vowelless middle letter and not foreign (هِنْد), may be given ṣarf or not, for lightness and because the two causes are present. Otherwise it must be blocked (زَيْنَب، سَقَر، مَاه، جُور). With the short alif (حُبْلَى) or the long alif (حَمْرَاء), ṣarf is always blocked, because that alif stands in for two causes: femininity and its permanence.
 
 **المَعْرِفَة.** For blocking ṣarf, only proper-nameness counts here, and it can combine with any cause other than the adjective.
 
@@ -53,7 +53,7 @@
 - طَلْحَةُ: feminine by the tā and a proper name. زَيْنَبُ: understood feminine and a proper name, and it must be blocked. هِنْدٌ: may be given ṣarf or not. ^[HN p.18-19.]
 - البَيْدَاءُ خَضْرَاءُ وَحَمْرَاءُ: the three end in the long alif, so all three are diptote. ^[Bu p.22, exercise 1(أ); iʿrāb not given in the book.]
 - فَرِحَتْ بُشْرَى بِنَجَاحِهَا: بُشْرَى ends in the short alif, so ṣarf is always blocked. ^[Bu p.22, exercise 1(هـ); iʿrāb not given in the book.]
-- خَرَجَتْ هِنْدٌ مِنَ المَزْرَعَةِ: هِنْد is a triliteral feminine proper name with a silent middle letter, so ṣarf is allowed or not. ^[Bu p.22, exercise 1(و); iʿrāb not given in the book.]
+- خَرَجَتْ هِنْدٌ مِنَ المَزْرَعَةِ: هِنْد is a triliteral feminine proper name with a vowelless middle letter, so ṣarf is allowed or not. ^[Bu p.22, exercise 1(و); iʿrāb not given in the book.]
 ## Common confusions
 - **"Two causes" is not "any two".** The book states conditions for each cause (a proper name, being original, etc.), and one cause alone, the feminine alif, stands for two.
 - **Adjective and proper-nameness never meet.** المَعْرِفَة combines with causes other than the adjective, and the adjective never with proper-nameness; so أَسْوَد, though used as a name, stays blocked because the adjective is original in it.
@@ -63,15 +63,15 @@
 ## From the ḥāshiyah
 - **"مُنْصَرِف".** The word is derived from الصَّرْف; "أَوْ وَاحِد" is joined to "سَبَبَان". ^[Ḥ p.22, note 2 on that page.]
 - **"مِنَ الأَسْبَابِ التِّسْعَةِ".** The note reads "يَقُومُ" as describing "وَاحِد" and "مِنَ الأَسْبَاب" as explaining it; it adds that "مِنْ" may be causal or both. ^[Ḥ p.22, note 4.]
-- **"أَمَّا العَدْل".** "أَمَّا" marks the detailing of an earlier general statement; العَدْل comes first because it blocks ṣarf even without the extra condition. ^[Ḥ p.23, note 4.]
-- **"وَإِلَّا يَجِب".** If the understood feminine is not a triliteral with a silent middle, it must be blocked; the note gives for each example its two causes, and says the triliteral condition is what lets هِنْد go either way. ^[Ḥ p.25, entry on "وَإِلَّا يَجِب".]
+- **"أَمَّا العَدْل".** "أَمَّا" marks the detailing of an earlier general statement; العَدْل comes first because it blocks ṣarf even without the additional condition. ^[Ḥ p.23, note 4.]
+- **"وَإِلَّا يَجِب".** If the understood feminine is not a triliteral with a vowelless middle, it must be blocked; the note gives for each example its two causes, and says the triliteral condition is what lets هِنْد go either way. ^[Ḥ p.25, entry on "وَإِلَّا يَجِب".]
 
 ## Khulāṣah
 الاسْمُ المُعْرَبُ عَلَى نَوْعَيْنِ: ١- مُنْصَرِفٌ: وَهُوَ مَا لَيْسَ فِيهِ سَبَبَانِ مِنْ أَسْبَابِ مَنْعِ الصَّرْفِ التِّسْعَةِ أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَهُمَا، وَتَدْخُلُهُ الحَرَكَاتُ الثَّلَاثُ وَالتَّنْوِينُ. ٢- غَيْرُ مُنْصَرِفٍ: وَهُوَ الَّذِي اجْتَمَعَ فِيهِ سَبَبَانِ مِنَ الأَسْبَابِ التِّسْعَةِ، أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَ السَّبَبَيْنِ، وَلَا تَدْخُلُهُ الكَسْرَةُ وَلَا التَّنْوِينُ. ^[No khulāṣah is printed in this dars; this one is from Bu p.25 (next dars).]
 
 ## Check yourself
 :::question
-Why is أَرْبَعٍ in "مَرَرْتُ بِنِسْوَةٍ أَرْبَعٍ" a triptote though it is an adjective with a verb's weight?
+Why is أَرْبَعٍ in "مَرَرْتُ بِنِسْوَةٍ أَرْبَعٍ" a triptote though it is an adjective with a verbal pattern?
 
 Because the adjective is not original in it (لِعَدَمِ الأَصَالَةِ فِي الوَصْفِيَّةِ), unlike أَسْوَد and أَرْقَم.
 :::

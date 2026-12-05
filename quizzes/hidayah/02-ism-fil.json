@@ -83,7 +83,7 @@
   {
    "type": "short",
    "q": "State the marks of the verb with an example for each.",
-   "model_answer": "قَدْ ضَرَبَ؛ سَيَضْرِبُ؛ سَوْفَ يَضْرِبُ؛ لَمْ يَضْرِبْ (the jazm); conjugation into past/present; command and prohibition; overt nominative pronoun ضَرَبْتُ; silent tā ضَرَبَتْ; nūn of emphasis اِضْرِبَنَّ.",
+   "model_answer": "قَدْ ضَرَبَ؛ سَيَضْرِبُ؛ سَوْفَ يَضْرِبُ؛ لَمْ يَضْرِبْ (the jazm); conjugation into past/present; command and prohibition; overt nominative pronoun ضَرَبْتُ; vowelless tā ضَرَبَتْ; nūn of emphasis اِضْرِبَنَّ.",
    "explanation": "The marks are listed in the matn.",
    "ref": "Bu p.9, question 4; HN p.9"
   },
@@ -117,7 +117,7 @@
    "choices": [
     "Kasrah (jarr) and tanwīn",
     "قَدْ before it",
-    "The silent tā",
+    "The vowelless tā",
     "The nūn of emphasis"
    ],
    "answer": 0,
@@ -127,7 +127,7 @@
   {
    "type": "short",
    "q": "Why is the verb called فِعْل?",
-   "model_answer": "After its source, the مَصْدَر, because the مَصْدَر is in reality the doer's act.",
+   "model_answer": "After its source, the مَصْدَر, because the مَصْدَر is in reality the agent's act.",
    "explanation": "The matn states this.",
    "ref": "HN p.10; Bu p.9"
   },

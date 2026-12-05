@@ -51,7 +51,7 @@
   {
    "type": "mcq",
    "q": "In صَارَ العَجِينُ خُبْزًا, what is العَجِينُ?",
-   "choices": ["The khabar of صَارَ, in naṣb", "The ism of صَارَ, in rafʿ", "The doer of an active verb in naṣb", "The ism of إِنَّ"],
+   "choices": ["The khabar of صَارَ, in naṣb", "The ism of صَارَ, in rafʿ", "The agent of an active verb in naṣb", "The ism of إِنَّ"],
    "answer": 1,
    "explanation": "صَارَ is one of the sisters of كَانَ: its ism is in rafʿ and its khabar (خُبْزًا) in naṣb. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 1)"
@@ -73,9 +73,9 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 10): the mubtadaʾ and khabar are in rafʿ because of an abstract operator, the ibtidāʾ.",
+   "q": "Review (lesson 10): the mubtadaʾ and khabar are in rafʿ because of an abstract governing factor, the ibtidāʾ.",
    "answer": true,
-   "explanation": "Before إِنَّ or كَانَ enter, the operator is the abstract ibtidāʾ.",
+   "explanation": "Before إِنَّ or كَانَ enter, the governing factor is the abstract ibtidāʾ.",
    "ref": "Bu p.37; Ḥ p.40"
   },
   {

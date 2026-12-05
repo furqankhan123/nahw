@@ -6,7 +6,7 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | نُون التَّأْكِيد | nūn at-taʾkīd | the emphatic nūn: a nūn set to emphasize the command and the present verb that has a request in it |
-| النُّون الخَفِيفَة | an-nūn al-khafīfah | the light nūn: it is always silent (اضْرِبَنْ) |
+| النُّون الخَفِيفَة | an-nūn al-khafīfah | the light nūn: it is always vowelless (اضْرِبَنْ) |
 | النُّون الثَّقِيلَة | an-nūn ath-thaqīlah | the heavy nūn: it has a shaddah; it takes a fatḥah, or a kasrah when an alif comes before it (اضْرِبَنَّ، اضْرِبَانِّ) |
 | الطَّلَب | aṭ-ṭalab | the request: the sense of asking that is in the command, the prohibition, the question, the wish and the offer |
 | الأَمْر | al-amr | the command |
@@ -16,7 +16,7 @@
 | المُضَارِع | al-muḍāriʿ | the present/future imperfect verb |
 | القَسَم | al-qasam | the oath |
 | جَوَاب القَسَم | jawāb al-qasam | the answer to the oath: the sentence sworn to, also called المُقْسَم عَلَيْهَا |
-| التِقَاء السَّاكِنَيْنِ | iltiqāʾ as-sākinayn | the meeting of two silent letters |
+| التِقَاء السَّاكِنَيْنِ | iltiqāʾ as-sākinayn | the meeting of two vowelless letters |
 
 ## Matn
 **فِي نُونِ التَّأْكِيدِ:** هِيَ وُضِعَتْ لِتَأْكِيدِ الأَمْرِ وَالمُضَارِعِ إِذَا كَانَ فِيهِ طَلَبٌ بِإِزَاءِ «قَدْ» لِتَأْكِيدِ المَاضِي، وَهِيَ عَلَى ضَرْبَيْنِ: خَفِيفَةٌ، أَيْ سَاكِنَةٌ أَبَدًا، نَحْوُ: «اضْرِبَنْ»،^[The Bu image prints a single light example, «اضربُنْ», with a small mark above the ب that cannot be told for a fatḥah or a ḍammah; the Bu digest lists three light examples that the image does not show, and the matn digest has «اضرِبَنْ». «اضْرِبَنْ» is written by grammar (a single masculine). The heavy examples are three on the image, as written.] وَثَقِيلَةٌ، أَيْ مُشَدَّدَةٌ، وَهِيَ مَفْتُوحَةٌ أَبَدًا إِنْ لَمْ يَكُنْ قَبْلَهَا أَلِفٌ، نَحْوُ: «اضْرِبَنَّ» وَ«اضْرِبُنَّ» وَ«اضْرِبِنَّ»، وَإِلَّا فَمَكْسُورَةٌ، نَحْوُ: «اضْرِبَانِّ» وَ«اضْرِبْنَانِّ». وَتَدْخُلُ (مُطْلَقًا)^[«مُطْلَقًا» is in brackets on the image; the matn digest lacks it.] فِي الأَمْرِ وَالنَّهْيِ وَالاسْتِفْهَامِ وَالتَّمَنِّي وَالعَرْضِ جَوَازًا؛ لِأَنَّ فِي كُلٍّ مِنْهَا طَلَبًا، نَحْوُ: «اضْرِبَنَّ» وَ«لَا تَضْرِبَنَّ» وَ«هَلْ تَضْرِبَنَّ» وَ«لَيْتَكَ تَضْرِبَنَّ» وَ«أَلَا تَنْزِلَنَّ بِنَا فَتُصِيبَ خَيْرًا». وَقَدْ تَدْخُلُ فِي القَسَمِ وُجُوبًا؛ لِوُقُوعِهِ عَلَى مَا يَكُونُ مَطْلُوبًا لِلْمُتَكَلِّمِ غَالِبًا، فَأَرَادُوا أَنْ لَا يَكُونَ آخِرُ القَسَمِ خَالِيًا عَنْ مَعْنَى التَّأْكِيدِ، كَمَا لَا يَخْلُو أَوَّلُهُ مِنْهُ، نَحْوُ: «وَاللهِ لَأَفْعَلَنَّ كَذَا». وَاعْلَمْ: أَنَّهُ يَجِبُ ضَمُّ مَا قَبْلَهَا فِي جَمْعِ المُذَكَّرِ، نَحْوُ: «اضْرِبُنَّ»؛ لِيَدُلَّ عَلَى الوَاوِ المَحْذُوفَةِ، وَكَسْرُ مَا قَبْلَهَا فِي المُخَاطَبَةِ، نَحْوُ: «اضْرِبِنَّ»؛ لِيَدُلَّ عَلَى اليَاءِ المَحْذُوفَةِ، وَفَتْحُ مَا قَبْلَهَا فِي مَا عَدَاهُمَا. أَمَّا فِي المُفْرَدِ؛ فَلِأَنَّهُ لَوْ ضُمَّ، لَالْتَبَسَ بِجَمْعِ المُذَكَّرِ، وَلَوْ كُسِرَ، لَالْتَبَسَ بِالمُخَاطَبَةِ. وَأَمَّا فِي المُثَنَّى وَجَمْعِ المُؤَنَّثِ فَلِأَنَّ مَا قَبْلَهَا أَلِفٌ، نَحْوُ: «اضْرِبَانِّ» وَ«اضْرِبْنَانِّ». وَزِيدَتِ الأَلِفُ قَبْلَ النُّونِ فِي جَمْعِ المُؤَنَّثِ؛ لِكَرَاهَةِ اجْتِمَاعِ ثَلَاثِ نُونَاتٍ: نُونِ الضَّمِيرِ وَنُونَيِ التَّأْكِيدِ. وَنُونُ الخَفِيفَةِ^[The image prints «وَنُونُ الخَفِيفَةِ» without the article before the nūn; the matn digest has «وَالنُّونُ الخَفِيفَةُ». The image is followed.] لَا تَدْخُلُ فِي التَّثْنِيَةِ أَصْلًا، وَلَا فِي جَمْعِ المُؤَنَّثِ؛ لِأَنَّهُ لَوْ حُرِّكَتِ النُّونُ، لَمْ تَبْقَ خَفِيفَةً، فَلَمْ تَكُنْ عَلَى الأَصْلِ، وَإِنْ أَبْقَيْتَهَا سَاكِنَةً، يَلْزَمُ التِقَاءُ السَّاكِنَيْنِ عَلَى غَيْرِ حَدِّهِ، وَهُوَ غَيْرُ حَسَنٍ.^[Bu p.215-216. The stem of exercise 1 is printed «اسْتَخْرِجِ الأَسْمَاءَ المُؤَكَّدَةَ» (the digest silently has «الأَفْعَالَ»), apparently a slip for the verbs. In exercise 2 the last two verbs are printed «انظم، بيعوا»; the first has a small mark under the alif, taken as the kasrah of the connecting hamzah, and they are written by grammar as انْظِمْ and بِيعُوا. The exercise sentences are printed without vowels.]
@@ -24,7 +24,7 @@
 ## Explanation
 **What it is for.** The emphatic nūn is set to emphasize the command and the present verb when it carries a request, in the same way as قَدْ is set to emphasize the past verb (lesson 53). The ḥāshiyah makes the same point (see below).
 
-**Its two forms.** The light nūn is always silent: اضْرِبَنْ. The heavy nūn has a shaddah. It always takes a fatḥah when no alif comes before it: اضْرِبَنَّ، اضْرِبُنَّ، اضْرِبِنَّ. It takes a kasrah when an alif comes before it: اضْرِبَانِّ، اضْرِبْنَانِّ.
+**Its two forms.** The light nūn is always vowelless: اضْرِبَنْ. The heavy nūn has a shaddah. It always takes a fatḥah when no alif comes before it: اضْرِبَنَّ، اضْرِبُنَّ، اضْرِبِنَّ. It takes a kasrah when an alif comes before it: اضْرِبَانِّ، اضْرِبْنَانِّ.
 
 **Where it enters.** It may enter the command, the prohibition, the question, the wish and the offer, because each has a request in it: اضْرِبَنَّ، لَا تَضْرِبَنَّ، هَلْ تَضْرِبَنَّ، لَيْتَكَ تَضْرِبَنَّ، أَلَا تَنْزِلَنَّ بِنَا فَتُصِيبَ خَيْرًا. In these it is allowed, not required. In an oath it enters by necessity: «وَاللهِ لَأَفْعَلَنَّ كَذَا». The reason given is that an oath is usually made on what the speaker wants, and they did not want the end of the oath to be empty of emphasis, as its start is not.
 
@@ -32,7 +32,7 @@
 
 **The alif in the feminine plural.** The alif is added before the nūn in the feminine plural to avoid three nūns coming together: the nūn of the pronoun and the two emphatic nūns.
 
-**The light nūn.** It does not enter the dual at all, nor the feminine plural. If the nūn were moved it would no longer be light and would not stay in its original form; if it were left silent, two silent letters would meet in a way that is not good.
+**The light nūn.** It does not enter the dual at all, nor the feminine plural. If the nūn were moved it would no longer be light and would not stay in its original form; if it were left vowelless, two vowelless letters would meet in a way that is not good.
 
 **The end of the matn.** This lesson completes the matn of Hidāyat al-Naḥw. Bu ends on printed p.218 with the words «تَمَّتْ بِمَنِّهِ تَعَالَى» (completed by His grace), and the digest of the HN text records the closing words «تمت بالخير» on HN p.132.
 
@@ -53,15 +53,15 @@
 ## Common confusions
 - **The nūn is for the command and the present verb, not for the past.** The matn sets it opposite قَدْ, which emphasizes the past.
 - **Allowed in five places, required in one.** The five are the command, the prohibition, the question, the wish and the offer; the oath requires it.
-- **Light and heavy are not two meanings.** The light is silent; the heavy has a shaddah. The ḥāshiyah says the light is named first because it is part of the heavy. ^[Ḥ p.154, note 1.]
+- **Light and heavy are not two meanings.** The light is vowelless; the heavy has a shaddah. The ḥāshiyah says the light is named first because it is part of the heavy. ^[Ḥ p.154, note 1.]
 - **The vowel before the nūn follows the form of the verb.** ḍammah for the masculine plural, kasrah for the addressed feminine, fatḥah for the rest.
-- **The light nūn never enters the dual or the feminine plural.** Its movement would make it heavy; leaving it silent would bring two silent letters together.
+- **The light nūn never enters the dual or the feminine plural.** Its vowel would make it heavy; leaving it vowelless would bring two vowelless letters together.
 
 ## From the ḥāshiyah
 - **«بِإِزَاءِ قَدْ».** The note says it means in the same way as قَدْ, which is set to emphasize the past; this nūn is set to emphasize the present on condition that it carries the sense of a request. ^[Ḥ p.153, note 7.]
-- **Why the light is named first.** The note says it is named first because it is a part of the heavy, and its sense is a part of the heavy's sense; it is silent because it is built, and silence is the original state of a built letter. ^[Ḥ p.154, note 1.]
+- **Why the light is named first.** The note says it is named first because it is a part of the heavy, and its sense is a part of the heavy's sense; it is vowelless because it is indeclinable, and sukūn is the original state of an indeclinable letter. ^[Ḥ p.154, note 1.]
 - **The request in each place.** The note says the sense of request is in each of them, so it suits emphasis: directly in the command and the prohibition, and in the wish and the offer because they stand like the command. ^[Ḥ p.154, note 2; the digest marks the opening wording and the last clause as partly read.]
-- **The light nūn and the dual.** The note says that if the nūn were moved it would not stay light and would not keep its original form, and that if it were left silent two silent letters, the alif and the nūn, would meet in a way that is not good; it adds that the light nūn is not used with the dual or the feminine plural at all. ^[Ḥ p.156, note 2.]
+- **The light nūn and the dual.** The note says that if the nūn were given a vowel it would not stay light and would not keep its original form, and that if it were left vowelless two vowelless letters, the alif and the nūn, would meet in a way that is not good; it adds that the light nūn is not used with the dual or the feminine plural at all. ^[Ḥ p.156, note 2.]
 
 ## Khulāṣah
 نُونُ التَّأْكِيدِ: نُونٌ يُؤْتَى بِهَا لِتَأْكِيدِ الأَمْرِ، وَالمُضَارِعِ إِذَا كَانَ فِيهِ مَعْنَى الأَمْرِ^[The khulāṣah says «مَعْنَى الأَمْرِ» (a sense of command) where the matn says «طَلَبٌ» (a request).]. نُونُ التَّأْكِيدِ عَلَى قِسْمَيْنِ: ١- خَفِيفَةٌ سَاكِنَةٌ. ٢- ثَقِيلَةٌ مُشَدَّدَةٌ. وَيَجُوزُ دُخُولُهُمَا عَلَى الأَمْرِ، وَالنَّهْيِ، وَالِاسْتِفْهَامِ، وَالتَّمَنِّي، وَالعَرْضِ. وَتَدْخُلُ نُونُ التَّأْكِيدِ عَلَى جُمْلَةِ القَسَمِ لِلدَّلَالَةِ عَلَى تَأْكِيدِ طَلَبِ الفِعْلِ. وَيَجِبُ أَنْ تَكُونَ حَرَكَةُ مَا قَبْلَهَا عَلَى مَا يَأْتِي: ١- الضَّمُّ فِي الجَمْعِ المُذَكَّرِ. ٢- الكَسْرُ فِي المُؤَنَّثَةِ المُخَاطَبَةِ. ٣- الفَتْحُ فِيمَا عَدَاهُمَا. وَلَا تَدْخُلُ نُونُ التَّأْكِيدِ الخَفِيفَةُ عَلَى التَّثْنِيَةِ وَالجَمْعِ المُؤَنَّثِ أَصْلًا. ^[Bu p.216-217.]
@@ -76,7 +76,7 @@ A ḍammah in the masculine plural, to point to the dropped wāw; a kasrah in th
 :::question
 Why does the light nūn not enter the dual and the feminine plural? ^[Bu p.217, question 8]
 
-If the nūn were moved it would no longer be light and would not keep its original form; if it were left silent, two silent letters (the alif and the nūn) would meet in a way that is not good.
+If the nūn were moved it would no longer be light and would not keep its original form; if it were left vowelless, two vowelless letters (the alif and the nūn) would meet in a way that is not good.
 :::
 
 ## Sources

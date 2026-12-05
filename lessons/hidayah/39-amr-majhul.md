@@ -6,11 +6,11 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | الأَمْر | al-amr | the command |
-| هَمْزَة الوَصْل | hamzat al-waṣl | the connecting hamzah: a hamzah put at the start of the command when the letter after the prefix is silent |
-| المَبْنِيّ عَلَى عَلَامَةِ الجَزْمِ | al-mabnī ʿalā ʿalāmat al-jazm | built on the sign of jazm: the command ends with a sukūn or with the dropping of the last letter or of the nūn |
+| هَمْزَة الوَصْل | hamzat al-waṣl | the connecting hamzah: a hamzah put at the start of the command when the letter after the prefix is vowelless |
+| المَبْنِيّ عَلَى عَلَامَةِ الجَزْمِ | al-mabnī ʿalā ʿalāmat al-jazm | fixed on the sign of jazm: the command ends with a sukūn or with the dropping of the last letter or of the nūn |
 | الفِعْل المَجْهُول | al-fiʿl al-majhūl | the passive verb |
-| فِعْل مَا لَمْ يُسَمَّ فَاعِلُهُ | fiʿl mā lam yusamma fāʿiluhu | the book's full name for the passive verb: the verb whose doer is not named |
-| نَائِب الفَاعِل | nāʾib al-fāʿil | the deputy of the doer: an object whose doer is deleted and which stands in its place |
+| فِعْل مَا لَمْ يُسَمَّ فَاعِلُهُ | fiʿl mā lam yusamma fāʿiluhu | the book's full name for the passive verb: the verb whose agent is not named |
+| نَائِب الفَاعِل | nāʾib al-fāʿil | the subject of the passive verb (nāʾib al-fāʿil): an object whose agent is deleted and which stands in its place |
 | المُضَارِع | al-muḍāriʿ | the present/future imperfect verb |
 | الأَجْوَف | al-ajwaf | the hollow verb: a verb whose middle letter is weak (قَالَ، بَاعَ) |
 | الإِشْمَام | al-ishmām | a faint mixed sound in the passive of the hollow verb (قُيلَ، بُيعَ) |
@@ -26,11 +26,11 @@
 وَفِي الأَجْوَفِ: مَاضِيهِ مَكْسُورَةُ الفَاءِ، نَحْوُ: «قِيلَ» وَ«بِيعَ»، وَبِالإِشْمَامِ، نَحْوُ: «قُيلَ» وَ«بُيعَ»، وَبِالوَاوِ، نَحْوُ: «قُولَ» وَ«بُوعَ»، وَكَذَلِكَ بَابُ «اُخْتِيرَ» وَ«اُنْقِيدَ» دُونَ «اُسْتُخِيرَ» وَ«أُقِيمَ» لِفَقْدِ «فُعِلَ» فِيهِمَا ^[The image reads «دُونَ» where the Bu digest has «و», and «اُخْتِيرَ، اُنْقِيدَ» where it has «أُخيِرَ، انُقيِدَ»; the sense is the same as the ḥāshiyah note. «قِيلَ وَبِيعَ» and «قُولَ وَبُوعَ» are as printed; the ishmām pair carries marks that cannot be separated in the image, so «قُيلَ وَبُيعَ» is written as the HN and ḥāshiyah digests have it.]. وَفِي مُضَارِعِهِ تُقْلَبُ العَيْنُ أَلِفًا، نَحْوُ: «يُقَالُ» وَ«يُبَاعُ» كَمَا عَرَفْتَ فِي التَّصْرِيفِ مُسْتَقْصًى. ^[Bu p.149-150. In the exercises the image prints «استستم» (probably «استسلم») in exercise 2 and «يُنَبَّؤُا» in 5(هـ), and neither is used; the labels of exercise 3 are small but the sentences are clear.]
 
 ## Explanation
-**The command.** The command is a form by which an action is asked of an addressed doer. To make it, drop the letter of the present from the present verb and look at what follows. If the next letter is silent, add a connecting hamzah (هَمْزَة الوَصْل): with ḍammah if the third letter has ḍammah (يَنْصُرُ gives اُنْصُرْ), and with kasrah if it has fatḥah or kasrah (يَعْلَمُ gives اِعْلَمْ, يَضْرِبُ gives اِضْرِبْ, يَسْتَخْرِجُ gives اِسْتَخْرِجْ). If the next letter moves, no hamzah is needed (عِدْ and حَاسِبْ). The matn adds that the command of the إِفْعَال pattern belongs to the second case, that of the moving letter. ^[The matn says «مِنَ القِسْمِ الثَّانِي»; reading it as the case of the moving letter is not spelled out in the book.] The khulāṣah puts the same rule differently: the hamzah has kasrah, except when the middle letter of the verb in the present has ḍammah, and then it takes ḍammah. ^[Bu p.150.]
+**The command.** The command is a form by which an action is asked of an addressed agent. To make it, drop the letter of the present from the present verb and look at what follows. If the next letter is vowelless, add a connecting hamzah (هَمْزَة الوَصْل): with ḍammah if the third letter has ḍammah (يَنْصُرُ gives اُنْصُرْ), and with kasrah if it has fatḥah or kasrah (يَعْلَمُ gives اِعْلَمْ, يَضْرِبُ gives اِضْرِبْ, يَسْتَخْرِجُ gives اِسْتَخْرِجْ). If the next letter moves, no hamzah is needed (عِدْ and حَاسِبْ). The matn adds that the command of the إِفْعَال pattern belongs to the second case, that of the moving letter. ^[The matn says «مِنَ القِسْمِ الثَّانِي»; reading it as the case of the moving letter is not spelled out in the book.] The khulāṣah puts the same rule differently: the hamzah has kasrah, except when the middle letter of the verb in the present has ḍammah, and then it takes ḍammah. ^[Bu p.150.]
 
-**Its building.** The command is built on the sign of jazm: a sukūn (اِضْرِبْ), the dropping of the last letter (اِغْزُ، اِرْمِ، اِسْعَ), or the dropping of the nūn (اِضْرِبَا، اِضْرِبُوا، اِضْرِبِي).
+**Its indeclinability.** The command is fixed on the sign of jazm: a sukūn (اِضْرِبْ), the dropping of the last letter (اِغْزُ، اِرْمِ، اِسْعَ), or the dropping of the nūn (اِضْرِبَا، اِضْرِبُوا، اِضْرِبِي).
 
-**The passive verb.** The passive verb is a verb whose doer is deleted and whose object is put in its place, and it is made only from the transitive verb. In the past, the sign changes with the shape of the verb:
+**The passive verb.** The passive verb is a verb whose agent is deleted and whose object is put in its place, and it is made only from the transitive verb. In the past, the sign changes with the shape of the verb:
 - for a verb with no hamzat al-waṣl and no added tāʾ, the first letter takes ḍammah and the letter before the last takes kasrah (ضُرِبَ، دُحْرِجَ، أُكْرِمَ);
 - for a verb that begins with an added tāʾ, the first and second letters take ḍammah, and the letter before the last takes kasrah (تُفُضِّلَ، تُضُورِبَ);
 - for a verb that begins with a hamzat al-waṣl, the first and third letters take ḍammah, and the letter before the last takes kasrah (اُسْتُخْرِجَ، اُقْتُدِرَ), with the hamzah following the ḍammah.
@@ -40,14 +40,14 @@ In the present, the letter of the present takes ḍammah and the letter before t
 **The hollow verb.** The past passive of the hollow verb takes kasrah on its first letter (قِيلَ، بِيعَ), or the ishmām (قُيلَ، بُيعَ), or a wāw (قُولَ، بُوعَ). The pattern اُخْتِيرَ، اُنْقِيدَ follows the same rule, but not اُسْتُخِيرَ and أُقِيمَ, because the form فُعِلَ is missing in them. In the present, the middle letter turns into an alif (يُقَالُ، يُبَاعُ).
 
 ## Worked examples
-- «اُنْصُرْ»: after the prefix the letter is silent and the third letter has ḍammah, so the hamzah has ḍammah. ^[Bu p.149.]
+- «اُنْصُرْ»: after the prefix the letter is vowelless and the third letter has ḍammah, so the hamzah has ḍammah. ^[Bu p.149.]
 - «اِعْلَمْ، اِضْرِبْ، اِسْتَخْرِجْ»: the third letter has fatḥah or kasrah, so the hamzah has kasrah. ^[Bu p.149.]
 - «عِدْ» and «حَاسِبْ»: the letter after the prefix moves, so there is no hamzah. ^[Bu p.149.]
-- «اِغْزُ، اِرْمِ، اِسْعَ»: built on the dropping of the last letter. ^[Bu p.149.]
+- «اِغْزُ، اِرْمِ، اِسْعَ»: fixed on the dropping of the last letter. ^[Bu p.149.]
 - «ضُرِبَ، دُحْرِجَ، أُكْرِمَ» and «تُفُضِّلَ، تُضُورِبَ» and «اُسْتُخْرِجَ، اُقْتُدِرَ»: the three shapes of the past passive. ^[Bu p.149.]
 - اِعْمَلْ (from يَعْمَلُ, fatḥah, so kasrah); اُكْتُبْ (from يَكْتُبُ, ḍammah, so ḍammah) and اِقْرَأْ; أَحْسِنْ (from the pattern الإِفْعَال) and تَوَاضَعْ (the letter after the prefix moves, so no hamzah); أَيِّدْ; اُنْصُرْ. ^[Bu p.152, exercise 1 (أ-هـ); the analysis is not given in the book.]
 - نَهَضَ gives اِنْهَضْ, غَزَا gives اُغْزُ, صَافَحَ gives صَافِحْ. ^[Bu p.152, exercise 2, by the rule; the answers are not given in the book.]
-- اُسْتُجِيبَتْ دَعْوَتُهُ is a past passive of a verb that begins with a hamzat al-waṣl; «دَعْوَتُهُ» is the deputy of the doer in rafʿ. يُنْظَرُ غَدًا فِي الأَمْرِ is a present passive, with fatḥah before the last letter. ﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ﴾ has «أُمِرُوا», a past passive. ^[Bu p.152, exercise 3 (هـ، و، ز); iʿrāb not given in the book.]
+- اُسْتُجِيبَتْ دَعْوَتُهُ is a past passive of a verb that begins with a hamzat al-waṣl; «دَعْوَتُهُ» is the subject of the passive verb (nāʾib al-fāʿil) in rafʿ. يُنْظَرُ غَدًا فِي الأَمْرِ is a present passive, with fatḥah before the last letter. ﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ﴾ has «أُمِرُوا», a past passive. ^[Bu p.152, exercise 3 (هـ، و، ز); iʿrāb not given in the book.]
 - دَعَا gives دُعِيَ, قَبِلَ gives قُبِلَ, بَاعَ gives بِيعَ (or بُيعَ، بُوعَ). ^[Bu p.152, exercise 4, by the rule; the answers are not given in the book.]
 
 ## Common confusions
@@ -70,7 +70,7 @@ In the present, the letter of the present takes ḍammah and the letter before t
 :::question
 When is the hamzat al-waṣl of the command added, when is it kasrah, and when ḍammah? ^[Bu p.151, questions 3, 4 and 5]
 
-It is added when the letter after the letter of the present is silent. It is kasrah, except when the middle letter of the verb in the present is ḍammah, and then it is ḍammah (اِعْلَمْ، اِضْرِبْ against اُنْصُرْ).
+It is added when the letter after the letter of the present is vowelless. It is kasrah, except when the middle letter of the verb in the present is ḍammah, and then it is ḍammah (اِعْلَمْ، اِضْرِبْ against اُنْصُرْ).
 :::
 
 :::question

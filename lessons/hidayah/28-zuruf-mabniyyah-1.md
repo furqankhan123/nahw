@@ -1,20 +1,20 @@
 # 28. الظُّرُوف المَبْنِيَّة (1): قَبْلُ وَبَعْدُ، حَيْثُ، إِذَا، إِذْ
 
-**Objective:** Learn the first four groups of built adverbs: those cut off from their annexation (the ghāyāt), حَيْثُ and its condition, إِذَا with its conditional and sudden senses, and إِذْ.
+**Objective:** Learn the first four groups of indeclinable adverbs: those cut off from their annexation (the ghāyāt), حَيْثُ and its condition, إِذَا with its conditional and sudden senses, and إِذْ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| الظُّرُوف المَبْنِيَّة | aẓ-ẓurūf al-mabniyyah | the built adverbs: the eighth kind of built noun |
+| الظُّرُوف المَبْنِيَّة | aẓ-ẓurūf al-mabniyyah | the indeclinable adverbs: the eighth kind of indeclinable noun |
 | المَقْطُوع عَنِ الإِضَافَة | al-maqṭūʿ ʿani l-iḍāfah | an adverb whose second term of the annexation is dropped |
-| الغَايَات | al-ghāyāt | the endpoint adverbs: قَبْلُ، بَعْدُ، فَوْقُ، تَحْتُ when cut off from the annexation |
-| حَيْثُ | ḥaythu | the built adverb of place, annexed to a sentence |
-| إِذَا | idhā | the built adverb for the future, with the sense of a condition; also the one of sudden surprise |
-| إِذْ | idh | the built adverb for the past |
+| الغَايَات | al-ghāyāt | the ghāyāt (adverbs cut off from annexation): قَبْلُ، بَعْدُ، فَوْقُ، تَحْتُ when cut off from the annexation |
+| حَيْثُ | ḥaythu | the indeclinable adverb of place, annexed to a sentence |
+| إِذَا | idhā | the indeclinable adverb for the future, with the sense of a condition; also the one of sudden surprise |
+| إِذْ | idh | the indeclinable adverb for the past |
 | إِذَا الفُجَائِيَّة | idhā al-fujāʾiyyah | idhā of sudden surprise: after it the mubtadaʾ is preferred |
 | الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
 | الإِضَافَة | al-iḍāfah | annexation (noun joined to a following noun) |
-| المَفْعُول فِيهِ | al-mafʿūl fīhi | the object "in it": the noun in which the doer's act took place, of time or place; also called ẓarf |
+| المَفْعُول فِيهِ | al-mafʿūl fīhi | the adverb of time or place (mafʿūl fīhi): the noun in which the agent's act took place, of time or place; also called ẓarf |
 | الجُمْلَة | al-jumlah | clause/sentence |
 | جُمْلَة اسْمِيَّة | jumlah ismiyyah | nominal sentence (noun + noun) |
 | جُمْلَة فِعْلِيَّة | jumlah fiʿliyyah | verbal sentence (verb + noun) |
@@ -30,36 +30,36 @@
 وَمِنْهَا: «إِذَا» وَهِيَ لِلْمُسْتَقْبَلِ، وَإِذَا دَخَلَتْ عَلَى المَاضِي، صَارَ مُسْتَقْبَلًا، نَحْوُ قَوْلِهِ تَعَالَى: ﴿إِذَا جَاءَ نَصْرُ اللَّهِ﴾ (النصر: ١) وَفِيهَا مَعْنَى الشَّرْطِ. وَيَجُوزُ أَنْ تَقَعَ بَعْدَهَا الجُمْلَةُ الاسْمِيَّةُ، نَحْوُ: «آتِيكَ إِذَا الشَّمْسُ طَالِعَةٌ». وَالمُخْتَارُ الفِعْلِيَّةُ، نَحْوُ: «آتِيكَ إِذَا طَلَعَتِ الشَّمْسُ». وَقَدْ تَكُونُ لِلْمُفَاجَأَةِ، فَيُخْتَارُ بَعْدَهَا المُبْتَدَأُ، نَحْوُ: «خَرَجْتُ فَإِذَا السَّبُعُ وَاقِفٌ». وَمِنْهَا: «إِذْ» وَهِيَ لِلْمَاضِي، وَتَقَعُ بَعْدَهَا الجُمْلَتَانِ: الاسْمِيَّةُ وَالفِعْلِيَّةُ، نَحْوُ: «جِئْتُكَ إِذْ طَلَعَتِ الشَّمْسُ» وَ«إِذِ الشَّمْسُ طَالِعَةٌ». ^[The image clearly has «جِئْتُكَ»; the Bu digest read «حَتَّتْكَ». Bu p.106.]
 
 ## Explanation
-**The adverb.** The khulāṣah opens with a definition: the ظَرْف is a noun that points to a time or a place, and it may be variable or built. This lesson covers four of the built adverbs: those cut off from the annexation, حَيْثُ, إِذَا and إِذْ. The next lesson gives the rest.^[Bu p.106, khulāṣah.]
+**The adverb.** The khulāṣah opens with a definition: the ظَرْف is a noun that points to a time or a place, and it may be declinable or indeclinable. This lesson covers four of the indeclinable adverbs: those cut off from the annexation, حَيْثُ, إِذَا and إِذْ. The next lesson gives the rest.^[Bu p.106, khulāṣah.]
 
-**Cut off from the annexation.** قَبْلُ، بَعْدُ، فَوْقُ and تَحْتُ are normally annexed words. When the second term of the annexation is dropped, they are built, with a ḍammah, as in مِنْ قَبْلُ وَمِنْ بَعْدُ, meaning مِنْ قَبْلِ كُلِّ شَيْءٍ وَمِنْ بَعْدِ كُلِّ شَيْءٍ. This holds when the speaker has the dropped noun in mind. If not, the adverbs are variable, which is why the verse was also read مِنْ قَبْلٍ وَمِنْ بَعْدٍ. These words are called الغَايَات.
+**Cut off from the annexation.** قَبْلُ، بَعْدُ، فَوْقُ and تَحْتُ are normally annexed words. When the second term of the annexation is dropped, they are indeclinable, with a ḍammah, as in مِنْ قَبْلُ وَمِنْ بَعْدُ, meaning مِنْ قَبْلِ كُلِّ شَيْءٍ وَمِنْ بَعْدِ كُلِّ شَيْءٍ. This holds when the speaker has the dropped noun in mind. If not, the adverbs are declinable, which is why the verse was also read مِنْ قَبْلٍ وَمِنْ بَعْدٍ. These words are called الغَايَات.
 
-**حَيْثُ.** It is built because it resembles the غَايَات: it is almost always annexed to a sentence, as in ﴿مِنْ حَيْثُ لَا يَعْلَمُونَ﴾. It may occasionally be annexed to a single noun, as in the poet's حَيْثُ سُهَيْلٍ, where it means مَكَانَ سُهَيْلٍ (the place of Suhayl). Its condition is annexation to a sentence: اجْلِسْ حَيْثُ يَجْلِسُ زَيْدٌ.
+**حَيْثُ.** It is indeclinable because it resembles the غَايَات: it is almost always annexed to a sentence, as in ﴿مِنْ حَيْثُ لَا يَعْلَمُونَ﴾. It may occasionally be annexed to a single noun, as in the poet's حَيْثُ سُهَيْلٍ, where it means مَكَانَ سُهَيْلٍ (the place of Suhayl). Its condition is annexation to a sentence: اجْلِسْ حَيْثُ يَجْلِسُ زَيْدٌ.
 
 **إِذَا.** It refers to the future, and a past verb after it takes on a future sense. It carries the sense of a condition, as in ﴿إِذَا جَاءَ نَصْرُ اللَّهِ﴾. A nominal sentence may follow it (آتِيكَ إِذَا الشَّمْسُ طَالِعَةٌ), but the verbal sentence is the preferred one: آتِيكَ إِذَا طَلَعَتِ الشَّمْسُ. It can also express sudden surprise, and then the مُبْتَدَأ is the preferred form after it: خَرَجْتُ فَإِذَا السَّبُعُ وَاقِفٌ.
 
 **إِذْ.** It refers to the past, and either a nominal or a verbal sentence may follow it: جِئْتُكَ إِذْ طَلَعَتِ الشَّمْسُ، وَإِذِ الشَّمْسُ طَالِعَةٌ.
 ## Worked examples
-- ﴿لِلَّهِ الْأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ﴾: قَبْلُ and بَعْدُ are cut off from the annexation and built on ḍammah, the dropped noun being meant. ^[Bu p.105.]
+- ﴿لِلَّهِ الْأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ﴾: قَبْلُ and بَعْدُ are cut off from the annexation and fixed on ḍammah, the dropped noun being meant. ^[Bu p.105.]
 - ﴿مِنْ حَيْثُ لَا يَعْلَمُونَ﴾: حَيْثُ is annexed to the sentence لَا يَعْلَمُونَ. ^[Bu p.105.]
 - اجْلِسْ حَيْثُ يَجْلِسُ زَيْدٌ: حَيْثُ annexed to a verbal sentence, which is its condition. ^[Bu p.105.]
 - ﴿إِذَا جَاءَ نَصْرُ اللَّهِ﴾: إِذَا for the future with the sense of a condition. ^[Bu p.106.]
 - خَرَجْتُ فَإِذَا السَّبُعُ وَاقِفٌ: إِذَا of surprise; السَّبُعُ is the mubtadaʾ and وَاقِفٌ its khabar. ^[Bu p.106; iʿrāb of the parts not given in the book.]
-- مَا رَأَيْتُهُ مِنْ قَبْلُ: قَبْلُ is a cut-off adverb, built on ḍammah after مِنْ. ^[Bu p.107, exercise 1(د); iʿrāb not given in the book.]
+- مَا رَأَيْتُهُ مِنْ قَبْلُ: قَبْلُ is a cut-off adverb, fixed on ḍammah after مِنْ. ^[Bu p.107, exercise 1(د); iʿrāb not given in the book.]
 - إِذَا ظَهَرَتِ البِدَعُ، فَعَلَى العَالِمِ أَنْ يُظْهِرَ عِلْمَهُ: إِذَا for the future with the sense of a condition, followed by a verbal sentence. ^[Bu p.107, exercise 1(هـ); iʿrāb not given in the book.]
 - جِئْتُكَ ........ الشَّمْسُ طَالِعَةٌ: the filler is إِذْ, since جِئْتُكَ is past and a nominal sentence follows. ^[Bu p.107, exercise 2(هـ); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Not every annexed adverb is a ghāyah.** Only the cut-off ones whose dropped noun is meant; otherwise they are variable.
+- **Not every annexed adverb is a ghāyah.** Only the cut-off ones whose dropped noun is meant; otherwise they are declinable.
 - **حَيْثُ is for place, not time.** Its condition is annexation to a sentence; the poet's annexation to a single noun is the exception.
 - **إِذَا is not for the past.** It is for the future, even after a past verb.
 - **إِذْ is not for the future.** It is for the past and takes either kind of sentence.
 - **The surprise إِذَا is not the conditional one.** After it the mubtadaʾ is preferred, and it does not carry the sense of a condition.
 
 ## From the ḥāshiyah
-- **Why the cut-off adverbs are built.** Because they include the meaning of the annexation to the dropped noun, and the vowel is chosen to make up for the missing part ^[Ḥ p.86, note 1; the digest marks it as compressed.]
+- **Why the cut-off adverbs are indeclinable.** Because they include the meaning of the annexation to the dropped noun, and the vowel is chosen to make up for the missing part ^[Ḥ p.86, note 1; the digest marks it as compressed.]
 - **Why the name ghāyāt.** Once the annexation is dropped with no compensation, they are endpoints in speech; where something compensates, as with كُلّ and بَعْض, they are not ghāyāt ^[Ḥ p.86, note 3.]
-- **Why حَيْثُ is built.** The note gives reasons, including its use with the three vowels and with wāw, and the view of the Kāfiyah that it is a place-word within a sentence ^[Ḥ p.86, note 4; the digest marks the reasons as partly compressed.]
+- **Why حَيْثُ is indeclinable.** The note gives reasons, including its use with the three vowels and with wāw, and the view of the Kāfiyah that it is a place-word within a sentence ^[Ḥ p.86, note 4; the digest marks the reasons as partly compressed.]
 - **The surprise إِذَا.** The note separates it from the conditional one, and says the mubtadaʾ after it is preferred, not required ^[Ḥ p.87, note 3.]
 
 ## Khulāṣah
@@ -69,7 +69,7 @@
 :::question
 What are the ghāyāt, and when are they cut off from the annexation? ^[Bu p.106, question 1]
 
-قَبْلُ، بَعْدُ، فَوْقُ and تَحْتُ, when the second term is dropped and meant by the speaker: مِنْ قَبْلُ وَمِنْ بَعْدُ. Then they are built.
+قَبْلُ، بَعْدُ، فَوْقُ and تَحْتُ, when the second term is dropped and meant by the speaker: مِنْ قَبْلُ وَمِنْ بَعْدُ. Then they are indeclinable.
 :::
 
 :::question

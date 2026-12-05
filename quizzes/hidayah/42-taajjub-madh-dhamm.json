@@ -56,18 +56,18 @@
    "type": "mcq",
    "q": "In «نِعْمَ الرَّجُلُ زَيْدٌ», what is زَيْدٌ called?",
    "choices": [
-    "The doer",
+    "The agent",
     "The one praised",
-    "The specifier",
+    "The tamyīz",
     "The ḥāl"
    ],
    "answer": 1,
-   "explanation": "The matn: «وَزَيْدٌ يُسَمَّى المَخْصُوصَ بِالمَدْحِ»; the doer is الرَّجُلُ.",
+   "explanation": "The matn: «وَزَيْدٌ يُسَمَّى المَخْصُوصَ بِالمَدْحِ»; the agent is الرَّجُلُ.",
    "ref": "HN p.102; Bu p.161; Bu p.162 (question 7)"
   },
   {
    "type": "truefalse",
-   "q": "When the doer of نِعْمَ is a hidden pronoun, it must be specified by an indefinite noun in naṣb.",
+   "q": "When the agent of نِعْمَ is an implicit pronoun, it must be specified by an indefinite noun in naṣb.",
    "answer": true,
    "explanation": "The matn: «وَيَجِبُ تَمْيِيزُهُ بِنَكِرَةٍ مَنْصُوبَةٍ، نَحْوُ: نِعْمَ رَجُلًا زَيْدٌ» (or by مَا).",
    "ref": "HN p.102; Bu p.161; Bu p.163 (question 9)"
@@ -83,7 +83,7 @@
    "type": "mcq",
    "q": "What may stand before or after the one praised of حَبَّذَا?",
    "choices": [
-    "Only a doer",
+    "Only an agent",
     "A specifier or a ḥāl",
     "A verb",
     "A particle"
@@ -107,22 +107,22 @@
   },
   {
    "type": "truefalse",
-   "q": "In «نِعْمَ الفَاكِهَةُ العِنَبُ» the doer is العِنَبُ.",
+   "q": "In «نِعْمَ الفَاكِهَةُ العِنَبُ» the agent is العِنَبُ.",
    "answer": false,
-   "explanation": "The doer is الفَاكِهَةُ; العِنَبُ is the one praised.",
+   "explanation": "The agent is الفَاكِهَةُ; العِنَبُ is the one praised.",
    "ref": "HN p.102; Bu p.161; Bu p.163 (التمارين 3)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 35): the wonder forms are built only from what?",
+   "q": "Review (lesson 35): the wonder forms are formed only from what?",
    "choices": [
     "From the verbal noun",
-    "From what the comparative is built from",
+    "From what the comparative is formed from",
     "From the active participle",
     "From the passive verb"
    ],
    "answer": 1,
-   "explanation": "The matn: they are built only from what أَفْعَلُ التَّفْضِيلِ is built from, as in the lesson on the comparative.",
+   "explanation": "The matn: they are formed only from what أَفْعَلُ التَّفْضِيلِ is formed from, as in the lesson on the comparative.",
    "ref": "Review: lesson 35 (HN p.80-84); HN p.101; Bu p.161"
   }
  ]

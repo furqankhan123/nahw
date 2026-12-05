@@ -7,7 +7,7 @@
    "q": "How many kinds of marfūʿ nouns does the book list?",
    "choices": ["Five", "Six", "Eight", "Nine"],
    "answer": 2,
-   "explanation": "The fāʿil, the deputy of the doer, the mubtadaʾ, the khabar, the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا like لَيْسَ, and the khabar of لَا for denying the class.",
+   "explanation": "The fāʿil, the subject of the passive verb, the mubtadaʾ, the khabar, the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا like لَيْسَ, and the khabar of لَا for denying the class.",
    "ref": "HN p.22; Bu p.27, p.29; Bu p.30, question 1"
   },
   {
@@ -19,34 +19,34 @@
   },
   {
    "type": "classify",
-   "q": "Classify the doer in each example:",
-   "categories": ["Overt noun (مُظْهَر)", "Pronoun that shows (ضَمِير بَارِز)", "Hidden pronoun (مُسْتَتِر)"],
+   "q": "Classify the agent in each example:",
+   "categories": ["Overt noun (مُظْهَر)", "Pronoun that shows (ضَمِير بَارِز)", "Implicit pronoun (مُسْتَتِر)"],
    "items": [
     {"text": "ذَهَبَ زَيْدٌ", "category": 0},
     {"text": "ضَرَبْتُ زَيْدًا", "category": 1},
     {"text": "زَيْدٌ ذَهَبَ", "category": 2}
    ],
-   "explanation": "The book's three examples of the three forms of the doer.",
+   "explanation": "The book's three examples of the three forms of the agent.",
    "ref": "HN p.22-23; Bu p.27; Bu p.30, question 3"
   },
   {
    "type": "mcq",
-   "q": "Which verb is correct with an overt dual doer?",
+   "q": "Which verb is correct with an overt dual agent?",
    "choices": ["ضَرَبَا الزَّيْدَانِ", "ضَرَبَ الزَّيْدَانِ", "ضَرَبُوا الزَّيْدَانِ", "ضَرَبَتَا الزَّيْدَانِ"],
    "answer": 1,
-   "explanation": "With an overt doer the verb stays singular always. It is dual only when the doer is a pronoun: الزَّيْدَانِ ضَرَبَا.",
+   "explanation": "With an overt agent the verb stays singular always. It is dual only when the agent is a pronoun: الزَّيْدَانِ ضَرَبَا.",
    "ref": "Bu p.27; Bu p.30, question 5"
   },
   {
    "type": "truefalse",
-   "q": "With a real feminine doer separated from the verb (ضَرَبَ اليَوْمَ هِنْدٌ), both the masculine and the feminine verb are allowed.",
+   "q": "With a real feminine agent separated from the verb (ضَرَبَ اليَوْمَ هِنْدٌ), both the masculine and the feminine verb are allowed.",
    "answer": true,
    "explanation": "The matn gives the choice after a separator: ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ. (Al-Mubarrad disagrees, Ḥ p.32.)",
    "ref": "Bu p.28; Bu p.30, question 6; Ḥ p.32"
   },
   {
    "type": "mcq",
-   "q": "In which case must the doer come before the object?",
+   "q": "In which case must the agent come before the object?",
    "choices": [
     "When both are maqṣūr nouns and confusion is feared, as in ضَرَبَ مُوسَى عِيسَى",
     "Whenever the object is a pronoun",
@@ -54,22 +54,22 @@
     "Never"
    ],
    "answer": 0,
-   "explanation": "The vowels of a maqṣūr do not show, so order alone tells doer from object.",
+   "explanation": "The vowels of a maqṣūr do not show, so order alone tells agent from object.",
    "ref": "Bu p.28; Bu p.30, question 7"
   },
   {
    "type": "mcq",
    "q": "In كُتِبَ عَلَيْكُمُ الصِّيَامُ, what is الصِّيَامُ?",
-   "choices": ["The doer", "The deputy of the doer", "The direct object of an active verb", "A khabar"],
+   "choices": ["The agent", "The subject of the passive verb", "The direct object of an active verb", "A khabar"],
    "answer": 1,
-   "explanation": "The verb is passive, so الصِّيَامُ is the deputy of the doer, in rafʿ.",
+   "explanation": "The verb is passive, so الصِّيَامُ is the subject of the passive verb, in rafʿ.",
    "ref": "Bu p.30, exercise 1(أ)"
   },
   {
    "type": "short",
-   "q": "Delete the doer from أَكَلْتُ التُّفَّاحَةَ and make the object its deputy.",
+   "q": "Delete the agent from أَكَلْتُ التُّفَّاحَةَ and make the object its passive subject.",
    "model_answer": "أُكِلَتِ التُّفَّاحَةُ (the verb is passive and feminine; التُّفَّاحَةُ is in rafʿ).",
-   "explanation": "The deputy follows its verb in gender as a doer does; the converted sentence is not printed in the book.",
+   "explanation": "The passive subject follows its verb in gender as an agent does; the converted sentence is not printed in the book.",
    "ref": "Bu p.31, exercise 2(أ)"
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 04): the doer زَيْدٌ in قَامَ زَيْدٌ takes a ḍammah in rafʿ because it is a sound singular noun.",
+   "q": "Review (lesson 04): the agent زَيْدٌ in قَامَ زَيْدٌ takes a ḍammah in rafʿ because it is a sound singular noun.",
    "answer": true,
    "explanation": "Kind 1 of the nine: ḍammah, fatḥah, kasrah.",
    "ref": "HN p.11-12; Bu p.13"

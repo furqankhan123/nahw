@@ -40,7 +40,7 @@
      "category": 0
     }
    ],
-   "explanation": "زَيْد has no cause; أَحْمَد has proper-nameness and the verb's weight; حَمْرَاء has the long feminine alif; أَرْبَع is not an original adjective.",
+   "explanation": "زَيْد has no cause; أَحْمَد has proper-nameness and the verbal pattern; حَمْرَاء has the long feminine alif; أَرْبَع is not an original adjective.",
    "ref": "HN p.17-19; Bu p.20-21"
   },
   {
@@ -67,13 +67,13 @@
    "type": "mcq",
    "q": "With which causes can deviation (العَدْل) combine?",
    "choices": [
-    "The verb's weight",
+    "The verbal pattern",
     "Proper-nameness and the adjective",
     "Only the feminine",
     "Nothing at all"
    ],
    "answer": 1,
-   "explanation": "It never combines with the verb's weight; it combines with proper-nameness (عُمَر) and the adjective (ثُلَاث).",
+   "explanation": "It never combines with the verbal pattern; it combines with proper-nameness (عُمَر) and the adjective (ثُلَاث).",
    "ref": "Bu p.22, question 5; HN p.18"
   },
   {
@@ -85,7 +85,7 @@
   },
   {
    "type": "mcq",
-   "q": "A feminine proper name that is a triliteral with a silent middle letter and not foreign (هِنْد) is treated as follows:",
+   "q": "A feminine proper name that is a triliteral with a vowelless middle letter and not foreign (هِنْد) is treated as follows:",
    "choices": [
     "Must be blocked",
     "May be given ṣarf or not",

@@ -55,7 +55,7 @@
    "q": "What is the status of زَيْدًا in the answer to «مَنْ أَضْرِبُ؟»",
    "choices": [
     "Direct object whose verb is dropped with a clue",
-    "Doer",
+    "Agent",
     "Absolute object",
     "Khabar"
    ],
@@ -66,7 +66,7 @@
   {
    "type": "short",
    "q": "What is التَّحْذِير? Give the two forms in the matn.",
-   "model_answer": "A direct object whose verb «اتَّقِ» is hidden: either with the person warned and the thing feared (إِيَّاكَ وَالأَسَدَ), or with the feared thing repeated (الطَّرِيقَ الطَّرِيقَ).",
+   "model_answer": "A direct object whose verb «اتَّقِ» is implied: either with the person warned and the thing feared (إِيَّاكَ وَالأَسَدَ), or with the feared thing repeated (الطَّرِيقَ الطَّرِيقَ).",
    "explanation": "The matn: التَّحْذِيرُ، وَهُوَ مَعْمُولٌ بِتَقْدِيرِ «اتَّقِ»... أَوْ ذُكِرَ المُحَذَّرُ مِنْهُ مُكَرَّرًا.",
    "ref": "Bu p.45; Bu p.46 (question 7)"
   },
@@ -74,9 +74,9 @@
    "type": "mcq",
    "q": "Why is زَيْدًا in naṣb in زَيْدًا ضَرَبْتُهُ?",
    "choices": [
-    "A hidden verb «ضَرَبْتُ», explained by the visible one, governs it",
+    "An implied verb «ضَرَبْتُ», explained by the visible one, governs it",
     "ضَرَبْتُهُ governs it directly",
-    "It is the doer",
+    "It is the agent",
     "It is in naṣb by the ibtidāʾ"
    ],
    "answer": 0,
@@ -87,7 +87,7 @@
    "type": "truefalse",
    "q": "The book prints all four places of necessary deletion of the direct object's verb in this dars.",
    "answer": false,
-   "explanation": "It prints three (the heard, taḥdhīr, and the explained operator); the fourth is the vocative, which opens dars 13.",
+   "explanation": "It prints three (the heard, taḥdhīr, and the explained governing word); the fourth is the vocative, which opens dars 13.",
    "ref": "Bu p.45; Bu p.48"
   },
   {
@@ -101,13 +101,13 @@
    "type": "mcq",
    "q": "Review (lesson 8): in ضَرَبَ الزَّيْدَانِ, what form does the verb take?",
    "choices": [
-    "Dual, to match the doer",
-    "Singular, because the doer is an overt noun",
+    "Dual, to match the agent",
+    "Singular, because the agent is an overt noun",
     "Plural",
-    "It may not take a doer"
+    "It may not take an agent"
    ],
    "answer": 1,
-   "explanation": "With an overt doer the verb stays singular always; only a pronoun doer makes it dual or plural.",
+   "explanation": "With an overt agent the verb stays singular always; only a pronoun agent makes it dual or plural.",
    "ref": "HN p.22-25; Bu p.27-28 (dars 8)"
   },
   {

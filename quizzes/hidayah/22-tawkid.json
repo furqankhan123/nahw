@@ -62,13 +62,13 @@
   {
    "type": "short",
    "q": "How is an attached pronoun in rafʿ confirmed with نَفْس or عَيْن?",
-   "model_answer": "First by a detached pronoun in rafʿ: ضَرَبْتَ أَنْتَ نَفْسُكَ.",
+   "model_answer": "First by an independent pronoun in rafʿ: ضَرَبْتَ أَنْتَ نَفْسُكَ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.82; Bu p.83 (question 6)"
   },
   {
    "type": "truefalse",
-   "q": "Confirmation by wording may be done with particles too.",
+   "q": "Verbal emphasis may be done with particles too.",
    "answer": true,
    "explanation": "The matn: إِنَّ إِنَّ زَيْدًا قَائِمٌ.",
    "ref": "Bu p.81; Bu p.83 (question 3)"

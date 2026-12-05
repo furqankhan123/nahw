@@ -98,7 +98,7 @@
   },
   {
    "type": "mcq",
-   "q": "In «أَمَّا يَوْمَ الجُمْعَةِ فَزَيْدٌ مُنْطَلِقٌ», what is the operator in يَوْمَ الجُمْعَةِ according to the matn?",
+   "q": "In «أَمَّا يَوْمَ الجُمْعَةِ فَزَيْدٌ مُنْطَلِقٌ», what is the governing word in يَوْمَ الجُمْعَةِ according to the matn?",
    "choices": [
     "مُنْطَلِقٌ, as an adverbial of time",
     "أَمَّا",
@@ -106,7 +106,7 @@
     "The fā'"
    ],
    "answer": 0,
-   "explanation": "The matn: if the first part cannot begin a sentence, its operator is what follows the fā'; «فَمُنْطَلِقٌ عَامِلٌ فِي يَوْمَ الجُمْعَةِ عَلَى الظَّرْفِيَّةِ».",
+   "explanation": "The matn: if the first part cannot begin a sentence, its governing word is what follows the fā'; «فَمُنْطَلِقٌ عَامِلٌ فِي يَوْمَ الجُمْعَةِ عَلَى الظَّرْفِيَّةِ».",
    "ref": "HN p.123-126; Bu p.205; Ḥ p.149 (note 6)"
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 38): what is the second sentence after a word of requital called?",
+   "q": "Review (lesson 38): what is the second sentence after a conditional word called?",
    "choices": [
     "جَزَاء الشَّرْط",
     "فِعْل الشَّرْط",

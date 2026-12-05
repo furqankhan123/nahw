@@ -1,22 +1,22 @@
-# 41. الأَفْعَال النَّاقِصَة: the defective verbs and the verbs of nearness
+# 41. الأَفْعَال النَّاقِصَة: the incomplete verbs and the verbs of imminence
 
-**Objective:** Learn how كَانَ and its sisters work on a nominal sentence, the three kinds of كَانَ, the meanings of the sisters, and the three groups of the verbs of nearness.
+**Objective:** Learn how كَانَ and its sisters work on a nominal sentence, the three kinds of كَانَ, the meanings of the sisters, and the three groups of the verbs of imminence.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| الأَفْعَال النَّاقِصَة | al-afʿāl an-nāqiṣah | the defective verbs (كَانَ and its sisters): they take a subject and a predicate |
+| الأَفْعَال النَّاقِصَة | al-afʿāl an-nāqiṣah | the incomplete verbs (كَانَ and its sisters): they take a subject and a predicate |
 | اسْم كَانَ | ism kāna | the subject after كَانَ or its sisters, now in rafʿ |
 | خَبَر كَانَ | khabar kāna | the predicate after كَانَ or its sisters, now in naṣb |
 | كَانَ النَّاقِصَة | kāna an-nāqiṣah | the incomplete كَانَ: it shows that its khabar was true of its ism in the past |
-| كَانَ التَّامَّة | kāna at-tāmmah | the complete كَانَ: it means «was or happened» and needs only a doer (كَانَ القِتَالُ) |
-| كَانَ الزَّائِدَة | kāna az-zāʾidah | the extra كَانَ: dropping it does not change the sense of the sentence |
+| كَانَ التَّامَّة | kāna at-tāmmah | the complete كَانَ: it means «was or happened» and needs only a fāʿil (agent) (كَانَ القِتَالُ) |
+| كَانَ الزَّائِدَة | kāna az-zāʾidah | the redundant كَانَ: dropping it does not change the sense of the sentence |
 | حَرْف النَّفْي | ḥarf an-nafy | the particle of negation (مَا, لَمْ, لَا) |
-| أَفْعَال المُقَارَبَة | afʿāl al-muqārabah | the verbs of nearness: verbs set to show that the khabar is near to its doer |
+| أَفْعَال المُقَارَبَة | afʿāl al-muqārabah | the verbs of imminence: verbs set to show that the khabar is near to its agent |
 | الرَّجَاء | ar-rajāʾ | hope (the sense of عَسَى) |
 | الحُصُول | al-ḥuṣūl | coming about: the khabar is close to happening (the sense of كَادَ) |
 | الشُّرُوع | ash-shurūʿ | beginning the act (the sense of طَفِقَ and its sisters) |
-| الفِعْل الجَامِد | al-fiʿl al-jāmid | the fixed verb: a verb of which only one tense is used |
+| الفِعْل الجَامِد | al-fiʿl al-jāmid | the non-conjugating verb: a verb of which only one tense is used |
 | المُبْتَدَأ | al-mubtadaʾ | the subject of the nominal sentence: the noun attributed to |
 | الخَبَر | al-khabar | the predicate of the nominal sentence: what is attributed to the mubtadaʾ |
 
@@ -26,18 +26,18 @@
 **أَفْعَالُ المُقَارَبَةِ:** هِيَ أَفْعَالٌ وُضِعَتْ لِلدَّلَالَةِ عَلَى دُنُوِّ الخَبَرِ لِفَاعِلِهَا، وَهِيَ ثَلَاثَةُ أَقْسَامٍ: الأَوَّلُ: لِلرَّجَاءِ، وَهُوَ عَسَى وَهُوَ فِعْلٌ جَامِدٌ لَا يُسْتَعْمَلُ مِنْهُ غَيْرُ المَاضِي، وَهُوَ فِي العَمَلِ مِثْلُ كَادَ إِلَّا أَنَّ خَبَرَهُ فِعْلٌ مُضَارِعٌ مَعَ أَنْ، نَحْوُ: «عَسَى زَيْدٌ أَنْ يَقُومَ». وَيَجُوزُ تَقْدِيمُ الخَبَرِ عَلَى اسْمِهِ، نَحْوُ: «عَسَى أَنْ يَقُومَ زَيْدٌ»، وَقَدْ يُحْذَفُ أَنْ نَحْوُ: «عَسَى زَيْدٌ يَقُومُ». وَالثَّانِي: لِلحُصُولِ، وَهُوَ كَادَ وَخَبَرُهُ مُضَارِعٌ دُونَ أَنْ نَحْوُ: «كَادَ زَيْدٌ يَقُومُ» وَقَدْ تَدْخُلُ أَنْ نَحْوُ: «كَادَ زَيْدٌ أَنْ يَقُومَ». وَالثَّالِثُ: لِلأَخْذِ وَالشُّرُوعِ فِي الفِعْلِ، وَهُوَ طَفِقَ وَجَعَلَ وَكَرُبَ وَأَخَذَ. وَاسْتِعْمَالُهَا مِثْلُ كَادَ نَحْوُ: «طَفِقَ زَيْدٌ يَكْتُبُ» إِلَى آخِرِهَا. وَأَوْشَكَ وَاسْتِعْمَالُهَا مِثْلُ: عَسَى وَكَادَ. ^[Bu p.157-159. The closing sentence «وَأَوْشَكَ …» is printed in the Bu matn at the top of printed p.159; the HN digest says it belongs to the ḥāshiyah, but it is kept here as Bu prints it.]
 
 ## Explanation
-**What they are.** The defective verbs are verbs set down to fix the doer in a state other than the one named by their own verbal noun. The matn names كَانَ، صَارَ، أَصْبَحَ، أَمْسَى and closes the list with «إِلَى آخِرِهَا»; the others come up one by one in the text: أَضْحَى، ظَلَّ، بَاتَ، مَا زَالَ، مَا فَتِئَ، مَا بَرِحَ، مَا انْفَكَّ، مَا دَامَ، لَيْسَ. They enter a nominal sentence to attach the sense of the verb to it: the first part is put in rafʿ as their ism, and the second in naṣb as their khabar.
+**What they are.** The incomplete verbs are verbs set down to fix the agent in a state other than the one named by their own verbal noun. The matn names كَانَ، صَارَ، أَصْبَحَ، أَمْسَى and closes the list with «إِلَى آخِرِهَا»; the others come up one by one in the text: أَضْحَى، ظَلَّ، بَاتَ، مَا زَالَ، مَا فَتِئَ، مَا بَرِحَ، مَا انْفَكَّ، مَا دَامَ، لَيْسَ. They enter a nominal sentence to attach the sense of the verb to it: the first part is put in rafʿ as their ism, and the second in naṣb as their khabar.
 
-**The three kinds of كَانَ.** The incomplete كَانَ says that its khabar was true of its ism in the past, either always (وَكَانَ اللهُ عَلِيمًا حَكِيمًا) or for a time that has ended (كَانَ زَيْدٌ شَابًّا). The complete كَانَ means «was found» or «happened» and needs only a doer (كَانَ القِتَالُ). The extra كَانَ is one whose removal leaves the meaning of the sentence unchanged, as in the verse عَلَى كَانَ المُسَوَّمَةِ العِرَابِ.
+**The three kinds of كَانَ.** The incomplete كَانَ says that its khabar was true of its ism in the past, either always (وَكَانَ اللهُ عَلِيمًا حَكِيمًا) or for a time that has ended (كَانَ زَيْدٌ شَابًّا). The complete كَانَ means «was found» or «happened» and needs only an agent (كَانَ القِتَالُ). The redundant كَانَ is one whose removal leaves the meaning of the sentence unchanged, as in the verse عَلَى كَانَ المُسَوَّمَةِ العِرَابِ.
 
-**The meanings of the sisters.** صَارَ is for moving from one state to another. أَصْبَحَ، أَمْسَى and أَضْحَى tie the content of the sentence to the morning, the evening and the forenoon; they can also mean صَارَ, and they can be complete, meaning «entered into» those times. ظَلَّ and بَاتَ tie it to the day and the night, and can likewise mean صَارَ. مَا زَالَ، مَا فَتِئَ، مَا بَرِحَ and مَا انْفَكَّ show that the khabar has held of its doer continuously from before, and a negation particle is always attached to them. مَا دَامَ fixes the time of something by the duration of its khabar (أَقُومُ مَا دَامَ الأَمِيرُ جَالِسًا). لَيْسَ negates the sense of the sentence in the present, or at all times according to another view.
+**The meanings of the sisters.** صَارَ is for moving from one state to another. أَصْبَحَ، أَمْسَى and أَضْحَى tie the content of the sentence to the morning, the evening and the forenoon; they can also mean صَارَ, and they can be complete, meaning «entered into» those times. ظَلَّ and بَاتَ tie it to the day and the night, and can likewise mean صَارَ. مَا زَالَ، مَا فَتِئَ، مَا بَرِحَ and مَا انْفَكَّ show that the khabar has held of its agent continuously from before, and a negation particle is always attached to them. مَا دَامَ fixes the time of something by the duration of its khabar (أَقُومُ مَا دَامَ الأَمِيرُ جَالِسًا). لَيْسَ negates the sense of the sentence in the present, or at all times according to another view.
 
-**The verbs of nearness.** These are verbs set down to show that the khabar is close to its doer, in three groups. The first is for hope, and it is عَسَى: a fixed verb of which only the past is used, working like كَادَ except that its khabar is a present verb with أَنْ (عَسَى زَيْدٌ أَنْ يَقُومَ). The khabar may come before the ism (عَسَى أَنْ يَقُومَ زَيْدٌ), and أَنْ may be dropped (عَسَى زَيْدٌ يَقُومُ). The second is for coming about, and it is كَادَ: its khabar is a present verb without أَنْ (كَادَ زَيْدٌ يَقُومُ), though أَنْ may enter (كَادَ زَيْدٌ أَنْ يَقُومَ). The third is for taking up and beginning an act: طَفِقَ، جَعَلَ، كَرُبَ، أَخَذَ, used like كَادَ (طَفِقَ زَيْدٌ يَكْتُبُ). The matn adds أَوْشَكَ, used like both عَسَى and كَادَ. ^[Bu p.157-159.]
+**The verbs of imminence.** These are verbs set down to show that the khabar is close to its agent, in three groups. The first is for hope, and it is عَسَى: a non-conjugating verb of which only the past is used, working like كَادَ except that its khabar is a present verb with أَنْ (عَسَى زَيْدٌ أَنْ يَقُومَ). The khabar may come before the ism (عَسَى أَنْ يَقُومَ زَيْدٌ), and أَنْ may be dropped (عَسَى زَيْدٌ يَقُومُ). The second is for coming about, and it is كَادَ: its khabar is a present verb without أَنْ (كَادَ زَيْدٌ يَقُومُ), though أَنْ may enter (كَادَ زَيْدٌ أَنْ يَقُومَ). The third is for taking up and beginning an act: طَفِقَ، جَعَلَ، كَرُبَ، أَخَذَ, used like كَادَ (طَفِقَ زَيْدٌ يَكْتُبُ). The matn adds أَوْشَكَ, used like both عَسَى and كَادَ. ^[Bu p.157-159.]
 
 ## Worked examples
-- كَانَ زَيْدٌ قَائِمًا: كَانَ is a past verb built on fatḥah; زَيْدٌ is its ism in rafʿ; قَائِمًا is its khabar in naṣb. ^[Bu p.157.]
+- كَانَ زَيْدٌ قَائِمًا: كَانَ is a past verb fixed on fatḥah; زَيْدٌ is its ism in rafʿ; قَائِمًا is its khabar in naṣb. ^[Bu p.157.]
 - ﴿وَكَانَ اللهُ عَلِيمًا حَكِيمًا﴾: كَانَ is incomplete; اللهُ is its ism; عَلِيمًا is its khabar and حَكِيمًا is another in naṣb. ^[Bu p.157; iʿrāb not given in the book.]
-- كَانَ القِتَالُ: كَانَ is complete, meaning «happened», and القِتَالُ is its doer in rafʿ. ^[Bu p.157.]
+- كَانَ القِتَالُ: كَانَ is complete, meaning «happened», and القِتَالُ is its agent in rafʿ. ^[Bu p.157.]
 - مَا زَالَ زَيْدٌ أَمِيرًا: زَالَ is held by the negation مَا; زَيْدٌ is its ism and أَمِيرًا its khabar. ^[Bu p.158.]
 - عَسَى زَيْدٌ أَنْ يَقُومَ: زَيْدٌ is the ism of عَسَى and the clause أَنْ يَقُومَ is its khabar. ^[Bu p.158.]
 - كَادَ زَيْدٌ يَقُومُ: زَيْدٌ is the ism and the verb يَقُومُ, without أَنْ, is the khabar. ^[Bu p.158.]
@@ -46,30 +46,30 @@
 - (أ) كَادَ الرَّجُلُ أَنْ يَكُونَ صَالِحًا: الرَّجُلُ is the ism of كَادَ; أَنْ يَكُونَ is its khabar; يَكُونَ takes صَالِحًا as its khabar. (ب) ﴿وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِنْ وَرَقِ الجَنَّةِ﴾: the alif of the dual in طَفِقَا is the ism and يَخْصِفَانِ is the khabar. (ج) ﴿وَعَسَى أَنْ تَكْرَهُوا شَيْئًا﴾: عَسَى with أَنْ تَكْرَهُوا as its khabar. (د) مَا زَالَ المُسْلِمُونَ يُجَاهِدُونَ فِي سَبِيلِ اللهِ: المُسْلِمُونَ is the ism in rafʿ by the wāw, and يُجَاهِدُونَ is the khabar. ^[Bu p.160, exercise 3; iʿrāb not given in the book. The verse in (ب) is printed as above (الأعراف: ٢٢).]
 
 ## Common confusions
-- **Defective verb: two meanings of the word.** الأَفْعَال النَّاقِصَة here are كَانَ and its sisters; the defective verb of lesson 36 is a verb whose last letter is weak. The two are different terms.
-- **Three kinds of كَانَ.** Only the incomplete كَانَ takes a khabar; the complete one takes a doer; the extra one has no work.
-- **The khabar of the verbs of nearness.** It is a present verb, not a noun like the khabar of كَانَ (كَانَ زَيْدٌ قَائِمًا, but كَادَ زَيْدٌ يَقُومُ).
+- **Incomplete verb: two meanings of the word.** الأَفْعَال النَّاقِصَة here are كَانَ and its sisters; the final-weak verb of lesson 36 is a verb whose last letter is weak. The two are different terms.
+- **Three kinds of كَانَ.** Only the incomplete كَانَ takes a khabar; the complete one takes an agent; the redundant one has no work.
+- **The khabar of the verbs of imminence.** It is a present verb, not a noun like the khabar of كَانَ (كَانَ زَيْدٌ قَائِمًا, but كَادَ زَيْدٌ يَقُومُ).
 - **أَنْ with عَسَى and كَادَ.** عَسَى takes أَنْ in the khabar (it may be dropped); كَادَ has no أَنْ (it may enter).
 - **The negation of مَا زَالَ.** The negation is part of the pattern; without it the sense changes (see the ḥāshiyah below).
 
 ## From the ḥāshiyah
-- **Not the state of their own verbal noun.** The note explains «غَيْرِ صِفَةِ مَصْدَرِهَا»: a verb like ضَرَبَ fixes its doer on the act of its verbal noun, while the defective verbs fix the subject on a quality that is not that act and signal only time. ^[Ḥ p.121, note 2; the digest marks the last point as compressed.]
-- **Why the ism is raised and the khabar is in naṣb.** The first part is raised because it acts like a doer, and the second is put in naṣb because it is like an object, since the verb depends on it. ^[Ḥ p.121, note 5.]
+- **Not the state of their own verbal noun.** The note explains «غَيْرِ صِفَةِ مَصْدَرِهَا»: a verb like ضَرَبَ fixes its agent on the act of its verbal noun, while the incomplete verbs fix the subject on a quality that is not that act and signal only time. ^[Ḥ p.121, note 2; the digest marks the last point as compressed.]
+- **Why the ism is raised and the khabar is in naṣb.** The first part is raised because it acts like an agent, and the second is put in naṣb because it is like an object, since the verb depends on it. ^[Ḥ p.121, note 5.]
 - **Why the negation is needed.** Without it, مَا زَالَ زَيْدٌ أَمِيرًا would suggest that he was an amīr from his childhood; with it, the sense is that he was fit to be an amīr. The note adds that the negation may be dropped after an oath while its sense stays, as in Q 12:85. ^[Ḥ p.122, note 5; the digest marks the count as uncertain.]
-- **عَسَى as a complete verb.** In عَسَى زَيْدٌ أَنْ يَقُومَ the clause أَنْ يَقُومَ can be read as the doer of عَسَى, with زَيْدٌ as the doer of يَقُومَ. On that reading عَسَى is complete and needs no khabar. ^[Ḥ p.123, note 4.]
+- **عَسَى as a complete verb.** In عَسَى زَيْدٌ أَنْ يَقُومَ the clause أَنْ يَقُومَ can be read as the agent of عَسَى, with زَيْدٌ as the agent of يَقُومَ. On that reading عَسَى is complete and needs no khabar. ^[Ḥ p.123, note 4.]
 
 ## Khulāṣah
-الأَفْعَالُ النَّاقِصَةُ: أَفْعَالٌ تَدْخُلُ عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَرْفَعُ الأَوَّلَ وَيَكُونُ اسْمَهَا، وَتَنْصِبُ الثَّانِيَ وَيَكُونُ خَبَرَهَا، وَهِيَ كَانَ وَأَخَوَاتُهَا. أَفْعَالُ المُقَارَبَةِ: أَفْعَالٌ وُضِعَتْ؛ لِتَدُلَّ عَلَى قُرْبِ حُصُولِ الخَبَرِ لِفَاعِلِهَا، أَوْ شُرُوعِ الفَاعِلِ فِيهِ، أَوْ رَجَاءِ حُصُولِهِ لَهُ. ^[Bu p.159. The khulāṣah gives no list of the sisters or of the verbs of nearness, only the name «كَانَ وَأَخَوَاتُهَا»; the lists are in the matn.]
+الأَفْعَالُ النَّاقِصَةُ: أَفْعَالٌ تَدْخُلُ عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَرْفَعُ الأَوَّلَ وَيَكُونُ اسْمَهَا، وَتَنْصِبُ الثَّانِيَ وَيَكُونُ خَبَرَهَا، وَهِيَ كَانَ وَأَخَوَاتُهَا. أَفْعَالُ المُقَارَبَةِ: أَفْعَالٌ وُضِعَتْ؛ لِتَدُلَّ عَلَى قُرْبِ حُصُولِ الخَبَرِ لِفَاعِلِهَا، أَوْ شُرُوعِ الفَاعِلِ فِيهِ، أَوْ رَجَاءِ حُصُولِهِ لَهُ. ^[Bu p.159. The khulāṣah gives no list of the sisters or of the verbs of imminence, only the name «كَانَ وَأَخَوَاتُهَا»; the lists are in the matn.]
 
 ## Check yourself
 :::question
-What do the defective verbs do to a nominal sentence, and what are the three kinds of كَانَ? Give an example of each. ^[Bu p.159, questions 1 and 2]
+What do the incomplete verbs do to a nominal sentence, and what are the three kinds of كَانَ? Give an example of each. ^[Bu p.159, questions 1 and 2]
 
-They enter the mubtadaʾ and the khabar, put the first in rafʿ as their ism and the second in naṣb as their khabar. The three kinds are: incomplete (كَانَ زَيْدٌ شَابًّا), complete (كَانَ القِتَالُ, «happened») and extra (عَلَى كَانَ المُسَوَّمَةِ, which can be dropped).
+They enter the mubtadaʾ and the khabar, put the first in rafʿ as their ism and the second in naṣb as their khabar. The three kinds are: incomplete (كَانَ زَيْدٌ شَابًّا), complete (كَانَ القِتَالُ, «happened») and redundant (عَلَى كَانَ المُسَوَّمَةِ, which can be dropped).
 :::
 
 :::question
-What are the three groups of the verbs of nearness, and what is the khabar of each? ^[Bu p.159, questions 5 and 6]
+What are the three groups of the verbs of imminence, and what is the khabar of each? ^[Bu p.159, questions 5 and 6]
 
 Hope: عَسَى, with a present verb and أَنْ as khabar. Coming about: كَادَ, with a present verb without أَنْ. Beginning: طَفِقَ، جَعَلَ، كَرُبَ، أَخَذَ, used like كَادَ. The khabar of all of them is a present verb.
 :::

@@ -108,7 +108,7 @@
   {
    "type": "short",
    "q": "Give the iʿrāb of عِنْدِي ثَلَاثُونَ دَفْتَرًا.",
-   "model_answer": "ثَلَاثُونَ is the specified, in rafʿ with the wāw; دَفْتَرًا is the tamyīz in naṣb.",
+   "model_answer": "ثَلَاثُونَ is the word it specifies, in rafʿ with the wāw; دَفْتَرًا is the tamyīz in naṣb.",
    "explanation": "A tamyīz is an indefinite noun in naṣb after the number. The book does not give the iʿrāb.",
    "ref": "Bu p.59; Bu p.60 (exercise 6)"
   },

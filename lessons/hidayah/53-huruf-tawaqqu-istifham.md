@@ -14,7 +14,7 @@
 | صَدْر الكَلَام | ṣadr al-kalām | the head of the speech: the first place in a sentence, which some particles (the urging and the question particles) must take |
 | الماضِي | al-māḍī | the past |
 | المُضَارِع | al-muḍāriʿ | the present/future imperfect verb |
-| الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the doer, of the direct object, or of both |
+| الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the agent, of the direct object, or of both |
 | جُمْلَة اسْمِيَّة | jumlah ismiyyah | nominal sentence (noun + noun) |
 | جُمْلَة فِعْلِيَّة | jumlah fiʿliyyah | verbal sentence (verb + noun) |
 
@@ -37,9 +37,9 @@
 **Where only the hamzah enters.** The matn lists places where الهَمْزَة may enter and هَلْ may not: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. It ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; the ḥāshiyah lists the positions (see below).
 
 ## Worked examples
-- قَدْ رَكِبَ الأَمِيرُ: قَدْ is the particle of expectation; رَكِبَ is a past verb; الأَمِيرُ is the doer in rafʿ. ^[Bu p.201; iʿrāb not given in the book.]
-- قَدْ وَاللهِ أَحْسَنْتَ: the oath وَاللهِ (the oath-wāw and the noun in jarr) stands between قَدْ and the verb; أَحْسَنْتَ is a past verb whose doer is the تَاء. ^[Bu p.201; iʿrāb not given in the book.]
-- هَلْ قَامَ زَيْدٌ؟: هَلْ is a question particle at the head of the speech; قَامَ is a past verb; زَيْدٌ is the doer. A verbal sentence. ^[Bu p.201; iʿrāb not given in the book; the book prints no vowels on this example, which are written by grammar.]
+- قَدْ رَكِبَ الأَمِيرُ: قَدْ is the particle of expectation; رَكِبَ is a past verb; الأَمِيرُ is the agent in rafʿ. ^[Bu p.201; iʿrāb not given in the book.]
+- قَدْ وَاللهِ أَحْسَنْتَ: the oath وَاللهِ (the oath-wāw and the noun in jarr) stands between قَدْ and the verb; أَحْسَنْتَ is a past verb whose agent is the تَاء. ^[Bu p.201; iʿrāb not given in the book.]
+- هَلْ قَامَ زَيْدٌ؟: هَلْ is a question particle at the head of the speech; قَامَ is a past verb; زَيْدٌ is the agent. A verbal sentence. ^[Bu p.201; iʿrāb not given in the book; the book prints no vowels on this example, which are written by grammar.]
 - أَزَيْدٌ قَائِمٌ؟: the hamzah is the question particle; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر: a nominal sentence. ^[Bu p.201; iʿrāb not given in the book.]
 - قَدْ ذَهَبَ أَبُوكَ: a past verb, bringing near. ^[Bu p.203, exercise 1 (أ); the book asks and prints no answer.]
 - قَدْ وَاللهِ أَجَدْتَ: bringing near, with the oath between. ^[Bu p.203, exercise 1 (ب); the book asks and prints no answer.]
@@ -63,7 +63,7 @@
 ## From the ḥāshiyah
 - **Bringing near and the past verb.** The note says that قَدْ brings the past near the present, which is why it is called the particle of bringing near and why it must come with the past; it adds that the past verb must be an inflecting one, since a non-inflecting past cannot be brought near the present. ^[Ḥ p.145, note 4; the digest marks the middle clause as partly read.]
 - **Why the حَال.** A past verb in the place of a حَال comes before the time of the verb that governs it; قَدْ brings the two times together, so it can be used only where the past verb can be a حَال. The note gives «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» as cases where قَدْ is not used. ^[Ḥ p.146, note 1.]
-- **The head of the speech.** Both particles must come first because they signal a question, so the hearer knows from the start that the sentence is a question. The note adds that when a verb follows the hamzah, the noun after the hamzah is better taken as a doer of an implied verb than as a مُبْتَدَأ, as in «أَزَيْدٌ قَائِمٌ». ^[Ḥ p.146, note 3.]
+- **The head of the speech.** Both particles must come first because they signal a question, so the hearer knows from the start that the sentence is a question. The note adds that when a verb follows the hamzah, the noun after the hamzah is better taken as an agent of an implied verb than as a مُبْتَدَأ, as in «أَزَيْدٌ قَائِمٌ». ^[Ḥ p.146, note 3.]
 - **The places of the hamzah.** The note lists: a noun after the hamzah with a stated verb (أَزَيْدًا ضَرَبْتَ)؛ denial or objection (أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ)؛ the form with أَمْ (أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو)؛ and the forms with a joining letter (أَوَمَنْ كَانَ، أَفَمَنْ كَانَ، أَثُمَّ إِذَا مَا وَقَعَ), and says that هَلْ is not used in these. ^[Ḥ p.147, note 2; the digest marks the last group as partly read.]
 
 ## Khulāṣah

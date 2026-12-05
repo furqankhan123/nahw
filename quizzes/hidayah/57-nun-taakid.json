@@ -6,7 +6,7 @@
    "type": "mcq",
    "q": "What are the two forms of the emphatic nūn?",
    "choices": [
-    "Light and silent, heavy and with a shaddah",
+    "Light and vowelless, heavy and with a shaddah",
     "Past and present",
     "Masculine and feminine",
     "Definite and indefinite"
@@ -69,13 +69,13 @@
    "type": "mcq",
    "q": "Why does the light nūn not enter the dual and the feminine plural?",
    "choices": [
-    "Moving it would make it heavy, and leaving it silent would bring two silent letters together",
+    "Giving it a vowel would make it heavy, and leaving it vowelless would bring two vowelless letters together",
     "Because they are always past",
     "Because they have no alif",
     "Because the oath forbids it"
    ],
    "answer": 0,
-   "explanation": "The matn: if the nūn were moved it would not stay light; if it were left silent, two silent letters would meet in a way that is not good. The ḥāshiyah repeats this.",
+   "explanation": "The matn: if the nūn were moved it would not stay light; if it were left vowelless, two vowelless letters would meet in a way that is not good. The ḥāshiyah repeats this.",
    "ref": "HN p.129-132; Bu p.216; Bu p.217 (question 8); Ḥ p.156 (note 2)"
   },
   {
@@ -90,7 +90,7 @@
    "q": "Why does the singular take a fatḥah before the emphatic nūn?",
    "choices": [
     "A ḍammah would be taken for the masculine plural and a kasrah for the addressed feminine",
-    "Because the singular is silent",
+    "Because the singular is vowelless",
     "Because the nūn is light",
     "Because the verb is past"
    ],

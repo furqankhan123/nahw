@@ -13,7 +13,7 @@
 | المُتَخَالِفَان | al-mutakhālifān | the two verbs that differ: they ask for different roles |
 | الإِضْمَار قَبْلَ الذِّكْر | al-iḍmār qabla adh-dhikr | a pronoun before its noun is mentioned |
 | أَفْعَال القُلُوب | afʿāl al-qulūb | verbs of the heart (such as حَسِبَ, to suppose) |
-| الفَاعِل | al-fāʿil | the doer: a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
+| الفَاعِل | al-fāʿil | fāʿil (agent): a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
 | المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
 
 ## Matn
@@ -28,38 +28,38 @@
 ## Explanation
 **What the conflict is.** Two verbs stand side by side, and one overt noun comes after both. Each verb wants to govern that noun, so they "conflict" over it. The book limits the topic to two verbs; the ḥāshiyah below says why.
 
-**The four forms.** In the first, both verbs want the noun as doer: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. In the second, both want it as object: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. In the third, the first verb wants a doer and the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. The fourth is the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. The first two are the مُتَوَافِقَان (the two verbs ask for the same role); the last two are the مُتَخَالِفَان.
+**The four forms.** In the first, both verbs want the noun as fāʿil (agent): ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. In the second, both want it as object: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. In the third, the first verb wants an agent and the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. The fourth is the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. The first two are the مُتَوَافِقَان (the two verbs ask for the same role); the last two are the مُتَخَالِفَان.
 
-**Either verb may work.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may work, because letting the second work would force either deleting the first verb's doer or placing a pronoun before its noun, and both are forbidden.
+**Either verb may work.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may work, because letting the second work would force either deleting the first verb's agent or placing a pronoun before its noun, and both are forbidden.
 
 **What is preferred.** Beyond what is permitted, the Basrans prefer the second verb, out of regard for nearness and adjacency; the Kufans prefer the first, out of regard for precedence and entitlement. The book then says what follows from each choice.
 
-*If the second verb works (the Basran view):* look at the first verb. If it needs a doer, you put a pronoun doer in it (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). If it needs an object, you delete the object from it (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both verbs are verbs of the heart.
+*If the second verb works (the Basran view):* look at the first verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). If it needs an object, you delete the object from it (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both verbs are verbs of the heart.
 
-*If the first verb works (the Kufan view):* look at the second verb. If it needs a doer, you put a pronoun doer in it. If it needs an object, you may either delete the object or use a pronoun; the book says the pronoun is the one chosen, so that what is said matches what is meant.
+*If the first verb works (the Kufan view):* look at the second verb. If it needs an agent, you put a pronoun agent in it. If it needs an object, you may either delete the object or use a pronoun; the book says the pronoun is the one chosen, so that what is said matches what is meant.
 
 **Verbs of the heart.** When both verbs are verbs of the heart, the object must be shown with the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا. The reason is that the object of a verb of the heart may be neither deleted nor replaced by a pronoun placed before its noun.^[Bu p.34-35.]
 
 ## Worked examples
-- ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ (the first form): if the second verb works, زَيْدٌ is the doer of أَكْرَمَنِي and the first verb has a pronoun doer; if the first verb works (Kufan), زَيْدٌ is the doer of ضَرَبَنِي and the second verb has the pronoun. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ (the first form): if the second verb works, زَيْدٌ is the agent of أَكْرَمَنِي and the first verb has a pronoun agent; if the first verb works (Kufan), زَيْدٌ is the agent of ضَرَبَنِي and the second verb has the pronoun. ^[Bu p.32; iʿrāb not given in the book.]
 - ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا (the second form): زَيْدًا is the object; on the Basran view of the second verb, the first verb's object is deleted. ^[Bu p.32; iʿrāb not given in the book.]
-- ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا (the third form): the first verb takes a doer, the second an object; زَيْدًا is the object of the second verb. ^[Bu p.32; iʿrāb not given in the book.]
-- ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (the fourth form): the first verb takes an object, the second a doer; زَيْدٌ is the doer of the second. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا (the third form): the first verb takes an agent, the second an object; زَيْدًا is the object of the second verb. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (the fourth form): the first verb takes an object, the second an agent; زَيْدٌ is the agent of the second. ^[Bu p.32; iʿrāb not given in the book.]
 - فَتَحْتُ وَتَلَوْتُ القُرْآنَ الكَرِيمَ: both verbs want القُرْآنَ as object, so this is the second form. ^[Bu p.36, exercise 3(أ); iʿrāb not given in the book.]
-- أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ: the first wants an object and the second a doer, so this is the fourth form. ^[Bu p.36, exercise 3(ب); iʿrāb not given in the book.]
-- أَطْعَمَنِي وَسَقَانِي زَيْدٌ: the disputed noun is زَيْدٌ, wanted as doer by both verbs (the first form). ^[Bu p.36, exercise 1(د); iʿrāb not given in the book.]
+- أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ: the first wants an object and the second an agent, so this is the fourth form. ^[Bu p.36, exercise 3(ب); iʿrāb not given in the book.]
+- أَطْعَمَنِي وَسَقَانِي زَيْدٌ: the disputed noun is زَيْدٌ, wanted as agent by both verbs (the first form). ^[Bu p.36, exercise 1(د); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Tanāzuʿ needs an overt noun after both verbs.** A hidden pronoun or a noun before the verbs does not make a conflict.
+- **Tanāzuʿ needs an overt noun after both verbs.** An implicit pronoun or a noun before the verbs does not make a conflict.
 - **"Either verb may work" is not the same as the preference.** Permission applies to all four forms; the Basran and Kufan preferences differ.
-- **The other verb is not left without a doer.** Whichever verb loses the noun gets a pronoun (a doer) or has its object deleted or replaced by a pronoun.
+- **The other verb is not left without an agent.** Whichever verb loses the noun gets a pronoun (an agent) or has its object deleted or replaced by a pronoun.
 - **The heart verbs differ.** The object cannot be deleted from them, so it is shown on the first.
 - **The book's printed forms can look odd.** They are kept as printed; check the page image before relying on any single form.
 
 ## From the ḥāshiyah
 - **Why two verbs.** Conflict can also happen with words other than verbs (the note's example is زَيْدٌ مُعْطٍ وَمُكْرِمٌ عَمْرًا), but the author limits it to verbs because they are the basic case, and to two because two is the least number that can compete. ^[Ḥ p.34, note 1.]
 - **Al-Farrāʾ.** He disagrees in the first and third forms and holds that only the first verb may work; the note says the report that he permits the second verb is not well known. ^[Ḥ p.34, notes 6-7.]
-- **His proof.** Letting the second verb work forces one of two things: deleting the first verb's doer, or a pronoun before its noun. Both are forbidden. ^[Ḥ p.35, note 1.]
+- **His proof.** Letting the second verb work forces one of two things: deleting the first verb's agent, or a pronoun before its noun. Both are forbidden. ^[Ḥ p.35, note 1.]
 - **Basrans and Kufans.** The Basrans choose the second verb for nearness; the Kufans choose the first for precedence and entitlement, the point being to avoid a pronoun before its mention. ^[Ḥ p.35, notes 4-5.]
 
 ## Khulāṣah
@@ -69,7 +69,7 @@
 :::question
 Name the four forms of تَنَازُع الفِعْلَيْنِ (the conflict of two verbs) with the book's example for each. ^[Bu p.36, question 2]
 
-(1) over the doer only: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ; (2) over the object only: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا; (3) the first wants a doer, the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا; (4) the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ.
+(1) over the agent only: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ; (2) over the object only: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا; (3) the first wants an agent, the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا; (4) the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ.
 :::
 
 :::question

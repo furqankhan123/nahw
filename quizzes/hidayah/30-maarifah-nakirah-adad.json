@@ -18,7 +18,7 @@
   {
    "type": "short",
    "q": "Define المَعْرِفَة and name its six kinds.",
-   "model_answer": "A noun set for one particular thing. Its kinds: the pronouns, the proper names, the vague ones (demonstratives and relatives), the noun with الـ, the noun annexed to one of these in meaning, and the called noun.",
+   "model_answer": "A noun set for one particular thing. Its kinds: the pronouns, the proper names, the ambiguous nouns (demonstratives and relatives), the noun with الـ, the noun annexed to one of these in meaning, and the called noun.",
    "explanation": "The matn: المَعْرِفَةُ: اسْمٌ وُضِعَ لِشَيْءٍ مُعَيَّنٍ، وَهِيَ سِتَّةُ أَقْسَامٍ.",
    "ref": "HN p.69; Bu p.112; Bu p.114 (question 2)"
   },
@@ -65,10 +65,10 @@
     "The proper name",
     "The speaker's pronoun (أَنَا، نَحْنُ)",
     "The noun with الـ",
-    "The absent pronoun (هُوَ)"
+    "The third-person pronoun (هُوَ)"
    ],
    "answer": 1,
-   "explanation": "The order: the speaker's pronoun, the addressee's, the absent, then the proper name, the vague ones, the noun with الـ, the called noun.",
+   "explanation": "The order: the speaker's pronoun, the addressee's, the third person, then the proper name, the ambiguous nouns, the noun with الـ, the called noun.",
    "ref": "HN p.70; Bu p.112; Ḥ p.91 (note 4)"
   },
   {
@@ -113,9 +113,9 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 24): the numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the built nouns, because they include a meaning of the particle.",
+   "q": "Review (lesson 24): the numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the indeclinable nouns, because they include a meaning of the particle.",
    "answer": true,
-   "explanation": "Lesson 24 lists أَحَدَ عَشَرَ إِلَى تِسْعَةَ عَشَرَ as built because they contain the meaning of a particle.",
+   "explanation": "Lesson 24 lists أَحَدَ عَشَرَ إِلَى تِسْعَةَ عَشَرَ as indeclinable because they contain the meaning of a particle.",
    "ref": "HN p.58; Bu p.90-91 (lesson 24)"
   },
   {

@@ -48,7 +48,7 @@
 - هَلْ رَأَيْتَ سَعِيدًا؟ نَعَمْ: confirming. ^[Bu p.193, exercise 2 (هـ); iʿrāb not given in the book.]
 - أَكَانَ يَعْمَلُ فِي البَيْتِ؟ إِي وَاللهِ: affirming with an oath. ^[Bu p.193, exercise 2 (و); iʿrāb not given in the book.]
 - ﴿أَلَيْسَ اللهُ بِكَافٍ عَبْدَهُ﴾ بَلَى: affirming a negated question. ^[Bu p.193, exercise 2 (ز); iʿrāb not given in the book.]
-- هَلْ كَتَبْتَ الرِّسَالَةَ؟ نَعَمْ: هَلْ is a particle of asking; كَتَبْتَ is the verb and تَ its doer; الرِّسَالَةَ is the direct object in naṣb; نَعَمْ confirms. ^[Bu p.193, exercise 3 (د); iʿrāb not given in the book.]
+- هَلْ كَتَبْتَ الرِّسَالَةَ؟ نَعَمْ: هَلْ is a particle of asking; كَتَبْتَ is the verb and تَ its fāʿil (agent); الرِّسَالَةَ is the direct object in naṣb; نَعَمْ confirms. ^[Bu p.193, exercise 3 (د); iʿrāb not given in the book.]
 - عِنْدَكَ ضَيْفٌ؟ أَجَلْ: عِنْدَكَ is a ظَرْف and the predicate put first, and ضَيْفٌ is the مُبْتَدَأ put last; أَجَلْ credits the question's content. ^[Bu p.193, exercise 3 (هـ); iʿrāb not given in the book.]
 
 ## Common confusions
@@ -60,7 +60,7 @@
 
 ## From the ḥāshiyah
 - **Why أَلَا and أَمَا enter only a sentence.** They were set to confirm the content of the sentence and they open the speech, so they enter only a sentence and are not used before a single noun. ^[Ḥ p.140, note 4.]
-- **Are they particles with a meaning?** The note says the particles of alert are named for alerting the addressee; strictly they are sounds set to alert rather than particles with a meaning, so it finds it more fitting to count them among the extra particles. ^[Ḥ p.140, note 3; the digest marks this note as partly read.]
+- **Are they particles with a meaning?** The note says the particles of alert are named for alerting the addressee; strictly they are sounds set to alert rather than particles with a meaning, so it finds it more fitting to count them among the redundant particles. ^[Ḥ p.140, note 3; the digest marks this note as partly read.]
 - **The line «أَمَا وَالَّذِي».** The note says the example shows أَمَا before a nominal sentence; it glosses it as an oath by the One who makes laugh and weep and points to ﴿وَأَنَّهُ هُوَ أَضْحَكَ وَأَبْكَى وَأَنَّهُ هُوَ أَمَاتَ وَأَحْيَا﴾. ^[Ḥ p.140, note 5; the verses are النجم: 43-44.]
 - **يَا for near and far; بَلَى and إِيْ.** The note says «لَهُمَا» means the near and the far, with calls for help and lament. For ﴿أَلَسْتُ بِرَبِّكُمْ﴾ the meaning of بَلَى is «بَلَى أَنْتَ رَبُّنَا». إِيْ is used only with an oath, and the verb of swearing is not stated after it. ^[Ḥ p.141, notes 1, 3 and 4.]
 

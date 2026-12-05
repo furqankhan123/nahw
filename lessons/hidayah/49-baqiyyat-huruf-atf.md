@@ -1,15 +1,15 @@
-# 49. بَقِيَّة حُرُوف العَطْف: the rest of the particles of joining (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)
+# 49. بَقِيَّة حُرُوف العَطْف: the rest of the conjunctions (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)
 
 **Objective:** Learn the two kinds of أَمْ with the three conditions of the connected one, and then لَا، بَلْ، لَكِنْ, which give the ruling to one of two things specified, with the book's examples.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| أَمْ المُتَّصِلَة | am al-muttaṣilah | the connected أَمْ: the one by which one asks to specify one of two things, the asker knowing that one of them holds |
-| أَمْ المُنْقَطِعَة | am al-munqaṭiʿah | the cut-off أَمْ: the one with the sense of بَلْ together with the hamzah |
+| أَمْ المُتَّصِلَة | am al-muttaṣilah | the equative أَمْ: the one by which one asks to specify one of two things, the asker knowing that one of them holds |
+| أَمْ المُنْقَطِعَة | am al-munqaṭiʿah | the disjunctive أَمْ: the one with the sense of بَلْ together with the hamzah |
 | التَّعْيِين | at-taʿyīn | specifying: naming which of the two is meant |
 | الإِضْرَاب | al-iḍrāb | turning away from the first and affirming the second: the use of بَلْ |
-| الاسْتِدْرَاك | al-istidrāk | the correcting: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the joining لَكِنْ |
+| الاسْتِدْرَاك | al-istidrāk | the correcting: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ |
 | الاسْتِئْنَاف | al-istiʾnāf | starting afresh with another question, after turning away from the first |
 | مُعَيَّنًا | muʿayyanan | specified: the ruling is for one particular noun of the two |
 | الاسْتِفْهَام | al-istifhām | the question |
@@ -22,15 +22,15 @@
 ## Explanation
 **Two kinds of أَمْ.** The matn divides أَمْ into two kinds. The connected one is used to ask which of two things is meant, by someone who already knows that one of them holds. This is what separates it from أَوْ and إِمَّا (lesson 48): a person asking with those two does not know at all whether either of them holds. The cut-off one carries the sense of بَلْ together with the hamzah.
 
-**The three conditions of the connected أَمْ.** First, a hamzah must come before it: أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو. Second, what follows it must be the same kind of word as what follows the hamzah, with nothing in between: a noun after a noun, a verb after a verb. So أَقَامَ زَيْدٌ أَمْ قَعَدَ is sound, while the matn says one does not say «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا». Third, one of the two equal things must be certain, so the question is only about pinning it down. That is why the answer to أَمْ must name one of the two, and is never «yes» or «no». A question asked with أَوْ or إِمَّا, by contrast, is answered «yes» or «no».
+**The three conditions of the equative أَمْ.** First, a hamzah must come before it: أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو. Second, what follows it must be the same kind of word as what follows the hamzah, with nothing in between: a noun after a noun, a verb after a verb. So أَقَامَ زَيْدٌ أَمْ قَعَدَ is sound, while the matn says one does not say «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا». Third, one of the two equal things must be certain, so the question is only about pinning it down. That is why the answer to أَمْ must name one of the two, and is never «yes» or «no». A question asked with أَوْ or إِمَّا, by contrast, is answered «yes» or «no».
 
-**The cut-off أَمْ.** The matn gives a picture. You see a shape far off and say with certainty, «they are camels». Then doubt arises that it may be a sheep, and you say «أَمْ هِيَ شَاةٌ». You meant to turn away from the first statement and start afresh with another question, so the sense is «بَلْ أَهِيَ شَاةٌ» (no, is it a sheep?). This أَمْ is used only in a statement or in a question. For the question, the matn's example is عِنْدَكَ زَيْدٌ أَمْ عَمْرٌو عِنْدَكَ: you first ask about زَيْدٌ being there, then turn away from that question and ask about عَمْرٌو.
+**The disjunctive أَمْ.** The matn gives a picture. You see a shape far off and say with certainty, «they are camels». Then doubt arises that it may be a sheep, and you say «أَمْ هِيَ شَاةٌ». You meant to turn away from the first statement and start afresh with another question, so the sense is «بَلْ أَهِيَ شَاةٌ» (no, is it a sheep?). This أَمْ is used only in a statement or in a question. For the question, the matn's example is عِنْدَكَ زَيْدٌ أَمْ عَمْرٌو عِنْدَكَ: you first ask about زَيْدٌ being there, then turn away from that question and ask about عَمْرٌو.
 
 **لَا، بَلْ، لَكِنْ.** All three establish the ruling for one of two things, specified. لَا denies for the second what was due to the first: جَاءَنِي زَيْدٌ لَا عَمْرٌو. بَلْ turns away from the first and affirms the second: جَاءَنِي زَيْدٌ بَلْ عَمْرٌو means «بَلْ جَاءَنِي عَمْرٌو», and with a negative, مَا جَاءَنِي بَكْرٌ بَلْ خَالِدٌ means «بَلْ مَا جَاءَنِي خَالِدٌ». لَكِنْ is for correcting, and a negation must go with it, either before it (مَا جَاءَنِي زَيْدٌ لَكِنْ عَمْرٌو جَاءَ) or after it (قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ).
 
 ## Worked examples
 - أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو: the hamzah is the particle of asking; زَيْدٌ is a مُبْتَدَأ and عِنْدَكَ is its خَبَر; أَمْ joins عَمْرٌو to زَيْدٌ, so عَمْرٌو is in rafʿ. The answer names one of the two. ^[Bu p.187; iʿrāb not given in the book.]
-- جَاءَنِي زَيْدٌ لَا عَمْرٌو: زَيْدٌ is the doer; لَا joins عَمْرٌو and denies the coming for it, and عَمْرٌو takes the rafʿ of زَيْدٌ. ^[Bu p.188; iʿrāb not given in the book.]
+- جَاءَنِي زَيْدٌ لَا عَمْرٌو: زَيْدٌ is the fāʿil (agent); لَا joins عَمْرٌو and denies the coming for it, and عَمْرٌو takes the rafʿ of زَيْدٌ. ^[Bu p.188; iʿrāb not given in the book.]
 - قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ: لَكِنْ is for correcting; the negation comes after it, in لَمْ يَقُمْ; خَالِدٌ is a مُبْتَدَأ and the sentence لَمْ يَقُمْ is its خَبَر. ^[Bu p.188; iʿrāb not given in the book.]
 - ﴿أَأَنْتُمْ أَشَدُّ خَلْقًا أَمِ السَّمَاءُ بَنَاهَا﴾: the first hamzah is the question; أَنْتُمْ is a مُبْتَدَأ, أَشَدُّ its خَبَر and خَلْقًا a تَمْيِيز in naṣb; أَمْ joins the second sentence, whose first word السَّمَاءُ is a noun like أَنْتُمْ; بَنَاهَا is its خَبَر. ^[Bu p.190, exercise 3 (أ); iʿrāb not given in the book.]
 - ﴿أَأَنْتُمْ تَخْلُقُونَهُ أَمْ نَحْنُ الخَالِقُونَ﴾: the same pattern, with a noun after the hamzah (أَنْتُمْ) and a noun after أَمْ (نَحْنُ). ^[Bu p.190, exercise 3 (هـ); iʿrāb not given in the book.]
@@ -46,20 +46,20 @@
 - **The same kind of word after the hamzah and after أَمْ.** The matn rejects «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا», because a verb follows the hamzah and a noun follows أَمْ. ^[HN p.115; the reason is from Ḥ p.138, note 4.]
 - **بَلْ after a negation carries the negation over.** After «مَا جَاءَنِي بَكْرٌ» it turns away to «مَا جَاءَنِي خَالِدٌ», so the second noun is also under the negation, as the matn's gloss shows. ^[HN p.116-117.]
 - **لَكِنْ without a negation is not allowed by the matn.** It needs a negation before or after.
-- **The cut-off أَمْ is not a choice between two.** It turns away from the first sentence and begins a new one.
+- **The disjunctive أَمْ is not a choice between two.** It turns away from the first sentence and begins a new one.
 
 ## From the ḥāshiyah
 - **«Connected» and «cut-off».** The words «على قسمين» confirm the sense of أَمْ and mark its difference from أَوْ and إِمَّا. The connected one is so called because what is before and after it forms one utterance, while in the cut-off one each side is an independent sentence. ^[Ḥ p.138, note 2; the source named is the ḥāshiyah of Jāmī's commentary.]
 - **Why the answer must specify.** Because أَمْ asks for specifying after the speaker already knows that one of the two holds, the answer must name one of them; «yes» or «no» is not an answer. Questions with أَوْ or إِمَّا take «yes» or «no». ^[Ḥ p.139, note 1.]
-- **An objection on the camel and the sheep.** The note explains the example as turning from «a camel» when you see it is not, and asking if it is a sheep. It then raises an objection: this joins a question to a report, which the grammarians do not allow. One answer is that the second sentence is a new one; the note doubts it, since it would stop the cut-off أَمْ from being a particle of joining at all. ^[Ḥ p.139, note 4; the last argument is only partly legible in the digest.]
-- **Why لَكِنْ needs a negation.** The note says the negation is required, and the reason is that لَا وَبَلْ وَلَكِنْ express a difference in meaning between the joined noun and the noun it follows. ^[Ḥ p.140, note 2.]
+- **An objection on the camel and the sheep.** The note explains the example as turning from «a camel» when you see it is not, and asking if it is a sheep. It then raises an objection: this joins a question to a report, which the grammarians do not allow. One answer is that the second sentence is a new one; the note doubts it, since it would stop the disjunctive أَمْ from being a conjunction at all. ^[Ḥ p.139, note 4; the last argument is only partly legible in the digest.]
+- **Why لَكِنْ needs a negation.** The note says the negation is required, and the reason is that لَا وَبَلْ وَلَكِنْ express a difference in meaning between the coordinated noun and the noun it follows. ^[Ḥ p.140, note 2.]
 
 ## Khulāṣah
 (تَتِمَّةُ حُرُوفِ العَطْفِ) أَمْ عَلَى قِسْمَيْنِ: مُتَّصِلَةٌ وَمُنْقَطِعَةٌ. وَيُشْتَرَطُ فِي اسْتِعْمَالِ المُتَّصِلَةِ ثَلَاثَةُ أُمُورٍ: ١- أَنْ تَتَقَدَّمَهَا هَمْزَةٌ. ٢- أَنْ يَكُونَ مَا بَعْدَهَا مُمَاثِلًا لِمَا بَعْدَ الهَمْزَةِ. ٣- أَنْ يَكُونَ ثُبُوتُ أَحَدِ الأَمْرَيْنِ مُحَقَّقًا لَدَى السَّائِلِ. وَلَا تُسْتَعْمَلُ أَمْ المُنْقَطِعَةُ إِلَّا فِي الخَبَرِ أَوِ الِاسْتِفْهَامِ. وَتُسْتَعْمَلُ لَا وَبَلْ وَلَكِنْ لِثُبُوتِ الحُكْمِ لِأَحَدِ الأَمْرَيْنِ مُعَيَّنًا. ^[Bu p.188-189.]
 
 ## Check yourself
 :::question
-What are the three conditions for the connected أَمْ? ^[Bu p.189, question 2]
+What are the three conditions for the equative أَمْ? ^[Bu p.189, question 2]
 
 A hamzah comes before it; what follows it is like what follows the hamzah (a noun after a noun, a verb after a verb, with no gap); and one of the two things is certain to the asker, who only asks to specify.
 :::

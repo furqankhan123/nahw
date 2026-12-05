@@ -17,7 +17,7 @@
     {"text": "مُسْتَخْرَج (هَذَا المِثَالُ مُسْتَخْرَجٌ مِنَ الكُتُبِ القَدِيمَةِ)", "category": 2},
     {"text": "كَاتِب (أَكَاتِبٌ أَنْتَ القِصَّةَ؟)", "category": 1}
    ],
-   "explanation": "الإِسْلَام is on the pattern الإِفْعَال; المُحَاسِب and كَاتِب are the doers' forms; مَرْسُومَة and مُسْتَخْرَج are the forms of the one on whom the action fell. The book does not give this classification.",
+   "explanation": "الإِسْلَام is on the pattern الإِفْعَال; المُحَاسِب and كَاتِب are the agents' forms; مَرْسُومَة and مُسْتَخْرَج are the forms of the one on whom the action fell. The book does not give this classification.",
    "ref": "HN p.78-80; Bu p.126-127; Bu p.129 (التمارين 1)"
   },
   {
@@ -63,7 +63,7 @@
     "The preposition مِنْ"
    ],
    "answer": 3,
-   "explanation": "The matn gives the subject, the owner of the state, a relative, a described noun, the question hamzah and a negative.",
+   "explanation": "The matn gives the subject, the owner of the state, a relative, a qualified noun, the question hamzah and a negative.",
    "ref": "HN p.79; Bu p.127; Bu p.128 (question 7)"
   },
   {
@@ -104,13 +104,13 @@
    "type": "mcq",
    "q": "Review (lesson 8): in زَيْدٌ قَائِمٌ أَبُوهُ, what is أَبُوهُ in relation to قَائِمٌ?",
    "choices": [
-    "Its doer in rafʿ",
+    "Its agent in rafʿ",
     "Its object in naṣb",
     "A second subject",
     "An annexed noun in jarr"
    ],
    "answer": 0,
-   "explanation": "The active participle leans on the subject and works like its verb: it puts its doer in rafʿ.",
+   "explanation": "The active participle leans on the subject and works like its verb: it puts its agent in rafʿ.",
    "ref": "HN p.79; Bu p.127; HN p.22-25 (lesson 8)"
   }
  ]

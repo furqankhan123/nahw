@@ -5,13 +5,13 @@
   {
    "type": "short",
    "q": "Define the حَال and give an example.",
-   "model_answer": "A word that shows the state of the doer, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا.",
+   "model_answer": "A word that shows the state of the agent, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا.",
    "explanation": "The matn: لَفْظٌ يَدُلُّ عَلَى بَيَانِ هَيْئَةِ الفَاعِلِ، أَوِ المَفْعُولِ بِهِ، أَوْ كِلَيْهِمَا.",
    "ref": "Bu p.56; Bu p.57 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "What may the operator of the ḥāl be?",
+   "q": "What may the governing word of the ḥāl be?",
    "choices": [
     "A verb or the sense of a verb",
     "Only a particle",
@@ -44,14 +44,14 @@
   },
   {
    "type": "short",
-   "q": "When is the operator dropped? Give an example.",
+   "q": "When is the governing word dropped? Give an example.",
    "model_answer": "When a clue shows it: to a traveller you say سَالِمًا غَانِمًا, meaning «you will return safe and with gain».",
    "explanation": "The matn: وَقَدْ يُحْذَفُ العَامِلُ لِقِيَامِ قَرِينَةٍ.",
    "ref": "Bu p.56; Bu p.57 (question 5)"
   },
   {
    "type": "classify",
-   "q": "Is the operator a verb or the sense of a verb?",
+   "q": "Is the governing word a verb or the sense of a verb?",
    "categories": [
     "A verb",
     "The sense of a verb"
@@ -88,7 +88,7 @@
   },
   {
    "type": "truefalse",
-   "q": "In لَقِيتُ عَمْرًا رَاكِبَيْنِ the ḥāl shows the state of both doer and object.",
+   "q": "In لَقِيتُ عَمْرًا رَاكِبَيْنِ the ḥāl shows the state of both agent and object.",
    "answer": true,
    "explanation": "The matn gives this example for a ḥāl that is of both.",
    "ref": "Bu p.56"

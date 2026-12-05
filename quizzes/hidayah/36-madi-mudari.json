@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "On what is the past verb built when a raised moving pronoun is attached, as in ضَرَبْتُ؟",
+   "q": "On what is the past verb fixed when a raised moving pronoun is attached, as in ضَرَبْتُ؟",
    "choices": [
     "fatḥah",
     "sukūn",
@@ -45,13 +45,13 @@
      "category": 2
     }
    ],
-   "explanation": "The sound singular takes ḍammah; the dual and the masculine plural take the staying of the nūn; the defective verbs (يَسْعَى، يَهْدِي) have an implied ḍammah. The book does not give this classification.",
+   "explanation": "The sound singular takes ḍammah; the dual and the masculine plural take the staying of the nūn; the final-weak verbs (يَسْعَى، يَهْدِي) have an implied ḍammah. The book does not give this classification.",
    "ref": "HN p.85-86; Bu p.136-137; Bu p.138-139 (التمارين 1)"
   },
   {
    "type": "short",
    "q": "Why is the present verb called مُضَارِع?",
-   "model_answer": "Because it resembles the noun by one of the letters أَتَيْنَ at its start, in wording (agreement of vowels and silent letters, the lām of emphasis, the same number of letters) and in meaning (it is shared between the present and the future, as the active participle is).",
+   "model_answer": "Because it resembles the noun by one of the letters أَتَيْنَ at its start, in wording (agreement of vowels and vowelless letters, the lām of emphasis, the same number of letters) and in meaning (it is shared between the present and the future, as the active participle is).",
    "explanation": "The Bu khulāṣah says the same in short: it resembles the noun by one of the letters أَتَيْنَ, and so it is called مُضَارِع.",
    "ref": "HN p.84-85; Bu p.135; Bu p.137 (الخلاصة); Bu p.138 (question 5)"
   },
@@ -61,8 +61,8 @@
    "choices": [
     "The sound singular",
     "The dual, the masculine plural and the addressed feminine singular",
-    "The defective verb ending in alif",
-    "The defective verb ending in yāʾ"
+    "The final-weak verb ending in alif",
+    "The final-weak verb ending in yāʾ"
    ],
    "answer": 1,
    "explanation": "This is the second class: يَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلِينَ, and لَنْ يَفْعَلَا، لَنْ يَفْعَلُوا، لَنْ تَفْعَلِي، لَمْ تَفْعَلَا.",
@@ -78,14 +78,14 @@
     "kasrah"
    ],
    "answer": 2,
-   "explanation": "In the third class (the defective verb ending in yāʾ or wāw) the jazm is by dropping the last letter: لَمْ يَرْمِ، لَمْ يَغْزُ.",
+   "explanation": "In the third class (the final-weak verb ending in yāʾ or wāw) the jazm is by dropping the last letter: لَمْ يَرْمِ، لَمْ يَغْزُ.",
    "ref": "HN p.86; Bu p.137"
   },
   {
    "type": "truefalse",
-   "q": "The matn says the original state of the verb is iʿrāb, so the present verb is variable by its own nature.",
+   "q": "The matn says the original state of the verb is iʿrāb, so the present verb is declinable by its own nature.",
    "answer": false,
-   "explanation": "The original state of the verb is building; the present verb is variable only because it resembles the noun, whose original state is iʿrāb.",
+   "explanation": "The original state of the verb is indeclinability; the present verb is declinable only because it resembles the noun, whose original state is iʿrāb.",
    "ref": "HN p.85; Bu p.136"
   },
   {
@@ -122,7 +122,7 @@
     "not tied to a tense",
     "tied to a tense",
     "a particle",
-    "only a doer"
+    "only an agent"
    ],
    "answer": 1,
    "explanation": "This is the definition of the verb that this lesson recalls («وَقَدْ سَبَقَ تَعْرِيفُهُ»); the noun is the one not tied to a tense.",

@@ -1,6 +1,6 @@
 # 35. الصِّفَة المُشَبَّهَة وَاسْم التَّفْضِيل: the adjective-like noun; the comparative
 
-**Objective:** Learn the definition of the adjective-like noun, its eighteen cases and which of them are allowed, then the comparative: its pattern and conditions, how it is built when they are missing, its three uses and its work on a pronoun only.
+**Objective:** Learn the definition of the adjective-like noun, its eighteen cases and which of them are allowed, then the comparative: its pattern and conditions, how it is formed when they are missing, its three uses and its work on a pronoun only.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -10,7 +10,7 @@
 | اسْم التَّفْضِيل | ism at-tafḍīl | the comparative: a noun derived from a verb to show the described as having more than another |
 | المَعْمُول | al-maʿmūl | the governed word: the noun the adjective-like noun puts in rafʿ, naṣb or jarr |
 | الاعْتِمَاد | al-iʿtimād | reliance: the support the participle must lean on before it works like its verb |
-| التَّمْيِيز | at-tamyīz | the specifier: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation |
+| التَّمْيِيز | at-tamyīz | tamyīz (specifying accusative): an indefinite noun that removes the ambiguity from a single word or from a sentence's relation |
 | اسْم الفَاعِل | ism al-fāʿil | the active participle: a noun derived from a verb to show the one by whom the verb stands, in the sense of occurring |
 | الضَّمِير | aḍ-ḍamīr | the pronoun (the khulāṣah's name for al-muḍmar) |
 
@@ -26,15 +26,15 @@
 
 **The five grades.** The matn sorts these forms into five kinds. Two are impossible: الحَسَنُ وَجْهِهِ and الحَسَنُ وَجْهٍ. One is disputed: حَسَنٌ وَجْهِهِ. The rest are "better" when they contain one pronoun, "good" when they contain two, and "ugly" when they contain none. The rule of thumb is this: when you put the governed word in rafʿ, the adjective holds no pronoun; when you put it in naṣb or jarr, the adjective holds a pronoun for the described, as in زَيْدٌ حَسَنٌ وَجْهَهُ.
 
-**The comparative.** اسْم التَّفْضِيل is a noun derived from a verb to show that the described has more than something else. Its pattern is mostly أَفْعَل, and it is built only from a bare three-letter verb that is neither a colour nor a defect, as in زَيْدٌ أَفْضَلُ النَّاسِ. When the verb has more than three letters, or is a colour or a defect, one must build أَفْعَل from a bare three-letter verb that expresses intensity, strength or abundance, and then place the verbal noun of the wanted verb after it in naṣb as a specifier: هُوَ أَشَدُّ اسْتِخْرَاجًا، أَقْوَى حُمْرَةً، أَقْبَحُ عَرَجًا. By rule it is meant for the doer, as explained before; it comes for the object only rarely (أَعْذَرُ، أَشْغَلُ، أَشْهَرُ).
+**The comparative.** اسْم التَّفْضِيل is a noun derived from a verb to show that the described has more than something else. Its pattern is mostly أَفْعَل, and it is formed only from a bare three-letter verb that is neither a colour nor a defect, as in زَيْدٌ أَفْضَلُ النَّاسِ. When the verb has more than three letters, or is a colour or a defect, one must build أَفْعَل from a bare three-letter verb that expresses intensity, strength or abundance, and then place the verbal noun of the wanted verb after it in naṣb as a tamyīz: هُوَ أَشَدُّ اسْتِخْرَاجًا، أَقْوَى حُمْرَةً، أَقْبَحُ عَرَجًا. By rule it is meant for the agent, as explained before; it comes for the object only rarely (أَعْذَرُ، أَشْغَلُ، أَشْهَرُ).
 
-**Its three uses.** The comparative is used in one of three ways. First, annexed (زَيْدٌ أَفْضَلُ القَوْمِ): it may stay singular or agree with the described. Second, with the article (زَيْدٌ الأَفْضَلُ): it must agree. Third, followed by مِنْ (زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو): it must always be singular and masculine. In all three the doer is hidden inside it, and it works on that hidden pronoun, never on an explicit noun. The one exception the matn gives is the saying «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ مِنْهُ فِي عَيْنِ زَيْدٍ», where الكُحْلُ is the doer of أَحْسَنَ; the book adds that there is a discussion on this point.
+**Its three uses.** The comparative is used in one of three ways. First, annexed (زَيْدٌ أَفْضَلُ القَوْمِ): it may stay singular or agree with the described. Second, with the article (زَيْدٌ الأَفْضَلُ): it must agree. Third, followed by مِنْ (زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو): it must always be singular and masculine. In all three the agent is an implicit pronoun inside it, and it works on that implicit pronoun, never on an explicit noun. The one exception the matn gives is the saying «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ مِنْهُ فِي عَيْنِ زَيْدٍ», where الكُحْلُ is the agent of أَحْسَنَ; the book adds that there is a discussion on this point.
 
 ## Worked examples
 - «جَاءَنِي زَيْدٌ الحَسَنُ وَجْهُهُ»: «الحَسَنُ» is an adjective of «زَيْدٌ» in rafʿ, with the article; «وَجْهُهُ» is its governed word in rafʿ, so no pronoun is in the ṣifah. ^[Bu p.130.]
 - «زَيْدٌ أَفْضَلُ القَوْمِ» (annexed), «زَيْدٌ الأَفْضَلُ» (with the article), «زَيْدٌ أَفْضَلُ مِنْ عَمْرٍو» (with مِنْ): the three uses. ^[Bu p.131.]
-- «هُوَ أَشَدُّ اسْتِخْرَاجًا»: «اسْتِخْرَاجًا» is a specifier in naṣb, the verbal noun of a verb of more than three letters. ^[Bu p.131.]
-- «أَشَدُّ بَيَاضًا»: a comparative from a colour built through «أَشَدّ», with «بَيَاضًا» a specifier in naṣb; «أَحْسَنُ أَخْلَاقًا» and «أَكْثَرُ جُودًا»: comparatives with specifiers; «سَهْلٌ يَسِيرٌ» and «صَعْبٌ عَسِيرٌ»: adjective-like nouns; «شُجَاعٌ» and «شَرِيفٌ»: adjective-like nouns. ^[Bu p.133, exercise 1; the classification is not given in the book, but صَعْب، شُجَاع، شَرِيف are in the matn's list.]
+- «هُوَ أَشَدُّ اسْتِخْرَاجًا»: «اسْتِخْرَاجًا» is a tamyīz in naṣb, the verbal noun of a verb of more than three letters. ^[Bu p.131.]
+- «أَشَدُّ بَيَاضًا»: a comparative from a colour formed through «أَشَدّ», with «بَيَاضًا» a tamyīz in naṣb; «أَحْسَنُ أَخْلَاقًا» and «أَكْثَرُ جُودًا»: comparatives with tamyīzs; «سَهْلٌ يَسِيرٌ» and «صَعْبٌ عَسِيرٌ»: adjective-like nouns; «شُجَاعٌ» and «شَرِيفٌ»: adjective-like nouns. ^[Bu p.133, exercise 1; the classification is not given in the book, but صَعْب، شُجَاع، شَرِيف are in the matn's list.]
 - ﴿وَالفِتْنَةُ أَشَدُّ مِنَ القَتْلِ﴾: «الفِتْنَةُ» is the subject in rafʿ; «أَشَدُّ» is its predicate in rafʿ, a comparative with مِنْ, so it stays singular and masculine although the subject is feminine; «مِنَ القَتْلِ» is a prepositional phrase. ^[Bu p.134, exercise 4(ج); iʿrāb not given in the book.]
 - ﴿النَّبِيُّ أَوْلَى بِالمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ﴾: «النَّبِيُّ» is the subject in rafʿ; «أَوْلَى» is the predicate in rafʿ by a ḍammah understood, because it is a maqṣūr; «بِالمُؤْمِنِينَ» and «مِنْ أَنْفُسِهِمْ» are prepositional phrases. ^[Bu p.134, exercise 4(أ); iʿrāb not given in the book.]
 
@@ -42,7 +42,7 @@
 - **Permanence against occurring.** The adjective-like noun means permanence, the active participle means occurring. ^[Bu p.130 and p.128.]
 - **Not from a transitive verb.** The adjective-like noun comes from an intransitive verb; the participles come from verbs that may be transitive.
 - **Eighteen is a count of forms, not of allowed forms.** Of the eighteen, two types are impossible and one is disputed.
-- **Colour and defect.** For these, and for verbs of more than three letters, there is no direct أَفْعَل: use «أَشَدّ» or a like word and the verbal noun as a specifier.
+- **Colour and defect.** For these, and for verbs of more than three letters, there is no direct أَفْعَل: use «أَشَدّ» or a like word and the verbal noun as a tamyīz.
 - **The comparative with مِنْ never agrees.** Say الفِتْنَةُ أَشَدُّ مِنَ القَتْلِ, and with the article it must agree (الأَفْضَلَانِ).
 
 ## From the ḥāshiyah
@@ -56,9 +56,9 @@
 
 ## Check yourself
 :::question
-How is the comparative built from a verb of more than three letters, or from a colour or a defect? Give an example. ^[Bu p.133, questions 5 and 6]
+How is the comparative formed from a verb of more than three letters, or from a colour or a defect? Give an example. ^[Bu p.133, questions 5 and 6]
 
-أَفْعَل is built from a bare trilateral that shows intensity and abundance, and then the verbal noun of the wanted verb follows in naṣb as a specifier: هُوَ أَشَدُّ اسْتِخْرَاجًا، أَقْوَى حُمْرَةً، أَقْبَحُ عَرَجًا.
+أَفْعَل is formed from a bare trilateral that shows intensity and abundance, and then the verbal noun of the wanted verb follows in naṣb as a tamyīz: هُوَ أَشَدُّ اسْتِخْرَاجًا، أَقْوَى حُمْرَةً، أَقْبَحُ عَرَجًا.
 :::
 
 :::question

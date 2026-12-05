@@ -1,6 +1,6 @@
 # 52. حُرُوف التَّحْضِيض: the urging particles (هَلَّا، أَلَّا، لَوْلَا، لَوْمَا)
 
-**Objective:** Learn the four urging particles, what they mean with a present verb and with a past verb, why a noun after them needs a hidden verb, how they are made, and the other meaning of لَوْلَا and لَوْمَا.
+**Objective:** Learn the four urging particles, what they mean with a present verb and with a past verb, why a noun after them needs an implied verb, how they are made, and the other meaning of لَوْلَا and لَوْمَا.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -9,7 +9,7 @@
 | الحَضّ | al-ḥaḍḍ | urging: pressing for the doing of the act (with a present verb) |
 | اللَّوْم وَالتَّعْيِير | al-lawm wat-taʿyīr | reproach: blaming for an act that has passed (with a past verb) |
 | صَدْر الكَلَام | ṣadr al-kalām | the head of the speech: the first place in a sentence, which some particles (the urging and the question particles) must take |
-| إِضْمَار فِعْل | iḍmār fiʿl | a hidden verb: a verb understood after the particle when a noun follows it |
+| إِضْمَار فِعْل | iḍmār fiʿl | an implied verb: a verb understood after the particle when a noun follows it |
 | مُرَكَّبَة | murakkabah | made of two parts: the urging particles are each made of a first part and a negative second part |
 | امْتِنَاع الجُمْلَة الثَّانِيَة لِوُجُود الأُولَى | imtināʿ al-jumlah ath-thāniyah li-wujūd al-ūlā | the second sentence being ruled out because the first holds: the other meaning of لَوْلَا and لَوْمَا |
 | الماضِي | al-māḍī | the past |
@@ -24,7 +24,7 @@
 
 **What they mean.** With a present verb they urge the doing of the act: هَلَّا تَأْكُلُ (will you not eat?). With a past verb they are a reproach: هَلَّا ضَرَبْتَ زَيْدًا. The matn adds that with a past verb they count as urging only in view of what has been missed, so the sense is blame for what was missed. The khulāṣah puts it in one sentence: they give urging with a present verb, and reproach and blame with a past one.
 
-**A noun after them.** If a noun follows, a verb is understood before it. The example is said to a man who struck some people: هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا, so زَيْدًا is the object of the hidden verb and is in naṣb.
+**A noun after them.** If a noun follows, a verb is understood before it. The example is said to a man who struck some people: هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا, so زَيْدًا is the object of the implied verb and is in naṣb.
 
 **How they are made.** The matn says that all of them are compounds of two parts. The second part is the particle of negation, and the first is the particle of condition, or of asking, or the particle of the verbal noun. The matn does not say which part belongs to which particle.
 
@@ -32,7 +32,7 @@
 
 ## Worked examples
 - هَلَّا تَأْكُلُ: هَلَّا is an urging particle at the head of the speech; تَأْكُلُ is a present verb, so the sense is urging. ^[Bu p.198; iʿrāb not given in the book.]
-- هَلَّا ضَرَبْتَ زَيْدًا: the verb is past, so the sense is reproach; ضَرَبْتَ is the verb with تَ its doer, and زَيْدًا the direct object in naṣb. ^[Bu p.198; iʿrāb not given in the book.]
+- هَلَّا ضَرَبْتَ زَيْدًا: the verb is past, so the sense is reproach; ضَرَبْتَ is the verb with تَ its agent, and زَيْدًا the direct object in naṣb. ^[Bu p.198; iʿrāb not given in the book.]
 - لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ: عَلِيٌّ is a مُبْتَدَأ whose خَبَر is understood («مَوْجُودٌ», as the ḥāshiyah has it); the second sentence is لَهَلَكَ عُمَرُ. ^[Bu p.198; the خَبَر is from Ḥ p.145; iʿrāb not given in the book.]
 - هَلَّا أَكْرَمْتَ أَخَاكَ: past verb, so reproach. ^[Bu p.199-200, exercise 1 (ج); iʿrāb not given in the book.]
 - أَلَا تَذْهَبُ مَعِي إِلَى المُحَاضَرَةِ؟: present verb, so urging. ^[Bu p.199-200, exercise 1 (د); iʿrāb not given in the book.]
@@ -45,14 +45,14 @@
 
 ## Common confusions
 - **لَوْلَا has two meanings.** Before a verb it is urging or reproach; before a nominal sentence it means that the second sentence is ruled out because the first holds.
-- **Urging particles enter only a verb.** A noun after them means a hidden verb, not a direct entry.
+- **Urging particles enter only a verb.** A noun after them means an implied verb, not a direct entry.
 - **A past verb gives reproach, not urging.** The matn says that the sense of urging holds only in view of what has been missed.
 - **أَلَّا with a shaddah is not the alert أَلَا.** The alert particle of lesson 50 is printed without a shaddah and enters a sentence to alert; the urging one is printed with a shaddah and enters a verb.
 
 ## From the ḥāshiyah
 - **Why they take the head of the speech.** The note says the kind of speech they signal, exhortation or reproach, must be known from the start so that the hearer knows what kind of sentence it is. ^[Ḥ p.144, note 4; the digest marks the reason as partly read.]
 - **Only a verb.** The note says they enter only on a verb, not on a noun or a particle, because the urging relates to the verb; the verb may be stated or understood, and when a noun follows, the verb is supplied. ^[Ḥ p.144, note 5; the source tag is read as «يوسفية».]
-- **The noun after هَلَّا.** The note says the noun after هَلَّا is the object of a hidden verb, in naṣb. It cites al-Raḍī on the case of a noun after it and gives a line of verse where a nominal sentence follows هَلَّا by necessity. ^[Ḥ p.145, note 1; the details are partly read.]
+- **The noun after هَلَّا.** The note says the noun after هَلَّا is the object of an implied verb, in naṣb. It cites al-Raḍī on the case of a noun after it and gives a line of verse where a nominal sentence follows هَلَّا by necessity. ^[Ḥ p.145, note 1; the details are partly read.]
 - **لَوْلَا عَلِيٌّ هَلَكَ عُمَرُ.** The note glosses it as «لَوْلَا عَلِيٌّ مَوْجُودٌ هَلَكَ عُمَرُ» (had Ali not been there, Umar would have perished) and explains the sense of ruling out. On the Basran view the first sentence is nominal; it adds the view of al-Kisāʾī, on which it is verbal. ^[Ḥ p.145, note 2; the last part is partly read.]
 
 ## Khulāṣah

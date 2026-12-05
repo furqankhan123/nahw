@@ -6,8 +6,8 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | النَّحْو | an-naḥw | the science of the rules by which the final states of words are known |
-| الإِعْرَاب | al-iʿrāb | variable word endings (case) |
-| البِنَاء | al-bināʾ | fixed word endings |
+| الإِعْرَاب | al-iʿrāb | inflection (case endings) |
+| البِنَاء | al-bināʾ | indeclinability (fixed endings) |
 | الكَلِمَة | al-kalimah | the word: an utterance set for one single meaning |
 | الكَلَام | al-kalām | the sentence: a complete utterance |
 | اسْم | ism | noun: a word with an independent meaning, not tied to a tense |

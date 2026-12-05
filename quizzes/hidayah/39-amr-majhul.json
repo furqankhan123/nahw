@@ -6,7 +6,7 @@
    "type": "mcq",
    "q": "The hamzat al-waṣl of the command is added when ...",
    "choices": [
-    "the letter after the prefix is silent",
+    "the letter after the prefix is vowelless",
     "the letter after the prefix moves",
     "the verb is past",
     "the verb is passive"
@@ -52,12 +52,12 @@
    "type": "short",
    "q": "Make the command from نَهَضَ and from غَزَا, and say why the hamzah differs.",
    "model_answer": "اِنْهَضْ (from يَنْهَضُ, the third letter has fatḥah, so the hamzah has kasrah) and اُغْزُ (from يَغْزُو, the third letter has ḍammah, so the hamzah has ḍammah).",
-   "explanation": "The command is also built on the dropping of the last letter in غَزَا (the matn writes it as اِغْزُ). The book does not give these answers; they follow from the rule.",
+   "explanation": "The command is also fixed on the dropping of the last letter in غَزَا (the matn writes it as اِغْزُ). The book does not give these answers; they follow from the rule.",
    "ref": "HN p.93-94; Bu p.149; Bu p.152 (التمارين 2)"
   },
   {
    "type": "mcq",
-   "q": "The command is built on the sign of jazm. Which is the form with the nūn dropped?",
+   "q": "The command is fixed on the sign of jazm. Which is the form with the nūn dropped?",
    "choices": [
     "اِضْرِبْ",
     "اِغْزُ",
@@ -65,7 +65,7 @@
     "اِسْعَ"
    ],
    "answer": 2,
-   "explanation": "اِضْرِبْ is built on sukūn, اِغْزُ and اِسْعَ on the dropping of the last letter, اِضْرِبَا، اِضْرِبُوا، اِضْرِبِي on the dropping of the nūn.",
+   "explanation": "اِضْرِبْ is fixed on sukūn, اِغْزُ and اِسْعَ on the dropping of the last letter, اِضْرِبَا، اِضْرِبُوا، اِضْرِبِي on the dropping of the nūn.",
    "ref": "HN p.93; Bu p.149"
   },
   {
@@ -135,15 +135,15 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in the passive verb, what stands in the place of the doer?",
+   "q": "Review (lesson 8): in the passive verb, what stands in the place of the agent?",
    "choices": [
-    "The deputy of the doer",
+    "The subject of the passive verb (nāʾib al-fāʿil)",
     "The subject",
     "The direct object in naṣb",
     "The predicate"
    ],
    "answer": 0,
-   "explanation": "The object stands in the place of the doer and takes its rafʿ; lesson 8 named it the deputy of the doer.",
+   "explanation": "The object stands in the place of the agent and takes its rafʿ; lesson 8 named it the subject of the passive verb (nāʾib al-fāʿil).",
    "ref": "HN p.22-25, 30 (lesson 8); Bu p.27-31; Bu p.149"
   },
   {
@@ -156,7 +156,7 @@
     "يَفْعَلَانِ"
    ],
    "answer": 2,
-   "explanation": "The defective verbs ending in alif, yāʾ or wāw have an implied ḍammah; the dual and the plural have the staying of the nūn.",
+   "explanation": "The final-weak verbs ending in alif, yāʾ or wāw have an implied ḍammah; the dual and the plural have the staying of the nūn.",
    "ref": "HN p.86 (lesson 36); Bu p.137"
   }
  ]

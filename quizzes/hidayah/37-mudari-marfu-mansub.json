@@ -4,15 +4,15 @@
  "items": [
   {
    "type": "mcq",
-   "q": "What is the operator that puts the present verb in rafʿ?",
+   "q": "What is the governing word that puts the present verb in rafʿ?",
    "choices": [
     "A heard word before it",
-    "Its being free of any operator of naṣb or jazm",
+    "Its being free of any governing word of naṣb or jazm",
     "The letter of the present",
-    "The doer"
+    "The agent"
    ],
    "answer": 1,
-   "explanation": "The matn calls it an operator in meaning: the verb's being free of the operator of naṣb and of jazm.",
+   "explanation": "The matn calls it an abstract governing factor: the verb's being free of the governing word of naṣb and of jazm.",
    "ref": "HN p.86-87; Bu p.140; Bu p.142 (question 1)"
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "type": "short",
-   "q": "Name the operators of naṣb of the present verb, with an example of one.",
+   "q": "Name the governing words of naṣb of the present verb, with an example of one.",
    "model_answer": "أَنْ، لَنْ، كَيْ، إِذَنْ and the understood أَنْ. For example: أُرِيدُ أَنْ تُحْسِنَ إِلَيَّ، أَنَا لَنْ أَضْرِبَكَ، أَسْلَمْتُ كَيْ أَدْخُلَ الجَنَّةَ، إِذَنْ يَغْفِرَ اللهُ لَكَ.",
    "explanation": "The matn calls them five words (أَحْرُف) and gives one example for each.",
    "ref": "HN p.87; Bu p.140; Bu p.142 (question 2)"
@@ -60,11 +60,11 @@
    "choices": [
     "After حَتَّى",
     "After the lām of «so that» when it is joined to لَا (لِئَلَّا يَعْلَمَ)",
-    "After the joining wāw",
+    "After the coordinating wāw",
     "After أَوْ"
    ],
    "answer": 1,
-   "explanation": "The matn says it is allowed to pronounce أَنْ with the lām of «so that» and the joining wāw, and a must when that lām is joined to the negative لَا.",
+   "explanation": "The matn says it is allowed to pronounce أَنْ with the lām of «so that» and the coordinating wāw, and a must when that lām is joined to the negative لَا.",
    "ref": "HN p.88; Bu p.141; Bu p.142 (question 4)"
   },
   {
@@ -77,7 +77,7 @@
     "It puts jazm after both"
    ],
    "answer": 1,
-   "explanation": "After knowing it is the lightened form of the heavy أَنَّ (عَلِمَ أَنْ سَيَكُونُ); after thinking it may put naṣb or be treated like the one after knowing (ظَنَنْتُ أَنْ سَيَقُومُ).",
+   "explanation": "After knowing it is the softened form of the heavy أَنَّ (عَلِمَ أَنْ سَيَكُونُ); after thinking it may put naṣb or be treated like the one after knowing (ظَنَنْتُ أَنْ سَيَقُومُ).",
    "ref": "HN p.88-89; Bu p.141; Bu p.142 (الخلاصة); Bu p.143 (questions 5 and 6)"
   },
   {
@@ -122,9 +122,9 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 36): the present verb is variable only because it resembles the noun.",
+   "q": "Review (lesson 36): the present verb is declinable only because it resembles the noun.",
    "answer": true,
-   "explanation": "The original state of the verb is building; the resemblance to the noun is the reason it is given iʿrāb.",
+   "explanation": "The original state of the verb is indeclinability; the resemblance to the noun is the reason it is given iʿrāb.",
    "ref": "HN p.85 (lesson 36); Bu p.136"
   }
  ]

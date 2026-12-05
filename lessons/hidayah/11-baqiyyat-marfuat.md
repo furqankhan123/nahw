@@ -6,11 +6,11 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | خَبَر إِنَّ | khabar inna | the predicate left in rafʿ after إِنَّ or one of its sisters |
-| الحُرُوف المُشَبَّهَة بِالفِعْل | al-ḥurūf al-mushabbahah bil-fiʿl | the particles resembling verbs (إِنَّ and its sisters) |
+| الحُرُوف المُشَبَّهَة بِالفِعْل | al-ḥurūf al-mushabbahah bil-fiʿl | the verb-like particles (إِنَّ and its sisters) |
 | اسْم إِنَّ | ism inna | the subject after إِنَّ, now in naṣb |
 | اسْم كَانَ | ism kāna | the subject after كَانَ or its sisters, now in rafʿ |
 | خَبَر كَانَ | khabar kāna | the predicate after كَانَ or its sisters, now in naṣb |
-| الأَفْعَال النَّاقِصَة | al-afʿāl an-nāqiṣah | the defective verbs (كَانَ and its sisters): they take a subject and a predicate |
+| الأَفْعَال النَّاقِصَة | al-afʿāl an-nāqiṣah | the incomplete verbs (كَانَ and its sisters): they take a subject and a predicate |
 | اسْم مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ | ism mā wa lā al-mushabbahatayn bi-laysa | the subject after مَا and لَا when they resemble لَيْسَ |
 | خَبَر لَا لِنَفْيِ الجِنْس | khabar lā li-nafy al-jins | the predicate after لَا that denies the whole class |
 | الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
@@ -31,11 +31,11 @@
 **القِسْمُ الثَّامِنُ: خَبَرُ لَا الَّتِي لِنَفْيِ الجِنْسِ:** وَهُوَ المُسْنَدُ بَعْدَ دُخُولِهَا، نَحْوُ: «لَا رَجُلَ قَائِمٌ». ^[Bu p.41-42; the vowelling follows the scan.]
 
 ## Explanation
-**What these four have in common.** The مُبْتَدَأ and خَبَر of lesson 10 are free of any verbal operator. In this lesson a word comes in front of them, and one of the two nouns changes its case. With the particles of the first kind the subject goes to naṣb and the predicate stays in rafʿ; with the verbs of the second kind the subject stays in rafʿ and the predicate goes to naṣb.
+**What these four have in common.** The مُبْتَدَأ and خَبَر of lesson 10 are free of any verbal governing word. In this lesson a word comes in front of them, and one of the two nouns changes its case. With the particles of the first kind the subject goes to naṣb and the predicate stays in rafʿ; with the verbs of the second kind the subject stays in rafʿ and the predicate goes to naṣb.
 
 **The khabar of إِنَّ and its sisters.** إِنَّ and its sisters, أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ, come in front of a مُبْتَدَأ and a خَبَر. They put the مُبْتَدَأ in naṣb, and it is now called اسْم إِنَّ, and they raise the خَبَر, now called خَبَر إِنَّ: إِنَّ زَيْدًا قَائِمٌ. This خَبَر is treated like the خَبَر of a مُبْتَدَأ: it may be a single word or a clause, definite or indefinite. It may not be put before the اسْم, unless it is an adverbial, because adverbials are given room: إِنَّ فِي الدَّارِ زَيْدًا.
 
-**The ism of كَانَ and its sisters.** These defective verbs also come in front of a مُبْتَدَأ and a خَبَر, but the other way round: they raise the مُبْتَدَأ, now called اسْم كَانَ, and put the خَبَر in naṣb, now called خَبَر كَانَ: كَانَ زَيْدٌ قَائِمًا. The book lists sixteen of them, from صَارَ to لَيْسَ. Their خَبَر may be put before their اسْم (كَانَ قَائِمًا زَيْدٌ), and for the verbs from كَانَ to رَاحَ even before the verb itself (قَائِمًا كَانَ زَيْدٌ). This is not allowed for those that begin with مَا, so one does not say قَائِمًا مَا زَالَ زَيْدٌ, and there is a dispute about لَيْسَ.
+**The ism of كَانَ and its sisters.** These incomplete verbs also come in front of a مُبْتَدَأ and a خَبَر, but the other way round: they raise the مُبْتَدَأ, now called اسْم كَانَ, and put the خَبَر in naṣb, now called خَبَر كَانَ: كَانَ زَيْدٌ قَائِمًا. The book lists sixteen of them, from صَارَ to لَيْسَ. Their خَبَر may be put before their اسْم (كَانَ قَائِمًا زَيْدٌ), and for the verbs from كَانَ to رَاحَ even before the verb itself (قَائِمًا كَانَ زَيْدٌ). This is not allowed for those that begin with مَا, so one does not say قَائِمًا مَا زَالَ زَيْدٌ, and there is a dispute about لَيْسَ.
 
 **The ism of مَا and لَا.** The اسْم of مَا and لَا, when they resemble لَيْسَ, is the subject after them: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ أَفْضَلَ مِنْكَ. مَا may come in front of a definite or an indefinite noun, while لَا is restricted to indefinite nouns.
 

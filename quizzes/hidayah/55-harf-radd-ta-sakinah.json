@@ -32,14 +32,14 @@
    "type": "truefalse",
    "q": "When كَلَّا means «truly» (﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾), the matn calls it a particle.",
    "answer": false,
-   "explanation": "The matn: then it is a noun that is built, because it resembles the particle كَلَّا.",
+   "explanation": "The matn: then it is a noun that is indeclinable, because it resembles the particle كَلَّا.",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (الخلاصة and question 3); Ḥ p.150 (note 6)"
   },
   {
    "type": "classify",
-   "q": "Is the silent tā' moved with kasrah or left silent?",
+   "q": "Is the vowelless tā' moved with kasrah or left vowelless?",
    "categories": [
-    "Left silent",
+    "Left vowelless",
     "Moved with kasrah"
    ],
    "items": [
@@ -60,26 +60,26 @@
      "category": 1
     }
    ],
-   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a silent letter after the tā' makes it move with kasrah; in (ج) a vowelled letter follows, so it stays silent. The sorting and the vowels are not given in the book, which prints no answer.",
+   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a vowelless letter after the tā' makes it move with kasrah; in (ج) a vowelled letter follows, so it stays vowelless. The sorting and the vowels are not given in the book, which prints no answer.",
    "ref": "HN p.126-128; Bu p.209; Bu p.211 (التمارين 3)"
   },
   {
    "type": "mcq",
    "q": "Why can one not say «رَمَاتِ المَرْأَةُ»?",
    "choices": [
-    "The movement of the tā' is accidental and does not bring back the dropped letter",
+    "The vowel of the tā' is accidental and does not bring back the dropped letter",
     "The tā' is a pronoun",
     "The verb is present",
-    "The doer is masculine"
+    "The agent is masculine"
    ],
    "answer": 0,
-   "explanation": "The matn: its movement is accidental, not original, to avoid two silent letters, so it does not bring back what was dropped. The ḥāshiyah gives the same reason.",
+   "explanation": "The matn: its vowel is accidental, not original, to avoid two vowelless letters, so it does not bring back what was dropped. The ḥāshiyah gives the same reason.",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 7); Ḥ p.151 (note 6)"
   },
   {
    "type": "short",
-   "q": "What happens to the silent tā' when a silent letter meets it after it? Give the matn's example and reason.",
-   "model_answer": "It must be moved with a kasrah, because a silent letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
+   "q": "What happens to the vowelless tā' when a vowelless letter meets it after it? Give the matn's example and reason.",
+   "model_answer": "It must be moved with a kasrah, because a vowelless letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
    "explanation": "The matn: «وَإِذَا لَقِيَهَا سَاكِنٌ بَعْدَهَا، وَجَبَ تَحْرِيكُهَا بِالكَسْرِ؛ لِأَنَّ السَّاكِنَ إِذَا حُرِّكَ، حُرِّكَ بِالكَسْرِ».",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 6)"
   },
@@ -94,13 +94,13 @@
    "type": "mcq",
    "q": "Why is adding the dual or plural sign to the verb weak, according to the ḥāshiyah?",
    "choices": [
-    "It repeats the form of the doer",
+    "It repeats the form of the agent",
     "It changes the verb to the present",
     "It makes the tā' a pronoun",
-    "It drops the doer"
+    "It drops the agent"
    ],
    "answer": 0,
-   "explanation": "The note: adding the sign repeats the form of the doer; the tā' is not a pronoun like the one in ضَرَبْتُ but a letter that shows the doer is feminine.",
+   "explanation": "The note: adding the sign repeats the form of the agent; the tā' is not a pronoun like the one in ضَرَبْتُ but a letter that shows the agent is feminine.",
    "ref": "HN p.126-128; Bu p.210; Ḥ p.151 (note 7)"
   },
   {
@@ -120,13 +120,13 @@
    "type": "mcq",
    "q": "Review (lesson 8): in «أَدَّتْ زَيْنَبُ الصَّلَاةَ» what does the tā' on the verb show?",
    "choices": [
-    "That the doer is feminine",
+    "That the agent is feminine",
     "That the verb is present",
     "That the object is feminine",
     "That the verb is passive"
    ],
    "answer": 0,
-   "explanation": "In lesson 8, زَيْنَبُ is the doer and the verb is feminine; this lesson names the tā' as the silent feminine tā' that shows it.",
+   "explanation": "In lesson 8, زَيْنَبُ is the agent and the verb is feminine; this lesson names the tā' as the vowelless feminine tā' that shows it.",
    "ref": "Review: lesson 8; Bu p.30; Bu p.209"
   }
  ]

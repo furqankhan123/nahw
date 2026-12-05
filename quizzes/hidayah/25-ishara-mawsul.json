@@ -102,9 +102,9 @@
   },
   {
    "type": "truefalse",
-   "q": "أَيّ is always built.",
+   "q": "أَيّ is always indeclinable.",
    "answer": false,
-   "explanation": "It is variable except when the start of its ṣilah is dropped, as in ﴿أَيُّهُمْ أَشَدُّ﴾.",
+   "explanation": "It is declinable except when the start of its ṣilah is dropped, as in ﴿أَيُّهُمْ أَشَدُّ﴾.",
    "ref": "Bu p.94; Bu p.96 (question 7)"
   },
   {
@@ -112,7 +112,7 @@
    "q": "When may the returning word be dropped from the ṣilah?",
    "choices": [
     "When it is an object",
-    "When it is the doer",
+    "When it is the agent",
     "When it is the khabar",
     "Never"
    ],
@@ -135,7 +135,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 24): how many kinds of built noun does the khulāṣah list?",
+   "q": "Review (lesson 24): how many kinds of indeclinable noun does the khulāṣah list?",
    "choices": [
     "Eight",
     "Six",
@@ -143,12 +143,12 @@
     "Twelve"
    ],
    "answer": 0,
-   "explanation": "The pronouns, the demonstratives, the relatives, the verb-nouns, the sound-words, the compounds, the kināyāt, and some adverbs.",
+   "explanation": "The pronouns, the demonstratives, the relatives, the verb-like nouns, the onomatopoeic words, the compounds, the kināyāt, and some adverbs.",
    "ref": "Bu p.90 (lesson 24)"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 24): the detached pronoun is used even where the attached pronoun is possible.",
+   "q": "Review (lesson 24): the independent pronoun is used even where the attached pronoun is possible.",
    "answer": false,
    "explanation": "The matn of lesson 24: it is used only when the attached one is impossible.",
    "ref": "Bu p.89 (lesson 24)"

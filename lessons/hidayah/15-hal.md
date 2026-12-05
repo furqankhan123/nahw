@@ -1,21 +1,21 @@
 # 15. الحَال: the circumstantial adverb
 
-**Objective:** Learn the definition of the حَال (it describes the state of the doer or the object), its operator, its being indefinite, the rule when its owner is indefinite, the clause as حَال and the dropping of its operator.
+**Objective:** Learn the definition of the حَال (it describes the state of the fāʿil (agent) or the object), its governing word, its being indefinite, the rule when its owner is indefinite, the clause as حَال and the dropping of its governing word.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the doer, of the direct object, or of both |
+| الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the agent, of the direct object, or of both |
 | ذُو الحَال | dhū al-ḥāl | the owner of the state: the noun whose state the ḥāl shows |
-| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| العَامِل | al-ʿāmil | the governing word: what produces rafʿ, naṣb or jarr |
 | مَعْنَى الفِعْل | maʿnā al-fiʿl | the sense of a verb in a word that is not a verb (such as the demonstrative in هَذَا زَيْدٌ قَائِمًا) |
-| الفَاعِل المَعْنَوِيّ | al-fāʿil al-maʿnawī | the doer in meaning: a noun whose doer is understood from a hidden verb (زَيْدٌ فِي الدَّارِ قَائِمًا) |
+| الفَاعِل المَعْنَوِيّ | al-fāʿil al-maʿnawī | the agent in meaning: a noun whose agent is understood from an implied verb (زَيْدٌ فِي الدَّارِ قَائِمًا) |
 | النَّكِرَة | an-nakirah | the indefinite |
 | المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
 | الصِّفَة | aṣ-ṣifah | the adjective (the word that describes a noun) |
 | الجُمْلَة | al-jumlah | clause/sentence |
 | المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
-| الفَاعِل | al-fāʿil | the doer: a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
+| الفَاعِل | al-fāʿil | fāʿil (agent): a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
 | القَرِينَة | al-qarīnah | the contextual clue that removes doubt |
 
 ## Matn
@@ -26,39 +26,39 @@
 وَقَدْ تَكُونُ الحَالُ جُمْلَةً خَبَرِيَّةً، نَحْوُ: «جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ أَوْ يَرْكَبُ غُلَامُهُ». وَمِثَالُ مَا كَانَ عَامِلُهَا مَعْنَى الفِعْلِ، نَحْوُ: «هَذَا زَيْدٌ قَائِمًا» مَعْنَاهُ: أُنَبِّهُ وَأُشِيرُ ^[The Bu digest prints «أشبهه وأشير»; the image (Bu p.56) reads «أُنَبِّهُ وَأُشِيرُ», which agrees with the matn digest.]. وَقَدْ يُحْذَفُ العَامِلُ لِقِيَامِ قَرِينَةٍ، كَمَا تَقُولُ لِلمُسَافِرِ: «سَالِمًا غَانِمًا» أَيْ تَرْجِعُ سَالِمًا غَانِمًا. ^[Bu p.56. Small digest typos were corrected against the image, for example «جاء ني» joined as جَاءَنِي.]
 
 ## Explanation
-**What it is.** The الحَال is a word that shows the state of the doer, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا (the state of the doer), ضَرَبْتُ زَيْدًا مَشْدُودًا (the state of the object), and لَقِيتُ عَمْرًا رَاكِبَيْنِ (the state of both). It is one of the twelve nouns in naṣb.
+**What it is.** The الحَال is a word that shows the state of the agent, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا (the state of the agent), ضَرَبْتُ زَيْدًا مَشْدُودًا (the state of the object), and لَقِيتُ عَمْرًا رَاكِبَيْنِ (the state of both). It is one of the twelve nouns in naṣb.
 
-**The doer or object in meaning.** The doer or object whose state is shown may be present only in meaning. In زَيْدٌ فِي الدَّارِ قَائِمًا the meaning is «زَيْدٌ اسْتَقَرَّ فِي الدَّارِ قَائِمًا», so the doer is the one understood in «اسْتَقَرَّ». In هَذَا زَيْدٌ قَائِمًا the meaning is «المُشَارُ إِلَيْهِ قَائِمًا هُوَ زَيْدٌ», so the state belongs to the one pointed at.
+**The agent or object in meaning.** The agent or object whose state is shown may be present only in meaning. In زَيْدٌ فِي الدَّارِ قَائِمًا the meaning is «زَيْدٌ اسْتَقَرَّ فِي الدَّارِ قَائِمًا», so the agent is the one understood in «اسْتَقَرَّ». In هَذَا زَيْدٌ قَائِمًا the meaning is «المُشَارُ إِلَيْهِ قَائِمًا هُوَ زَيْدٌ», so the state belongs to the one pointed at.
 
-**The operator.** What governs the حَال is a verb or the sense of a verb. In هَذَا زَيْدٌ قَائِمًا the sense is «أُنَبِّهُ وَأُشِيرُ» (I alert and I point). The ḥāshiyah lists other carriers of such a sense, below.
+**The governing word.** What governs the حَال is a verb or the sense of a verb. In هَذَا زَيْدٌ قَائِمًا the sense is «أُنَبِّهُ وَأُشِيرُ» (I alert and I point). The ḥāshiyah lists other carriers of such a sense, below.
 
 **Indefinite and definite.** The حَال is always indefinite, while its owner is usually definite, as in the examples above. If the owner is indefinite, the حَال must come before it: جَاءَنِي رَاكِبًا رَجُلٌ. The book gives the reason: otherwise the حَال would be confused with an adjective in naṣb, as in رَأَيْتُ رَجُلًا رَاكِبًا.
 
 **A clause as ḥāl.** The حَال may also be a statement clause: جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ، أَوْ يَرْكَبُ غُلَامُهُ.
 
-**Dropping the operator.** The operator may be dropped when a clue shows it. To a traveller you say سَالِمًا غَانِمًا, meaning «you will return safe and with gain».
+**Dropping the governing word.** The governing word may be dropped when a clue shows it. To a traveller you say سَالِمًا غَانِمًا, meaning «you will return safe and with gain».
 
 ## Worked examples
-- جَاءَنِي زَيْدٌ رَاكِبًا: رَاكِبًا is the حَال in naṣb; its owner is زَيْدٌ, the doer; the operator is جَاءَ. ^[Bu p.56; the book does not parse the operator.]
+- جَاءَنِي زَيْدٌ رَاكِبًا: رَاكِبًا is the حَال in naṣb; its owner is زَيْدٌ, the agent; the governing word is جَاءَ. ^[Bu p.56; the book does not parse the governing word.]
 - ضَرَبْتُ زَيْدًا مَشْدُودًا: the حَال shows the state of the object زَيْدًا. ^[Bu p.56.]
-- لَقِيتُ عَمْرًا رَاكِبَيْنِ: the dual حَال shows the state of both doer and object. ^[Bu p.56.]
+- لَقِيتُ عَمْرًا رَاكِبَيْنِ: the dual حَال shows the state of both agent and object. ^[Bu p.56.]
 - جَاءَنِي رَاكِبًا رَجُلٌ: the owner is indefinite, so the حَال is placed first. ^[Bu p.56.]
 - جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ: the حَال is a nominal clause. ^[Bu p.56.]
-- وَقَفَ المُذْنِبُ خَائِفًا: خَائِفًا is the حَال; its owner is المُذْنِبُ; the operator is وَقَفَ. ^[Bu p.57, exercise 1(أ); iʿrāb not given in the book.]
-- هَذَا أَبُو بَكْرٍ وَاعِظًا: وَاعِظًا is the حَال; its owner is the one pointed to; the operator is the sense of the demonstrative. ^[Bu p.57, exercise 1(ج); iʿrāb not given in the book.]
-- رَأَيْتُ النَّاسَ وَهُمْ يَرْكُضُونَ: the حَال is the clause وَهُمْ يَرْكُضُونَ, from the owner النَّاسَ; the operator is رَأَيْتُ. ^[Bu p.57, exercise 1(ز); iʿrāb not given in the book.]
+- وَقَفَ المُذْنِبُ خَائِفًا: خَائِفًا is the حَال; its owner is المُذْنِبُ; the governing word is وَقَفَ. ^[Bu p.57, exercise 1(أ); iʿrāb not given in the book.]
+- هَذَا أَبُو بَكْرٍ وَاعِظًا: وَاعِظًا is the حَال; its owner is the one pointed to; the governing word is the sense of the demonstrative. ^[Bu p.57, exercise 1(ج); iʿrāb not given in the book.]
+- رَأَيْتُ النَّاسَ وَهُمْ يَرْكُضُونَ: the حَال is the clause وَهُمْ يَرْكُضُونَ, from the owner النَّاسَ; the governing word is رَأَيْتُ. ^[Bu p.57, exercise 1(ز); iʿrāb not given in the book.]
 
 ## Common confusions
 - **The ḥāl is not the khabar.** It is a noun in naṣb that shows a state, not a predicate in rafʿ.
 - **An indefinite owner changes the order.** Otherwise رَاكِبًا may be read as an adjective of رَجُلًا.
-- **The operator is not always a verb.** It may be the sense of a verb, as in هَذَا زَيْدٌ قَائِمًا.
+- **The governing word is not always a verb.** It may be the sense of a verb, as in هَذَا زَيْدٌ قَائِمًا.
 - **"Always indefinite" is a rule of meaning.** The ḥāshiyah says it holds in meaning, and that كُلًّا in أَخَذْتُ المَالَ كُلًّا is a ḥāl although it looks definite. ^[Ḥ p.54, note 4; the digest marks the reasoning as compressed.]
 
 ## From the ḥāshiyah
 - **Why the ḥāl comes here.** It is treated after the five basic naṣb nouns and before the تَمْيِيز because it requires naṣb and is closer to the verb. ^[Ḥ p.53, note 6.]
-- **What may be the operator in meaning.** Participles, the adjective resembling the participle, the comparative, the maṣdar, the adverbial, the jarr phrase, verb-nouns, and whatever carries a verb's sense: the alert particle, the demonstrative, the particle of calling, wish, hope and comparison. ^[Ḥ p.54, note 3.]
+- **What may be the abstract governing factor.** Participles, the adjective resembling the participle, the comparative, the maṣdar, the adverbial, the jarr phrase, verb-like nouns, and whatever carries a verb's sense: the alert particle, the demonstrative, the particle of calling, wish, hope and comparison. ^[Ḥ p.54, note 3.]
 - **Why the owner is placed after an indefinite ḥāl.** If the حَال is placed first, it is known to be a حَال, since an adjective cannot come before what it describes. ^[Ḥ p.54, note 6.]
-- **Why the matn says «العَامِل», not «الفِعْل».** Because «الفِعْل» would suggest a verb; the intended point is that the operator, whatever it is, may be dropped with a clue. ^[Ḥ p.55, note 2.]
+- **Why the matn says «العَامِل», not «الفِعْل».** Because «الفِعْل» would suggest a verb; the intended point is that the governing word, whatever it is, may be dropped with a clue. ^[Ḥ p.55, note 2.]
 
 ## Khulāṣah
 الحَالُ: وَصْفٌ يُبَيِّنُ هَيْئَةَ الفَاعِلِ، أَوِ المَفْعُولِ، أَوْ كِلَيْهِمَا. عَامِلُ الحَالِ: لَا بُدَّ لِلحَالِ مِنْ عَامِلٍ، وَهُوَ إِمَّا فِعْلٌ لَفْظًا، أَوْ مَعْنًى. وَقَدْ يُحْذَفُ العَامِلُ لِوُجُودِ قَرِينَةٍ. وَالحَالُ نَكِرَةٌ دَائِمًا، وَذُو الحَالِ مَعْرِفَةٌ غَالِبًا. ^[Bu p.57.]
@@ -67,7 +67,7 @@
 :::question
 Define the ḥāl and give an example. ^[Bu p.57, question 1]
 
-A word that shows the state of the doer, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا.
+A word that shows the state of the agent, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا.
 :::
 
 :::question

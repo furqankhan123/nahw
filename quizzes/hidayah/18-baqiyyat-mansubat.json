@@ -16,7 +16,7 @@
     "Naṣb",
     "Rafʿ",
     "Jarr",
-    "Built"
+    "Indeclinable"
    ],
    "answer": 0,
    "explanation": "The matn: إِنَّ زَيْدًا قَائِمٌ; the ism is in naṣb and the khabar stays in rafʿ.",
@@ -26,7 +26,7 @@
    "type": "classify",
    "q": "Classify each example by the form of the noun after لَا.",
    "categories": [
-    "Built on fatḥah (single indefinite)",
+    "Fixed on fatḥah (single indefinite)",
     "Rafʿ, with لَا repeated",
     "Naṣb (annexed or resembling the annexed)"
    ],
@@ -84,7 +84,7 @@
    "choices": [
     "The khabar of لَا resembling لَيْسَ, in naṣb",
     "The ism of لَا of the class",
-    "A ḥāl of the doer",
+    "A ḥāl of the agent",
     "A tamyīz"
    ],
    "answer": 0,

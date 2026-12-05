@@ -98,7 +98,7 @@
   },
   {
    "type": "truefalse",
-   "q": "An adverb annexed to a sentence may be built on fatḥ.",
+   "q": "An adverb annexed to a sentence may be fixed on fatḥ.",
    "answer": true,
    "explanation": "The matn: جَازَ بِنَاؤُهَا عَلَى الفَتْحِ, as in يَوْمَئِذٍ and حِينَئِذٍ. It is allowed, not required.",
    "ref": "Bu p.109; Bu p.110 (question 7)"
@@ -106,8 +106,8 @@
   {
    "type": "short",
    "q": "What is the rule of مِثْل and غَيْر with ما, أَنْ and أَنَّ?",
-   "model_answer": "They may be built on fatḥ, like an adverb annexed to a sentence: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، وَغَيْرَ أَنْ ضَرَبَ زَيْدٌ.",
-   "explanation": "The matn, with the ḥāshiyah (the building is allowed, not required).",
+   "model_answer": "They may be fixed on fatḥ, like an adverb annexed to a sentence: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، وَغَيْرَ أَنْ ضَرَبَ زَيْدٌ.",
+   "explanation": "The matn, with the ḥāshiyah (fixing the ending is allowed, not required).",
    "ref": "Bu p.109; Ḥ p.90; Bu p.110 (question 8)"
   },
   {

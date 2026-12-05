@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "What do the defective verbs do to the mubtadaʾ and the khabar?",
+   "q": "What do the incomplete verbs do to the mubtadaʾ and the khabar?",
    "choices": [
     "Raise both",
     "Put both in naṣb",
@@ -21,7 +21,7 @@
    "categories": [
     "incomplete",
     "complete",
-    "extra"
+    "redundant"
    ],
    "items": [
     {
@@ -41,7 +41,7 @@
      "category": 0
     }
    ],
-   "explanation": "Incomplete takes a khabar; complete means «happened»; extra can be dropped without changing the sense.",
+   "explanation": "Incomplete takes a khabar; complete means «happened»; redundant can be dropped without changing the sense.",
    "ref": "HN p.98-99; Bu p.157; Bu p.159 (question 2)"
   },
   {
@@ -67,7 +67,7 @@
     "أَخَذَ"
    ],
    "answer": 1,
-   "explanation": "The khabar of the verbs of nearness is the present verb: يُنْشِدُ. الشَّاعِرُ is the ism.",
+   "explanation": "The khabar of the verbs of imminence is the present verb: يُنْشِدُ. الشَّاعِرُ is the ism.",
    "ref": "HN p.100-101; Bu p.159; Bu p.160 (التمارين 2)"
   },
   {
@@ -87,7 +87,7 @@
     "أَخَذَ"
    ],
    "answer": 1,
-   "explanation": "The first group is for hope, and it is عَسَى, a fixed verb used only in the past.",
+   "explanation": "The first group is for hope, and it is عَسَى, a non-conjugating verb used only in the past.",
    "ref": "HN p.100; Bu p.158; Bu p.159 (question 5)"
   },
   {
@@ -111,7 +111,7 @@
     "The ism of كَانَ in rafʿ",
     "The khabar of كَانَ in naṣb",
     "A ḥāl",
-    "The doer"
+    "The agent"
    ],
    "answer": 1,
    "explanation": "زَيْدٌ is the ism in rafʿ and قَائِمًا the khabar in naṣb.",

@@ -51,12 +51,12 @@
      "category": 1
     }
    ],
-   "explanation": "The matn's examples: the first three are annexation in meaning (with لِ, مِنْ and فِي); the last two are an adjective annexed to what it governs.",
+   "explanation": "The matn's examples: the first three are genuine annexation (with لِ, مِنْ and فِي); the last two are an adjective annexed to what it governs.",
    "ref": "Bu p.69; Bu p.71-72 (question 4, exercise 1)"
   },
   {
    "type": "mcq",
-   "q": "Annexation in meaning may carry the sense of:",
+   "q": "Genuine annexation may carry the sense of:",
    "choices": [
     "لِ, مِنْ or فِي",
     "عَلَى only",
@@ -69,7 +69,7 @@
   },
   {
    "type": "mcq",
-   "q": "What is the benefit of annexation in wording?",
+   "q": "What is the benefit of formal annexation?",
    "choices": [
     "Lightness in the wording only",
     "Definiteness",
@@ -90,7 +90,7 @@
     "غُلَامٌي"
    ],
    "answer": 0,
-   "explanation": "A sound noun takes kasrah on its last letter, and the yāʾ is silent or has fatḥah: غُلَامِي وَدَلْوِي وَظَبْيِي.",
+   "explanation": "A sound noun takes kasrah on its last letter, and the yāʾ is vowelless or has fatḥah: غُلَامِي وَدَلْوِي وَظَبْيِي.",
    "ref": "Bu p.70; Bu p.71 (question 7)"
   },
   {
@@ -103,7 +103,7 @@
     "قَاضُوَّ"
    ],
    "answer": 0,
-   "explanation": "The two yāʾs merge and the second takes fatḥah, so that two silent letters do not meet: قَاضِيَّ.",
+   "explanation": "The two yāʾs merge and the second takes fatḥah, so that two vowelless letters do not meet: قَاضِيَّ.",
    "ref": "Bu p.70; Bu p.72 (question 8)"
   },
   {

@@ -7,8 +7,8 @@
 |---|---|---|
 | خَبَر كَانَ | khabar kāna | the predicate after كَانَ or its sisters, now in naṣb |
 | اسْم إِنَّ | ism inna | the subject after إِنَّ, now in naṣb |
-| الحُرُوف المُشَبَّهَة بِالفِعْل | al-ḥurūf al-mushabbahah bil-fiʿl | the particles resembling verbs (إِنَّ and its sisters) |
-| الأَفْعَال النَّاقِصَة | al-afʿāl an-nāqiṣah | the defective verbs (كَانَ and its sisters): they take a subject and a predicate |
+| الحُرُوف المُشَبَّهَة بِالفِعْل | al-ḥurūf al-mushabbahah bil-fiʿl | the verb-like particles (إِنَّ and its sisters) |
+| الأَفْعَال النَّاقِصَة | al-afʿāl an-nāqiṣah | the incomplete verbs (كَانَ and its sisters): they take a subject and a predicate |
 | لَا لِنَفْيِ الجِنْس | lā li-nafy al-jins | the lā that denies the whole class (لَا رَجُلَ فِي الدَّارِ) |
 | المَنْصُوب بِلَا | al-manṣūb bi-lā | the noun after the lā that denies the class: it is what is attributed to, after lā has entered |
 | اسْم مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ | ism mā wa lā al-mushabbahatayn bi-laysa | the subject after مَا and لَا when they resemble لَيْسَ |
@@ -16,7 +16,7 @@
 | النَّكِرَة المُفْرَدَة | an-nakirah al-mufradah | the single indefinite (not annexed and not resembling the annexed) |
 | المُشَابِه لِلمُضَاف | al-mushābih lil-muḍāf | the noun resembling the annexed (يَا طَالِعًا جَبَلًا) |
 | المُضَاف | al-muḍāf | the first noun of an annexation |
-| المَبْنِيّ | al-mabnī | the fixed word (its ending does not vary) |
+| المَبْنِيّ | al-mabnī | the indeclinable word (its ending does not vary) |
 | الحِجَاز | al-ḥijāz | the Hijaz: the dialect of its people makes مَا and لَا work like لَيْسَ |
 | بَنُو تَمِيم | banū tamīm | the tribe of Tamīm: it does not make مَا and لَا work |
 | المُسْنَد إِلَيْهِ | al-musnad ilayhi | the subject (what it is attributed to) |
@@ -47,7 +47,7 @@
 
 **The noun after لَا that denies the class.** This is the noun attributed to after لَا has entered. There are three cases:
 1. An annexed indefinite, or one resembling the annexed, follows لَا: it is in naṣb. لَا غُلَامَ رَجُلٍ فِي الدَّارِ، لَا عِشْرِينَ دِرْهَمًا فِي الكِيسِ.
-2. A single indefinite follows: it is built on fatḥah, as in لَا رَجُلَ فِي الدَّارِ.
+2. A single indefinite follows: it is fixed on fatḥah, as in لَا رَجُلَ فِي الدَّارِ.
 3. A definite noun, or an indefinite separated from لَا, follows: it is in rafʿ, and لَا must be repeated with another noun: لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.
 
 **Five forms of لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.** The matn allows five: fatḥah on both; rafʿ on both; fatḥah on the first and naṣb on the second; fatḥah on the first and rafʿ on the second; rafʿ on the first and fatḥah on the second. The ism of لَا may also be dropped when a clue points to it: لَا عَلَيْكَ means لَا بَأْسَ عَلَيْكَ. The ḥāshiyah gives reasons for the five forms: with fatḥah on both, لَا is the one that denies the class in both; with rafʿ on both, they are treated as a fresh beginning; with fatḥah then rafʿ, the second لَا is added to stress the negation; with rafʿ then fatḥah, the first is like لَيْسَ and the second denies the class; with naṣb on the second, the لَا is redundant.^[Ḥ p.62, as digested.]
@@ -58,22 +58,22 @@
 - كَانَ زَيْدٌ مُنْطَلِقًا: زَيْدٌ is the ism of كَانَ in rafʿ; مُنْطَلِقًا is its khabar in naṣb.^[Bu p.66.]
 - كَانَ القَائِمَ زَيْدٌ: the definite khabar comes first, as the book allows.^[Bu p.66.]
 - إِنَّ زَيْدًا قَائِمٌ: زَيْدًا is the ism of إِنَّ in naṣb; قَائِمٌ is its khabar in rafʿ.^[Bu p.66.]
-- لَا رَجُلَ فِي الدَّارِ: رَجُلَ is a single indefinite after لَا, built on fatḥah; فِي الدَّارِ is the khabar.^[Bu p.66.]
+- لَا رَجُلَ فِي الدَّارِ: رَجُلَ is a single indefinite after لَا, fixed on fatḥah; فِي الدَّارِ is the khabar.^[Bu p.66.]
 - مَا زَيْدٌ قَائِمًا: زَيْدٌ is the ism in rafʿ; قَائِمًا is the khabar in naṣb.^[Bu p.67.]
-- لَا طِفْلَ نَائِمٌ: the noun to extract is طِفْلَ, a single indefinite after لَا denying the class, built on fatḥah (it looks like naṣb); نَائِمٌ is the khabar in rafʿ.^[Bu p.68, exercise 1(ب); iʿrāb not given in the book.]
+- لَا طِفْلَ نَائِمٌ: the noun to extract is طِفْلَ, a single indefinite after لَا denying the class, fixed on fatḥah (it looks like naṣb); نَائِمٌ is the khabar in rafʿ.^[Bu p.68, exercise 1(ب); iʿrāb not given in the book.]
 - كَأَنَّ الهِرَّ نَمِرٌ: الهِرَّ is the ism of كَأَنَّ in naṣb.^[Bu p.68, exercise 1(هـ); iʿrāb not given in the book.]
 - لَا طَالِبٌ حَاضِرًا: this is لَا resembling لَيْسَ; طَالِبٌ is its ism in rafʿ and حَاضِرًا is its khabar in naṣb.^[Bu p.68, exercise 4(ج); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Two different لَا.** The لَا that denies the class (its noun is built on fatḥah if single) is not the لَا like لَيْسَ (its ism is in rafʿ and its khabar in naṣb).^[Bu p.67, question 3 asks exactly this.]
+- **Two different لَا.** The لَا that denies the class (its noun is fixed on fatḥah if single) is not the لَا like لَيْسَ (its ism is in rafʿ and its khabar in naṣb).^[Bu p.67, question 3 asks exactly this.]
 - **The five forms are about the repeated لَا.** They apply to لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ and the like, not to every sentence with لَا.
 - **The khabar of كَانَ may precede a definite ism.** The khabar of the mubtadaʾ may not, so كَانَ القَائِمَ زَيْدٌ is allowed while the plain nominal order is not.
-- **"Built on fatḥah" is not the same as naṣb.** The matn says the single indefinite is built (تُبْنَى) on fatḥah, while the annexed one is in naṣb, so only the second shows a case ending.^[Drawn from the matn's wording; not stated as a rule in the book.]
+- **"Fixed on fatḥah" is not the same as naṣb.** The matn says the single indefinite is fixed (تُبْنَى) on fatḥah, while the annexed one is in naṣb, so only the second shows a case ending.^[Drawn from the matn's wording; not stated as a rule in the book.]
 
 ## From the ḥāshiyah
 - **"After its entry".** The note calls these the counterparts of كَانَ. "After entry" means after كَانَ or a sister, so the definition is not broken by كَانَ زَيْدٌ يَضْرِبُ أَخُوهُ, where a verb stands inside the khabar.^[Ḥ p.59, note 5.]
 - **Rule of the khabar of كَانَ.** It is like the khabar of the mubtadaʾ in its kinds, its rules and its conditions; the matn then states the one difference, that it may precede its ism even when definite.^[Ḥ p.59, note 6.]
-- **Why the single indefinite is built on fatḥah.** لَا carries the sense of the «مِنْ» of totality (مِنْ الاسْتِغْرَاقِيَّة): لَا رَجُلَ فِي الدَّارِ answers the question «هَلْ مِنْ رَجُلٍ فِي الدَّارِ؟», and the مِنْ is dropped for lightness.^[Ḥ p.60, note 3.]
+- **Why the single indefinite is fixed on fatḥah.** لَا carries the sense of the «مِنْ» of totality (مِنْ الاسْتِغْرَاقِيَّة): لَا رَجُلَ فِي الدَّارِ answers the question «هَلْ مِنْ رَجُلٍ فِي الدَّارِ؟», and the مِنْ is dropped for lightness.^[Ḥ p.60, note 3.]
 - **Why a definite noun is raised and لَا is repeated.** لَا loses its naṣb work there, and repeating it makes the negation general, as in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.^[Ḥ p.60, note 4; the digest marks the full reasoning as compressed.]
 
 ## Khulāṣah

@@ -1,12 +1,12 @@
-# 51. الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر: the extra particles, the two particles of explaining and the particles of the verbal noun
+# 51. الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر: the redundant particles, the two particles of explaining and the particles of the verbal noun
 
-**Objective:** Learn the seven extra particles with where the matn says each is made extra, the two particles of explaining (أَيْ and أَنْ) with the condition on أَنْ, and the three particles that turn a sentence into a verbal noun (مَا، أَنْ، أَنَّ).
+**Objective:** Learn the seven redundant particles with where the matn says each is made redundant, the two particles of explaining (أَيْ and أَنْ) with the condition on أَنْ, and the three particles that turn a sentence into a verbal noun (مَا، أَنْ، أَنَّ).
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| حُرُوف الزِّيَادَة | ḥurūf az-ziyādah | the extra particles, seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام |
-| زَائِدَة | zāʾidah | extra: a particle whose dropping does not spoil the meaning |
+| حُرُوف الزِّيَادَة | ḥurūf az-ziyādah | the redundant particles, seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام |
+| زَائِدَة | zāʾidah | redundant: a particle whose dropping does not spoil the meaning |
 | حَرْفَا التَّفْسِير | ḥarfā at-tafsīr | the two particles of explaining: أَيْ and أَنْ |
 | التَّفْسِير لِمَعْنَى القَوْل | at-tafsīr li-maʿnā al-qawl | explaining the meaning of saying, not its wording: the condition on أَنْ |
 | حُرُوف المَصْدَر | ḥurūf al-maṣdar | the particles of the verbal noun, three: مَا، أَنْ، أَنَّ |
@@ -25,38 +25,38 @@
 وَأَنْ نَحْوُ: قَوْلِهِ تَعَالَى: ﴿فَمَا كَانَ جَوَابَ قَوْمِهِ إِلَّا أَنْ قَالُوا﴾ (النمل: ٥٦) أَيْ قَوْلُهُمْ. وَأَنَّ لِلْجُمْلَةِ الاسْمِيَّةِ، نَحْوُ: «عَلِمْتُ أَنَّكَ قَائِمٌ» أَيْ قِيَامُكَ.^[Bu p.194-195. In exercise 5 (د), Bu p.197, the image prints «فما إن طبّنا جبن ولكن / منايانا ودولة آخرينا»; it is read here «فَمَا إِنْ طِبُّنَا جُبْنٌ وَلَكِنْ مَنَايَانَا وَدَوْلَةُ آخَرِينَا» by grammar and meaning, the vowels being the editor's. The label of the last item is not legible on the image.]
 
 ## Explanation
-**The extra particles.** The matn says that some particles may come into speech as extras, so that dropping them leaves the meaning unchanged. There are seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. The last three were met among the prepositions (lessons 43 to 45), so the matn does not repeat them.
+**The redundant particles.** The matn says that some particles may come into speech as extras, so that dropping them leaves the meaning unchanged. There are seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. The last three were met among the prepositions (lessons 43 to 45), so the matn does not repeat them.
 
-**Where each is made extra.** إِنْ is added after the negating مَا (مَا إِنْ زَيْدٌ قَائِمٌ), rarely after the مَا that makes a verbal noun (انْتَظِرْ مَا إِنْ يَجْلِسُ الأَمِيرُ), and after لَمَّا (لَمَّا إِنْ جَلَسْتَ جَلَسْتُ). أَنْ is added after لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that comes before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ). مَا is added after the conditional words إِذَا، مَتَى، أَيٍّ، أَنَّى، أَيْنَ، إِنْ (إِذَا مَا صُمْتَ صُمْتُ), and after some prepositions (﴿فَبِمَا رَحْمَةٍ﴾، ﴿عَمَّا قَلِيلٍ﴾، ﴿مِمَّا خَطِيئَاتِهِمْ﴾). لَا is added with the wāw of joining after a negation (مَا جَاءَنِي زَيْدٌ وَلَا عَمْرٌو), after أَنِ المَصْدَرِيَّة (﴿مَا مَنَعَكَ أَنْ لَا تَسْجُدَ﴾) and before the oath (﴿لَا أُقْسِمُ بِهَذَا البَلَدِ﴾, meaning «I swear»).
+**Where each is made redundant.** إِنْ is added after the negating مَا (مَا إِنْ زَيْدٌ قَائِمٌ), rarely after the مَا that makes a verbal noun (انْتَظِرْ مَا إِنْ يَجْلِسُ الأَمِيرُ), and after لَمَّا (لَمَّا إِنْ جَلَسْتَ جَلَسْتُ). أَنْ is added after لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that comes before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ). مَا is added after the conditional words إِذَا، مَتَى، أَيٍّ، أَنَّى، أَيْنَ، إِنْ (إِذَا مَا صُمْتَ صُمْتُ), and after some prepositions (﴿فَبِمَا رَحْمَةٍ﴾، ﴿عَمَّا قَلِيلٍ﴾، ﴿مِمَّا خَطِيئَاتِهِمْ﴾). لَا is added with the wāw of joining after a negation (مَا جَاءَنِي زَيْدٌ وَلَا عَمْرٌو), after أَنِ المَصْدَرِيَّة (﴿مَا مَنَعَكَ أَنْ لَا تَسْجُدَ﴾) and before the oath (﴿لَا أُقْسِمُ بِهَذَا البَلَدِ﴾, meaning «I swear»).
 
 **The two particles of explaining.** أَيْ explains: ﴿وَاسْأَلِ القَرْيَةَ﴾ means «the people of the village», as if you were explaining it with أَهْلَ القَرْيَةِ. أَنْ explains only a verb that has the meaning of saying, as in ﴿وَنَادَيْنَاهُ أَنْ يَا إِبْرَاهِيمُ﴾. One does not say «قُلْتُ لَهُ: أَنِ اكْتُبْ», because there the verb is the word «saying» itself, not its meaning. The khulāṣah states this as the condition: the explaining must be of the meaning of saying, not of its wording.
 
 **The particles of the verbal noun.** There are three: مَا، أَنْ، أَنَّ. The first two go with a verbal sentence: ﴿بِمَا رَحُبَتْ﴾ means «by its width», and ﴿إِلَّا أَنْ قَالُوا﴾ means «except their saying». The matn also quotes a line of verse for مَا: يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي. أَنَّ goes with a nominal sentence: عَلِمْتُ أَنَّكَ قَائِمٌ means «I knew your standing». In each case the particle and its sentence are turned into a single verbal noun.
 
 ## Worked examples
-- مَا إِنْ زَيْدٌ قَائِمٌ: مَا is the particle of negation; إِنْ is extra after it; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر. ^[Bu p.194; iʿrāb not given in the book.]
-- إِذَا مَا صُمْتَ صُمْتُ: مَا is extra after إِذَا; the first verb is the condition and the second is the result. ^[Bu p.194; iʿrāb not given in the book.]
+- مَا إِنْ زَيْدٌ قَائِمٌ: مَا is the particle of negation; إِنْ is redundant after it; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر. ^[Bu p.194; iʿrāb not given in the book.]
+- إِذَا مَا صُمْتَ صُمْتُ: مَا is redundant after إِذَا; the first verb is the condition and the second is the result. ^[Bu p.194; iʿrāb not given in the book.]
 - عَلِمْتُ أَنَّكَ قَائِمٌ: أَنَّ and its sentence are in the sense of «قِيَامُكَ», the verbal noun that fills the place of the object. ^[Bu p.195; iʿrāb not given in the book.]
-- مَتَى مَا جَلَسْتَ جَلَسْتُ: مَا is extra after مَتَى. ^[Bu p.196, exercise 1 (أ); iʿrāb not given in the book.]
-- مَا سَافَرَ سَعِيدٌ وَلَا خَالِدٌ: لَا is extra with the wāw after the negation. ^[Bu p.196, exercise 1 (ب); iʿrāb not given in the book.]
-- ﴿لَا أُقْسِمُ بِيَوْمِ القِيَامَةِ﴾: لَا is extra before the oath. ^[Bu p.196, exercise 1 (ج); iʿrāb not given in the book.]
-- مَا رَدَعَكَ أَلَّا تَفْعَلَ ذَلِكَ: لَا is extra after أَنِ المَصْدَرِيَّة. ^[Bu p.196, exercise 1 (د); printed «ألّا», with أَنْ and لَا joined; iʿrāb not given in the book.]
-- لَمَّا أَنْ سَافَرْتَ سَافَرْتُ: أَنْ is extra after لَمَّا. ^[Bu p.196, exercise 1 (هـ); iʿrāb not given in the book.]
-- وَاللهِ أَنْ لَوْ أَتَيْتَ أَتَيْتُ: أَنْ is extra between the oath and لَوْ. ^[Bu p.196, exercise 1 (و); iʿrāb not given in the book.]
+- مَتَى مَا جَلَسْتَ جَلَسْتُ: مَا is redundant after مَتَى. ^[Bu p.196, exercise 1 (أ); iʿrāb not given in the book.]
+- مَا سَافَرَ سَعِيدٌ وَلَا خَالِدٌ: لَا is redundant with the wāw after the negation. ^[Bu p.196, exercise 1 (ب); iʿrāb not given in the book.]
+- ﴿لَا أُقْسِمُ بِيَوْمِ القِيَامَةِ﴾: لَا is redundant before the oath. ^[Bu p.196, exercise 1 (ج); iʿrāb not given in the book.]
+- مَا رَدَعَكَ أَلَّا تَفْعَلَ ذَلِكَ: لَا is redundant after أَنِ المَصْدَرِيَّة. ^[Bu p.196, exercise 1 (د); printed «ألّا», with أَنْ and لَا joined; iʿrāb not given in the book.]
+- لَمَّا أَنْ سَافَرْتَ سَافَرْتُ: أَنْ is redundant after لَمَّا. ^[Bu p.196, exercise 1 (هـ); iʿrāb not given in the book.]
+- وَاللهِ أَنْ لَوْ أَتَيْتَ أَتَيْتُ: أَنْ is redundant between the oath and لَوْ. ^[Bu p.196, exercise 1 (و); iʿrāb not given in the book.]
 - عَلِمْتُ أَنَّكَ مُسَافِرٌ: «عَلِمْتُ سَفَرَكَ». ^[Bu p.197, exercise 4 (أ); the book asks for the verbal noun and prints no answer.]
 - رَأَيْتُ أَنَّ العَمَلَ وَاجِبٌ: «رَأَيْتُ وُجُوبَ العَمَلِ». ^[Bu p.197, exercise 4 (د); the book asks for the verbal noun and prints no answer.]
 - ﴿مَا دُمْتُ فِيهِمْ﴾: مَا is a particle of the verbal noun with دُمْتُ, in the sense of «my staying among them». ^[Bu p.197, exercise 4 (ج); the book prints no answer.]
 
 ## Common confusions
-- **Extra does not mean useless everywhere.** The particle is extra only where the matn names the use; elsewhere it has its meaning. ^[Ḥ p.142, note 1.]
+- **Redundant does not mean useless everywhere.** The particle is redundant only where the matn names the use; elsewhere it has its meaning. ^[Ḥ p.142, note 1.]
 - **أَنْ explains only the meaning of saying.** In «قُلْتُ لَهُ: أَنِ اكْتُبْ» the verb is the word «saying» itself, so أَنْ cannot explain it.
-- **The same letters, different jobs.** أَنْ can be extra (after لَمَّا), explaining (after a verb of calling) or a particle of the verbal noun (﴿إِلَّا أَنْ قَالُوا﴾); look at what comes before and after.
+- **The same letters, different jobs.** أَنْ can be redundant (after لَمَّا), explaining (after a verb of calling) or a particle of the verbal noun (﴿إِلَّا أَنْ قَالُوا﴾); look at what comes before and after.
 - **أَنَّ is for the nominal sentence; مَا and أَنْ are for the verbal.** The matn assigns the sentence type to each.
-- **The three prepositions among the extra particles are not repeated.** The matn sends the reader back to the prepositions for مِنْ، البَاء، اللَّام.
+- **The three prepositions among the redundant particles are not repeated.** The matn sends the reader back to the prepositions for مِنْ، البَاء، اللَّام.
 
 ## From the ḥāshiyah
-- **What «extra» means.** The note says some particles can be extra in speech, so that removing them does not change the meaning; it clarifies that «extra» means the removal does not change the original meaning, and not that the particle is always extra: where it is extra it is, and elsewhere it is not. ^[Ḥ p.142, note 1; the digest marks the clarification as partly read.]
-- **أَيْ explains the vague.** It explains a vague word of any kind, a single noun or a whole sentence: ﴿وَاسْأَلِ القَرْيَةَ﴾ means «the people of the village». ^[Ḥ p.143, note 4; the digest marks the second example as partly read.]
+- **What «redundant» means.** The note says some particles can be redundant in speech, so that removing them does not change the meaning; it clarifies that «redundant» means the removal does not change the original meaning, and not that the particle is always redundant: where it is redundant it is, and elsewhere it is not. ^[Ḥ p.142, note 1; the digest marks the clarification as partly read.]
+- **أَيْ explains an unclear word.** It explains an unclear word of any kind, a single noun or a whole sentence: ﴿وَاسْأَلِ القَرْيَةَ﴾ means «the people of the village». ^[Ḥ p.143, note 4; the digest marks the second example as partly read.]
 - **أَنْ and the verb of saying.** The verb before أَنْ usually has an understood general object. The note paraphrases ﴿وَنَادَيْنَاهُ أَنْ يَا إِبْرَاهِيمُ﴾ as «we called him with a word, namely يَا إِبْرَاهِيمُ», so أَنْ introduces the saying itself, and the reason for refusing «قُلْتُ لَهُ: أَنِ اكْتُبْ» is that أَنْ explains the wording of the saying, not its meaning. The note continues on the next page with ﴿إِذْ أَوْحَيْنَا إِلَى أُمِّكَ مَا يُوحَى أَنِ اقْذِفِيهِ﴾ as an example with a stated object. ^[Ḥ p.143, note 5, continued on Ḥ p.144.]
 - **Particles of the verbal noun.** The note defines them as particles that make the sentence take the force of a verbal noun, so the annexation relation with the verb is a loose one. ^[Ḥ p.144, note 1.]
 
@@ -65,7 +65,7 @@
 
 ## Check yourself
 :::question
-Name the seven extra particles. For which of them does the matn send the reader back to the prepositions? ^[Bu p.196, question 1]
+Name the seven redundant particles. For which of them does the matn send the reader back to the prepositions? ^[Bu p.196, question 1]
 
 إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. For مِنْ، البَاء، اللَّام the matn says their mention has already passed in the prepositions.
 :::

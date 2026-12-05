@@ -31,12 +31,12 @@
      "category": 1
     }
    ],
-   "explanation": "Kasrah at the start of speech and after saying; fatḥah when the clause is a doer, a noun after a preposition, or comes after لَوْ.",
+   "explanation": "Kasrah at the start of speech and after saying; fatḥah when the clause is an agent, a noun after a preposition, or comes after لَوْ.",
    "ref": "HN p.110-111; Bu p.177; Bu p.179 (التمارين 1)"
   },
   {
    "type": "mcq",
-   "q": "What do the particles resembling verbs do to the noun-sentence?",
+   "q": "What do the verb-like particles do to the noun-sentence?",
    "choices": [
     "Put the first noun in rafʿ and the second in naṣb",
     "Put the first noun in naṣb and keep the second in rafʿ",
@@ -83,7 +83,7 @@
   {
    "type": "short",
    "q": "Why must the hamzah take fatḥah in «بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ»?",
-   "model_answer": "Because أَنَّ with its noun and predicate is in the sense of a single noun, here the doer: «بَلَغَنِي قِيَامُ زَيْدٍ».",
+   "model_answer": "Because أَنَّ with its noun and predicate is in the sense of a single noun, here the agent: «بَلَغَنِي قِيَامُ زَيْدٍ».",
    "explanation": "The matn: «أَنَّ المَفْتُوحَةَ مَعَ مَا بَعْدَهَا ... فِي حُكْمِ المُفْرَدِ»; the ḥāshiyah takes the clause as the verbal noun of the predicate.",
    "ref": "HN p.110; Bu p.177; Bu p.179 (question 5); Ḥ p.133 (note 5)"
   },
@@ -100,7 +100,7 @@
    "choices": [
     "اسْم إِنَّ in naṣb",
     "خَبَر إِنَّ in rafʿ",
-    "The doer",
+    "The agent",
     "The one in jarr"
    ],
    "answer": 1,

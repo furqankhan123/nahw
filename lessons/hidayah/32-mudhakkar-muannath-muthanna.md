@@ -46,7 +46,7 @@
 
 ## Worked examples
 - «طَلْحَة» (tāʾ), «حُبْلَى» (short alif), «حَمْرَاء» (long alif): the three signs. ^[Bu p.119.]
-- «أَرْض» ← «أُرَيْضَة»: the hidden tāʾ shows in the diminutive. ^[Bu p.119.]
+- «أَرْض» ← «أُرَيْضَة»: the implied tāʾ shows in the diminutive. ^[Bu p.119.]
 - «امْرَأَة، نَاقَة» real feminine; «ظُلْمَة، عَيْن» feminine in wording. ^[Bu p.119.]
 - «عَصًا» ← «عَصَوَانِ»; «رَحًى» ← «رَحَيَانِ»; «حُبْلَى» ← «حُبْلَيَانِ». ^[Bu p.119.]
 - «قُرَّاء» ← «قُرَّاءَانِ»; «حَمْرَاء» ← «حَمْرَاوَانِ»; «كِسَاء» ← «كِسَاوَانِ / كِسَاءَانِ». ^[Bu p.119-120.]
@@ -63,7 +63,7 @@
 
 ## From the ḥāshiyah
 - **Why the masculine is named first.** It is first in rank, and it is defined by the absence of a feminine sign, and absence comes before presence. ^[Ḥ p.96, note 1.]
-- **Why only the tāʾ is understood.** The two alifs are always visible, so only the tāʾ can be hidden. ^[Ḥ p.96, note 5; the digest marks the note as compressed.]
+- **Why only the tāʾ is understood.** The two alifs are always visible, so only the tāʾ can be implied. ^[Ḥ p.96, note 5; the digest marks the note as compressed.]
 - **What «ثُلَاثِيًّا» means.** It is trilateral in the lexical sense (stripped and of three radicals), not a word of three letters; the quadrilateral is excluded. ^[Ḥ p.97, note 2; partly compressed.]
 - **Why the feminine hamzah becomes wāw.** The note says the sign of the feminine may not stand in the middle, so it turns to wāw; the dropping of the tāʾ in خُصْيَان and أَلْيَان is an anomaly (شَاذّ), though keeping it is accepted by consensus. ^[Ḥ p.97, notes 4 and 6; compressed.]
 

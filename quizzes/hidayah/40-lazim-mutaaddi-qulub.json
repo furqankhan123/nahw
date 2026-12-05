@@ -12,7 +12,7 @@
     "أَعْلَمَ اللهُ زَيْدًا عَمْرًا فَاضِلًا"
    ],
    "answer": 1,
-   "explanation": "قَعَدَ is complete with its doer; the others pass to one, two or three objects.",
+   "explanation": "قَعَدَ is complete with its agent; the others pass to one, two or three objects.",
    "ref": "HN p.95; Bu p.153; Bu p.154 (الخلاصة); Bu p.155 (question 1)"
   },
   {
@@ -66,7 +66,7 @@
      "category": 1
     }
    ],
-   "explanation": "أَنْشَأَ takes one object; رَأَى (in the sense of the heart) and خَالَ take two; وَجَدْتُ comes last, so it is cancelled; جَلَسَ has a doer and a prepositional phrase only. The book does not give this classification.",
+   "explanation": "أَنْشَأَ takes one object; رَأَى (in the sense of the heart) and خَالَ take two; وَجَدْتُ comes last, so it is cancelled; جَلَسَ has an agent and a prepositional phrase only. The book does not give this classification.",
    "ref": "HN p.96-97; Bu p.153-154; Bu p.156 (التمارين 2)"
   },
   {
@@ -102,7 +102,7 @@
    "choices": [
     "It stands at the end of the sentence",
     "A negation follows it (عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ)",
-    "It has a pronoun as its doer",
+    "It has a pronoun as its agent",
     "It has two objects"
    ],
    "answer": 1,
@@ -120,13 +120,13 @@
    "type": "mcq",
    "q": "Review (lesson 8): in «ضَرَبَ زَيْدٌ عَمْرًا», what is عَمْرًا?",
    "choices": [
-    "The doer",
+    "The agent",
     "The direct object",
     "The predicate",
     "The ḥāl"
    ],
    "answer": 1,
-   "explanation": "The doer is زَيْدٌ; عَمْرًا is the direct object in naṣb.",
+   "explanation": "The agent is زَيْدٌ; عَمْرًا is the direct object in naṣb.",
    "ref": "Review: lesson 8 (المفعول به); HN p.96; Bu p.153"
   }
  ]

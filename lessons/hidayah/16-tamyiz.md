@@ -1,12 +1,12 @@
-# 16. التَّمْيِيز: the specifier
+# 16. التَّمْيِيز: the specifying accusative
 
 **Objective:** Learn what the التَّمْيِيز is (an indefinite noun that removes ambiguity), after which things it comes, and that it may also follow a whole clause.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| التَّمْيِيز | at-tamyīz | the specifier: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation |
-| المُمَيَّز | al-mumayyaz | the specified: the word whose ambiguity the tamyīz removes (عِشْرُونَ in عِشْرُونَ دِرْهَمًا) |
+| التَّمْيِيز | at-tamyīz | tamyīz (specifying accusative): an indefinite noun that removes the ambiguity from a single word or from a sentence's relation |
+| المُمَيَّز | al-mumayyaz | the word it specifies: the word whose ambiguity the tamyīz removes (عِشْرُونَ in عِشْرُونَ دِرْهَمًا) |
 | الإِبْهَام | al-ibhām | ambiguity |
 | المِقْدَار | al-miqdār | the measure (a number, a measure of capacity, of weight or of area) |
 | الكَيْل | al-kayl | measure of capacity (قَفِيزَانِ بُرًّا) |
@@ -16,7 +16,7 @@
 | النَّكِرَة | an-nakirah | the indefinite |
 | الجَرّ | al-jarr | the genitive case (kasrah ending) |
 | الإِضَافَة | al-iḍāfah | annexation (noun joined to a following noun) |
-| الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the doer, of the direct object, or of both |
+| الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the agent, of the direct object, or of both |
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
 
 ## Matn
@@ -38,14 +38,14 @@
 **Where the ambiguity lies.** According to the ḥāshiyah, the ambiguity is in the counted or weighed item, not in the unit itself (see below).
 
 ## Worked examples
-- عِنْدِي عِشْرُونَ دِرْهَمًا: عِشْرُونَ is the specified; دِرْهَمًا is the تَمْيِيز in naṣb. ^[Bu p.59; the case of عِشْرُونَ is not given in the book.]
+- عِنْدِي عِشْرُونَ دِرْهَمًا: عِشْرُونَ is the word it specifies; دِرْهَمًا is the تَمْيِيز in naṣb. ^[Bu p.59; the case of عِشْرُونَ is not given in the book.]
 - وَقَفِيزَانِ بُرًّا: بُرًّا is the تَمْيِيز of a measure of capacity. ^[Bu p.59.]
 - مَنَوَانِ سَمْنًا: the تَمْيِيز of a weight. ^[Bu p.59.]
 - جَرِيبَانِ قُطْنًا: the تَمْيِيز of an area. ^[Bu p.59.]
 - هَذَا خَاتَمٌ حَدِيدًا: the تَمْيِيز after a non-measure; the commoner form is the annexation خَاتَمُ حَدِيدٍ. ^[Bu p.59.]
 - طَابَ زَيْدٌ نَفْسًا: the تَمْيِيز after a clause, removing the ambiguity about the relation. ^[Bu p.59.]
-- زَارَنِي عِشْرُونَ صَدِيقًا: صَدِيقًا is the تَمْيِيز; عِشْرُونَ is the specified, the doer of زَارَ. ^[Bu p.60, exercise 1(ج); iʿrāb not given in the book.]
-- عِنْدِي ثَلَاثُونَ دَفْتَرًا: ثَلَاثُونَ is the specified, دَفْتَرًا is the تَمْيِيز in naṣb. ^[Bu p.60, exercise 6(ب); iʿrāb not given in the book.]
+- زَارَنِي عِشْرُونَ صَدِيقًا: صَدِيقًا is the تَمْيِيز; عِشْرُونَ is the word it specifies, the fāʿil (agent) of زَارَ. ^[Bu p.60, exercise 1(ج); iʿrāb not given in the book.]
+- عِنْدِي ثَلَاثُونَ دَفْتَرًا: ثَلَاثُونَ is the word it specifies, دَفْتَرًا is the تَمْيِيز in naṣb. ^[Bu p.60, exercise 6(ب); iʿrāb not given in the book.]
 
 ## Common confusions
 - **The تَمْيِيز is not always after a number.** The matn lists capacity, weight, area, "anything else", and even a clause.

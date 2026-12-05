@@ -8,14 +8,14 @@
 | المُسْتَثْنَى | al-mustathná | the excepted noun: a word mentioned after إِلَّا or its sisters, so that it is known that what was said of the words before is not ascribed to it |
 | المُسْتَثْنَى مِنْهُ | al-mustathná minhu | the noun that the exception is taken from |
 | الاسْتِثْنَاء | al-istithnāʾ | the exception: taking out what is after إِلَّا or one of its sisters from the rule of what is before |
-| المُتَّصِل | al-muttaṣil | the connected exception: one taken out of a group by إِلَّا or its sisters |
-| المُنْقَطِع | al-munqaṭiʿ | the cut-off exception: one mentioned after إِلَّا that is not taken out of a group, since it is not inside the noun excepted from |
+| المُتَّصِل | al-muttaṣil | the genuine exception: one taken out of a group by إِلَّا or its sisters |
+| المُنْقَطِع | al-munqaṭiʿ | the exception of a different kind: one mentioned after إِلَّا that is not taken out of a group, since it is not inside the noun excepted from |
 | الكَلَام المُوجَب | al-kalām al-mūjab | the positive sentence: a sentence with no negation, prohibition or question at its start |
 | الكَلَام غَيْر المُوجَب | al-kalām ghayr al-mūjab | the non-positive sentence: a sentence with negation, prohibition or a question |
-| المُفَرَّغ | al-mufarragh | the emptied: a noun after إِلَّا in a non-positive sentence when the noun excepted from is not mentioned; it takes its iʿrāb from the operators |
+| المُفَرَّغ | al-mufarragh | exception with the excepted-from omitted: a noun after إِلَّا in a non-positive sentence when the noun excepted from is not mentioned; it takes its iʿrāb from the governing words |
 | البَدَل | al-badal | the substitute: a noun that follows another and takes its case |
 | أَخَوَات إِلَّا | akhawāt illā | the sisters of إِلَّا: خَلَا، عَدَا، مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ، غَيْر، سِوَى، سَوَاء، حَاشَا |
-| العَامِل | al-ʿāmil | the operator: what produces rafʿ, naṣb or jarr |
+| العَامِل | al-ʿāmil | the governing word: what produces rafʿ, naṣb or jarr |
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
 | الجَرّ | al-jarr | the genitive case (kasrah ending) |
 | الصِّفَة | aṣ-ṣifah | the adjective (the word that describes a noun) |
@@ -43,9 +43,9 @@
 **Two kinds.** The exception is مُتَّصِل when the word is taken out of a group (Zayd out of the people), and مُنْقَطِع when what follows إِلَّا was never inside the group, as in إِلَّا حِمَارًا.^[Bu p.61.]
 
 **Four cases of iʿrāb.**
-1. *Naṣb.* This applies to the connected exception after إِلَّا in a positive sentence (one with no negation, prohibition or question at its start); to the cut-off exception; to an exception placed before the noun excepted from (مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ); to the noun after خَلَا and عَدَا (according to most); and to the noun after مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ.
+1. *Naṣb.* This applies to the genuine exception after إِلَّا in a positive sentence (one with no negation, prohibition or question at its start); to the exception of a different kind; to an exception placed before the noun excepted from (مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ); to the noun after خَلَا and عَدَا (according to most); and to the noun after مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ.
 2. *Naṣb or badal.* After إِلَّا in a non-positive sentence (with negation, prohibition or a question) when the noun excepted from is mentioned, both forms are allowed: مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا or إِلَّا زَيْدٌ.
-3. *By the operators.* This is the emptied (المُفَرَّغ): a non-positive sentence in which the noun excepted from is not mentioned. The noun after إِلَّا takes whatever case its operator gives: مَا جَاءَنِي إِلَّا زَيْدٌ (doer, rafʿ), مَا رَأَيْتُ إِلَّا زَيْدًا (object, naṣb), مَا مَرَرْتُ إِلَّا بِزَيْدٍ (jarr, by the preposition).
+3. *By the governing words.* This is the mufarragh (المُفَرَّغ): a non-positive sentence in which the noun excepted from is not mentioned. The noun after إِلَّا takes whatever case its governing word gives: مَا جَاءَنِي إِلَّا زَيْدٌ (fāʿil (agent), rafʿ), مَا رَأَيْتُ إِلَّا زَيْدًا (object, naṣb), مَا مَرَرْتُ إِلَّا بِزَيْدٍ (jarr, by the preposition).
 4. *Jarr.* The noun after غَيْر، سِوَى، سَوَاء and حَاشَا (according to most) is in jarr.^[Matn, Bu p.61-62.]
 
 **غَيْر.** The book says that غَيْر takes the iʿrāb that the noun after إِلَّا would take: naṣb in جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ, rafʿ in مَا جَاءَنِي غَيْرُ زَيْدٍ, and jarr after a preposition in مَا مَرَرْتُ بِغَيْرِ زَيْدٍ. The noun that follows غَيْر is itself always in jarr, as in case 4.^[Bu p.62.]
@@ -53,26 +53,26 @@
 **Adjective or exception.** غَيْر is set for the adjective but can be used for the exception, while إِلَّا is set for the exception but can be used for the adjective. So in لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ the إِلَّا means «other than Allah», and likewise in لَا إِلَهَ إِلَّا اللَّهُ.^[Bu p.62.]
 
 ## Worked examples
-- جَاءَنِي القَوْمُ إِلَّا زَيْدًا: زَيْدًا is the connected exception in naṣb; القَوْمُ is the noun excepted from.^[Bu p.61.]
-- جَاءَنِي القَوْمُ إِلَّا حِمَارًا: the cut-off exception, in naṣb.^[Bu p.61.]
+- جَاءَنِي القَوْمُ إِلَّا زَيْدًا: زَيْدًا is the genuine exception in naṣb; القَوْمُ is the noun excepted from.^[Bu p.61.]
+- جَاءَنِي القَوْمُ إِلَّا حِمَارًا: the exception of a different kind, in naṣb.^[Bu p.61.]
 - مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ: the exception comes before the noun excepted from, so it is in naṣb.^[Bu p.61.]
 - مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا / إِلَّا زَيْدٌ: naṣb, or badal from أَحَدٌ.^[Bu p.61.]
-- مَا مَرَرْتُ إِلَّا بِزَيْدٍ: the emptied; زَيْدٍ is in jarr by the preposition بِ.^[Bu p.62.]
-- مَا جَاءَ إِلَّا سَعِيدٌ: the emptied; سَعِيدٌ is the doer in rafʿ, and no noun excepted from is mentioned.^[Bu p.64, exercise 1(أ); iʿrāb not given in the book.]
-- جَاءَ المُسَافِرُونَ عَدَا سَعِيدًا: المُسَافِرُونَ is the noun excepted from; سَعِيدًا is the connected exception in naṣb after عَدَا (naṣb according to most, as the matn says).^[Bu p.64, exercise 1(ب); iʿrāb not given in the book.]
+- مَا مَرَرْتُ إِلَّا بِزَيْدٍ: the mufarragh; زَيْدٍ is in jarr by the preposition بِ.^[Bu p.62.]
+- مَا جَاءَ إِلَّا سَعِيدٌ: the mufarragh; سَعِيدٌ is the agent in rafʿ, and no noun excepted from is mentioned.^[Bu p.64, exercise 1(أ); iʿrāb not given in the book.]
+- جَاءَ المُسَافِرُونَ عَدَا سَعِيدًا: المُسَافِرُونَ is the noun excepted from; سَعِيدًا is the genuine exception in naṣb after عَدَا (naṣb according to most, as the matn says).^[Bu p.64, exercise 1(ب); iʿrāb not given in the book.]
 - مَا جَاءَ الطُّلَّابُ سِوَى مُعَلِّمِهِمْ: سِوَى is the exception word; مُعَلِّمِهِمْ is in jarr, annexed to it.^[Bu p.64, exercise 1(د); iʿrāb not given in the book.]
 
 ## Common confusions
 - **Not every noun after إِلَّا is in naṣb.** It depends on the sentence: positive, non-positive with the noun excepted from mentioned, or emptied.
-- **The emptied is not an exception in the full sense.** The noun excepted from is not mentioned, so the operator decides the case; the book's own wording is بِحَسَبِ العَوَامِلِ.
+- **The mufarragh is not an exception in the full sense.** The noun excepted from is not mentioned, so the governing word decides the case; the book's own wording is بِحَسَبِ العَوَامِلِ.
 - **غَيْر is not always jarr.** The noun after it is in jarr; غَيْر itself takes the iʿrāb the noun after إِلَّا would take.
 - **إِلَّا may be an adjective.** In لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ it means «other than».^[Bu p.62.]
 
 ## From the ḥāshiyah
 - **The word itself.** Lexically المُسْتَثْنَى means المَنْع (prevention). As a term it is the noun after إِلَّا and its sisters, which the note lists as حَاشَا، لَيْسَ، لَا يَكُونُ، غَيْر، سِوَى.^[Ḥ p.56, note 5.]
-- **Why only "out of a group".** The words «عَنْ مُتَعَدِّدٍ» exclude single things. The cut-off exception is also covered, since its noun is outside the group, as in جَاءَنِي القَوْمُ إِلَّا حِمَارًا; the note cites al-Jāmī for the example.^[Ḥ p.56, note 9.]
+- **Why only "out of a group".** The words «عَنْ مُتَعَدِّدٍ» exclude single things. The exception of a different kind is also covered, since its noun is outside the group, as in جَاءَنِي القَوْمُ إِلَّا حِمَارًا; the note cites al-Jāmī for the example.^[Ḥ p.56, note 9.]
 - **Why naṣb in the first three cases.** The note says the exception resembles the object in being an addition to the sentence (فَضْلَة).^[Ḥ p.57, note 2; the digest marks the rest of the argument as compressed.]
-- **Why it is called "emptied".** The operator is left free (يُفَرَّغُ العَامِلُ), since no noun excepted from occupies it. The noun after إِلَّا then takes the iʿrāb its operator gives, as in مَا جَاءَنِي إِلَّا زَيْدٌ.^[Ḥ p.58, note 3.]
+- **Why it is called "emptied".** The governing word is left free (يُفَرَّغُ العَامِلُ), since no noun excepted from occupies it. The noun after إِلَّا then takes the iʿrāb its governing word gives, as in مَا جَاءَنِي إِلَّا زَيْدٌ.^[Ḥ p.58, note 3.]
 
 ## Khulāṣah
 الِاسْتِثْنَاءُ: هُوَ إِخْرَاجُ مَا بَعْدَ إِلَّا أَوْ إِحْدَى أَخَوَاتِهَا مِنْ حُكْمِ مَا قَبْلَهَا، وَالمُخْرَجُ يُسَمَّى مُسْتَثْنًى، وَالمُخْرَجُ مِنْهُ مُسْتَثْنًى مِنْهُ. الِاسْتِثْنَاءُ: مُتَّصِلٌ، وَمُنْقَطِعٌ. إِعْرَابُ المُسْتَثْنَى عَلَى أَنْوَاعٍ: ١- النَّصْبُ، وَيَكُونُ فِي أَرْبَعَةِ مَوَاضِعَ: المُسْتَثْنَى المُتَّصِلُ فِي الكَلَامِ المُوجَبِ التَّامِّ، وَالمُسْتَثْنَى المُنْقَطِعُ، وَالمُسْتَثْنَى المُتَقَدِّمُ عَلَى المُسْتَثْنَى مِنْهُ، وَالمُسْتَثْنَى بِـ«عَدَا» وَأَخَوَاتِهَا. ٢- جَوَازُ النَّصْبِ وَالتَّبَعِيَّةِ. ٣- الإِعْرَابُ حَسَبَ العَوَامِلِ. وَيُخْفَضُ المُسْتَثْنَى إِذَا كَانَ الِاسْتِثْنَاءُ بِـ«غَيْرِ» وَ«سِوَى» وَ«سَوَاءٍ» وَ«حَاشَا»، وَخَفْضُهُ فِي «حَاشَا» عِنْدَ الأَكْثَرِ. وَكَلِمَةُ «غَيْرِ» تُعْرَبُ بِإِعْرَابِ المُسْتَثْنَى بِـ«إِلَّا».^[Bu p.62-63. The khulāṣah agrees with the digest line by line.]

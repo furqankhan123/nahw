@@ -17,7 +17,7 @@
 | الماضِي | al-māḍī | the past |
 | المُضَارِع | al-muḍāriʿ | the present/future imperfect verb |
 | الأَمْر | al-amr | the command |
-| تَاء التَّأْنِيث السَّاكِنَة | tāʾ at-taʾnīth as-sākinah | the silent feminine tā (ـتْ) |
+| تَاء التَّأْنِيث السَّاكِنَة | tāʾ at-taʾnīth as-sākinah | the vowelless feminine tā (ـتْ) |
 | خَوَاصّ | khawāṣṣ | distinguishing features |
 
 ## Matn
@@ -48,23 +48,23 @@ To be spoken about means to be the one the statement is made on, whether as a ف
 1. It can be used to say something, but never be spoken about.
 2. قَدْ, السِّين, سَوْفَ and الجَزْم may precede it: قَدْ ضَرَبَ، سَيَضْرِبُ، سَوْفَ يَضْرِبُ، لَمْ يَضْرِبْ.
 3. It is conjugated into the past and the present, and can be a command or a prohibition.
-4. The overt nominative pronouns attach to it (ضَرَبْتُ), as does the silent feminine tā (ضَرَبَتْ) and the two nuns of emphasis, heavy and light (اِضْرِبَنَّ، اِضْرِبَنْ).
+4. The overt nominative pronouns attach to it (ضَرَبْتُ), as does the vowelless feminine tā (ضَرَبَتْ) and the two nuns of emphasis, heavy and light (اِضْرِبَنَّ، اِضْرِبَنْ).
 
-To be used to say something means to be the statement itself, like a predicate. The verb takes its name فِعْل from its source, the مَصْدَر (verbal noun), because the مَصْدَر is, in reality, the doer's act.
+To be used to say something means to be the statement itself, like a predicate. The verb takes its name فِعْل from its source, the مَصْدَر (verbal noun), because the مَصْدَر is, in reality, the act of the fāʿil (agent).
 
 ## Worked examples
 - زَيْدٌ قَائِمٌ: both words are nouns, since each can be spoken about or used to say something.
 - غُلَامُ زَيْدٍ: غُلَامُ takes الإِضَافَة, so it is a noun; زَيْدٍ carries الجَرّ.
 - بِزَيْدٍ: the kasrah and tanwīn on زَيْدٍ show a noun.
 - قَدْ ضَرَبَ، سَيَضْرِبُ، سَوْفَ يَضْرِبُ، لَمْ يَضْرِبْ: each verb is marked by the particle before it.
-- ضَرَبْتُ، ضَرَبَتْ، اِضْرِبَنَّ: the pronoun, the silent tā and the nūn of emphasis show a verb. ^[HN pp.8-10; the book gives no iʿrāb for these examples.]
+- ضَرَبْتُ، ضَرَبَتْ، اِضْرِبَنَّ: the pronoun, the vowelless tā and the nūn of emphasis show a verb. ^[HN pp.8-10; the book gives no iʿrāb for these examples.]
 ## Common confusions
 - **"About" versus "with".** A noun can be both; a verb is only ever the thing said (with). A particle is neither.
 - **A mark need not appear on every noun.** The marks are checks: one is enough to show the kind.
 - **Time is part of the verb's meaning**, not just a sign: رَجُل and ضَرَبَ both have independent meaning, but only ضَرَبَ is tied to a time.
 
 ## From the ḥāshiyah
-- **"غَيْرِ مُقْتَرِنٍ" and verb-nouns.** The non-attachment of time is by the first placing (الوَضْع الأَوَّل); so verb-nouns (أَسْمَاءُ الأَفْعَالِ) enter the noun definition. And كَادَ وَعَسَى وَنِعْمَ وَبِئْسَ, though their time is lost by the second placing, are verbs by the first. ^[Ḥ p.9.]
+- **"غَيْرِ مُقْتَرِنٍ" and verb-like nouns.** The non-attachment of time is by the first placing (الوَضْع الأَوَّل); so verb-like nouns (أَسْمَاءُ الأَفْعَالِ) enter the noun definition. And كَادَ وَعَسَى وَنِعْمَ وَبِئْسَ, though their time is lost by the second placing, are verbs by the first. ^[Ḥ p.9.]
 - **Why الـ cannot enter a verb.** لَام التَّعْرِيف gives definiteness, and its object must be indefinite and able to benefit the listener; the jarr and tanwīn belong to the noun because jarr is the effect of a particle of jarr, and tanwīn cuts off what follows it, so the verb cannot take them. ^[Ḥ p.9.]
 - **Why dual, plural, diminutive are marks of the noun.** They belong to meanings, and the verb denotes a bare quiddity free of fewness or abundance; so the verb is not dualled or pluralised, just as the verbal noun is neither. ^[Ḥ p.9.]
 - **Why قَدْ and the jazm mark the verb.** قَدْ is used for the verb's occurrence with nearness, expectation, or lessening; the jazm is the negation or command effect that can only come with a verb (e.g. لَمْ، لَمَّا، لَامُ الأَمْرِ، لَا النَّاهِيَة، the conditional particles). ^[Ḥ p.10.]

@@ -13,10 +13,10 @@
    "type": "classify",
    "q": "Place each example under its form of the conflict of two verbs:",
    "categories": [
-    "Over the doer only",
+    "Over the agent only",
     "Over the object only",
-    "First verb wants the doer, second the object",
-    "First verb wants the object, second the doer"
+    "First verb wants the agent, second the object",
+    "First verb wants the object, second the agent"
    ],
    "items": [
     {"text": "ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ", "category": 0},
@@ -45,28 +45,28 @@
   {
    "type": "short",
    "q": "What is al-Farrāʾ's objection, and what is his proof?",
-   "model_answer": "In the first and third forms he allows only the first verb to work. His proof: working the second verb forces either deleting the first verb's doer or a pronoun before its noun, and both are forbidden.",
+   "model_answer": "In the first and third forms he allows only the first verb to work. His proof: working the second verb forces either deleting the first verb's agent or a pronoun before its noun, and both are forbidden.",
    "explanation": "From the matn and Ḥ p.35 note 1.",
    "ref": "Bu p.32; Bu p.36 (question 4); Ḥ p.34-35"
   },
   {
    "type": "short",
    "q": "Which noun is disputed in أَطْعَمَنِي وَسَقَانِي زَيْدٌ, and for what role?",
-   "model_answer": "زَيْدٌ, wanted as doer by both verbs (form 1).",
-   "explanation": "Both أَطْعَمَنِي and سَقَانِي need a doer, and only زَيْدٌ stands after them. The book does not give the iʿrāb.",
+   "model_answer": "زَيْدٌ, wanted as agent by both verbs (form 1).",
+   "explanation": "Both أَطْعَمَنِي and سَقَانِي need an agent, and only زَيْدٌ stands after them. The book does not give the iʿrāb.",
    "ref": "Bu p.36 (التمارين 1)"
   },
   {
    "type": "mcq",
    "q": "أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ is which form?",
    "choices": [
-    "Over the doer only",
+    "Over the agent only",
     "Over the object only",
-    "First verb wants the doer, second the object",
-    "First verb wants the object, second the doer"
+    "First verb wants the agent, second the object",
+    "First verb wants the object, second the agent"
    ],
    "answer": 3,
-   "explanation": "أَكْرَمْتُ looks for an object and ضَرَبَنِي for a doer, which is the reverse form (form 4). The book does not give the iʿrāb.",
+   "explanation": "أَكْرَمْتُ looks for an object and ضَرَبَنِي for an agent, which is the reverse form (form 4). The book does not give the iʿrāb.",
    "ref": "Bu p.36 (التمارين 3)"
   },
   {
@@ -78,10 +78,10 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 08): in ضَرَبَ الزَّيْدَانِ, how does the verb agree with its overt doer?",
+   "q": "Review (lesson 08): in ضَرَبَ الزَّيْدَانِ, how does the verb agree with its overt agent?",
    "choices": ["It is dual", "It is singular", "It is plural", "It is feminine"],
    "answer": 1,
-   "explanation": "With an overt doer the verb stays singular always.",
+   "explanation": "With an overt agent the verb stays singular always.",
    "ref": "Bu p.27; Ḥ p.31"
   }
  ]

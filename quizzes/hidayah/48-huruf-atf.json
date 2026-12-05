@@ -61,8 +61,8 @@
   {
    "type": "short",
    "q": "How does حَتَّى differ from ثُمَّ in joining? Give the matn's two examples.",
-   "model_answer": "حَتَّى is like ثُمَّ in order and gap, but its gap is shorter, and its joined noun must be part of the noun it follows; it adds strength (مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ) or weakness (قَدِمَ الحَاجُّ حَتَّى المُشَاةُ).",
-   "explanation": "The matn: «حَتَّى كَثُمَّ فِي التَّرْتِيبِ وَالمُهْلَةِ، إِلَّا أَنَّ مُهْلَتَهَا أَقَلُّ مِنْ مُهْلَةِ ثُمَّ»، with the condition that the joined noun be inside the first.",
+   "model_answer": "حَتَّى is like ثُمَّ in order and gap, but its gap is shorter, and its coordinated noun must be part of the noun it follows; it adds strength (مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ) or weakness (قَدِمَ الحَاجُّ حَتَّى المُشَاةُ).",
+   "explanation": "The matn: «حَتَّى كَثُمَّ فِي التَّرْتِيبِ وَالمُهْلَةِ، إِلَّا أَنَّ مُهْلَتَهَا أَقَلُّ مِنْ مُهْلَةِ ثُمَّ»، with the condition that the coordinated noun be inside the first.",
    "ref": "HN p.113; Bu p.184; Bu p.185 (question 4)"
   },
   {
@@ -87,7 +87,7 @@
   },
   {
    "type": "truefalse",
-   "q": "إِمَّا is a particle of joining wherever it appears.",
+   "q": "إِمَّا is a conjunction wherever it appears.",
    "answer": false,
    "explanation": "The matn: «وَإِمَّا إِنَّمَا تَكُونُ حَرْفَ العَطْفِ إِذَا كَانَ تَقَدَّمَ عَلَيْهَا إِمَّا أُخْرَى»; the ḥāshiyah repeats this.",
    "ref": "HN p.113-114; Bu p.185 (question 6); Ḥ p.138 (note 1)"
@@ -115,7 +115,7 @@
     "عَمْرٌو"
    ],
    "answer": 3,
-   "explanation": "The مَعْطُوف is the joined noun, the one after the particle of joining; زَيْدٌ is the مَعْطُوف عَلَيْهِ.",
+   "explanation": "The مَعْطُوف is the coordinated noun, the one after the conjunction; زَيْدٌ is the مَعْطُوف عَلَيْهِ.",
    "ref": "Review: lesson 21; HN p.113; Bu p.184"
   }
  ]

@@ -13,7 +13,7 @@
 | المُجَاوَزَة | al-mujāwazah | passing beyond: the use of عَنْ shown by رَمَيْتُ السَّهْمَ عَنِ القَوْسِ |
 | الاسْتِعْلَاء | al-istiʿlāʾ | rising on: the use of عَلَى shown by زَيْدٌ عَلَى السَّطْحِ |
 | التَّشْبِيه | at-tashbīh | comparison: the use of الكَاف shown by زَيْدٌ كَعَمْرٍو |
-| مُذْ وَمُنْذُ | mudh wa-mundhu | built adverbs of time: the start of the period, or the whole period |
+| مُذْ وَمُنْذُ | mudh wa-mundhu | indeclinable adverbs of time: the start of the period, or the whole period |
 | خَلَا وَعَدَا وَحَاشَا | khalā wa-ʿadā wa-ḥāshā | the three words of exception |
 | الاسْتِثْنَاء | al-istithnāʾ | the exception: taking out what is after إِلَّا or one of its sisters from the rule of what is before |
 
@@ -39,13 +39,13 @@
 
 **عَنْ and عَلَى.** عَنْ is for passing beyond, as in رَمَيْتُ السَّهْمَ عَنِ القَوْسِ, and عَلَى is for rising on, as in زَيْدٌ عَلَى السَّطْحِ. When مِنْ enters them, both become nouns: عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ).
 
-**The كَاف.** It is for comparison (زَيْدٌ كَعَمْرٍو), and it is sometimes extra, as in the verse «there is nothing like Him». Sometimes it is a noun, as in the line «يَضْحَكْنَ عَنْ كَالبَرَدِ».
+**The كَاف.** It is for comparison (زَيْدٌ كَعَمْرٍو), and it is sometimes redundant, as in the verse «there is nothing like Him». Sometimes it is a noun, as in the line «يَضْحَكْنَ عَنْ كَالبَرَدِ».
 
 **مُذْ and مُنْذُ.** Both are for time. They may give the start of a time in the past, as one says in Shaʿbān مَا رَأَيْتُهُ مُذْ رَجَبٍ. Or they may give being within a time in the present: مَا رَأَيْتُهُ مُذْ شَهْرِنَا وَمُنْذُ يَوْمِنَا means «not in our month and not in our day».
 
 **خَلَا وَعَدَا وَحَاشَا.** These are for exception (جَاءَنِي القَوْمُ خَلَا زَيْدٍ، وَحَاشَا عَمْرٍو، وَعَدَا بَكْرٍ).
 
-**Summing up.** The khulāṣah repeats each of these in turn: the wāw of رُبَّ for the opening of speech, the three oath particles with what each may enter, عَنْ and عَلَى for passing beyond and rising on, with their noun senses after مِنْ, the كَاف for comparison and as an extra, مُذْ and مُنْذُ for the start of time in the past, and the three words of exception.
+**Summing up.** The khulāṣah repeats each of these in turn: the wāw of رُبَّ for the opening of speech, the three oath particles with what each may enter, عَنْ and عَلَى for passing beyond and rising on, with their noun senses after مِنْ, the كَاف for comparison and as a redundant, مُذْ and مُنْذُ for the start of time in the past, and the three words of exception.
 
 ## Worked examples
 - وَاللهِ لَأَضْرِبَنَّ: the wāw is the oath-wāw and اللهِ is in jarr after it; the answer begins with the lām. ^[Bu p.172; iʿrāb not given in the book.]

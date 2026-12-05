@@ -5,7 +5,7 @@
   {
    "type": "short",
    "q": "Define البَدَل and give an example.",
-   "model_answer": "A follower to which is ascribed what was ascribed to the word it follows, and it alone is meant by the ascription: جَاءَنِي زَيْدٌ أَخُوكَ.",
+   "model_answer": "An appositive to which is ascribed what was ascribed to the word it follows, and it alone is meant by the ascription: جَاءَنِي زَيْدٌ أَخُوكَ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.85; Bu p.86 (question 1)"
   },
@@ -16,7 +16,7 @@
     "Whole for the whole",
     "Part for the whole",
     "Inclusion",
-    "Slip"
+    "Error"
    ],
    "items": [
     {
@@ -63,8 +63,8 @@
    "type": "mcq",
    "q": "What is عَطْف البَيَان?",
    "choices": [
-    "A follower that is not an adjective and makes the followed word clear; it is the better known of the two names",
-    "A follower joined by a particle",
+    "An appositive that is not an adjective and makes the word it follows clear; it is the better known of the two names",
+    "An appositive joined by a particle",
     "A repetition of a word",
     "A kind of adjective"
    ],
@@ -76,8 +76,8 @@
    "type": "mcq",
    "q": "In مَا أَعْظَمَ خِلَافَةَ أَبِي حَفْصٍ عُمَرَ, what is عُمَرَ?",
    "choices": [
-    "Explaining conjunction on أَبِي حَفْصٍ",
-    "Substitute of the slip",
+    "Explicative apposition on أَبِي حَفْصٍ",
+    "Substitute of error",
     "Adjective",
     "Predicate"
    ],
@@ -91,7 +91,7 @@
    "choices": [
     "Inclusion",
     "Whole for the whole",
-    "Slip",
+    "Error",
     "Part for the whole"
    ],
    "answer": 0,
@@ -100,7 +100,7 @@
   },
   {
    "type": "truefalse",
-   "q": "In the substitute, the followed word is the one meant, not the substitute.",
+   "q": "In the substitute, the word it follows is the one meant, not the substitute.",
    "answer": false,
    "explanation": "The matn: وَهُوَ المَقْصُودُ بِالنِّسْبَةِ، دُونَ مَتْبُوعِهِ.",
    "ref": "Bu p.85; Bu p.86 (question 3)"

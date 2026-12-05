@@ -56,8 +56,8 @@
    "type": "mcq",
    "q": "How is the comparative formed from a verb of more than three letters?",
    "choices": [
-    "أَفْعَل is built directly from it",
-    "أَفْعَل is built from a bare trilateral that shows intensity, then the verbal noun follows as a specifier in naṣb",
+    "أَفْعَل is formed directly from it",
+    "أَفْعَل is formed from a bare trilateral that shows intensity, then the verbal noun follows as a tamyīz in naṣb",
     "The verb is dropped and the plural is used",
     "It takes مِنْ and the article together"
    ],
@@ -83,26 +83,26 @@
    "type": "mcq",
    "q": "On what does the comparative work, according to the matn?",
    "choices": [
-    "On the hidden pronoun only, and never on an explicit noun (except in the saying of الكُحْل)",
+    "On the implicit pronoun only, and never on an explicit noun (except in the saying of الكُحْل)",
     "On an explicit noun always",
     "On both equally",
     "On nothing"
    ],
    "answer": 0,
-   "explanation": "The doer is hidden in it, and it works on this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
+   "explanation": "The agent is an implicit pronoun in it, and it works on this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
    "ref": "HN p.84; Bu p.132; Ḥ p.107 (note 3)"
   },
   {
    "type": "mcq",
    "q": "Review (lesson 16): in هُوَ أَشَدُّ اسْتِخْرَاجًا, what is the case of اسْتِخْرَاجًا and what is it?",
    "choices": [
-    "Rafʿ, a doer",
-    "Naṣb, a specifier",
+    "Rafʿ, an agent",
+    "Naṣb, a tamyīz",
     "Jarr, an annexed noun",
     "Naṣb, a state"
    ],
    "answer": 1,
-   "explanation": "The verbal noun after the comparative is a specifier (تَمْيِيز) in naṣb.",
+   "explanation": "The verbal noun after the comparative is a tamyīz (تَمْيِيز) in naṣb.",
    "ref": "HN p.83; Bu p.131; HN p.43; Bu p.59 (lesson 16)"
   },
   {

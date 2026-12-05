@@ -4,11 +4,11 @@
  "items": [
   {
    "type": "mcq",
-   "q": "What is the first sentence called after a word of requital, and what is the second?",
+   "q": "What is the first sentence called after a conditional word, and what is the second?",
    "choices": [
     "The result, then the condition",
     "The condition, then the result",
-    "The doer, then the object",
+    "The agent, then the object",
     "The subject, then the predicate"
    ],
    "answer": 1,
@@ -120,14 +120,14 @@
   },
   {
    "type": "truefalse",
-   "q": "When the condition and the result are both past verbs, the word of requital puts them in jazm.",
+   "q": "When the condition and the result are both past verbs, the conditional word puts them in jazm.",
    "answer": false,
-   "explanation": "Both are built, so the word does not work in them in wording (إِنْ ضَرَبْتَ ضَرَبْتُ).",
+   "explanation": "Both are indeclinable, so the word does not work in them in wording (إِنْ ضَرَبْتَ ضَرَبْتُ).",
    "ref": "HN p.89-90; Bu p.144; Bu p.147 (question 5)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 37): which of these is not one of the words of requital in the list of the matn?",
+   "q": "Review (lesson 37): which of these is not one of the conditional words in the list of the matn?",
    "choices": [
     "مَنْ",
     "مَهْمَا",
@@ -135,14 +135,14 @@
     "أَنَّى"
    ],
    "answer": 2,
-   "explanation": "لَنْ is an operator of naṣb; the words of requital are إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى and the understood إِنْ.",
+   "explanation": "لَنْ is a governing word of naṣb; the conditional words are إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى and the understood إِنْ.",
    "ref": "HN p.87-89 (lesson 37); Bu p.141; Bu p.142"
   },
   {
    "type": "truefalse",
    "q": "Review (lesson 29): أَيْنَ and مَتَى may carry the sense of a condition.",
    "answer": true,
-   "explanation": "Lesson 29 gave أَيْنَ، أَنَّى and مَتَى as built adverbs that may mean a question or a condition; this lesson uses such words as words of requital.",
+   "explanation": "Lesson 29 gave أَيْنَ، أَنَّى and مَتَى as indeclinable adverbs that may mean a question or a condition; this lesson uses such words as conditional words.",
    "ref": "HN p.67-69 (lesson 29); Bu p.108-109"
   }
  ]
