@@ -1,6 +1,6 @@
 {
  "_note": "Fluent English for grammar terms. 'ban' = regex of calques that must not appear in English prose (Key terms Meaning column, lesson body, quiz text). 'use' = the fluent term. Arabic names kept as names: rafʿ, naṣb, jarr, jazm, iʿrāb, mubtadaʾ, khabar, fāʿil, ḥāl, tamyīz, tanwīn, kināyāt, khulāṣah, matn, ḥāshiyah. Matn and Arabic script are never touched.",
- "allow": "be silent|(corruption|gods) (is|are) absent",
+ "allow": "be silent|(corruption|gods) (is|are) absent|## Worked examples",
  "terms": [
   {"ar": "مَبْنِيّ", "use": "indeclinable (noun/word); 'built on X' -> 'indeclinable, ending fixed on X' or 'fixed on X'", "ban": "\\bbuilt\\b|fixed word"},
   {"ar": "بِنَاء", "use": "indeclinability (fixed endings)", "ban": "\\bbuilding\\b"},
@@ -10,6 +10,7 @@
   {"ar": "مُتَمَكِّن", "use": "fully declinable noun", "ban": "firmly established|firm standing"},
   {"ar": "عَامِل / عَوَامِل", "use": "governing word(s); 'operator in meaning' -> 'abstract governing factor'", "ban": "\\boperators?\\b|\\bgovernors\\b"},
   {"ar": "مَعْمُول", "use": "governed word", "ban": ""},
+  {"ar": "عَمَل / يَعْمَل", "use": "govern / governing effect; 'no work' -> 'has no effect' / 'governs nothing'", "ban": "\\bwork(s|ed|ing)?\\b"},
   {"ar": "فَاعِل", "use": "fāʿil (agent) on first mention in a lesson, then 'agent' or 'fāʿil'", "ban": "\\bdoer\\b|\\bdoers\\b"},
   {"ar": "نَائِب الفَاعِل", "use": "subject of the passive verb (nāʾib al-fāʿil)", "ban": "deputy"},
   {"ar": "مَفْعُول مُطْلَق", "use": "cognate object (absolute object)", "ban": ""},

@@ -6,8 +6,8 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | إِنْ المُخَفَّفَة | in al-mukhaffafah | the softened إِنْ: the kasrah إِنَّ softened; the lām is required in its predicate |
-| أَنْ المُخَفَّفَة | an al-mukhaffafah | the softened أَنْ: the fatḥah أَنَّ softened; it must work in an implicit pronoun of the fact |
-| الإِلْغَاء | al-ilghāʾ | cancellation: a verb of the heart or a softened particle does not work, in wording or in meaning |
+| أَنْ المُخَفَّفَة | an al-mukhaffafah | the softened أَنْ: the fatḥah أَنَّ softened; it must govern an implicit pronoun of the fact |
+| الإِلْغَاء | al-ilghāʾ | cancellation: a verb of the heart or a softened particle does not govern, in wording or in meaning |
 | ضَمِير الشَّأْن | ḍamīr ash-shaʾn | the pronoun of the fact: a masculine third-person pronoun that comes before a sentence which explains it |
 | لَام الخَبَر | lām al-khabar | the lām put on the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ) |
 | كَأَنَّ | kaʾanna | the particle of comparison, made of the kāf of comparison and إِنَّ |
@@ -31,9 +31,9 @@
 وَشَذَّ الجَرُّ بِهَا، نَحْوُ: «لَعَلَّ زَيْدٍ قَائِمٌ». وَفِي «لَعَلَّ» لُغَاتٌ: «عَلَّ» وَ«عَنَّ» وَ«أَنَّ» وَ«لَأَنَّ» وَ«لَعَنَّ». وَعِنْدَ المُبَرِّدِ أَصْلُهُ «عَلَّ» زِيدَ فِيهِ اللَّامُ، وَالبَوَاقِي فُرُوعٌ. ^[Bu p.180-181. This dars gives meanings for كَأَنَّ (comparison), لَكِنَّ (correcting), لَيْتَ (wish) and لَعَلَّ (hope); the meanings of إِنَّ and أَنَّ are in dars 46.]
 
 ## Explanation
-**The lām and the softened إِنْ.** The lām may enter the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ). When the particle is softened, the lām becomes necessary, and the khulāṣah gives the reason: to tell it apart from the negative إِنْ. The matn gives the example وَإِنْ كُلًّا لَمَّا لَيُوَفِّيَنَّهُمْ. In this state the particle may be cancelled, that is, left without work, as in وَإِنْ كُلٌّ لَمَّا جَمِيعٌ لَدَيْنَا مُحْضَرُونَ, where كُلٌّ is in rafʿ. It may also enter verbs, as in وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ. Nawādir adds why. The particle is softened because it is used so often, and the softened إِنْ then looks like the negative إِنْ, so the lām must enter the predicate whether the particle still works or not. Cancelling is preferable, since the full likeness to the verb is gone. It enters the verbs that govern a noun-sentence: the incomplete verbs (كُنْتَ) and the verbs of the heart (نَظُنُّكَ).^[Naw p.326.]
+**The lām and the softened إِنْ.** The lām may enter the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ). When the particle is softened, the lām becomes necessary, and the khulāṣah gives the reason: to tell it apart from the negative إِنْ. The matn gives the example وَإِنْ كُلًّا لَمَّا لَيُوَفِّيَنَّهُمْ. In this state the particle may be cancelled, that is, left governing nothing, as in وَإِنْ كُلٌّ لَمَّا جَمِيعٌ لَدَيْنَا مُحْضَرُونَ, where كُلٌّ is in rafʿ. It may also enter verbs, as in وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ. Nawādir adds why. The particle is softened because it is used so often, and the softened إِنْ then looks like the negative إِنْ, so the lām must enter the predicate whether the particle still governs or not. Cancelling is preferable, since the full likeness to the verb is gone. It enters the verbs that govern a noun-sentence: the incomplete verbs (كُنْتَ) and the verbs of the heart (نَظُنُّكَ).^[Naw p.326.]
 
-**The softened أَنْ.** The verbal-noun أَنْ can be softened too, and then it must work in an implicit pronoun of the fact, which is its noun. The sentence that follows explains that pronoun and serves as its predicate. The markers before the verb exist so that the softened أَنْ is not mistaken for the verbal-noun أَنْ, which never takes them.^[Naw p.326.] The sentence may be a noun-sentence (بَلَغَنِي أَنْ زَيْدٌ قَائِمٌ) or a verb-sentence (بَلَغَنِي أَنْ قَدْ قَامَ زَيْدٌ). When it is a verb-sentence, the verb must be preceded by the سِين, سَوْفَ, قَدْ or a negation, as in the verse عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى.
+**The softened أَنْ.** The verbal-noun أَنْ can be softened too, and then it must govern an implicit pronoun of the fact, which is its noun. The sentence that follows explains that pronoun and serves as its predicate. The markers before the verb exist so that the softened أَنْ is not mistaken for the verbal-noun أَنْ, which never takes them.^[Naw p.326.] The sentence may be a noun-sentence (بَلَغَنِي أَنْ زَيْدٌ قَائِمٌ) or a verb-sentence (بَلَغَنِي أَنْ قَدْ قَامَ زَيْدٌ). When it is a verb-sentence, the verb must be preceded by the سِين, سَوْفَ, قَدْ or a negation, as in the verse عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى.
 
 **كَأَنَّ.** It is for comparison (كَأَنَّ زَيْدًا الأَسَدُ). It is made up of the kāf of comparison and the kasrah إِنَّ, and it takes fatḥah only because the kāf comes before it; the meaning is therefore «إِنَّ زَيْدًا كَالأَسَدِ». When it is softened it is cancelled, as in كَأَنْ زَيْدٌ أَسَدٌ, because the likeness to the verb in form is no longer there.^[Naw p.327.]
 
@@ -43,11 +43,11 @@
 
 **لَعَلَّ.** It is for hope, as in the verse أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا. Governing in jarr with it is odd (لَعَلَّ زَيْدٍ قَائِمٌ). The matn lists several forms of the word: عَلَّ، عَنَّ، أَنَّ، لَأَنَّ، لَعَنَّ. According to al-Mubarrad the origin is عَلَّ with a lām added, and the rest are branches of it.
 
-**Summing up.** The khulāṣah restates all of this in order: the lām in the predicate of the softened إِنْ, which may then be cancelled or enter verbs; the softened أَنْ working in an implicit pronoun of the fact, with the markers before a verb; كَأَنَّ for comparison, لَكِنَّ for correcting between two differing sentences, لَيْتَ for the wish and لَعَلَّ for hope, with the softened كَأَنْ and لَكِنْ cancelled and the jarr after لَعَلَّ odd.
+**Summing up.** The khulāṣah restates all of this in order: the lām in the predicate of the softened إِنْ, which may then be cancelled or enter verbs; the softened أَنْ governing an implicit pronoun of the fact, with the markers before a verb; كَأَنَّ for comparison, لَكِنَّ for correcting between two differing sentences, لَيْتَ for the wish and لَعَلَّ for hope, with the softened كَأَنْ and لَكِنْ cancelled and the jarr after لَعَلَّ odd.
 
 ## Worked examples
 - وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ: the softened إِنْ enters a verb, كُنْتَ, and the lām is in the predicate. ^[Bu p.180; iʿrāb not given in the book.]
-- بَلَغَنِي أَنْ زَيْدٌ قَائِمٌ: the softened أَنْ works in an implicit pronoun of the fact, which is its noun, and the noun-sentence زَيْدٌ قَائِمٌ is its predicate. ^[Bu p.180; following the matn.]
+- بَلَغَنِي أَنْ زَيْدٌ قَائِمٌ: the softened أَنْ governs an implicit pronoun of the fact, which is its noun, and the noun-sentence زَيْدٌ قَائِمٌ is its predicate. ^[Bu p.180; following the matn.]
 - بَلَغَنِي أَنْ قَدْ قَامَ زَيْدٌ: the same, with a verb-sentence as predicate, and قَدْ before the verb, as is required. ^[Bu p.180.]
 - كَأَنَّ زَيْدًا الأَسَدُ: the sense is «إِنَّ زَيْدًا كَالأَسَدِ»; زَيْدًا is the noun, الأَسَدُ the predicate. ^[Bu p.180; iʿrāb not given in the book.]
 - ذَهَبَ زَيْدٌ لَكِنْ عَمْرٌو عِنْدَنَا: the softened لَكِنْ is cancelled; عَمْرٌو is a mubtadaʾ and عِنْدَنَا is its predicate. ^[Bu p.181; iʿrāb not given in the book.]
@@ -56,7 +56,7 @@
 - (أ) وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ: the softened إِنْ, with the lām. (ب) إِنَّ سَعِيدًا قَائِمٌ: إِنَّ confirms. (ج) الرَّجُلُ فَقِيرٌ لَكِنَّهُ قَانِعٌ: لَكِنَّ for correcting, with the hāʾ as its noun. (د) كَأَنَّ زَيْدًا أَسَدٌ: comparison. (هـ) ﴿قَالَ يَا لَيْتَ قَوْمِي يَعْلَمُونَ﴾: لَيْتَ for the wish. (و) سَلْمَانُ يَدْرُسُ وَلَكِنْ سَعِيدٌ يَلْعَبُ: the softened لَكِنْ, cancelled, with the wāw. ^[Bu p.182-183, exercise 1; iʿrāb not given in the book. Exercise 1 begins on printed p.182 with (أ) and continues on p.183 with (ب) to (و); exercise 2 is headed «٢-» with sub-items (أ) to (د); exercise 3 is on p.183.]
 
 ## Common confusions
-- **Softened does not mean gone.** The softened إِنْ takes the lām in its predicate; the softened أَنْ works in an implicit pronoun of the fact.
+- **Softened does not mean gone.** The softened إِنْ takes the lām in its predicate; the softened أَنْ governs an implicit pronoun of the fact.
 - **The softened أَنْ before a verb needs a marker.** The سِينُ, سَوْفَ, قَدْ or a negation must come before the verb.
 - **كَأَنَّ has fatḥah though it is made of the kasrah إِنَّ.** The kāf in front of it is the reason.
 - **لَكِنَّ is not a conjunction here.** It stands between two sentences that differ, as a correcting, even when the wāw comes with it.
@@ -64,7 +64,7 @@
 
 ## From the ḥāshiyah
 - **The lām after the lightening.** Once the particle is softened, the lām is required to tell it from the negative إِنْ; the note gives «إِنَّ زَيْدًا لَقَائِمٌ» as the model. ^[Ḥ p.134, note 6; the digest marks the exact wording of the reason as partly read.]
-- **Why cancelling is allowed.** When the softened إِنْ is not used with the lām it has lost its likeness to a verb in form; the note adds that the same rule allows the work too, since verbs that lose a part can still work, as in «لَمْ يَكُ زَيْدًا قَائِمًا». ^[Ḥ p.134, note 7; partly read.]
+- **Why cancelling is allowed.** When the softened إِنْ is not used with the lām it has lost its likeness to a verb in form; the note adds that the same rule allows it to keep governing too, since verbs that lose a part can still govern, as in «لَمْ يَكُ زَيْدًا قَائِمًا». ^[Ḥ p.134, note 7; partly read.]
 - **Why كَأَنَّ keeps the fatḥah.** A preposition (the kāf) enters only a single noun, so the particle is kept in fatḥah for the shape, though the meaning follows the kasrah. ^[Ḥ p.135, note 3; the digest marks the count as unconfirmed.]
 - **The wāw with لَكِنَّ.** It is allowed so that this لَكِنَّ is told apart from the لَكِنْ that joins, since a conjunction cannot be placed before the conjunction لَكِنْ. ^[Ḥ p.136, note 1.]
 
@@ -75,7 +75,7 @@
 :::question
 What is required of the softened إِنْ, and what of the softened أَنْ? ^[Bu p.182, questions 1 and 4]
 
-The softened إِنْ requires the lām in its predicate, to tell it from the negative إِنْ; it may be cancelled and may enter verbs. The softened أَنْ must work in an implicit pronoun of the fact, and may enter a noun-sentence or a verb-sentence.
+The softened إِنْ requires the lām in its predicate, to tell it from the negative إِنْ; it may be cancelled and may enter verbs. The softened أَنْ must govern an implicit pronoun of the fact, and may enter a noun-sentence or a verb-sentence.
 :::
 
 :::question

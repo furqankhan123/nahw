@@ -58,7 +58,7 @@
     "Nothing; it is in naṣb by itself"
    ],
    "answer": 1,
-   "explanation": "When the verbal noun is an absolute object, the work belongs to the verb before it, not to the verbal noun.",
+   "explanation": "When the verbal noun is an absolute object, the governing belongs to the verb before it, not to the verbal noun.",
    "ref": "HN p.78; Bu p.126"
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which of these is not one of the supports on which the active participle must lean to work?",
+   "q": "Which of these is not one of the supports on which the active participle must lean to govern?",
    "choices": [
     "The subject (المُبْتَدَأ)",
     "The question hamzah",
@@ -125,7 +125,7 @@
     "An annexed noun in jarr"
    ],
    "answer": 0,
-   "explanation": "The active participle leans on the subject and works like its verb: it puts its agent in rafʿ.",
+   "explanation": "The active participle leans on the subject and governs like its verb: it puts its agent in rafʿ.",
    "ref": "HN p.79; Bu p.127; HN p.22-25 (lesson 8)"
   },
   {

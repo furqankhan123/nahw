@@ -20,7 +20,7 @@
    "q": "What is the rule of jazm in each sentence?",
    "categories": [
     "jazm is a must in both",
-    "no work in the wording",
+    "no visible effect on the wording",
     "jazm is a must in the condition only",
     "both ways in the result"
    ],
@@ -122,7 +122,7 @@
    "type": "truefalse",
    "q": "When the condition and the result are both past verbs, the conditional word puts them in jazm.",
    "answer": false,
-   "explanation": "Both are indeclinable, so the word does not work in them in wording (إِنْ ضَرَبْتَ ضَرَبْتُ).",
+   "explanation": "Both are indeclinable, so the word does not govern them in wording (إِنْ ضَرَبْتَ ضَرَبْتُ).",
    "ref": "HN p.89-90; Bu p.144; Bu p.147 (question 5)"
   },
   {

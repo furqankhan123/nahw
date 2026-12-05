@@ -1,6 +1,6 @@
 # 18. بَقِيَّة المَنْصُوبَات: the khabar of كَانَ, the ism of إِنَّ, the noun after لَا, the khabar of مَا and لَا
 
-**Objective:** Learn the last four naṣb nouns (the four that complete the twelve): what each is, the rule for the noun after لَا that denies the whole class (with its five forms in لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ), and when مَا and لَا stop working like لَيْسَ.
+**Objective:** Learn the last four naṣb nouns (the four that complete the twelve): what each is, the rule for the noun after لَا that denies the whole class (with its five forms in لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ), and when مَا and لَا stop governing like لَيْسَ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -17,8 +17,8 @@
 | المُشَابِه لِلمُضَاف | al-mushābih lil-muḍāf | the noun resembling the annexed (يَا طَالِعًا جَبَلًا) |
 | المُضَاف | al-muḍāf | the first noun of an annexation |
 | المَبْنِيّ | al-mabnī | the indeclinable word (its ending does not vary) |
-| الحِجَاز | al-ḥijāz | the Hijaz: the dialect of its people makes مَا and لَا work like لَيْسَ |
-| بَنُو تَمِيم | banū tamīm | the tribe of Tamīm: it does not make مَا and لَا work |
+| الحِجَاز | al-ḥijāz | the Hijaz: the dialect of its people makes مَا and لَا govern like لَيْسَ |
+| بَنُو تَمِيم | banū tamīm | the tribe of Tamīm: it does not make مَا and لَا govern |
 | المُسْنَد إِلَيْهِ | al-musnad ilayhi | the subject (what it is attributed to) |
 | المُسْنَد | al-musnad | the predicate (what is attributed) |
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
@@ -48,11 +48,11 @@
 **The noun after لَا that denies the class.** This is the noun attributed to after لَا has entered. There are three cases:
 1. An annexed indefinite, or one resembling the annexed, follows لَا: it is in naṣb. لَا غُلَامَ رَجُلٍ فِي الدَّارِ، لَا عِشْرِينَ دِرْهَمًا فِي الكِيسِ.
 2. A single indefinite follows: it is fixed on fatḥah, as in لَا رَجُلَ فِي الدَّارِ. Naw's reason: the noun contains the sense of «مِنْ» (the original is «لَا مِنْ رَجُلٍ», answering «هَلْ مِنْ رَجُلٍ؟»), so it is treated like a particle, and fatḥah is the lightest vowel.^[Naw p.143-144.]
-3. A definite noun, or an indefinite separated from لَا, follows: it is in rafʿ, and لَا must be repeated with another noun: لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو. Naw: لَا denies a class, so it works only on an indefinite, and separation cancels its weak work. The repetition matches the answer to the question «أَزَيْدٌ فِي الدَّارِ أَمْ عَمْرٌو؟»^[Naw p.144.]
+3. A definite noun, or an indefinite separated from لَا, follows: it is in rafʿ, and لَا must be repeated with another noun: لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو. Naw: لَا denies a class, so it governs only an indefinite, and separation cancels its weak effect. The repetition matches the answer to the question «أَزَيْدٌ فِي الدَّارِ أَمْ عَمْرٌو؟»^[Naw p.144.]
 
 **Five forms of لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.** The matn allows five: fatḥah on both; rafʿ on both; fatḥah on the first and naṣb on the second; fatḥah on the first and rafʿ on the second; rafʿ on the first and fatḥah on the second. The ism of لَا may also be dropped when a clue points to it: لَا عَلَيْكَ means لَا بَأْسَ عَلَيْكَ. The ḥāshiyah gives reasons for the five forms: with fatḥah on both, لَا is the one that denies the class in both; with rafʿ on both, they are treated as a fresh beginning; with fatḥah then rafʿ, the second لَا is added to stress the negation; with rafʿ then fatḥah, the first is like لَيْسَ and the second denies the class; with naṣb on the second, the لَا is redundant.^[Ḥ p.62, as digested.] Naw agrees, and adds that in the last form the two nouns cannot share one khabar, since that of the لَا denying the class is in naṣb and that of the لَا like لَيْسَ is in rafʿ.^[Naw p.144-145.]
 
-**مَا and لَا like لَيْسَ.** The khabar after them is in naṣb: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ حَاضِرًا. They work because they resemble لَيْسَ in negation. Their work stops in three cases: the khabar comes after إِلَّا (مَا زَيْدٌ إِلَّا قَائِمٌ), the khabar comes before the ism (مَا قَائِمٌ زَيْدٌ), or إِنْ is added after مَا (مَا إِنْ زَيْدٌ قَائِمٌ). Naw's reasons: إِلَّا turns the negation into affirmation, so the resemblance ends; and the particles are weak, so they work only when the order is right and nothing comes between them and the noun.^[Naw p.147.] This is the speech of the Hijaz, whose proof is the verse مَا هَذَا بَشَرًا. Banū Tamīm do not make them work at all, as the poet says in their name: مَا قَتْلُ المُحِبِّ حَرَامُ, with حَرَامُ in rafʿ. Naw prefers the Hijazi view, since its evidence is the Qurʾān.^[Naw p.148.]
+**مَا and لَا like لَيْسَ.** The khabar after them is in naṣb: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ حَاضِرًا. They govern because they resemble لَيْسَ in negation. Their governing stops in three cases: the khabar comes after إِلَّا (مَا زَيْدٌ إِلَّا قَائِمٌ), the khabar comes before the ism (مَا قَائِمٌ زَيْدٌ), or إِنْ is added after مَا (مَا إِنْ زَيْدٌ قَائِمٌ). Naw's reasons: إِلَّا turns the negation into affirmation, so the resemblance ends; and the particles are weak, so they govern only when the order is right and nothing comes between them and the noun.^[Naw p.147.] This is the speech of the Hijaz, whose proof is the verse مَا هَذَا بَشَرًا. Banū Tamīm do not make them govern at all, as the poet says in their name: مَا قَتْلُ المُحِبِّ حَرَامُ, with حَرَامُ in rafʿ. Naw prefers the Hijazi view, since its evidence is the Qurʾān.^[Naw p.148.]
 
 ## Worked examples
 - كَانَ زَيْدٌ مُنْطَلِقًا: زَيْدٌ is the ism of كَانَ in rafʿ; مُنْطَلِقًا is its khabar in naṣb.^[Bu p.66.]
@@ -74,7 +74,7 @@
 - **"After its entry".** The note calls these the counterparts of كَانَ. "After entry" means after كَانَ or a sister, so the definition is not broken by كَانَ زَيْدٌ يَضْرِبُ أَخُوهُ, where a verb stands inside the khabar.^[Ḥ p.59, note 5.]
 - **Rule of the khabar of كَانَ.** It is like the khabar of the mubtadaʾ in its kinds, its rules and its conditions; the matn then states the one difference, that it may precede its ism even when definite.^[Ḥ p.59, note 6.]
 - **Why the single indefinite is fixed on fatḥah.** لَا carries the sense of the «مِنْ» of totality (مِنْ الاسْتِغْرَاقِيَّة): لَا رَجُلَ فِي الدَّارِ answers the question «هَلْ مِنْ رَجُلٍ فِي الدَّارِ؟», and the مِنْ is dropped for lightness.^[Ḥ p.60, note 3.]
-- **Why a definite noun is raised and لَا is repeated.** لَا loses its naṣb work there, and repeating it makes the negation general, as in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.^[Ḥ p.60, note 4; the digest marks the full reasoning as compressed.]
+- **Why a definite noun is raised and لَا is repeated.** لَا loses its naṣb effect there, and repeating it makes the negation general, as in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.^[Ḥ p.60, note 4; the digest marks the full reasoning as compressed.]
 
 ## Khulāṣah
 وَإِنْ وَقَعَ الخَبَرُ بَعْدَ «إِلَّا»، أَوْ تَقَدَّمَ الخَبَرُ عَلَى الاسْمِ، أَوْ زِيدَتْ «إِنْ» بَعْدَ «مَا» بَطَلَ العَمَلُ.^[No khulāṣah is printed in this dars; the nearest statement is the matn's closing rule for مَا and لَا, Bu p.67.]
@@ -87,7 +87,7 @@ It is in naṣb and has the rule of the khabar of the mubtadaʾ, but may come be
 :::
 
 :::question
-When does the work of مَا and لَا like لَيْسَ stop? ^[Bu p.67, question 6]
+When do مَا and لَا stop governing like لَيْسَ? ^[Bu p.67, question 6]
 
 When the khabar follows إِلَّا (مَا زَيْدٌ إِلَّا قَائِمٌ), when the khabar comes before the ism (مَا قَائِمٌ زَيْدٌ), or when إِنْ is added after مَا (مَا إِنْ زَيْدٌ قَائِمٌ).
 :::

@@ -12,8 +12,8 @@
 | أَفْعَال القُلُوب | afʿāl al-qulūb | verbs of the heart (such as حَسِبَ, to suppose) |
 | اليَقِين | al-yaqīn | certainty |
 | الرُّجْحَان | ar-rujḥān | likelihood: the stronger of two possibilities |
-| الإِلْغَاء | al-ilghāʾ | cancellation: a verb of the heart or a softened particle does not work, in wording or in meaning |
-| التَّعْلِيق | at-taʿlīq | suspension: a verb of the heart does not work in wording but works in meaning |
+| الإِلْغَاء | al-ilghāʾ | cancellation: a verb of the heart or a softened particle does not govern, in wording or in meaning |
+| التَّعْلِيق | at-taʿlīq | suspension: a verb of the heart does not govern in wording but still governs in meaning |
 | لَام الِابْتِدَاء | lām al-ibtidāʾ | the lām of beginning: the lām put before a mubtadaʾ for emphasis (لَزَيْدٌ مُنْطَلِقٌ) |
 | المُبْتَدَأ | al-mubtadaʾ | the subject of the nominal sentence: the noun attributed to |
 | الخَبَر | al-khabar | the predicate of the nominal sentence: what is attributed to the mubtadaʾ |
@@ -31,7 +31,7 @@
 
 **The verbs of the heart.** أَفْعَال القُلُوب are verbs that give certainty or likelihood. They are seven: عَلِمْتُ، ظَنَنْتُ، حَسِبْتُ، خِلْتُ، رَأَيْتُ، زَعَمْتُ، وَجَدْتُ. Naw says the seven come from a survey of the language; عَرَفْتُ، اعْتَقَدْتُ and أَرَدْتُ are also counted as verbs of the heart that take two objects, but the rulings of this group do not apply to them.^[Naw p.288.] They enter a nominal sentence and put both of its parts in naṣb as objects (عَلِمْتُ زَيْدًا فَاضِلًا، ظَنَنْتُ عَمْرًا عَالِمًا).
 
-**Their four rulings.** First, one may not keep to just one of their two objects, unlike أَعْطَيْتُ; one does not say عَلِمْتُ زَيْدًا, because the two objects count as one word.^[Naw p.288.] Second, the verb may be cancelled (إِلْغَاء) when it stands between the two parts or comes after them, as in زَيْدٌ ظَنَنْتُ عَالِمٌ and زَيْدٌ قَائِمٌ ظَنَنْتُ. Third, the verb is suspended (تَعْلِيق) when it comes before a question (عَلِمْتُ أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟), a negation (عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ) or the lām of beginning (عَلِمْتُ لَزَيْدٌ مُنْطَلِقٌ). In these places it does not work in wording but does work in meaning, which is why it is called suspension. The reason is that a negation, a question and the lām of beginning demand the start of the sentence, and a verb working before them would take that place away. The two parts count as being in naṣb by position, so عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ means «I knew Zayd to be not in the house».^[Naw p.288-289.] The khulāṣah states the difference: suspension is not working in wording but not in meaning, while cancellation is not working in wording and in meaning. Fourth, the agent and the object may be two attached pronouns for one thing (عَلِمْتُنِي مُنْطَلِقًا، ظَنَنْتُكَ فَاضِلًا). This is not allowed with other verbs: one does not say ضَرَبْتُنِي but ضَرَبْتُ نَفْسِي.^[Naw p.289.]
+**Their four rulings.** First, one may not keep to just one of their two objects, unlike أَعْطَيْتُ; one does not say عَلِمْتُ زَيْدًا, because the two objects count as one word.^[Naw p.288.] Second, the verb may be cancelled (إِلْغَاء) when it stands between the two parts or comes after them, as in زَيْدٌ ظَنَنْتُ عَالِمٌ and زَيْدٌ قَائِمٌ ظَنَنْتُ. Third, the verb is suspended (تَعْلِيق) when it comes before a question (عَلِمْتُ أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟), a negation (عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ) or the lām of beginning (عَلِمْتُ لَزَيْدٌ مُنْطَلِقٌ). In these places it does not govern in wording but does govern in meaning, which is why it is called suspension. The reason is that a negation, a question and the lām of beginning demand the start of the sentence, and a verb governing before them would take that place away. The two parts count as being in naṣb by position, so عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ means «I knew Zayd to be not in the house».^[Naw p.288-289.] The khulāṣah states the difference: suspension stops the governing effect in wording but not in meaning, while cancellation stops it in both wording and meaning. Fourth, the agent and the object may be two attached pronouns for one thing (عَلِمْتُنِي مُنْطَلِقًا، ظَنَنْتُكَ فَاضِلًا). This is not allowed with other verbs: one does not say ضَرَبْتُنِي but ضَرَبْتُ نَفْسِي.^[Naw p.289.]
 
 **When they are not verbs of the heart.** ظَنَنْتُ may mean «I accused», عَلِمْتُ may mean «I knew», رَأَيْتُ may mean «I saw with the eye», and وَجَدْتُ may mean «I found the lost animal». In these senses the verb takes only one object, and it is not then a verb of the heart.
 
@@ -48,7 +48,7 @@
 - ﴿فَلَمَّا رَأَى الشَّمْسَ بَازِغَةً﴾: if رَأَى means «saw with the eye», الشَّمْسَ is the one object and بَازِغَةً a ḥāl. وَجَدْتُ الإِسْلَامَ دِينًا كَامِلًا: الإِسْلَامَ is the first object, دِينًا the second object, كَامِلًا its adjective. ظَنَنْتُكَ شُجَاعًا: الكَافُ is the first object, شُجَاعًا the second. حَسِبْتُ الدَّرْسَ صَعْبًا: الدَّرْسَ is the first object, صَعْبًا the second. ^[Bu p.156, exercise 3 (أ، ج، د، هـ); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Cancellation against suspension.** Cancellation takes away the work in wording and meaning, and needs the verb to stand in the middle or at the end. Suspension takes away the work in wording only, and needs a question, a negation or a lām of beginning after the verb.
+- **Cancellation against suspension.** Cancellation removes the governing effect in both wording and meaning, and needs the verb to stand in the middle or at the end. Suspension removes it in wording only, and needs a question, a negation or a lām of beginning after the verb.
 - **The verb with a prepositional phrase.** جَلَسَ الطَّالِبُ عَلَى رِحْلَتِهِ stays intransitive; a noun after a preposition is not a direct object.
 - **Keeping to one object.** This is allowed for أَعْطَيْتُ and for the first object of the three-object group, but never for the two objects of a verb of the heart.
 - **The same verb, another meaning.** عَلِمْتُ الخَبَرَ takes one object and is not a verb of the heart; the test is the sense, not the spelling.
@@ -66,7 +66,7 @@
 :::question
 What is the difference between cancellation and suspension of a verb of the heart, and when does each happen? ^[Bu p.156, question 10]
 
-Cancellation is not working in wording and in meaning; it is allowed when the verb stands in the middle or at the end (زَيْدٌ ظَنَنْتُ عَالِمٌ). Suspension is not working in wording but still working in meaning; it happens when the verb comes before a question, a negation or the lām of beginning (عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ).
+Cancellation stops the governing effect in both wording and meaning; it is allowed when the verb stands in the middle or at the end (زَيْدٌ ظَنَنْتُ عَالِمٌ). Suspension stops the governing effect in wording but not in meaning; it happens when the verb comes before a question, a negation or the lām of beginning (عَلِمْتُ مَا زَيْدٌ فِي الدَّارِ).
 :::
 
 :::question

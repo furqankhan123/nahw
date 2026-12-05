@@ -1,6 +1,6 @@
-# 46. الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (I): their work, the restraining مَا, the kasrah and the fatḥah of إِنَّ
+# 46. الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (I): what they govern, the restraining مَا, the kasrah and the fatḥah of إِنَّ
 
-**Objective:** Learn the six verb-like particles and their work, the restraining مَا, the difference between إِنَّ and أَنَّ, and the places where the hamzah takes kasrah (four) or fatḥah (seven), with the coordination to the noun of إِنَّ.
+**Objective:** Learn the six verb-like particles and what they govern, the restraining مَا, the difference between إِنَّ and أَنَّ, and the places where the hamzah takes kasrah (four) or fatḥah (seven), with the coordination to the noun of إِنَّ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -22,7 +22,7 @@
 وَيَجِبُ الفَتْحُ حَيْثُ يَقَعُ فَاعِلًا، نَحْوُ: «بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ»، وَحَيْثُ يَقَعُ مَفْعُولًا، نَحْوُ: «كَرِهْتُ أَنَّكَ قَائِمٌ»، وَحَيْثُ يَقَعُ مُبْتَدَأً، نَحْوُ: «عِنْدِي أَنَّكَ قَائِمٌ»، وَحَيْثُ يَقَعُ مُضَافًا إِلَيْهِ، نَحْوُ: «عَجِبْتُ مِنْ طُولِ أَنَّ بَكْرًا قَائِمٌ»، وَحَيْثُ يَقَعُ مَجْرُورًا، نَحْوُ: «عَجِبْتُ مِنْ أَنَّ بَكْرًا قَائِمٌ»، وَبَعْدَ لَوْ نَحْوُ: «لَوْ أَنَّكَ عِنْدَنَا لَأَكْرَمْتُكَ»، وَبَعْدَ لَوْلَا نَحْوُ: «لَوْلَا أَنَّهُ حَاضِرٌ لَغَابَ زَيْدٌ ^[The seven places of fatḥah are given in the order agent, object, mubtadaʾ, annexed noun, noun in jarr, after لَوْ, after لَوْلَا; the khulāṣah puts the annexed noun before the mubtadaʾ. The Bu matn has the examples «كَرِهْتُ أَنَّكَ قَائِمٌ» and «عِنْدِي أَنَّكَ قَائِمٌ» and puts «عَجِبْتُ مِنْ طُولِ أَنَّ بَكْرًا قَائِمٌ» under the annexed noun; the HN matn digest has that example under the object and no case for the mubtadaʾ.]». وَيَجُوزُ العَطْفُ عَلَى اسْمِ «إِنَّ» المَكْسُورَةِ (دُونَ المَفْتُوحَةِ)، بِالرَّفْعِ، وَالنَّصْبِ بِاعْتِبَارِ المَحَلِّ وَاللَّفْظِ، نَحْوُ: «إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو وَعَمْرًا ^[The print «عمرٌو وعمرًا» is faint at the end; written by grammar, since the matn allows rafʿ and naṣb.]». ^[Bu p.177-178.]
 
 ## Explanation
-**The six and their work.** There are six particles that resemble verbs: إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They enter a noun-sentence, put its first noun in naṣb and keep its second in rafʿ, which is the reverse of كَانَ and its sisters: إِنَّ زَيْدًا قَائِمٌ. In this lesson the matn gives no meaning for any of the six, except to say that the kasrah إِنَّ confirms the sentence; the meanings of the others come in the next lesson. Nawādir explains the name «resembling the verb»: they resemble it in form, since إِنَّ and أَنَّ are of three letters and لَكِنَّ and لَعَلَّ of four, as verbs are; and in meaning, since إِنَّ and أَنَّ affirm, كَأَنَّ gives likeness, لَكِنَّ correction of what was understood, لَيْتَ wishing and لَعَلَّ hoping.^[Naw p.323-324.]
+**The six and what they govern.** There are six particles that resemble verbs: إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They enter a noun-sentence, put its first noun in naṣb and keep its second in rafʿ, which is the reverse of كَانَ and its sisters: إِنَّ زَيْدًا قَائِمٌ. In this lesson the matn gives no meaning for any of the six, except to say that the kasrah إِنَّ confirms the sentence; the meanings of the others come in the next lesson. Nawādir explains the name «resembling the verb»: they resemble it in form, since إِنَّ and أَنَّ are of three letters and لَكِنَّ and لَعَلَّ of four, as verbs are; and in meaning, since إِنَّ and أَنَّ affirm, كَأَنَّ gives likeness, لَكِنَّ correction of what was understood, لَيْتَ wishing and لَعَلَّ hoping.^[Naw p.323-324.]
 
 **The restraining مَا.** مَا may attach to them, and then it holds them back from governing, so that they can enter verbs: إِنَّمَا قَامَ زَيْدٌ. The sense that results is limiting and emphasis.^[Naw p.324.]
 
@@ -50,12 +50,12 @@ It takes **fatḥah in seven places**: when it stands as the fāʿil (agent) (ب
 ## Common confusions
 - **The kasrah إِنَّ and the fatḥah أَنَّ are not the same particle in use.** The first confirms a sentence; the second, with what follows, stands for one noun.
 - **Four and seven.** Four places for the kasrah and seven for the fatḥah, as the khulāṣah counts.
-- **The restraining مَا ends the work.** After إِنَّمَا the next word is a verb or any noun, with no noun in naṣb of the particle.
+- **The restraining مَا stops the particle from governing.** After إِنَّمَا the next word is a verb or any noun, with no noun in naṣb of the particle.
 - **Joining by place is only for the kasrah إِنَّ.** The fatḥah أَنَّ does not allow it.
 - **This dars gives no meanings.** Meanings are in the next dars.
 
 ## From the ḥāshiyah
-- **Why مَا stops the work.** The note explains that مَا takes the particle out of its verb-like pattern (the need for two nouns), and since the particle then stands apart, it is weakened in its work; the purpose of adding مَا to إِنَّ is to restrict and to emphasise, as in إِنَّمَا. ^[Ḥ p.133, note 2; the digest marks the second half as partly read.]
+- **Why مَا stops the particle governing.** The note explains that مَا takes the particle out of its verb-like pattern (the need for two nouns), and since the particle then stands apart, its governing is weakened; the purpose of adding مَا to إِنَّ is to restrict and to emphasise, as in إِنَّمَا. ^[Ḥ p.133, note 2; the digest marks the second half as partly read.]
 - **«فِي حُكْمِ المُفْرَدِ».** أَنَّ with its noun and predicate does not make a whole sentence that could stand alone; the way to see it is to take the clause as the verbal noun of the predicate, so that «بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ» means «بَلَغَنِي قِيَامُ زَيْدٍ». ^[Ḥ p.133, note 5; the digest marks the count as unconfirmed.]
 - **The lām in the predicate.** The lām confirms the sense of the whole clause. For this reason the hamzah takes kasrah also after a command, a prohibition or a supplication, as in «رَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي» (آل عمران: ١٩٣), and after a call. ^[Ḥ p.133, note 6; the digest marks the count as unconfirmed.]
 - **After لَوْ.** The clause after لَوْ is an agent, because لَوْ must be followed by a verb, in fact or by implication, and the clause with أَنَّ stands as that verb's agent. ^[Ḥ p.134, note 2; the digest marks the reason as partly read.]

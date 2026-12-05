@@ -66,7 +66,7 @@
   {
    "type": "short",
    "q": "What is the difference between the khabar of لَا that denies the class and the ism of لَا like لَيْسَ?",
-   "model_answer": "After لَا that denies the class, the khabar is the attributed word (لَا رَجُلَ قَائِمٌ); لَا like لَيْسَ works on an ism (the subject) after it (لَا رَجُلٌ أَفْضَلَ مِنْكَ) and is limited to indefinite nouns.",
+   "model_answer": "After لَا that denies the class, the khabar is the attributed word (لَا رَجُلَ قَائِمٌ); لَا like لَيْسَ governs an ism (the subject) after it (لَا رَجُلٌ أَفْضَلَ مِنْكَ) and is limited to indefinite nouns.",
    "explanation": "The book gives the two examples under sections 7 and 8; it says only that لَا like لَيْسَ is restricted to the indefinite, while مَا takes both.",
    "ref": "Bu p.42; Bu p.43 (question 5)"
   },
@@ -100,7 +100,7 @@
     "بِ"
    ],
    "answer": 0,
-   "explanation": "مَا works like لَيْسَ, so the noun right after it, رَبُّكَ, is its ism, in rafʿ. The book does not give the iʿrāb.",
+   "explanation": "مَا governs like لَيْسَ, so the noun right after it, رَبُّكَ, is its ism, in rafʿ. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 2)"
   },
   {

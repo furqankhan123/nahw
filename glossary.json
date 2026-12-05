@@ -974,13 +974,13 @@
  "الحِجَاز": {
   "arabic": "الحِجَاز",
   "translit": "al-ḥijāz",
-  "meaning": "the Hijaz: the dialect of its people makes مَا and لَا work like لَيْسَ",
+  "meaning": "the Hijaz: the dialect of its people makes مَا and لَا govern like لَيْسَ",
   "lesson": "18-baqiyyat-mansubat"
  },
  "بَنُو تَمِيم": {
   "arabic": "بَنُو تَمِيم",
   "translit": "banū tamīm",
-  "meaning": "the tribe of Tamīm: it does not make مَا and لَا work",
+  "meaning": "the tribe of Tamīm: it does not make مَا and لَا govern",
   "lesson": "18-baqiyyat-mansubat"
  },
  "المَجْرُورَات": {
@@ -1586,7 +1586,7 @@
  "الاعْتِمَاد": {
   "arabic": "الاعْتِمَاد",
   "translit": "al-iʿtimād",
-  "meaning": "reliance: the support the participle must lean on before it works like its verb",
+  "meaning": "reliance: the support the participle must lean on before it governs like its verb",
   "lesson": "34-masdar-ism-fail-maful"
  },
  "الصِّفَة المُشَبَّهَة": {
@@ -1850,13 +1850,13 @@
  "الإِلْغَاء": {
   "arabic": "الإِلْغَاء",
   "translit": "al-ilghāʾ",
-  "meaning": "cancellation: a verb of the heart or a softened particle does not work, in wording or in meaning",
+  "meaning": "cancellation: a verb of the heart or a softened particle does not govern, in wording or in meaning",
   "lesson": "40-lazim-mutaaddi-qulub"
  },
  "التَّعْلِيق": {
   "arabic": "التَّعْلِيق",
   "translit": "at-taʿlīq",
-  "meaning": "suspension: a verb of the heart does not work in wording but works in meaning",
+  "meaning": "suspension: a verb of the heart does not govern in wording but still governs in meaning",
   "lesson": "40-lazim-mutaaddi-qulub"
  },
  "لَام الِابْتِدَاء": {
@@ -1976,7 +1976,7 @@
  "إِفْضَاء الفِعْل": {
   "arabic": "إِفْضَاء الفِعْل",
   "translit": "ifḍāʾ al-fiʿl",
-  "meaning": "carrying the verb, or what resembles it, across to the noun after it: the work of the preposition",
+  "meaning": "carrying the verb, or what resembles it, across to the noun after it: what the preposition does",
   "lesson": "43-huruf-jarr"
  },
  "ابْتِدَاء الغَايَة": {
@@ -2156,7 +2156,7 @@
  "أَنْ المُخَفَّفَة": {
   "arabic": "أَنْ المُخَفَّفَة",
   "translit": "an al-mukhaffafah",
-  "meaning": "the softened أَنْ: the fatḥah أَنَّ softened; it must work in an implicit pronoun of the fact",
+  "meaning": "the softened أَنْ: the fatḥah أَنَّ softened; it must govern an implicit pronoun of the fact",
   "lesson": "47-baqiyyat-huruf-mushabbaha"
  },
  "لَام الخَبَر": {

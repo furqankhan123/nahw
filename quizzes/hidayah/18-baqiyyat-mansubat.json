@@ -60,14 +60,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Banū Tamīm make مَا and لَا work like لَيْسَ.",
+   "q": "Banū Tamīm make مَا and لَا govern like لَيْسَ.",
    "answer": false,
    "explanation": "The matn: أَمَّا بَنُو تَمِيمٍ، فَلَا يُعْمِلُونَهُمَا أَصْلًا. The Hijazis do, and their proof is مَا هَذَا بَشَرًا.",
    "ref": "Bu p.67; Bu p.67 (question 5)"
   },
   {
    "type": "mcq",
-   "q": "In which sentence does مَا stop working like لَيْسَ?",
+   "q": "In which sentence does مَا stop governing like لَيْسَ?",
    "choices": [
     "مَا قَائِمٌ زَيْدٌ",
     "مَا زَيْدٌ قَائِمًا",
@@ -75,7 +75,7 @@
     "None of them"
    ],
    "answer": 0,
-   "explanation": "The work stops when the khabar comes before the ism: مَا قَائِمٌ زَيْدٌ.",
+   "explanation": "The governing stops when the khabar comes before the ism: مَا قَائِمٌ زَيْدٌ.",
    "ref": "Bu p.67; Bu p.67 (question 6)"
   },
   {
@@ -114,7 +114,7 @@
   {
    "type": "short",
    "q": "Naw (question 15): state the Hijazi and Tamīmī views on مَا and لَا, and which Naw prefers and why.",
-   "model_answer": "The people of the Hijaz make them work like لَيْسَ (مَا هَذَا بَشَرًا, as the Qurʾān was revealed in their dialect); Banū Tamīm do not make them work, so the noun and khabar stay mubtadaʾ and khabar, citing a verse. Naw prefers the Hijazi view because its proof is the Qurʾān.",
+   "model_answer": "The people of the Hijaz make them govern like لَيْسَ (مَا هَذَا بَشَرًا, as the Qurʾān was revealed in their dialect); Banū Tamīm do not make them govern, so the noun and khabar stay mubtadaʾ and khabar, citing a verse. Naw prefers the Hijazi view because its proof is the Qurʾān.",
    "explanation": "The Tamīmī evidence is the verse of Zuhayr al-Tamīmī with حَرَامُ in rafʿ.",
    "ref": "Naw p.158 (question 15); Naw p.147-148"
   },

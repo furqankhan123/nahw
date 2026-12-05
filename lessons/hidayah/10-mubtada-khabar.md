@@ -42,7 +42,7 @@
 
 **Order and number.** The خَبَر may come before the مُبْتَدَأ (فِي الدَّارِ زَيْدٌ), and one مُبْتَدَأ may have several خَبَر (زَيْدٌ عَالِمٌ فَاضِلٌ عَاقِلٌ).
 
-**The second kind of mubtadaʾ.** There is another kind of مُبْتَدَأ that nothing is attributed to: a descriptive word that follows a negative or interrogative particle, as long as it raises an overt noun. So مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ qualify, but مَا قَائِمَانِ الزَّيْدَانِ does not. The two conditions are that the descriptive word comes after a negative or question particle, and that it raises an overt noun; the first is required because such a word cannot work without something to lean on.^[Naw p.96.]
+**The second kind of mubtadaʾ.** There is another kind of مُبْتَدَأ that nothing is attributed to: a descriptive word that follows a negative or interrogative particle, as long as it raises an overt noun. So مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ qualify, but مَا قَائِمَانِ الزَّيْدَانِ does not. The two conditions are that the descriptive word comes after a negative or question particle, and that it raises an overt noun; the first is required because such a word cannot govern without something to lean on.^[Naw p.96.]
 
 ## Worked examples
 - زَيْدٌ قَائِمٌ: زَيْدٌ is the مُبْتَدَأ in rafʿ, قَائِمٌ its خَبَر in rafʿ, the governing word being الابْتِدَاء. ^[Bu p.37.]

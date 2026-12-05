@@ -85,7 +85,7 @@
   {
    "type": "short",
    "q": "What is the difference between suspension and cancellation?",
-   "model_answer": "Suspension is not working in wording but still working in meaning (it comes before a question, a negation or the lām of beginning). Cancellation is not working in wording or in meaning (the verb stands in the middle or at the end).",
+   "model_answer": "Suspension stops the governing effect in wording but not in meaning (it comes before a question, a negation or the lām of beginning). Cancellation stops it in both wording and meaning (the verb stands in the middle or at the end).",
    "explanation": "The khulāṣah says: التَّعْلِيقُ عَدَمُ إِعْمَالِ الفِعْلِ لَفْظًا لَا مَعْنًى، وَالإِلْغَاءُ عَدَمُ إِعْمَالِهَا لَفْظًا وَمَعْنًى.",
    "ref": "HN p.97; Bu p.154; Bu p.155 (الخلاصة); Bu p.156 (question 10)"
   },

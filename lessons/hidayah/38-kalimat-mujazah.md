@@ -31,9 +31,9 @@
 ## Explanation
 **What it is.** The conditional words, whether particles or nouns, enter two sentences to show that the first is the cause of the second. The first is called the condition and the second the result. These words were listed with the governing words of jazm in lesson 37: إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى and the understood إِنْ.
 
-**The work on the two verbs.** The matn gives four cases, according to the tense of the two verbs.
+**The effect on the two verbs.** The matn gives four cases, according to the tense of the two verbs.
 - If the condition and the result are both present verbs, jazm is a must in both, in the wording (إِنْ تُكْرِمْنِي أُكْرِمْكَ).
-- If both are past, the conditional word does not work in them in the wording (إِنْ ضَرَبْتَ ضَرَبْتُ).
+- If both are past, the conditional word does not govern them in the wording (إِنْ ضَرَبْتَ ضَرَبْتُ).
 - If only the result is past, jazm is a must in the condition (إِنْ تَضْرِبْنِي ضَرَبْتُكَ).
 - If only the condition is past, both ways are allowed in the result, jazm or rafʿ (إِنْ جِئْتَنِي أُكْرِمُكَ).
 
@@ -51,11 +51,11 @@ Naw gives the reasons. A past verb is indeclinable, so the effect does not show 
 - «إِنْ تَضْرِبْنِي ضَرَبْتُكَ»: only the result is past, so jazm is a must in the condition «تَضْرِبْ». ^[Bu p.144.]
 - «مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا»: the result is a nominal sentence, so the fā' is a must. ^[Bu p.145.]
 - «تَعَلَّمْ تَنْجُ»: the command has an understood إِنْ; «تَنْجُ» is in jazm by dropping its last letter. ^[Bu p.145.]
-- إِنْ تَذْهَبْ أَذْهَبْ: both present, jazm is a must. إِنْ قَرَأْتَ قَرَأْتُ: both past, no work in the wording. إِنْ تَكْتُبْ لِي كَتَبْتُ لَكَ: jazm is a must in the condition alone. إِنْ زُرْتَنِي أَحْتَرِمْكَ (or أَحْتَرِمُكَ): the condition is past alone, so both ways in the result. إِنْ أَكْرَمْتَنِي فَجَزَاكَ اللهُ خَيْرًا: the result is a supplication, a sentence that is not a statement. ^[Bu p.148, exercise 2 (أ-هـ); iʿrāb not given in the book.]
+- إِنْ تَذْهَبْ أَذْهَبْ: both present, jazm is a must. إِنْ قَرَأْتَ قَرَأْتُ: both past, no visible effect on the wording. إِنْ تَكْتُبْ لِي كَتَبْتُ لَكَ: jazm is a must in the condition alone. إِنْ زُرْتَنِي أَحْتَرِمْكَ (or أَحْتَرِمُكَ): the condition is past alone, so both ways in the result. إِنْ أَكْرَمْتَنِي فَجَزَاكَ اللهُ خَيْرًا: the result is a supplication, a sentence that is not a statement. ^[Bu p.148, exercise 2 (أ-هـ); iʿrāb not given in the book.]
 - إِنْ زُرْتَنِي زُرْتُكَ: the fā' may not enter (past without قَدْ). إِنْ تَحْتَرِمْنِي أَحْتَرِمْكَ: both ways (affirmative present). إِنْ تَشْتِمْنِي فَلَا أَضْرِبُكَ: both ways (present negated by لَا). ﴿إِنْ يَسْرِقْ فَقَدْ سَرَقَ أَخٌ لَهُ مِنْ قَبْلُ﴾: a must (past with قَدْ). ﴿فَلَنْ يُقْبَلَ مِنْهُ﴾: a must (present negated by لَنْ). إِنْ تَذْهَبْ فَهَلْ يَبْقَى أَحَدٌ هُنَا؟: a must (a question). ^[Bu p.148, exercise 3 (أ، ب، ج، د، و، ط); the ruling on each is not given in the book.]
 
 ## Common confusions
-- **Past verbs hide the work.** An indeclinable past verb shows no sign of jazm; the conditional word works in the wording only on a present verb.
+- **A past verb does not show the jazm.** An indeclinable past verb shows no sign of jazm; the conditional word governs a present verb in its wording, but a past verb only in position.
 - **The fā' and the past verb.** A past result takes the fā' only with قَدْ.
 - **لَا against the other negatives.** A result negated by لَا allows both ways; one negated by لَنْ or مَا needs the fā'.
 - **The understood إِنْ is a cause.** It is only understood when the first sentence can be the cause of the second (تَعَلَّمْ تَنْجُ, not لَا تَكْفُرْ تَدْخُلُ النَّارَ).
@@ -72,9 +72,9 @@ Naw gives the reasons. A past verb is indeclinable, so the effect does not show 
 
 ## Check yourself
 :::question
-When is jazm a must in both the condition and the result, and when does the conditional word show no work in the wording? Give an example of each. ^[Bu p.147, questions 4 and 5]
+When is jazm a must in both the condition and the result, and when does the conditional word show no visible effect on the wording? Give an example of each. ^[Bu p.147, questions 4 and 5]
 
-Jazm is a must in both when both are present verbs (إِنْ تُكْرِمْنِي أُكْرِمْكَ). The word shows no work in the wording when both are past verbs, because they are indeclinable (إِنْ ضَرَبْتَ ضَرَبْتُ).
+Jazm is a must in both when both are present verbs (إِنْ تُكْرِمْنِي أُكْرِمْكَ). The word has no visible effect on the wording when both are past verbs, because they are indeclinable (إِنْ ضَرَبْتَ ضَرَبْتُ).
 :::
 
 :::question

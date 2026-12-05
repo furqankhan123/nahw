@@ -9,7 +9,7 @@
 | حَرْف الجَرّ | ḥarf al-jarr | the preposition (مِنْ، فِي، بِ) |
 | جَارّ وَمَجْرُور | jārr wa-majrūr | the preposition and the noun in jarr (مَرَرْتُ بِزَيْدٍ) |
 | الجَرّ | al-jarr | the genitive case (kasrah ending) |
-| إِفْضَاء الفِعْل | ifḍāʾ al-fiʿl | carrying the verb, or what resembles it, across to the noun after it: the work of the preposition |
+| إِفْضَاء الفِعْل | ifḍāʾ al-fiʿl | carrying the verb, or what resembles it, across to the noun after it: what the preposition does |
 | ابْتِدَاء الغَايَة | ibtidāʾ al-ghāyah | the starting point: the use of مِنْ whose sign is that the end point fits against it |
 | انْتِهَاء الغَايَة | intihāʾ al-ghāyah | the end point: the use of إِلَى, and of حَتَّى when it is like إِلَى |
 | التَّبْيِين | at-tabyīn | the explaining use: the use of مِنْ whose sign is that الَّذِي can stand in its place |
@@ -59,7 +59,7 @@
 - **The preposition does not need a verb.** The matn's third example has no verb: the meaning of a verb is enough.
 
 ## From the ḥāshiyah
-- **Why the prepositions come first.** Logically the verb-like particles would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because they are original in their work (the others are derived) or because they are so frequent in speech. ^[Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read.]
+- **Why the prepositions come first.** Logically the verb-like particles would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because they are original in governing (the others are derived) or because they are so frequent in speech. ^[Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read.]
 - **The redundant مِنْ and the positive sentence.** The Basran rule the book follows is that مِنْ is redundant only in a non-positive sentence, one with no negation and no question. The Kufans allow it in the positive and cite «يَغْفِرْ لَكُمْ مِنْ ذُنُوبِكُمْ» (الأحقاف: ٣١) and «إِنَّ اللهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا» (الزمر: ٥٣). The answer recorded is that the first verse is addressed to the people of Nūḥ, so «all» their sins cannot be meant for Muḥammad's nation, and مِنْ there is partitive. ^[Ḥ p.127, note 3.]
 - **The time example.** For the pair of starting and end point the note gives a time example, «صُمْتُ مِنْ يَوْمِ الجُمُعَةِ إِلَى يَوْمِ الخَمِيسِ». ^[Ḥ p.127, note 1.]
 - **Two kinds of containment.** The note divides it into real, where the thing before فِي is a container (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ), and by consideration (نَظَرْتُ فِي الكِتَابِ، النَّجَاةُ فِي الصِّدْقِ). ^[Ḥ p.128, note 1; the digest marks the closing wording as partly unread.]

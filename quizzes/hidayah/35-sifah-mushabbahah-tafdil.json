@@ -36,7 +36,7 @@
   },
   {
    "type": "mcq",
-   "q": "The matn says the adjective-like noun works \"in eighteen cases\". How is the number reached?",
+   "q": "The matn says the adjective-like noun governs \"in eighteen cases\". How is the number reached?",
    "choices": [
     "Two kinds of ṣifah x three kinds of governed word x three cases",
     "Six kinds x three kinds",
@@ -96,7 +96,7 @@
   },
   {
    "type": "mcq",
-   "q": "On what does the comparative work, according to the matn?",
+   "q": "What does the comparative govern, according to the matn?",
    "choices": [
     "On the implicit pronoun only, and never on an explicit noun (except in the saying of الكُحْل)",
     "On an explicit noun always",
@@ -104,7 +104,7 @@
     "On nothing"
    ],
    "answer": 0,
-   "explanation": "The agent is an implicit pronoun in it, and it works on this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
+   "explanation": "The agent is an implicit pronoun in it, and it governs this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
    "ref": "HN p.84; Bu p.132; Ḥ p.107 (note 3)"
   },
   {
