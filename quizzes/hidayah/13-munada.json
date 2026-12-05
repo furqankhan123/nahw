@@ -147,14 +147,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 12): the vocative is the fourth place where the direct object's verb is necessarily dropped.",
+   "q": "The vocative is the fourth place where the direct object's verb is necessarily dropped.",
    "answer": true,
-   "explanation": "Bu p.48 opens it as «الرَّابِعُ (مِمَّا يُحْذَفُ فِعْلُهُ وُجُوبًا)»; Bu p.45 lists only three before it.",
+   "explanation": "The matn opens it as «الرَّابِعُ (مِمَّا يُحْذَفُ فِعْلُهُ وُجُوبًا)»; the previous lesson lists only three before it.",
    "ref": "Bu p.45; Bu p.48 (lesson 12)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): the agent of a verb is in which case?",
+   "q": "The agent of a verb is in which case?",
    "choices": [
     "Naṣb",
     "Rafʿ",

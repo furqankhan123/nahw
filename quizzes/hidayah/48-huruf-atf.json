@@ -114,7 +114,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 21): in «جَاءَ زَيْدٌ وَعَمْرٌو» which word is the المَعْطُوف?",
+   "q": "In «جَاءَ زَيْدٌ وَعَمْرٌو» which word is the المَعْطُوف?",
    "choices": [
     "جَاءَ",
     "زَيْدٌ",
@@ -123,7 +123,7 @@
    ],
    "answer": 3,
    "explanation": "The مَعْطُوف is the coordinated noun, the one after the conjunction; زَيْدٌ is the مَعْطُوف عَلَيْهِ.",
-   "ref": "Review: lesson 21; HN p.113; Bu p.184"
+   "ref": "lesson 21; HN p.113; Bu p.184"
   }
  ]
 }

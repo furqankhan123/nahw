@@ -114,17 +114,17 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 6): a triptote takes all three vowels with the tanwin.",
+   "q": "A triptote takes all three vowels with the tanwin.",
    "answer": true,
    "explanation": "Lesson 6 names it المُنْصَرِف; this lesson's tanwin of full declension is the tanwin that such a noun takes (زَيْدٌ).",
-   "ref": "Review: lesson 6; Bu p.25; Bu p.212"
+   "ref": "lesson 6; Bu p.25; Bu p.212"
   },
   {
    "type": "short",
-   "q": "Define the tanwin and name its five kinds with an example of each. (adapted from Naw question 23)",
+   "q": "Define the tanwin and name its five kinds with an example of each.",
    "model_answer": "The tanwin is a vowelless nūn that follows the vowel of the last letter of a word and is not for emphasizing a verb. Five kinds: full declension (زَيْدٌ), indefiniteness (صَهٍ), compensation (حِينَئِذٍ), correspondence (مُسْلِمَاتٌ), rhyme (وَالعِتَابَنْ).",
-   "explanation": "Naw p.355-357 gives the definition and the five kinds with these examples.",
-   "ref": "Naw p.355-357"
+   "explanation": "The last part of the definition, «not for emphasizing a verb», separates the tanwin from the emphatic nūn. Each kind is named for what it does.",
+   "ref": "Naw question 23; Naw p.355-357"
   }
  ]
 }

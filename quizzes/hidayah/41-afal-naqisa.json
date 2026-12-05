@@ -106,7 +106,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 11): in «كَانَ زَيْدٌ قَائِمًا», what is قَائِمًا?",
+   "q": "In «كَانَ زَيْدٌ قَائِمًا», what is قَائِمًا?",
    "choices": [
     "The ism of كَانَ in rafʿ",
     "The khabar of كَانَ in naṣb",
@@ -115,14 +115,14 @@
    ],
    "answer": 1,
    "explanation": "زَيْدٌ is the ism in rafʿ and قَائِمًا the khabar in naṣb.",
-   "ref": "Review: lesson 11 (HN p.33-35); HN p.98; Bu p.157"
+   "ref": "lesson 11 (HN p.33-35); HN p.98; Bu p.157"
   },
   {
    "type": "short",
-   "q": "Define the incomplete verbs and give the reason for their name (Naw p.302, question 12).",
+   "q": "Define the incomplete verbs and give the reason for their name.",
    "model_answer": "They are verbs used to fix the agent in a state other than the one named by their own verbal noun; they come before a nominal sentence, raise the first part as their ism and put the second in naṣb as their khabar. They are called incomplete because the agent alone does not complete their meaning: they need a khabar too.",
    "explanation": "The phrase «other than the one named by their own verbal noun» separates them from verbs like ضَرَبَ; in كَانَ زَيْدٌ قَائِمًا the standing is not the verbal noun of كَانَ.",
-   "ref": "Naw p.302; Naw p.290-291"
+   "ref": "Naw p.302 (question 12); Naw p.290-291"
   },
   {
    "type": "mcq",

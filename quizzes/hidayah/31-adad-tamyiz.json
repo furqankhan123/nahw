@@ -118,21 +118,21 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 30): from three to ten the number carries the tāʾ with a masculine thing and has none with a feminine thing.",
+   "q": "From three to ten the number carries the tāʾ with a masculine thing and has none with a feminine thing.",
    "answer": true,
    "explanation": "This is the pattern where the number takes the opposite gender: ثَلَاثَةُ رِجَالٍ، ثَلَاثُ نِسْوَةٍ.",
    "ref": "HN p.70; Bu p.113 (lesson 30)"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 16): the تَمْيِيز is an indefinite noun.",
+   "q": "The تَمْيِيز is an indefinite noun.",
    "answer": true,
    "explanation": "The تَمْيِيز is an indefinite noun that removes the ambiguity from what comes before it; this is why the counted noun after a number is indefinite.",
    "ref": "HN p.43; Bu p.59 (lesson 16)"
   },
   {
    "type": "mcq",
-   "q": "Naw exercise: «اشْتَرَيْتُ ... بُرْتُقَالَةً» (thirteen oranges). Which form of the number is correct, since بُرْتُقَالَة is feminine?",
+   "q": "In «اشْتَرَيْتُ ... بُرْتُقَالَةً» (thirteen oranges), which form of the number is correct, since بُرْتُقَالَة is feminine?",
    "choices": [
     "ثَلَاثَةَ عَشَرَ",
     "ثَلَاثَ عَشْرَةَ",
@@ -145,7 +145,7 @@
   },
   {
    "type": "mcq",
-   "q": "Naw exercise: «ذَبَحَ الجَزَّارُ إِحْدَى وَخَمْسِينَ شَاةً». What is the tamyīz of the number, and in what form?",
+   "q": "In «ذَبَحَ الجَزَّارُ إِحْدَى وَخَمْسِينَ شَاةً», what is the tamyīz of the number, and in what form?",
    "choices": [
     "شَاةً: singular, in naṣb",
     "شَاةٍ: singular, in jarr",

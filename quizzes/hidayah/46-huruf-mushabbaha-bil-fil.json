@@ -116,7 +116,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 11): in «إِنَّ زَيْدًا قَائِمٌ», what is قَائِمٌ?",
+   "q": "In «إِنَّ زَيْدًا قَائِمٌ», what is قَائِمٌ?",
    "choices": [
     "اسْم إِنَّ in naṣb",
     "خَبَر إِنَّ in rafʿ",
@@ -125,7 +125,7 @@
    ],
    "answer": 1,
    "explanation": "قَائِمٌ is خَبَر إِنَّ in rafʿ and زَيْدًا is اسْم إِنَّ in naṣb.",
-   "ref": "Review: lesson 11 (Bu p.41); HN p.109; Bu p.177"
+   "ref": "lesson 11 (Bu p.41); HN p.109; Bu p.177"
   }
  ]
 }

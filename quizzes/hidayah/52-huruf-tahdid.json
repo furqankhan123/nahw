@@ -106,7 +106,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 51): which are the two explanatory particles?",
+   "q": "Which are the two explanatory particles?",
    "choices": [
     "أَيْ وَأَنْ",
     "مَا وَأَنْ",
@@ -115,14 +115,14 @@
    ],
    "answer": 0,
    "explanation": "The matn of lesson 51: «حَرْفَا التَّفْسِيرِ: أَيْ وَأَنْ». The first question of dars 52 is printed asking this, which belongs to dars 51.",
-   "ref": "Review: lesson 51; Bu p.195; Bu p.199 (question 1)"
+   "ref": "lesson 51; Bu p.195; Bu p.199 (question 1)"
   },
   {
    "type": "short",
-   "q": "How many urging particles are there, why are they so called, and what is an example of each use? (adapted from Naw question 21)",
+   "q": "How many urging particles are there, why are they so called, and what is an example of each use?",
    "model_answer": "Four: هَلَّا، أَلَّا، لَوْلَا، لَوْمَا. They are called so because التَّحْضِيض means urging or encouraging another person to act; with a present verb they urge (هَلَّا تَأْكُلُ, «why do you not eat?»), with a past verb they reproach (هَلَّا ضَرَبْتَ زَيْدًا, «why did you not strike Zayd?»).",
-   "explanation": "Naw p.342-343 gives the meaning of the name and the two uses.",
-   "ref": "Naw p.342-343"
+   "explanation": "The name comes from التَّحْضِيض (urging). With a present verb they urge an action; with a past verb the urging becomes reproach for what was not done.",
+   "ref": "Naw question 21; Naw p.342-343"
   }
  ]
 }

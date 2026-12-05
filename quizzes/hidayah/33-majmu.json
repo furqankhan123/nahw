@@ -106,14 +106,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 32): the nūn of the dual must drop in annexation, as in غُلَامَا زَيْدٍ.",
+   "q": "The nūn of the dual must drop in annexation, as in غُلَامَا زَيْدٍ.",
    "answer": true,
    "explanation": "Both the dual nūn and the nūn of the sound plural drop in annexation.",
    "ref": "HN p.75; Bu p.120 (lesson 32)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 5): in which case does the sound masculine plural take the wāw?",
+   "q": "In which case does the sound masculine plural take the wāw?",
    "choices": [
     "Rafʿ",
     "Naṣb",
@@ -126,7 +126,7 @@
   },
   {
    "type": "classify",
-   "q": "Naw exercise: sort these plurals taken from its sentences.",
+   "q": "Sort these plurals.",
    "categories": [
     "Broken plural (مُكَسَّر)",
     "Sound masculine plural",

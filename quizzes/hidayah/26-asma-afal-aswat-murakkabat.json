@@ -108,7 +108,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 24): how many kinds of indeclinable noun does the khulāṣah list?",
+   "q": "How many kinds of indeclinable noun does the khulāṣah list?",
    "choices": [
     "Eight",
     "Six",
@@ -121,14 +121,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 25): the returning word of a relative may be dropped from the wording if it is an object.",
+   "q": "The returning word of a relative may be dropped from the wording if it is an object.",
    "answer": true,
    "explanation": "The matn of lesson 25: قَامَ الَّذِي ضَرَبْتُ, meaning ضَرَبْتُهُ.",
    "ref": "Bu p.94 (lesson 25)"
   },
   {
    "type": "mcq",
-   "q": "In هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ (Naw exercise), what is هَيْهَاتَ?",
+   "q": "In هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ, what is هَيْهَاتَ?",
    "choices": [
     "A verb-like noun with the meaning of the past, بَعُدَ",
     "A verb-like noun with the meaning of a command",

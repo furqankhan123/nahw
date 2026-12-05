@@ -121,14 +121,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 18): in لَا غُلَامَ رَجُلٍ فِي الدَّارِ the noun after لَا is in naṣb because it is annexed.",
+   "q": "In لَا غُلَامَ رَجُلٍ فِي الدَّارِ the noun after لَا is in naṣb because it is annexed.",
    "answer": true,
    "explanation": "The matn of lesson 18: لَا غُلَامَ رَجُلٍ فِي الدَّارِ, an annexed indefinite after the lā of the class.",
    "ref": "Bu p.66 (lesson 18)"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 16): in خَاتَمُ حَدِيدٍ, حَدِيدٍ is in jarr by annexation.",
+   "q": "In خَاتَمُ حَدِيدٍ, حَدِيدٍ is in jarr by annexation.",
    "answer": true,
    "explanation": "The matn of lesson 16 gives خَاتَمُ حَدِيدٍ as the commoner form.",
    "ref": "Bu p.59 (lesson 16)"

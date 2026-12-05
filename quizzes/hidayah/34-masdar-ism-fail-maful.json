@@ -110,14 +110,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 12): the absolute object is a verbal noun that has the sense of a verb mentioned before it.",
+   "q": "The absolute object is a verbal noun that has the sense of a verb mentioned before it.",
    "answer": true,
    "explanation": "This is the same definition as in lesson 12, and it is why the verbal noun does not govern when it is an absolute object.",
    "ref": "HN p.35-37; Bu p.44 (lesson 12)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in زَيْدٌ قَائِمٌ أَبُوهُ, what is أَبُوهُ in relation to قَائِمٌ?",
+   "q": "In زَيْدٌ قَائِمٌ أَبُوهُ, what is أَبُوهُ in relation to قَائِمٌ?",
    "choices": [
     "Its agent in rafʿ",
     "Its object in naṣb",
@@ -130,7 +130,7 @@
   },
   {
    "type": "classify",
-   "q": "Naw exercise: sort these participles taken from its sentences.",
+   "q": "Sort these participles.",
    "categories": [
     "Active participle (اسْم الفَاعِل)",
     "Passive participle (اسْم المَفْعُول)"

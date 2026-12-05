@@ -76,7 +76,7 @@
    "type": "truefalse",
    "q": "The matn says that «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا» is correct.",
    "answer": false,
-   "explanation": "The matn: «فَلَا يُقَالُ: أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا»; a verb follows the hamzah but a noun follows أَمْ (Ḥ p.138, note 4).",
+   "explanation": "The matn: «فَلَا يُقَالُ: أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا»; a verb follows the hamzah, but a noun follows أَمْ.",
    "ref": "HN p.115; Bu p.187; Ḥ p.138 (note 4)"
   },
   {
@@ -96,7 +96,7 @@
    "type": "truefalse",
    "q": "لَكِنْ as a conjunction needs a negation before it or after it.",
    "answer": true,
-   "explanation": "The matn: «وَيَلْزَمُهَا النَّفْيُ قَبْلَهَا ... أَوْ بَعْدَهَا»; the ḥāshiyah repeats that the negation is required (Ḥ p.140, note 2).",
+   "explanation": "The matn: «وَيَلْزَمُهَا النَّفْيُ قَبْلَهَا ... أَوْ بَعْدَهَا»; the ḥāshiyah repeats that the negation is required.",
    "ref": "HN p.117; Bu p.188; Bu p.190 (التمارين 3(د)); Ḥ p.140 (note 2)"
   },
   {
@@ -127,7 +127,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 48): which conjunction is for order with a gap?",
+   "q": "Which conjunction is for order with a gap?",
    "choices": [
     "الوَاو",
     "الفَاء",
@@ -136,7 +136,7 @@
    ],
    "answer": 2,
    "explanation": "The matn of lesson 48: «وَثُمَّ لِلتَّرْتِيبِ بِمُهْلَةٍ»; الفَاء has no gap.",
-   "ref": "Review: lesson 48; HN p.113; Bu p.184"
+   "ref": "lesson 48; HN p.113; Bu p.184"
   }
  ]
 }

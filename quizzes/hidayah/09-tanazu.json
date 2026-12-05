@@ -56,15 +56,15 @@
    "type": "truefalse",
    "q": "In all four forms it is permitted to let the first verb govern or the second.",
    "answer": true,
-   "explanation": "The matn states permission for both in all four forms; al-Farrāʾ disagrees in forms 1 and 3 and holds that only the first may govern (Ḥ p.34).",
+   "explanation": "The matn states permission for both in all four forms; al-Farrāʾ disagrees in forms 1 and 3 and holds that only the first may govern.",
    "ref": "Bu p.32; Bu p.36 (questions 3-4); Ḥ p.34"
   },
   {
    "type": "short",
    "q": "What is al-Farrāʾ's objection, and what is his proof?",
    "model_answer": "In the first and third forms he allows only the first verb to govern. His proof: letting the second verb govern forces either deleting the first verb's agent or a pronoun before its antecedent, and both are forbidden.",
-   "explanation": "From the matn and Ḥ p.35 note 1.",
-   "ref": "Bu p.32; Bu p.36 (question 4); Ḥ p.34-35"
+   "explanation": "Letting the second verb govern would force either a deleted agent or a pronoun before its antecedent, and al-Farrāʾ holds both to be forbidden.",
+   "ref": "Bu p.32; Bu p.36 (question 4); Ḥ p.34; Ḥ p.35 (note 1)"
   },
   {
    "type": "short",
@@ -115,7 +115,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 08): in ضَرَبَ الزَّيْدَانِ, how does the verb agree with its overt agent?",
+   "q": "In ضَرَبَ الزَّيْدَانِ, how does the verb agree with its overt agent?",
    "choices": [
     "It is dual",
     "It is singular",
@@ -124,7 +124,7 @@
    ],
    "answer": 1,
    "explanation": "With an overt agent the verb stays singular always.",
-   "ref": "Bu p.27; Ḥ p.31"
+   "ref": "Bu p.27 (lesson 8); Ḥ p.31"
   }
  ]
 }

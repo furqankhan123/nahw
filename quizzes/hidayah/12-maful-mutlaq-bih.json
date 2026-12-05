@@ -141,7 +141,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in ضَرَبَ الزَّيْدَانِ, what form does the verb take?",
+   "q": "In ضَرَبَ الزَّيْدَانِ, what form does the verb take?",
    "choices": [
     "Dual, to match the agent",
     "Singular, because the agent is an overt noun",
@@ -150,11 +150,11 @@
    ],
    "answer": 1,
    "explanation": "With an overt agent the verb stays singular always; only a pronoun agent makes it dual or plural.",
-   "ref": "HN p.22-25; Bu p.27-28 (dars 8)"
+   "ref": "HN p.22-25 (lesson 8); Bu p.27-28 (dars 8)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 10): when may an indefinite noun be a mubtadaʾ?",
+   "q": "When may an indefinite noun be a mubtadaʾ?",
    "choices": [
     "Never",
     "When described or otherwise specified",
@@ -163,7 +163,7 @@
    ],
    "answer": 1,
    "explanation": "The matn: an indefinite noun may be a mubtadaʾ when described (وَلَعَبْدٌ مُؤْمِنٌ...) or specified another way (فِي الدَّارِ رَجُلٌ).",
-   "ref": "Bu p.37; Bu p.39 (question 4)"
+   "ref": "Bu p.37 (lesson 10); Bu p.39 (question 4)"
   }
  ]
 }

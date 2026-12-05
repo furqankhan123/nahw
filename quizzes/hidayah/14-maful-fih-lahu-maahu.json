@@ -146,7 +146,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 13): which vocative is fixed on ḍammah?",
+   "q": "Which vocative is fixed on ḍammah?",
    "choices": [
     "يَا عَبْدَ اللهِ",
     "يَا زَيْدُ",
@@ -159,7 +159,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 12): the direct object may come before the agent.",
+   "q": "The direct object may come before the agent.",
    "answer": true,
    "explanation": "The matn: ضَرَبَ عَمْرًا زَيْدٌ.",
    "ref": "Bu p.45 (lesson 12)"

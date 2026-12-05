@@ -125,7 +125,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 28): what are قَبْلُ وَبَعْدُ called when the second term of the annexation is dropped and meant?",
+   "q": "What are قَبْلُ وَبَعْدُ called when the second term of the annexation is dropped and meant?",
    "choices": [
     "الغَايَات",
     "الكِنَايَات",
@@ -138,7 +138,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 27): the تَمْيِيز of the reporting كَمْ is in jarr.",
+   "q": "The تَمْيِيز of the reporting كَمْ is in jarr.",
    "answer": true,
    "explanation": "The khulāṣah of lesson 27: single or plural and majrūr.",
    "ref": "Bu p.103 (lesson 27)"

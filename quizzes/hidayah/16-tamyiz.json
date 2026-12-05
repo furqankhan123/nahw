@@ -56,8 +56,8 @@
      "category": 3
     }
    ],
-   "explanation": "The matn gives these four examples in this order: number, capacity, weight, area (the ḥāshiyah note names the four kinds, Ḥ p.55, note 5).",
-   "ref": "Bu p.59; Bu p.59 (question 4)"
+   "explanation": "The matn gives these four examples in this order: number, capacity, weight, area; the ḥāshiyah names the four kinds.",
+   "ref": "Bu p.59; Bu p.59 (question 4); Ḥ p.55 (note 5)"
   },
   {
    "type": "mcq",
@@ -156,7 +156,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 15): the ḥāl is always indefinite.",
+   "q": "The ḥāl is always indefinite.",
    "answer": true,
    "explanation": "The matn of lesson 15: وَالحَالُ نَكِرَةٌ أَبَدًا. The tamyīz is indefinite as well.",
    "ref": "Bu p.56 (lesson 15)"

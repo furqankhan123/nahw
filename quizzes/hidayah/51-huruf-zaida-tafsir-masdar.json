@@ -114,7 +114,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 43): in «مَا جَاءَنِي مِنْ أَحَدٍ» what is مِنْ?",
+   "q": "In «مَا جَاءَنِي مِنْ أَحَدٍ» what is مِنْ?",
    "choices": [
     "For the starting point",
     "Partitive",
@@ -123,18 +123,18 @@
    ],
    "answer": 2,
    "explanation": "The matn of lesson 43: dropping it does not spoil the meaning, so it is redundant; this is one of the three redundant particles the matn sends the reader back to.",
-   "ref": "Review: lesson 43; Bu p.164; Bu p.195"
+   "ref": "lesson 43; Bu p.164; Bu p.195"
   },
   {
    "type": "short",
-   "q": "What do the particles of the verbal noun do, and which of them go with a verbal sentence and which with a nominal one? (adapted from Naw question 20)",
+   "q": "What do the particles of the verbal noun do, and which of them go with a verbal sentence and which with a nominal one?",
    "model_answer": "They put what follows them in the meaning of a verbal noun. They are three: مَا and أَنْ go with a verbal sentence (بِمَا رَحُبَتْ means «by its width»; إِلَّا أَنْ قَالُوا means «their saying»); أَنَّ goes with a nominal sentence (عَلِمْتُ أَنَّكَ قَائِمٌ means «your standing»).",
-   "explanation": "Naw p.341-342 gives the definition and the three examples.",
-   "ref": "Naw p.341-342"
+   "explanation": "Each of the three gives its sentence the sense of a verbal noun: مَا and أَنْ do this with a verbal sentence, أَنَّ with a nominal one.",
+   "ref": "Naw question 20; Naw p.341-342"
   },
   {
    "type": "mcq",
-   "q": "Adapted from Naw question 19: what does it mean to call a particle «redundant»?",
+   "q": "What does it mean to call a particle «redundant»?",
    "choices": [
     "Its absence does not change the meaning, though it may add embellishment, balance of metre or emphasis",
     "It never has any effect anywhere",
@@ -142,8 +142,8 @@
     "It must always come at the start of the speech"
    ],
    "answer": 0,
-   "explanation": "Naw p.339: redundant particles are those whose absence does not affect the meaning, and they have other benefits such as embellishment, balance in the metre, or emphasis.",
-   "ref": "Naw p.339"
+   "explanation": "Redundant particles are those whose absence does not affect the meaning, and they have other benefits such as embellishment, balance in the metre, or emphasis.",
+   "ref": "Naw question 19; Naw p.339"
   }
  ]
 }

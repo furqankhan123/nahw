@@ -106,14 +106,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 04): a diptote takes the fatḥah in both naṣb and jarr.",
+   "q": "A diptote takes the fatḥah in both naṣb and jarr.",
    "answer": true,
    "explanation": "Kind 3.",
-   "ref": "HN p.13; Bu p.15"
+   "ref": "HN p.13 (lesson 4); Bu p.15"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 04): which pair is overt (لَفْظِيّ) rather than implied?",
+   "q": "Which pair is overt (لَفْظِيّ) rather than implied?",
    "choices": [
     "مُوسَى and العَصَا",
     "زَيْدٌ and أَخُوكَ",
@@ -122,7 +122,7 @@
    ],
    "answer": 1,
    "explanation": "Kinds 1 and 4 show their endings openly; مُوسَى, العَصَا and غُلَامِي are implied.",
-   "ref": "HN p.12; Bu p.13"
+   "ref": "HN p.12 (lesson 4); Bu p.13"
   },
   {
    "type": "mcq",
@@ -134,7 +134,7 @@
     "عِشْرُونَ"
    ],
    "answer": 2,
-   "explanation": "رَجُلَانِ is a true dual. اثْنَانِ has the dual's shape but no singular. عِشْرُونَ has the plural's shape. كِلَا is dual only in meaning (Naw p.40).",
+   "explanation": "رَجُلَانِ is a true dual. اثْنَانِ has the dual's shape but no singular. عِشْرُونَ has the plural's shape. كِلَا is dual only in meaning.",
    "ref": "Naw p.40"
   }
  ]

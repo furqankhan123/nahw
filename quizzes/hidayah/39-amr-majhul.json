@@ -135,7 +135,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in the passive verb, what takes the place of the agent?",
+   "q": "In the passive verb, what takes the place of the agent?",
    "choices": [
     "The subject of the passive verb (nāʾib al-fāʿil)",
     "The subject",
@@ -148,7 +148,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 36): which present verb has an implied ḍammah as its sign of rafʿ?",
+   "q": "Which present verb has an implied ḍammah as its sign of rafʿ?",
    "choices": [
     "يَضْرِبُ",
     "يَفْعَلُونَ",
@@ -161,10 +161,10 @@
   },
   {
    "type": "short",
-   "q": "Define the command and explain how it is made (Naw p.302, question 8).",
+   "q": "Define the command and explain how it is made.",
    "model_answer": "The command is a form by which an action is asked of an addressed agent. Drop the letter of the present from the present verb and look at the next letter. If it is vowelless, add a connecting hamzah: with ḍammah if the third letter has ḍammah (اُنْصُرْ), with kasrah if it has fatḥah or kasrah (اِعْلَمْ، اِضْرِبْ). If it moves, add nothing (عِدْ، حَاسِبْ).",
-   "explanation": "This is the rule of the matn, with Naw's definition on p.280.",
-   "ref": "Naw p.302; Naw p.280"
+   "explanation": "The command is made from the present verb: drop its prefix, and add a connecting hamzah only when the next letter is vowelless.",
+   "ref": "Naw p.302 (question 8); Naw p.280"
   },
   {
    "type": "mcq",

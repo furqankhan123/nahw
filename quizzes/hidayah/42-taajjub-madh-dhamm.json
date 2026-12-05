@@ -114,7 +114,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 35): the wonder forms are formed only from what?",
+   "q": "The wonder forms are formed only from what?",
    "choices": [
     "From the verbal noun",
     "From what the comparative is formed from",
@@ -123,14 +123,14 @@
    ],
    "answer": 1,
    "explanation": "The matn: they are formed only from what أَفْعَلُ التَّفْضِيلِ is formed from, as in the lesson on the comparative.",
-   "ref": "Review: lesson 35 (HN p.80-84); HN p.101; Bu p.161"
+   "ref": "lesson 35 (HN p.80-84); HN p.101; Bu p.161"
   },
   {
    "type": "short",
-   "q": "Define the verb of wonder and give its two forms (Naw p.302, question 16).",
+   "q": "Define the verb of wonder and give its two forms.",
    "model_answer": "It is the verb used to express wonder. Its forms are مَا أَفْعَلَهُ (مَا أَحْسَنَ زَيْدًا) and أَفْعِلْ بِهِ (أَحْسِنْ بِزَيْدٍ). In the second the shape is a command but the meaning is past, the bāʾ is redundant and زَيْدٌ is the agent.",
-   "explanation": "Naw p.297-298 gives the definition and the two forms with their analysis.",
-   "ref": "Naw p.302; Naw p.297-298"
+   "explanation": "In أَحْسِنْ بِزَيْدٍ the shape is a command but the meaning is past, so زَيْدٌ is the agent and the bāʾ is redundant.",
+   "ref": "Naw p.302 (question 16); Naw p.297-298"
   },
   {
    "type": "mcq",

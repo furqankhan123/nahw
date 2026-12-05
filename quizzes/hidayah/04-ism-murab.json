@@ -114,7 +114,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 02): which mark proves that بِزَيْدٍ is a noun?",
+   "q": "Which mark proves that بِزَيْدٍ is a noun?",
    "choices": [
     "The vowelless tā",
     "The jarr and tanwīn",
@@ -123,14 +123,14 @@
    ],
    "answer": 1,
    "explanation": "Jarr and tanwīn are marks of the noun.",
-   "ref": "HN p.9; Bu p.8"
+   "ref": "HN p.9 (lesson 2); Bu p.8"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 03): قَامَ زَيْدٌ is a nominal sentence.",
+   "q": "قَامَ زَيْدٌ is a nominal sentence.",
    "answer": false,
    "explanation": "It begins with a verb, so it is a verbal sentence.",
-   "ref": "HN p.11; Bu p.11"
+   "ref": "HN p.11 (lesson 3); Bu p.11"
   },
   {
    "type": "mcq",
@@ -142,7 +142,7 @@
     "مُوسَى"
    ],
    "answer": 0,
-   "explanation": "The noun treated as sound ends in a wāw or yāʾ with a vowelless letter before it, such as دَلْو and ظَبْي (Naw p.38). مُسْلِمَات is a sound feminine plural, عُمَر is a diptote, and مُوسَى ends in an alif.",
+   "explanation": "The noun treated as sound ends in a wāw or yāʾ with a vowelless letter before it, such as دَلْو and ظَبْي. مُسْلِمَات is a sound feminine plural, عُمَر is a diptote, and مُوسَى ends in an alif.",
    "ref": "Naw p.38"
   }
  ]

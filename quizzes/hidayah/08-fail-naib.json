@@ -64,8 +64,8 @@
    "type": "truefalse",
    "q": "With a real feminine agent separated from the verb (ضَرَبَ اليَوْمَ هِنْدٌ), both the masculine and the feminine verb are allowed.",
    "answer": true,
-   "explanation": "The matn gives the choice after a separator: ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ. (Al-Mubarrad disagrees, Ḥ p.32.)",
-   "ref": "Bu p.28; Bu p.30, question 6; Ḥ p.32"
+   "explanation": "The matn gives the choice after a separator: ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ. Al-Mubarrad disagrees.",
+   "ref": "Bu p.28; Bu p.30 (question 6); Ḥ p.32"
   },
   {
    "type": "mcq",
@@ -109,7 +109,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 05): by which sign is أَبُو in عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ marked for rafʿ?",
+   "q": "By which sign is أَبُو in عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ marked for rafʿ?",
    "choices": [
     "A ḍammah",
     "The wāw",
@@ -118,14 +118,14 @@
    ],
    "answer": 1,
    "explanation": "أَبُو is one of the six nouns, which show rafʿ with the wāw.",
-   "ref": "HN p.13-14; Bu p.17; Bu p.19, exercise"
+   "ref": "HN p.13-14 (lesson 5); Bu p.17; Bu p.19, exercise"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 04): the agent زَيْدٌ in قَامَ زَيْدٌ takes a ḍammah in rafʿ because it is a sound singular noun.",
+   "q": "The agent زَيْدٌ in قَامَ زَيْدٌ takes a ḍammah in rafʿ because it is a sound singular noun.",
    "answer": true,
    "explanation": "Kind 1 of the nine: ḍammah, fatḥah, kasrah.",
-   "ref": "HN p.11-12; Bu p.13"
+   "ref": "HN p.11-12 (lesson 4); Bu p.13"
   }
  ]
 }

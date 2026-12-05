@@ -111,14 +111,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 39): only a transitive verb may be made passive.",
+   "q": "Only a transitive verb may be made passive.",
    "answer": true,
    "explanation": "The passive verb is restricted to the transitive verb; this is why the transitive and intransitive division matters.",
-   "ref": "Review: lesson 39 (HN p.93-95); Bu p.149-150"
+   "ref": "lesson 39 (HN p.93-95); Bu p.149-150"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in «ضَرَبَ زَيْدٌ عَمْرًا», what is عَمْرًا?",
+   "q": "In «ضَرَبَ زَيْدٌ عَمْرًا», what is عَمْرًا?",
    "choices": [
     "The agent",
     "The direct object",
@@ -127,11 +127,11 @@
    ],
    "answer": 1,
    "explanation": "The agent is زَيْدٌ; عَمْرًا is the direct object in naṣb.",
-   "ref": "Review: lesson 8 (المفعول به); HN p.96; Bu p.153"
+   "ref": "lesson 8 (المفعول به); HN p.96; Bu p.153"
   },
   {
    "type": "mcq",
-   "q": "In وَجَدْتُ الفَرَاغَ مَفْسَدَةً (adapted from the exercise on Naw p.303), what are the two objects of the verb of the heart?",
+   "q": "In وَجَدْتُ الفَرَاغَ مَفْسَدَةً, what are the two objects of the verb of the heart?",
    "choices": [
     "الفَرَاغَ and مَفْسَدَةً, which were the mubtadaʾ and the khabar",
     "وَجَدْتُ and الفَرَاغَ",
@@ -140,7 +140,7 @@
    ],
    "answer": 0,
    "explanation": "A verb of the heart comes before a nominal sentence and puts both of its parts in naṣb as objects: الفَرَاغُ مَفْسَدَةٌ becomes الفَرَاغَ مَفْسَدَةً.",
-   "ref": "Naw p.303; Naw p.288"
+   "ref": "Naw p.303 (exercise); Naw p.288"
   },
   {
    "type": "mcq",

@@ -105,7 +105,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 06): which cause stands alone for two?",
+   "q": "Which cause stands alone for two?",
    "choices": [
     "The feminine alif (maqṣūra or mamdūda)",
     "The adjective",
@@ -114,14 +114,14 @@
    ],
    "answer": 0,
    "explanation": "The alif stands in for femininity and its permanence.",
-   "ref": "HN p.19; Bu p.21"
+   "ref": "HN p.19 (lesson 6); Bu p.21"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 06): the adjective can combine with being a proper name to make a word a diptote.",
+   "q": "The adjective can combine with being a proper name to make a word a diptote.",
    "answer": false,
    "explanation": "It never combines with being a proper name.",
-   "ref": "HN p.18; Bu p.21"
+   "ref": "HN p.18 (lesson 6); Bu p.21"
   },
   {
    "type": "mcq",
@@ -133,8 +133,8 @@
     "Because the word becomes indeclinable"
    ],
    "answer": 0,
-   "explanation": "Adapted from Naw question 16 (p.63). The kasrah is missing because of the likeness to the verb; annexation and الـ are features of the noun, so the word takes the kasrah and becomes a triptote (Naw p.62).",
-   "ref": "Naw p.63; Naw p.62"
+   "explanation": "The kasrah is missing because of the likeness to the verb; annexation and الـ are features of the noun, so the word takes the kasrah and becomes a triptote.",
+   "ref": "Naw p.63 (question 16); Naw p.62"
   }
  ]
 }

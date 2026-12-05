@@ -119,7 +119,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 16): in «رُبَّهُ رَجُلًا» the word رَجُلًا is the tamyīz. What is the tamyīz?",
+   "q": "In «رُبَّهُ رَجُلًا» the word رَجُلًا is the tamyīz. What is the tamyīz?",
    "choices": [
     "A definite noun in jarr",
     "An indefinite noun that removes the ambiguity from a word or from a sentence's relation",
@@ -128,7 +128,7 @@
    ],
    "answer": 1,
    "explanation": "The glossary entry for التَّمْيِيز: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation.",
-   "ref": "Review: lesson 16; HN p.106; Bu p.169"
+   "ref": "lesson 16; HN p.106; Bu p.169"
   }
  ]
 }

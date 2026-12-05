@@ -125,14 +125,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 10): the mubtadaʾ and khabar are in rafʿ because of an abstract governing factor, the ibtidāʾ.",
+   "q": "The mubtadaʾ and khabar are in rafʿ because of an abstract governing factor, the ibtidāʾ.",
    "answer": true,
    "explanation": "Before إِنَّ or كَانَ is added, the governing factor is the abstract ibtidāʾ.",
-   "ref": "Bu p.37; Ḥ p.40"
+   "ref": "Bu p.37 (lesson 10); Ḥ p.40"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 08): how many marfūʿ nouns does the book list in all?",
+   "q": "How many marfūʿ nouns does the book list in all?",
    "choices": [
     "Four",
     "Six",
@@ -141,7 +141,7 @@
    ],
    "answer": 2,
    "explanation": "The book lists eight; this lesson covers the last four.",
-   "ref": "Bu p.27; Bu p.30 (question 1)"
+   "ref": "Bu p.27 (lesson 8); Bu p.30 (question 1)"
   }
  ]
 }

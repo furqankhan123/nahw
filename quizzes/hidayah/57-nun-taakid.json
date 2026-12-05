@@ -113,14 +113,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 38): the five sentences in which the emphatic nūn may be used (command, prohibition, question, wish, offer) are the same five in which an understood إِنْ may stand.",
+   "q": "The five sentences in which the emphatic nūn may be used (command, prohibition, question, wish, offer) are the same five in which an understood إِنْ may stand.",
    "answer": true,
    "explanation": "Lesson 38 lists the five after which إِنْ is understood: the command, the prohibition, the question, the wish and the offer. This lesson's five are the same list. The book does not draw this comparison.",
-   "ref": "Review: lesson 38; Bu p.144-146; Bu p.215"
+   "ref": "lesson 38; Bu p.144-146; Bu p.215"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 45): in «تَاللهِ لَأَفْرَحَنَّ بِهَذَا», which oath particle is used?",
+   "q": "In «تَاللهِ لَأَفْرَحَنَّ بِهَذَا», which oath particle is used?",
    "choices": [
     "The oath-tā', confined to the name of God",
     "The oath-wāw",
@@ -129,7 +129,7 @@
    ],
    "answer": 0,
    "explanation": "Lesson 45: the tā' of oath is confined to the name of God alone. Here لَأَفْرَحَنَّ is the answer to the oath, with the emphatic nūn the oath requires.",
-   "ref": "Review: lesson 45; Bu p.172-173; Bu p.217 (التمارين 1 د)"
+   "ref": "lesson 45; Bu p.172-173; Bu p.217 (التمارين 1 د)"
   },
   {
    "type": "mcq",
@@ -141,7 +141,7 @@
     "Both stand only after an oath"
    ],
    "answer": 0,
-   "explanation": "Naw p.357: the emphatic nūn comes as the counterpart of قَدْ, which emphasizes the past; the nūn emphasizes the present verb on condition that it carries the meaning of a request.",
+   "explanation": "The emphatic nūn comes as the counterpart of قَدْ, which emphasizes the past; the nūn emphasizes the present verb on condition that it carries the meaning of a request.",
    "ref": "Naw p.357"
   }
  ]

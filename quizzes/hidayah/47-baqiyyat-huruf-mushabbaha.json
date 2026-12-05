@@ -94,7 +94,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 24): what is the pronoun of the fact?",
+   "q": "What is the pronoun of the fact?",
    "choices": [
     "A feminine third-person pronoun explained by a following sentence",
     "A masculine third-person pronoun that comes before a sentence which explains it",
@@ -103,7 +103,7 @@
    ],
    "answer": 1,
    "explanation": "The glossary entry for ضَمِير الشَّأْن: a masculine third-person pronoun that comes before a sentence which explains it.",
-   "ref": "Review: lesson 24; HN p.111; Bu p.180"
+   "ref": "lesson 24; HN p.111; Bu p.180"
   },
   {
    "type": "mcq",
@@ -133,7 +133,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 37): the softened أَنْ after a verb of knowing (عَلِمَ أَنْ سَيَكُونُ) is the softened form of what?",
+   "q": "The softened أَنْ after a verb of knowing (عَلِمَ أَنْ سَيَكُونُ) is the softened form of what?",
    "choices": [
     "أَنَّ softened",
     "إِنْ the negative",
@@ -142,7 +142,7 @@
    ],
    "answer": 0,
    "explanation": "In lesson 37 the same verse is the softened أَنْ, which does not put the verb in naṣb; here it governs an implicit pronoun of the fact.",
-   "ref": "Review: lesson 37; HN p.111; Bu p.180"
+   "ref": "lesson 37; HN p.111; Bu p.180"
   }
  ]
 }

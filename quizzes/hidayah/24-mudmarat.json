@@ -121,7 +121,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 4): which of these is a word indeclinable by origin (مَبْنِيّ الأَصْل)?",
+   "q": "Which of these is a word indeclinable by origin (مَبْنِيّ الأَصْل)?",
    "choices": [
     "The past verb",
     "The sound singular noun",
@@ -134,7 +134,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 23): how many kinds of البَدَل does the book list?",
+   "q": "How many kinds of البَدَل does the book list?",
    "choices": [
     "Four",
     "Two",
@@ -147,7 +147,7 @@
   },
   {
    "type": "mcq",
-   "q": "In إِنَّكَ أَنْتَ السَّمِيعُ العَلِيمُ (Naw exercise), what is أَنْتَ?",
+   "q": "In إِنَّكَ أَنْتَ السَّمِيعُ العَلِيمُ, what is أَنْتَ?",
    "choices": [
     "The separating pronoun between the noun of إِنَّ and its khabar",
     "The pronoun of the fact",

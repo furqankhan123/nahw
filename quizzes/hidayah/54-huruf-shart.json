@@ -124,7 +124,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 38): what is the second sentence after a conditional word called?",
+   "q": "What is the second sentence after a conditional word called?",
    "choices": [
     "جَزَاء الشَّرْط",
     "فِعْل الشَّرْط",
@@ -133,7 +133,7 @@
    ],
    "answer": 0,
    "explanation": "The khulāṣah of lesson 38: the first sentence is called فِعْل الشَّرْط and the second جَزَاء الشَّرْط. This lesson adds that after an oath at the start the second sentence is the answer of the oath instead.",
-   "ref": "Review: lesson 38; Bu p.146; Bu p.204-205"
+   "ref": "lesson 38; Bu p.146; Bu p.204-205"
   },
   {
    "type": "mcq",
@@ -145,7 +145,7 @@
     "Because the verb is a command"
    ],
    "answer": 0,
-   "explanation": "Naw p.350: the verb after لَمْ is past in meaning, as the negation with لَمْ gives the present verb the meaning of the past, so the oath-first rule is met.",
+   "explanation": "The verb after لَمْ is past in meaning, as the negation with لَمْ gives the present verb the meaning of the past, so the oath-first rule is met.",
    "ref": "Naw p.350"
   }
  ]

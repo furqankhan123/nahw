@@ -119,7 +119,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 17): which word is the excepted noun in «جَاءَ القَوْمُ إِلَّا زَيْدًا»?",
+   "q": "Which word is the excepted noun in «جَاءَ القَوْمُ إِلَّا زَيْدًا»?",
    "choices": [
     "القَوْمُ",
     "زَيْدًا",
@@ -128,11 +128,11 @@
    ],
    "answer": 1,
    "explanation": "The excepted noun is the word mentioned after إِلَّا or its sisters; القَوْمُ is the noun that the exception is taken from.",
-   "ref": "Review: lesson 17; HN p.109; Bu p.173"
+   "ref": "lesson 17; HN p.109; Bu p.173"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 19): in «وَاللهِ» how is اللهِ related to the oath-wāw?",
+   "q": "In «وَاللهِ» how is اللهِ related to the oath-wāw?",
    "choices": [
     "It is in jarr after the wāw, which is a preposition here",
     "It is in rafʿ as the agent",
@@ -141,7 +141,7 @@
    ],
    "answer": 0,
    "explanation": "The oath-wāw is one of the prepositions and the noun after any pronounced preposition is in jarr.",
-   "ref": "Review: lesson 19 (Bu p.69); HN p.108; Bu p.172"
+   "ref": "lesson 19 (Bu p.69); HN p.108; Bu p.172"
   }
  ]
 }

@@ -107,7 +107,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 22): which pair confirms the dual only?",
+   "q": "Which pair confirms the dual only?",
    "choices": [
     "كِلَا وَكِلْتَا",
     "كُلّ وَأَجْمَع",
@@ -120,7 +120,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 20): a pronoun cannot be described.",
+   "q": "A pronoun cannot be described.",
    "answer": true,
    "explanation": "The matn of lesson 20: وَالمُضْمَرُ لَا يُوصَفُ وَلَا يُوصَفُ بِهِ.",
    "ref": "Bu p.74 (lesson 20)"

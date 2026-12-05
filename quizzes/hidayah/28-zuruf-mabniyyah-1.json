@@ -117,14 +117,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 14): the ظَرْف is a word of place or time.",
+   "q": "The ظَرْف is a word of place or time.",
    "answer": true,
    "explanation": "The glossary gloss of الظَّرْف; the khulāṣah of this lesson says the same.",
    "ref": "Bu p.52 (lesson 14); Bu p.106 (khulāṣah)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 27): when is كَمْ in jarr?",
+   "q": "When is كَمْ in jarr?",
    "choices": [
     "When a preposition or an annexed noun is before it",
     "When a verb that does not already govern a pronoun referring to it follows it",
@@ -137,7 +137,7 @@
   },
   {
    "type": "mcq",
-   "q": "In لَكَ الرَّأْيُ مِنْ قَبْلُ وَمِنْ بَعْدُ (Naw exercise), why are قَبْلُ and بَعْدُ fixed on ḍamm?",
+   "q": "In لَكَ الرَّأْيُ مِنْ قَبْلُ وَمِنْ بَعْدُ, why are قَبْلُ and بَعْدُ fixed on ḍamm?",
    "choices": [
     "The second term of the annexation is dropped, but its meaning is in the speaker's mind",
     "The second term of the annexation is stated",
@@ -145,7 +145,7 @@
     "They follow a verb"
    ],
    "answer": 0,
-   "explanation": "Naw's fourth situation: the dropped term is meant in the mind, so the adverb needs it as a particle would, and the ḍamm makes up for the loss caused by dropping it. If the term were stated or forgotten, the adverb would be declinable.",
+   "explanation": "This is the fourth situation: the dropped term is meant in the mind, so the adverb needs it as a particle would, and the ḍamm makes up for the loss caused by dropping it. If the term were stated or forgotten, the adverb would be declinable.",
    "ref": "Naw p.220 (exercise); Naw p.211"
   }
  ]

@@ -110,14 +110,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 34): the present verb resembles the active participle in meaning because both are shared between the present and the future.",
+   "q": "The present verb resembles the active participle in meaning because both are shared between the present and the future.",
    "answer": true,
    "explanation": "The matn of this lesson names the active participle in this comparison; lesson 34 gave its pattern فَاعِل and its governing when it means the present or the future.",
    "ref": "HN p.78-80 (lesson 34); HN p.84-85; Bu p.127; Bu p.135"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 2): the verb is a word with an independent meaning that is ...",
+   "q": "The verb is a word with an independent meaning that is ...",
    "choices": [
     "not tied to a tense",
     "tied to a tense",
@@ -130,7 +130,7 @@
   },
   {
    "type": "classify",
-   "q": "On what is each past verb fixed? (adapted from the exercise on Naw p.303)",
+   "q": "On what is each past verb fixed?",
    "categories": [
     "fatḥah",
     "ḍammah",
@@ -163,7 +163,7 @@
     }
    ],
    "explanation": "Fatḥah when no vowelled subject pronoun and no wāw is attached; ḍammah with the wāw of the group; sukūn with the vowelled subject pronoun (تُ).",
-   "ref": "Naw p.303; Naw p.265"
+   "ref": "Naw p.303 (exercise); Naw p.265"
   },
   {
    "type": "short",

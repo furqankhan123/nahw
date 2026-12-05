@@ -120,14 +120,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 08): an agent is in rafʿ and so is a mubtadaʾ.",
+   "q": "An agent is in rafʿ and so is a mubtadaʾ.",
    "answer": true,
    "explanation": "Both are among the eight marfūʿ nouns.",
-   "ref": "Bu p.27; Bu p.30 (question 1)"
+   "ref": "Bu p.27 (lesson 8); Bu p.30 (question 1)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 05): how is the dual الزَّيْدَانِ in مَا قَائِمٌ الزَّيْدَانِ marked for rafʿ?",
+   "q": "How is the dual الزَّيْدَانِ in مَا قَائِمٌ الزَّيْدَانِ marked for rafʿ?",
    "choices": [
     "A ḍammah",
     "The alif",
@@ -136,7 +136,7 @@
    ],
    "answer": 1,
    "explanation": "Kind 5: the dual takes the alif in rafʿ.",
-   "ref": "HN p.14; Bu p.17"
+   "ref": "HN p.14 (lesson 5); Bu p.17"
   }
  ]
 }

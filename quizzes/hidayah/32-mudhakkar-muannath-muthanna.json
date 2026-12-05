@@ -110,21 +110,21 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 5): the dual nūn has the kasrah and drops in annexation.",
+   "q": "The dual nūn has the kasrah and drops in annexation.",
    "answer": true,
    "explanation": "The dual nūn is always with kasrah, and it drops in annexation.",
    "ref": "HN p.15; Bu p.17-19 (lesson 5)"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 8): the real feminine is what has a male counterpart among animals.",
+   "q": "The real feminine is what has a male counterpart among animals.",
    "answer": true,
    "explanation": "This is the same definition as the book's feminine in the real sense in lesson 8.",
    "ref": "HN p.22-25; Bu p.27-29 (lesson 8)"
   },
   {
    "type": "mcq",
-   "q": "Naw exercise: «إِنَّ الكَبْشَيْنِ ثَمِينَانِ». What is the case of الكَبْشَيْنِ, and what shows it?",
+   "q": "In «إِنَّ الكَبْشَيْنِ ثَمِينَانِ», what is the case of الكَبْشَيْنِ, and what shows it?",
    "choices": [
     "Rafʿ, shown by the alif",
     "Naṣb, shown by the yāʾ",
@@ -137,7 +137,7 @@
   },
   {
    "type": "mcq",
-   "q": "Naw exercise: «كَانَتِ الحُجْرَتَانِ ضَيِّقَتَيْنِ». Why is الحُجْرَتَانِ written with the alif and ضَيِّقَتَيْنِ with the yāʾ?",
+   "q": "In «كَانَتِ الحُجْرَتَانِ ضَيِّقَتَيْنِ», why is الحُجْرَتَانِ written with the alif and ضَيِّقَتَيْنِ with the yāʾ?",
    "choices": [
     "The first is in rafʿ as the noun of كَانَ; the second is in naṣb as its predicate",
     "The first is in naṣb; the second is in rafʿ",

@@ -107,7 +107,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 13): in «يَا عَبْدَ اللهِ» the called noun is in which state?",
+   "q": "In «يَا عَبْدَ اللهِ» the called noun is in which state?",
    "choices": [
     "Indeclinable, fixed on ḍammah",
     "In naṣb, because it is annexed",
@@ -116,11 +116,11 @@
    ],
    "answer": 1,
    "explanation": "The annexed called noun is in naṣb (lesson 13); the single definite noun is fixed on ḍammah.",
-   "ref": "Review: lesson 13; Bu p.191"
+   "ref": "lesson 13; Bu p.191"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 25): the هَا in «هَذَا» is called what?",
+   "q": "The هَا in «هَذَا» is called what?",
    "choices": [
     "هَاء التَّنْبِيه",
     "حَرْف الخِطَاب",
@@ -129,14 +129,14 @@
    ],
    "answer": 0,
    "explanation": "The hā of alert that may be put before a demonstrative; the matn of lesson 50 lists هَا among the particles of alert.",
-   "ref": "Review: lesson 25; Bu p.191"
+   "ref": "lesson 25; Bu p.191"
   },
   {
    "type": "short",
-   "q": "How many particles of affirmation are there, what are they, and which one goes with an oath? (adapted from Naw question 18)",
+   "q": "How many particles of affirmation are there, what are they, and which one goes with an oath?",
    "model_answer": "Six: نَعَمْ، بَلَى، إِيْ، أَجَلْ، جَيْرِ، إِنَّ. إِيْ goes with an oath: «هَلْ كَانَ كَذَا؟» «إِي وَاللهِ». نَعَمْ confirms a statement positive or negative; بَلَى affirms what was negated; أَجَلْ، جَيْرِ، إِنَّ credit a report.",
-   "explanation": "The six and their uses are given in the matn and in the Naw tawḍīḥ.",
-   "ref": "Naw p.337-338; Bu p.192"
+   "explanation": "إِيْ is the one tied to an oath. The others differ in what they confirm: نَعَمْ any statement, بَلَى a negated one, and أَجَلْ، جَيْرِ، إِنَّ a report.",
+   "ref": "Naw question 18; Naw p.337-338; Bu p.192"
   },
   {
    "type": "mcq",

@@ -120,7 +120,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 11): after إِنَّ, what happens to the khabar?",
+   "q": "After إِنَّ, what happens to the khabar?",
    "choices": [
     "It stays in rafʿ",
     "It goes to naṣb",
@@ -133,7 +133,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 17): a noun after غَيْر is in jarr.",
+   "q": "A noun after غَيْر is in jarr.",
    "answer": true,
    "explanation": "The matn of lesson 17, case (4): after غَيْر، سِوَى، سَوَاء and حَاشَا the noun is in jarr.",
    "ref": "Bu p.62 (lesson 17)"

@@ -109,7 +109,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 16): in هُوَ أَشَدُّ اسْتِخْرَاجًا, what is the case of اسْتِخْرَاجًا and what is it?",
+   "q": "In هُوَ أَشَدُّ اسْتِخْرَاجًا, what is the case of اسْتِخْرَاجًا and what is it?",
    "choices": [
     "Rafʿ, an agent",
     "Naṣb, a tamyīz",
@@ -122,14 +122,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 34): the adjective-like noun has the pattern فَاعِل like the active participle.",
+   "q": "The adjective-like noun has the pattern فَاعِل like the active participle.",
    "answer": false,
    "explanation": "Its pattern is different from the active and passive participles and is known only from usage (حَسَن، صَعْب، شُجَاع).",
    "ref": "HN p.80; Bu p.130; Bu p.127 (lesson 34)"
   },
   {
    "type": "classify",
-   "q": "Naw exercise: in which way is each comparative used?",
+   "q": "In which way is each comparative used?",
    "categories": [
     "Annexed",
     "With الـ",

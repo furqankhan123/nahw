@@ -125,14 +125,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 16): a تَمْيِيز is an indefinite noun.",
+   "q": "A تَمْيِيز is an indefinite noun.",
    "answer": true,
    "explanation": "The glossary gloss of التَّمْيِيز: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation.",
    "ref": "Bu p.59 (lesson 16)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 26): in the best dialect of a compound with no particle, what is done with the first part?",
+   "q": "In the best dialect of a compound with no particle, what is done with the first part?",
    "choices": [
     "It is fixed on fatḥ",
     "It is declined",

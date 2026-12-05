@@ -113,14 +113,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 24): the numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the indeclinable nouns, because they include the meaning of a particle.",
+   "q": "The numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the indeclinable nouns, because they include the meaning of a particle.",
    "answer": true,
    "explanation": "Lesson 24 lists أَحَدَ عَشَرَ إِلَى تِسْعَةَ عَشَرَ as indeclinable because they contain the meaning of a particle.",
    "ref": "HN p.58; Bu p.90-91 (lesson 24)"
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 25): what are the «المُبْهَمَات» of the six kinds of the definite?",
+   "q": "What are the «المُبْهَمَات» of the six kinds of the definite?",
    "choices": [
     "The pronouns",
     "The demonstratives and the relatives",
@@ -133,7 +133,7 @@
   },
   {
    "type": "classify",
-   "q": "From the Naw exercise: sort these nouns taken from its sentences into definite and indefinite.",
+   "q": "Sort these nouns into definite and indefinite.",
    "categories": [
     "Definite (المَعْرِفَة)",
     "Indefinite (النَّكِرَة)"

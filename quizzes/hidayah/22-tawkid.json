@@ -95,14 +95,14 @@
   },
   {
    "type": "short",
-   "q": "Review (lesson 21): what must you repeat when joining to a pronoun in jarr?",
+   "q": "What must you repeat when joining to a pronoun in jarr?",
    "model_answer": "The preposition: مَرَرْتُ بِكَ وَبِزَيْدٍ.",
    "explanation": "The matn of lesson 21.",
    "ref": "Bu p.77 (lesson 21)"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 17): the noun after غَيْر is in jarr.",
+   "q": "The noun after غَيْر is in jarr.",
    "answer": true,
    "explanation": "The matn of lesson 17: the noun after غَيْر، سِوَى، سَوَاء is in jarr.",
    "ref": "Bu p.62 (lesson 17)"

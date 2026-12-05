@@ -118,7 +118,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in «أَدَّتْ زَيْنَبُ الصَّلَاةَ» what does the tā' on the verb show?",
+   "q": "In «أَدَّتْ زَيْنَبُ الصَّلَاةَ» what does the tā' on the verb show?",
    "choices": [
     "That the agent is feminine",
     "That the verb is present",
@@ -127,7 +127,7 @@
    ],
    "answer": 0,
    "explanation": "In lesson 8, زَيْنَبُ is the agent and the verb is feminine; this lesson names the tā' as the vowelless feminine tā' that shows it.",
-   "ref": "Review: lesson 8; Bu p.30; Bu p.209"
+   "ref": "lesson 8; Bu p.30; Bu p.209"
   },
   {
    "type": "mcq",
@@ -139,7 +139,7 @@
     "The agent would be repeated"
    ],
    "answer": 0,
-   "explanation": "Naw p.354 names three: the sign is needless, it would be a pronoun before its referent, and the agent would be repeated (a pronoun and a stated noun).",
+   "explanation": "Naw names three: the sign is needless, it would be a pronoun before its referent, and the agent would be repeated (a pronoun and a stated noun).",
    "ref": "Naw p.354"
   }
  ]

@@ -127,7 +127,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 37): which of these is not one of the conditional words in the list of the matn?",
+   "q": "Which of these is not one of the conditional words in the list of the matn?",
    "choices": [
     "مَنْ",
     "مَهْمَا",
@@ -140,14 +140,14 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 29): أَيْنَ and مَتَى may carry the sense of a condition.",
+   "q": "أَيْنَ and مَتَى may carry the sense of a condition.",
    "answer": true,
    "explanation": "Lesson 29 gave أَيْنَ، أَنَّى and مَتَى as indeclinable adverbs that may mean a question or a condition; this lesson uses such words as conditional words.",
    "ref": "HN p.67-69 (lesson 29); Bu p.108-109"
   },
   {
    "type": "classify",
-   "q": "Is the fā' required or only allowed in the result? (adapted from the exercise on Naw p.303)",
+   "q": "Is the fā' required or only allowed in the result?",
    "categories": [
     "required",
     "allowed (either form)"
@@ -171,11 +171,11 @@
     }
    ],
    "explanation": "A nominal sentence as the result needs the fā'. An affirmative present verb, or one negated by لَا, allows either form.",
-   "ref": "Naw p.303; Naw p.277"
+   "ref": "Naw p.303 (exercise); Naw p.277"
   },
   {
    "type": "mcq",
-   "q": "What is the difference between لَمْ and لَمَّا in قَامَ الأَمِيرُ لَمْ يَرْكَبْ and قَامَ الأَمِيرُ لَمَّا يَرْكَبْ? (Naw p.302, question 3)",
+   "q": "What is the difference between لَمْ and لَمَّا in قَامَ الأَمِيرُ لَمْ يَرْكَبْ and قَامَ الأَمِيرُ لَمَّا يَرْكَبْ?",
    "choices": [
     "لَمَّا only negates, and لَمْ expects the act to happen",
     "لَمْ only negates, and لَمَّا negates while expecting the act to happen later",
@@ -184,7 +184,7 @@
    ],
    "answer": 1,
    "explanation": "Both give the present verb the sense of a negated past. With لَمَّا mounting has not happened yet but is expected; with لَمْ there is only the negation. Only after لَمَّا may the verb be dropped.",
-   "ref": "Naw p.302; Naw p.275"
+   "ref": "Naw p.302 (question 3); Naw p.275"
   }
  ]
 }

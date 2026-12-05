@@ -109,7 +109,7 @@
   },
   {
    "type": "classify",
-   "q": "Review (lesson 02): classify by kind:",
+   "q": "Classify by kind:",
    "categories": [
     "اسْم",
     "فِعْل",
@@ -130,14 +130,14 @@
     }
    ],
    "explanation": "Marks: jarr and tanwīn, vowelless tā, and no marks at all.",
-   "ref": "HN p.9-10; Bu p.8-10"
+   "ref": "HN p.9-10 (lesson 2); Bu p.8-10"
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 01): the subject of النَّحْو is الكَلِمَة وَالكَلَام.",
+   "q": "The subject of النَّحْو is الكَلِمَة وَالكَلَام.",
    "answer": true,
    "explanation": "Lesson 01.",
-   "ref": "Bu p.6"
+   "ref": "Bu p.6 (lesson 1)"
   },
   {
    "type": "mcq",
@@ -149,8 +149,8 @@
     "القَلَم: it links the verb with a noun"
    ],
    "answer": 0,
-   "explanation": "Adapted from Naw exercise 6 on the particle (p.29). The particle بِ links a verb and a noun, as in the book's example ضَرَبْتُ بِالخَشَبَةِ (Naw p.27).",
-   "ref": "Naw p.29; Naw p.27"
+   "explanation": "The particle بِ links a verb and a noun, as in the book's example ضَرَبْتُ بِالخَشَبَةِ.",
+   "ref": "Naw p.29 (exercise 6); Naw p.27"
   }
  ]
 }
