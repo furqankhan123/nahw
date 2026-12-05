@@ -29,12 +29,12 @@
 ## Explanation
 **What they are.** The kināyāt are nouns that point to something left vague: a vague number (كَمْ and كَذَا) or a vague report (كَيْتَ and ذَيْتَ).^[Bu p.102; Bu p.103, khulāṣah.] The ḥāshiyah adds that the word here is meant only for the indeclinable kināyāt, as explained below.
 
-**The two kinds of كَمْ.** The questioning كَمْ asks about a number, and the noun after it is single and manṣūb, as a تَمْيِيز: كَمْ رَجُلًا عِنْدَكَ؟. The reporting كَمْ states that the number is large (التَّكْثِير), and the noun after it is majrūr, either single or plural: كَمْ مَالٍ أَنْفَقْتُهُ، كَمْ رِجَالٍ لَقِيتُهُمْ. In both kinds مِنْ may come before the noun: كَمْ مِنْ رَجُلٍ لَقِيتُهُ. The تَمْيِيز may be dropped when a clue shows what it is: كَمْ مَالُكَ means كَمْ دِينَارًا مَالُكَ, and كَمْ ضَرَبْتُ means كَمْ ضَرْبَةً ضَرَبْتُ.
+**The two kinds of كَمْ.** The questioning كَمْ asks about a number, and the noun after it is single and manṣūb, as a تَمْيِيز: كَمْ رَجُلًا عِنْدَكَ؟. The reporting كَمْ states that the number is large (التَّكْثِير), and the noun after it is majrūr, either single or plural: كَمْ مَالٍ أَنْفَقْتُهُ، كَمْ رِجَالٍ لَقِيتُهُمْ. In both kinds مِنْ may come before the noun: كَمْ مِنْ رَجُلٍ لَقِيتُهُ. The تَمْيِيز may be dropped when a clue shows what it is: كَمْ مَالُكَ means كَمْ دِينَارًا مَالُكَ, and كَمْ ضَرَبْتُ means كَمْ ضَرْبَةً ضَرَبْتُ. Naw states the clue in each case. In كَمْ مَالُكَ the clue is that كَمْ does not come before a definite noun, so a missing indefinite تَمْيِيز must be understood; in كَمْ ضَرَبْتُ it is that كَمْ does not come before a verb, so the verb cannot be the thing counted and a verbal noun (ضَرْبَة) must be understood.^[Naw p.206.] The reporting كَمْ also carries the sense of many (التَّكْثِير), so كَمْ مَالٍ أَنْفَقْتُهُ means "how much wealth I have spent!", not a question.^[Naw p.206.]
 
 **The case of كَمْ itself.** The matn gives كَمْ three possible cases, in both kinds.
 1. Naṣb, when a verb follows it that is not occupied with a pronoun of its own referring back to كَمْ. Then it is a direct object (كَمْ رَجُلًا ضَرَبْتَ), a verbal noun of that verb (كَمْ ضَرْبَةً ضَرَبْتَ) or an adverbial of time (كَمْ يَوْمًا سِرْتَ).
 2. Jarr, when a preposition or an annexed noun comes before it: بِكَمْ رَجُلًا مَرَرْتَ، غُلَامَ كَمْ رَجُلًا ضَرَبْتَ.
-3. Rafʿ, when neither of these applies: as a مُبْتَدَأ if what follows is not a ظَرْف (كَمْ رَجُلًا أَخُوكَ), and as a خَبَر if it is a ظَرْف (كَمْ يَوْمًا سَفَرُكَ).
+3. Rafʿ, when neither of these applies: as a مُبْتَدَأ if what follows is not a ظَرْف (كَمْ رَجُلًا أَخُوكَ), and as a خَبَر if it is a ظَرْف (كَمْ يَوْمًا سَفَرُكَ). The reason for the condition is that an adverbial cannot be a مُبْتَدَأ; it can only be a fronted خَبَر. So in كَمْ يَوْمًا سَفَرُكَ, كَمْ with its تَمْيِيز is together the fronted خَبَر and سَفَرُكَ is the delayed مُبْتَدَأ, while in كَمْ رَجُلًا أَخُوكَ, كَمْ with its تَمْيِيز is the مُبْتَدَأ and أَخُوكَ the خَبَر.^[Naw p.209.] Naw also explains that the verb which governs كَمْ in naṣb must not be turned away from it by a pronoun of its own that refers back to كَمْ.^[Naw p.207.]
 
 The khulāṣah says the same: naṣb when a verb not occupied with its pronoun follows and كَمْ is an object, an adverbial or a verbal noun; jarr after a preposition or an annexed noun; rafʿ as a مُبْتَدَأ or a خَبَر.^[Bu p.103, khulāṣah.]
 ## Worked examples
@@ -44,6 +44,7 @@ The khulāṣah says the same: naṣb when a verb not occupied with its pronoun 
 - كَمْ مَالُكَ: the تَمْيِيز is dropped; it means كَمْ دِينَارًا مَالُكَ. ^[Bu p.102.]
 - بِكَمْ رَجُلًا مَرَرْتَ؟: كَمْ is in jarr after the preposition بِ. ^[Bu p.103.]
 - كَمْ يَوْمًا سَفَرُكَ؟: كَمْ is rafʿ as a خَبَر, since it is a ظَرْف. ^[Bu p.103.]
+- كَمْ شَهْرٍ صَوْمِي: the reporting كَمْ is the مُضَاف and شَهْرٍ its تَمْيِيز and مُضَاف إِلَيْهِ; together they are the fronted خَبَر in rafʿ, and صَوْمِي is the delayed مُبْتَدَأ. ^[Naw p.209.]
 - كَمْ دِرْهَمًا عِنْدَكَ: the questioning كَمْ, with the single manṣūb تَمْيِيز دِرْهَمًا. ^[Bu p.104, exercise 1(أ); iʿrāb not given in the book.]
 - بِكَمْ دِرْهَمًا اشْتَرَيْتَ الكِتَابَ: the questioning كَمْ, in jarr after the بَاء; the تَمْيِيز is manṣūb. ^[Bu p.104, exercise 1(ب); iʿrāb not given in the book.]
 - كَمْ كِتَابٍ قَرَأْتُ: the reporting كَمْ, since the noun after it is majrūr and single; كَمْ is manṣūb as the object of قَرَأْتُ. ^[Bu p.104, exercise 1(و); iʿrāb not given in the book.]
@@ -83,3 +84,4 @@ In jarr when a preposition or an annexed noun is before it (بِكَمْ رَج�
 - HN p.64-65 (matn: الكنايات)
 - Bu p.102-104 (dars 27: matn p.102-103, الخلاصة p.103, الأسئلة p.103-104, التمارين p.104)
 - Ḥ p.84-85
+- Naw p.205-209

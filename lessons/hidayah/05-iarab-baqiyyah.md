@@ -34,6 +34,12 @@
 
 **The two nūns.** The nūn of the dual is always kasrah, and the nūn of the sound plural is always fatḥah. Both drop when the word is annexed.
 
+**Three kinds of dual and plural.** The words that take these endings are not all true duals or plurals.^[Naw p.40-41.]
+
+- *True*: dual in form and meaning, with a singular of its own. The dual is رَجُلَانِ; the sound masculine plural is مُسْلِمُونَ.
+- *In form only*: it has the shape but no singular. اثْنَانِ and اثْنَتَانِ look like duals, since there is no singular word to which the alif and nūn were added; عِشْرُونَ to تِسْعُونَ look like sound masculine plurals but have no singular.
+- *In meaning only*: it is dual or plural in meaning, but has neither the shape nor a singular. كِلَا and كِلْتَا are dual in meaning; أُولُو is a plural of ذُو in meaning, with its wording unchanged.
+
 **Kinds 7 to 9: implied endings.** In these three kinds the sign of the case is understood rather than pronounced.
 
 - **Kind 7** has all three cases implied: rafʿ by an implied ḍammah, naṣb by an implied fatḥah, jarr by an implied kasrah. It belongs to the مَقْصُور (a noun ending in a long alif, such as عَصًا) and to a noun annexed to the speaker's yāʾ, other than the sound masculine plural (غُلَامِي).
@@ -92,4 +98,5 @@ The nūn of the dual is always kasrah, the nūn of the sound plural always fat�
 ## Sources
 - HN p.14-17 (matn: أصناف الإعراب 5-9)
 - Bu p.17-19 (dars 5: matn p.17-18, الخلاصة p.18, الأسئلة p.18-19, التمارين p.19)
+- Naw p.39-43
 - Ḥ p.18-22

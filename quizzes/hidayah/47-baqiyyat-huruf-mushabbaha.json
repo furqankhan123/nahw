@@ -107,6 +107,32 @@
   },
   {
    "type": "mcq",
+   "q": "Why must the softened أَنْ be followed by the سِين, سَوْفَ, قَدْ or a negation before a verb?",
+   "choices": [
+    "So that it is not mistaken for the verbal-noun أَنْ",
+    "So that the verb takes naṣb",
+    "So that it governs two nouns",
+    "So that the lām can enter"
+   ],
+   "answer": 0,
+   "explanation": "Nawādir: the verbal-noun أَنْ never takes these markers, so their presence tells the softened أَنْ apart from it (عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى).",
+   "ref": "Naw p.326"
+  },
+  {
+   "type": "mcq",
+   "q": "What happens to لَكِنَّ when it is softened, as in «مَشَى زَيْدٌ وَلَكِنْ بَكْرٌ عِنْدَنَا»?",
+   "choices": [
+    "It still governs the noun in naṣb",
+    "It is cancelled and acts as a conjunction",
+    "It takes the sense of the wish",
+    "It must be followed by the lām"
+   ],
+   "answer": 1,
+   "explanation": "The matn says the softened لَكِنْ is cancelled; Nawādir adds that it then acts as a conjunction (حَرْف عَطْف).",
+   "ref": "Naw p.328"
+  },
+  {
+   "type": "mcq",
    "q": "Review (lesson 37): the softened أَنْ after a verb of knowing (عَلِمَ أَنْ سَيَكُونُ) is the softened form of what?",
    "choices": [
     "أَنَّ softened",

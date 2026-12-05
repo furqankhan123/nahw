@@ -28,7 +28,7 @@
 ## Explanation
 **The definition.** The matn defines the tanwin as a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. The book then says there are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five.
 
-**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ.
+**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ، رِجَالٌ. Naw says it shows the noun is strong in its nominal character, and that it is also called تَنْوِين الصَّرْف because it tells the declinable noun from the one that is not. ^[Naw p.356.]
 
 **The tanwin of indefiniteness.** It shows that the noun is indefinite. The matn's example is صَهٍ, which means «be silent at some time or other». With a sukūn, صَهْ means «be silent now». So the tanwin changes what the word means.
 
@@ -43,6 +43,7 @@
 **Dropping the tanwin.** The matn says the tanwin may be dropped from a proper name described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name: جَاءَنِي زَيْدُ بْنُ عَمْرٍو، هِنْدُ ابْنَةُ بَكْرٍ.
 
 ## Worked examples
+- أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ: أَقِلِّي is a command verb and the yāʾ is its agent; اللَّوْمَ is its direct object and العِتَابَ is joined to it; وَقُولِي is a command verb with its agent; إِنْ أَصَبْتُ is the condition and لَقَدْ أَصَابَ the answer, the answer being the thing said by «قُولِي»; Naw calls the whole a vocative sentence of the non-reporting kind (نِدَائِيَّة إِنْشَائِيَّة). The added nūn at the end of العِتَابَنْ and أَصَابَنْ is the tanwin of rhyme. ^[Naw p.356-357; the meaning is «O blamer, lessen the blame and the reproach, and if I do right, say that I have done right».]
 - هَذَا زَيْدٌ أَخُوكَ: زَيْدٌ takes the tanwin of full declension; it is a triptote. ^[Bu p.214, exercise 1 (ب); the book asks and prints no answer.]
 - إِذَا وَصَلْتَ إِلَى البَيْتِ مَاذَا تَعْمَلُ حِينَئِذٍ؟: حِينَئِذٍ takes the tanwin of compensation. ^[Bu p.214, exercise 1 (أ); the book asks and prints no answer.]
 - هُنَّ مُسْلِمَاتٌ مُؤْمِنَاتٌ: مُسْلِمَاتٌ and مُؤْمِنَاتٌ take the tanwin of correspondence. ^[Bu p.214, exercise 1 (ج); the book asks and prints no answer.]
@@ -87,5 +88,6 @@ What is the difference between «صَهٍ» and «صَهْ»? ^[Bu p.213, questi
 
 ## Sources
 - HN p.128-129 (matn: التنوين starts about two-thirds down HN 128; the heading of نون التأكيد is at the foot of HN 129, per the digest)
+- Naw p.355-357
 - Bu p.212-214 (dars 56: matn p.212-213, الخلاصة and الأسئلة p.213-214, التمارين p.214)
 - Ḥ p.152-153

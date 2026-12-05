@@ -47,12 +47,12 @@
 
 **The noun after لَا that denies the class.** This is the noun attributed to after لَا has entered. There are three cases:
 1. An annexed indefinite, or one resembling the annexed, follows لَا: it is in naṣb. لَا غُلَامَ رَجُلٍ فِي الدَّارِ، لَا عِشْرِينَ دِرْهَمًا فِي الكِيسِ.
-2. A single indefinite follows: it is fixed on fatḥah, as in لَا رَجُلَ فِي الدَّارِ.
-3. A definite noun, or an indefinite separated from لَا, follows: it is in rafʿ, and لَا must be repeated with another noun: لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.
+2. A single indefinite follows: it is fixed on fatḥah, as in لَا رَجُلَ فِي الدَّارِ. Naw's reason: the noun contains the sense of «مِنْ» (the original is «لَا مِنْ رَجُلٍ», answering «هَلْ مِنْ رَجُلٍ؟»), so it is treated like a particle, and fatḥah is the lightest vowel.^[Naw p.143-144.]
+3. A definite noun, or an indefinite separated from لَا, follows: it is in rafʿ, and لَا must be repeated with another noun: لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو. Naw: لَا denies a class, so it works only on an indefinite, and separation cancels its weak work. The repetition matches the answer to the question «أَزَيْدٌ فِي الدَّارِ أَمْ عَمْرٌو؟»^[Naw p.144.]
 
-**Five forms of لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.** The matn allows five: fatḥah on both; rafʿ on both; fatḥah on the first and naṣb on the second; fatḥah on the first and rafʿ on the second; rafʿ on the first and fatḥah on the second. The ism of لَا may also be dropped when a clue points to it: لَا عَلَيْكَ means لَا بَأْسَ عَلَيْكَ. The ḥāshiyah gives reasons for the five forms: with fatḥah on both, لَا is the one that denies the class in both; with rafʿ on both, they are treated as a fresh beginning; with fatḥah then rafʿ, the second لَا is added to stress the negation; with rafʿ then fatḥah, the first is like لَيْسَ and the second denies the class; with naṣb on the second, the لَا is redundant.^[Ḥ p.62, as digested.]
+**Five forms of لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.** The matn allows five: fatḥah on both; rafʿ on both; fatḥah on the first and naṣb on the second; fatḥah on the first and rafʿ on the second; rafʿ on the first and fatḥah on the second. The ism of لَا may also be dropped when a clue points to it: لَا عَلَيْكَ means لَا بَأْسَ عَلَيْكَ. The ḥāshiyah gives reasons for the five forms: with fatḥah on both, لَا is the one that denies the class in both; with rafʿ on both, they are treated as a fresh beginning; with fatḥah then rafʿ, the second لَا is added to stress the negation; with rafʿ then fatḥah, the first is like لَيْسَ and the second denies the class; with naṣb on the second, the لَا is redundant.^[Ḥ p.62, as digested.] Naw agrees, and adds that in the last form the two nouns cannot share one khabar, since that of the لَا denying the class is in naṣb and that of the لَا like لَيْسَ is in rafʿ.^[Naw p.144-145.]
 
-**مَا and لَا like لَيْسَ.** The khabar after them is in naṣb: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ حَاضِرًا. Their work stops in three cases: the khabar comes after إِلَّا (مَا زَيْدٌ إِلَّا قَائِمٌ), the khabar comes before the ism (مَا قَائِمٌ زَيْدٌ), or إِنْ is added after مَا (مَا إِنْ زَيْدٌ قَائِمٌ). This is the speech of the Hijaz, whose proof is the verse مَا هَذَا بَشَرًا. Banū Tamīm do not make them work at all, as the poet says in their name: مَا قَتْلُ المُحِبِّ حَرَامُ, with حَرَامُ in rafʿ.
+**مَا and لَا like لَيْسَ.** The khabar after them is in naṣb: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ حَاضِرًا. They work because they resemble لَيْسَ in negation. Their work stops in three cases: the khabar comes after إِلَّا (مَا زَيْدٌ إِلَّا قَائِمٌ), the khabar comes before the ism (مَا قَائِمٌ زَيْدٌ), or إِنْ is added after مَا (مَا إِنْ زَيْدٌ قَائِمٌ). Naw's reasons: إِلَّا turns the negation into affirmation, so the resemblance ends; and the particles are weak, so they work only when the order is right and nothing comes between them and the noun.^[Naw p.147.] This is the speech of the Hijaz, whose proof is the verse مَا هَذَا بَشَرًا. Banū Tamīm do not make them work at all, as the poet says in their name: مَا قَتْلُ المُحِبِّ حَرَامُ, with حَرَامُ in rafʿ. Naw prefers the Hijazi view, since its evidence is the Qurʾān.^[Naw p.148.]
 
 ## Worked examples
 - كَانَ زَيْدٌ مُنْطَلِقًا: زَيْدٌ is the ism of كَانَ in rafʿ; مُنْطَلِقًا is its khabar in naṣb.^[Bu p.66.]
@@ -93,6 +93,7 @@ When the khabar follows إِلَّا (مَا زَيْدٌ إِلَّا قَائ�
 :::
 
 ## Sources
+- Naw p.141-148
 - HN p.46-48 (matn: the four remaining naṣb nouns; the verse closes at the top of p.48)
 - Bu p.66-68 (dars 18: matn p.66-67, الأسئلة p.67, التمارين p.68)
 - Ḥ p.59-62

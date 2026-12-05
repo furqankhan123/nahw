@@ -126,6 +126,32 @@
    "answer": true,
    "explanation": "The original state of the verb is indeclinability; the resemblance to the noun is the reason it is given iʿrāb.",
    "ref": "HN p.85 (lesson 36); Bu p.136"
+  },
+  {
+   "type": "mcq",
+   "q": "In يَحْزُنُنِي خُرُوجُكَ وَتُسَافِرَ (adapted from the exercise on Naw p.303), why is «تُسَافِرَ» in naṣb?",
+   "choices": [
+    "The wāw is a governing word of naṣb by itself",
+    "An understood أَنْ after the coordinating wāw, because «خُرُوجُكَ» is a clear noun",
+    "لَنْ is understood before it",
+    "It is in the reply to a prohibition"
+   ],
+   "answer": 1,
+   "explanation": "This is the seventh place where أَنْ is understood: after the coordinating wāw when the word coordinated with is a clear noun, as in أَعْجَبَنِي قِيَامُكَ وَتَخْرُجَ. The same pattern is in the exercise يَسُرُّنِي جُهْدُكَ وَتَقْرَأَ.",
+   "ref": "Naw p.303; Naw p.272"
+  },
+  {
+   "type": "mcq",
+   "q": "In لَنْ تُفْشُوا سِرَّ صَدِيقِكُمْ (Naw p.303), what is the sign of naṣb of the verb?",
+   "choices": [
+    "fatḥah",
+    "dropping the nūn",
+    "sukūn",
+    "an implied fatḥah"
+   ],
+   "answer": 1,
+   "explanation": "«تُفْشُوا» is a masculine plural form, so it is in the second class: naṣb after لَنْ by dropping the nūn.",
+   "ref": "Naw p.303; Naw p.270"
   }
  ]
 }

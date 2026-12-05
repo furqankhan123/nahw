@@ -36,7 +36,9 @@
 4. أَيّ and أَيَّة.
 5. الأَلِف وَاللَّام, and ذُو in the speech of Ṭayyiʾ, both with the sense of الَّذِي.
 
-**Further points.** After الأَلِف وَاللَّام the صِلَة is an active or passive participle, as in جَاءَنِي الضَّارِبُ زَيْدًا. The عَائِد may be left out of the wording when it is an object: قَامَ الَّذِي ضَرَبْتُ. أَيّ and أَيَّة are declinable (مُعْرَب) unless the first part of their صِلَة is dropped; then they are indeclinable, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ.
+**Why the clause has these conditions.** The relative is vague, and only a clause, not a single word, can make it clear, so the صِلَة must be a clause. It must be a statement because a clause that is not a statement (a command or a question) cannot be tied to what comes before it, whereas a statement can. And it needs a returning word because a clause stands complete by itself; without a word tying it back, it would have no link to the relative, and the two together would not form one complete part of the sentence.^[Naw p.197-198.] As for ذُو, it normally means "owner of" and is declinable; only in the speech of Ṭayyiʾ does it mean الَّذِي and become indeclinable, as in the verse «وَبِئْرِي ذُو حَفَرْتُ وَذُو طَوَيْتُ».^[Naw p.198-199.]
+
+**Further points.** After الأَلِف وَاللَّام the صِلَة is an active or passive participle, as in جَاءَنِي الضَّارِبُ زَيْدًا. The عَائِد may be left out of the wording when it is an object: قَامَ الَّذِي ضَرَبْتُ. أَيّ and أَيَّة are declinable (مُعْرَب) unless the first part of their صِلَة is dropped; then they are indeclinable, as in ﴿أَيُّهُمْ أَشَدُّ﴾, meaning أَيُّهُمْ هُوَ أَشَدُّ. Naw refines this into four cases. They are indeclinable only when annexed and the beginning of the صِلَة is dropped (جَاءَ أَيُّهُمْ قَائِمٌ). They stay declinable when annexed with the beginning stated (جَاءَ أَيُّهُمْ هُوَ قَائِمٌ), when not annexed with the beginning stated (جَاءَ أَيٌّ هُوَ قَائِمٌ), and when not annexed with the beginning dropped (رَأَيْتُ أَيًّا قَائِمٌ). For this fourth case Naw's printed condition says "annexed", but its own examples are not annexed, so it should be read as "not annexed".^[Naw p.200.]
 ## Worked examples
 - جَاءَ الَّذِي أَبُوهُ قَائِمٌ: الَّذِي is a relative, indeclinable; the صِلَة is the sentence أَبُوهُ قَائِمٌ and the عَائِد is the هُ of أَبُوهُ. ^[Bu p.93.]
 - قَامَ الَّذِي ضَرَبْتُ: the عَائِد, an object, is dropped from the wording; it is ضَرَبْتُهُ. ^[Bu p.94.]
@@ -82,3 +84,4 @@ It is declinable, except when the beginning of its صِلَة is dropped; then i
 - HN p.60-62 (matn: أسماء الإشارة، الموصول)
 - Bu p.93-98 (dars 25: matn p.93-94, الخلاصة p.95, الأسئلة p.96, التمارين p.96-98)
 - Ḥ p.79-81
+- Naw p.195-200

@@ -111,6 +111,26 @@
   },
   {
    "type": "mcq",
+   "q": "In «يَنْظُرُونَ مِنْ طَرْفٍ خَفِيٍّ», Nawādir gives مِنْ which sense?",
+   "choices": [
+    "The starting point",
+    "The sense of بِ (with)",
+    "The partitive",
+    "Redundant"
+   ],
+   "answer": 1,
+   "explanation": "Among the further senses of مِنْ, Nawādir lists the sense of بِ: «يَنْظُرُونَ بِطَرْفٍ خَفِيٍّ».",
+   "ref": "Naw p.308"
+  },
+  {
+   "type": "short",
+   "q": "How do the matn and Nawādir explain «قَدْ كَانَ مِنْ مَطَرٍ», which the Kufans cite for a redundant مِنْ in a positive sentence?",
+   "model_answer": "They explain it away: مِنْ is partitive («some rain»), or explaining, or the sentence is the answer to a question such as «هَلْ كَانَ مِنْ مَطَرٍ؟».",
+   "explanation": "The matn says it «has to be explained away»; Nawādir gives these readings.",
+   "ref": "Naw p.307-308; HN p.104"
+  },
+  {
+   "type": "mcq",
    "q": "Review (lesson 19): in «مَرَرْتُ بِزَيْدٍ» the preposition and the noun in jarr are together called what?",
    "choices": [
     "مُضَاف وَمُضَاف إِلَيْهِ",

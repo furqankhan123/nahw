@@ -31,7 +31,11 @@
 6. لَدَى and لَدُنْ mean عِنْدَ (المَالُ لَدَيْكَ), but عِنْدَ does not require the thing to be present, while لَدَى and لَدُنْ do. The matn also lists other forms of لَدُنْ.
 7. قَطُّ is used for the past after a negation (مَا رَأَيْتُهُ قَطُّ), and عَوْضُ for the future after a negation (لَا أَضْرِبُهُ عَوْضُ).
 
-**Fixing on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be fixed on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The matn says «may», so fixing the ending is allowed rather than required.
+**Why they are indeclinable.** Naw gives a reason for each. أَيْنَ and أَنَّى include the sense of both the particle of question and the particle of condition, and so does مَتَى; كَيْفَ and أَيَّانَ include the sense of the particle of question, and all question particles are indeclinable.^[Naw p.214-216.] قَطُّ resembles particles in form, and since particles are indeclinable it is too; the form with tashdīd is carried over from it.^[Naw p.217.] عَوْضُ, like the غَايَات, has a dropped second term of annexation that is meant in mind, and a word that needs such a term resembles a particle.^[Naw p.217.] For لَدَى and لَدُنْ, Naw lists seven forms in all.^[Naw p.216.]
+
+**Fixing on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be fixed on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The matn says «may», so fixing the ending is allowed rather than required. Naw's example is ﴿هَذَا يَوْمُ يَنْفَعُ الصَّادِقِينَ صِدْقُهُمْ﴾, where يَوْمُ may be fixed on fatḥ because it is annexed to a sentence. In يَوْمَئِذٍ and حِينَئِذٍ the second term is إِذْ, annexed to a sentence that has been dropped and replaced by tanwīn; the full forms were يَوْمَ إِذْ كَانَ كَذَا and حِينَ إِذْ كَانَ كَذَا.^[Naw p.217-218.]
+
+**أَمْسِ.** In the Ḥijāzī speech أَمْسِ is indeclinable on kasrah and definite, in the sense of "the day before"; some others treat it as declinable. By agreement it is declinable when it is annexed (مَضَى أَمْسُنَا), when الـ enters it (مَضَى الأَمْسُ المُبَارَكُ), or when it becomes indefinite (كُلُّ غَدٍ صَارَ أَمْسًا).^[Naw p.217-218.]
 
 **The khulāṣah.** The book's khulāṣah here is only a list, numbered 5 to 12 to continue the four of the last lesson: أَيْنَ وَأَنَّى، مَتَى، كَيْفَ، أَيَّانَ، مُذْ وَمُنْذُ، لَدَى وَلَدُنْ، قَطُّ، عَوْضُ. It gives no definition.^[Bu p.109.]
 ## Worked examples
@@ -78,3 +82,4 @@ What is the difference between لَدَى, لَدُنْ and عِنْدَ? ^[Bu p
 - HN p.67-69 (matn: بقية الظروف المبنية)
 - Bu p.108-111 (dars 29: matn p.108-109, الخلاصة p.109, الأسئلة p.109-110, التمارين p.110-111)
 - Ḥ p.87-90
+- Naw p.214-218

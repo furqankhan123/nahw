@@ -130,6 +130,57 @@
    "answer": 1,
    "explanation": "The book says: المُبْهَمَات، أَعْنِي أَسْمَاءَ الإِشَارَاتِ وَالمَوْصُولَاتِ.",
    "ref": "HN p.69; Bu p.112; lesson 25 (Bu p.93-98)"
+  },
+  {
+   "type": "classify",
+   "q": "From the Naw exercise: sort these nouns taken from its sentences into definite and indefinite.",
+   "categories": [
+    "Definite (المَعْرِفَة)",
+    "Indefinite (النَّكِرَة)"
+   ],
+   "items": [
+    {
+     "text": "المُدَرِّسُ",
+     "category": 0
+    },
+    {
+     "text": "مُحَمَّدٌ",
+     "category": 0
+    },
+    {
+     "text": "نَحْنُ",
+     "category": 0
+    },
+    {
+     "text": "وَالِدِي",
+     "category": 0
+    },
+    {
+     "text": "تِلْمِيذًا",
+     "category": 1
+    },
+    {
+     "text": "وَرَقَةً",
+     "category": 1
+    },
+    {
+     "text": "مَنْزِلٌ",
+     "category": 1
+    },
+    {
+     "text": "رَجُلٌ",
+     "category": 1
+    }
+   ],
+   "explanation": "المُدَرِّسُ carries الـ; مُحَمَّدٌ is a proper name; نَحْنُ is a pronoun; وَالِدِي is annexed to a pronoun. The others are set for no particular thing.",
+   "ref": "Naw p.262 (التمارين 1)"
+  },
+  {
+   "type": "truefalse",
+   "q": "In «عِنْدِي رَجُلٌ وَاحِدٌ» the word وَاحِد is needed to show that the quantity is one.",
+   "answer": false,
+   "explanation": "The singular noun رَجُل already shows one, and the dual shows two. The number is normally not used and is added only for emphasis.",
+   "ref": "Naw p.223"
   }
  ]
 }

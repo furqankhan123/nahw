@@ -130,6 +130,26 @@
    "answer": 0,
    "explanation": "The hā of alert that may be put before a demonstrative; the matn of lesson 50 lists هَا among the particles of alert.",
    "ref": "Review: lesson 25; Bu p.191"
+  },
+  {
+   "type": "short",
+   "q": "How many particles of affirmation are there, what are they, and which one goes with an oath? (adapted from Naw question 18)",
+   "model_answer": "Six: نَعَمْ، بَلَى، إِيْ، أَجَلْ، جَيْرِ، إِنَّ. إِيْ goes with an oath: «هَلْ كَانَ كَذَا؟» «إِي وَاللهِ». نَعَمْ confirms a statement positive or negative; بَلَى affirms what was negated; أَجَلْ، جَيْرِ، إِنَّ credit a report.",
+   "explanation": "The six and their uses are given in the matn and in the Naw tawḍīḥ.",
+   "ref": "Naw p.337-338; Bu p.192"
+  },
+  {
+   "type": "mcq",
+   "q": "Besides the near, the far and the middle one, for what else does Naw say يَا is used?",
+   "choices": [
+    "Calling for help and lament",
+    "Affirming a negation",
+    "Alerting the addressee",
+    "Making an oath"
+   ],
+   "answer": 0,
+   "explanation": "Naw: يَا is used for the near, the far and the middle one, and also for الاسْتِغَاثَة (calling for help) and النُّدْبَة (lament).",
+   "ref": "Naw p.336"
   }
  ]
 }

@@ -106,6 +106,19 @@
    "answer": true,
    "explanation": "The matn of lesson 17: the noun after غَيْر، سِوَى، سَوَاء is in jarr.",
    "ref": "Bu p.62 (lesson 17)"
+  },
+  {
+   "type": "mcq",
+   "q": "In أَكْرَمْتُ الفَتَاتَيْنِ كِلْتَيْهِمَا, which word is confirmed and with which word?",
+   "choices": [
+    "الفَتَاتَيْنِ is confirmed by كِلْتَيْهِمَا",
+    "كِلْتَيْهِمَا is confirmed by الفَتَاتَيْنِ",
+    "أَكْرَمْتُ is confirmed by كِلْتَيْهِمَا",
+    "Nothing is confirmed; كِلْتَيْهِمَا is the object"
+   ],
+   "answer": 0,
+   "explanation": "كِلْتَا is the set word for the dual feminine and follows the dual it confirms (here in naṣb, so with the yāʾ), annexed to a pronoun.",
+   "ref": "Naw p.183 (exercise on confirmation, item 3); Naw p.174"
   }
  ]
 }

@@ -108,6 +108,44 @@
    "ref": "Bu p.49; Bu p.51 (exercise 3)"
   },
   {
+   "type": "classify",
+   "q": "Naw tamrin: how is the vocative treated in each sentence?",
+   "categories": [
+    "Fixed on the sign of rafʿ (single definite)",
+    "In naṣb",
+    "In jarr (call for help)"
+   ],
+   "items": [
+    {
+     "text": "يَا سَعِيدُ، أَكْرِمْ أَبَوَيْكَ",
+     "category": 0
+    },
+    {
+     "text": "أَيْ صَاحِبَ العِلْمِ، اعْمَلْ بِمَا تَعْلَمُ",
+     "category": 1
+    },
+    {
+     "text": "يَا لَلْكِرَامِ لِلفُقَرَاءِ",
+     "category": 2
+    }
+   ],
+   "explanation": "سَعِيد is a single definite noun. صَاحِبَ is annexed to العِلْمِ, so it is in naṣb. In the call for help the noun takes the lām, which governs jarr and wins over the particle of calling.",
+   "ref": "Naw p.159 (tamrin 3); Naw p.119"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw: why is the lām of calling for help given fatḥah and not kasrah in يَا لَزَيْدٍ لِلمَظْلُومِ?",
+   "choices": [
+    "So that it is not confused with the lām of jarr entering on the one helped",
+    "Because the vocative is in naṣb",
+    "Because it is always fatḥah in the Arabic language",
+    "Because the particle يَا is dropped"
+   ],
+   "answer": 0,
+   "explanation": "Naw explains that a kasrah would be confused with the lām of jarr that enters لِلمَظْلُومِ.",
+   "ref": "Naw p.119"
+  },
+  {
    "type": "truefalse",
    "q": "Review (lesson 12): the vocative is the fourth place where the direct object's verb is necessarily dropped.",
    "answer": true,

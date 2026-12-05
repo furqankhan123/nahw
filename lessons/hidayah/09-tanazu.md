@@ -26,17 +26,17 @@
 وَأَمَّا إِنْ أَعْمَلْتَ الفِعْلَ الأَوَّلَ عَلَى مَذْهَبِ الكُوفِيِّينَ، فَانْظُرْ: إِنْ كَانَ الفِعْلُ الثَّانِي يَقْتَضِي الفَاعِلَ أَضْمَرْتَ الفَاعِلَ فِي الفِعْلِ الثَّانِي، كَمَا تَقُولُ فِي المُتَوَافِقَيْنِ: «ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ، وَضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ، وَضَرَبَنِي وَأَكْرَمُونِي الزَّيْدُونَ». وَفِي المُتَخَالِفَيْنِ: «ضَرَبْتُ وَأَكْرَمَنِي زَيْدًا، وَضَرَبْتُ وَأَكْرَمَانِي الزَّيْدَيْنِ، وَضَرَبْتُ وَأَكْرَمُونِي الزَّيْدِينَ». وَإِنْ كَانَ الفِعْلُ الثَّانِي يَقْتَضِي المَفْعُولَ وَلَمْ يَكُنِ الفِعْلَانِ مِنْ أَفْعَالِ القُلُوبِ جَازَ فِيهِ الوَجْهَانِ: حَذْفُ المَفْعُولِ وَالإِضْمَارُ، وَالثَّانِي هُوَ المُخْتَارُ لِيَكُونَ المَلْفُوظُ مُطَابِقًا لِلمُرَادِ. ^[Bu p.32-35. The book then gives forms for the deletion and the pronoun, and explains the verbs of the heart (Bu p.34-35). The forms are quoted as printed in the scan, read from the page images; the vowelling is added. A few printed forms look irregular (for example the Kufan forms of the mismatched pair, where the noun after the second verb is shown in naṣb) and have not been corrected.]
 
 ## Explanation
-**What the conflict is.** Two verbs stand side by side, and one overt noun comes after both. Each verb wants to govern that noun, so they "conflict" over it. The book limits the topic to two verbs; the ḥāshiyah below says why.
+**What the conflict is.** Two verbs stand side by side, and one overt noun comes after both. Each verb wants to govern that noun, so they "conflict" over it. The book limits the topic to two verbs; the ḥāshiyah below says why. Naw raises three small objections and answers them. The conflict can also arise between two verb-like words (an active participle, say), but the verb is the original worker and the verb-like word only its offshoot, so naming the verb covers both. The conflict is over an overt noun, not a pronoun: an attached pronoun already belongs to the verb it is attached to. And «conflict» is not meant literally: neither verb is alive, it only means that each asks to govern the same overt noun.^[Naw p.73.]
 
 **The four forms.** In the first, both verbs want the noun as fāʿil (agent): ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. In the second, both want it as object: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. In the third, the first verb wants an agent and the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. The fourth is the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. The first two are the مُتَوَافِقَان (the two verbs ask for the same role); the last two are the مُتَخَالِفَان.
 
-**Either verb may work.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may work, because letting the second work would force either deleting the first verb's agent or placing a pronoun before its noun, and both are forbidden.
+**Either verb may work.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may work, because letting the second work would force either deleting the first verb's agent or placing a pronoun before its noun, and both are forbidden. Naw puts it more sharply: deleting the agent removes the essential part of the sentence, and an implicit pronoun would come before the noun it refers to.^[Naw p.75.]
 
 **What is preferred.** Beyond what is permitted, the Basrans prefer the second verb, out of regard for nearness and adjacency; the Kufans prefer the first, out of regard for precedence and entitlement. The book then says what follows from each choice.
 
 *If the second verb works (the Basran view):* look at the first verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). If it needs an object, you delete the object from it (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both verbs are verbs of the heart.
 
-*If the first verb works (the Kufan view):* look at the second verb. If it needs an agent, you put a pronoun agent in it. If it needs an object, you may either delete the object or use a pronoun; the book says the pronoun is the one chosen, so that what is said matches what is meant.
+*If the first verb works (the Kufan view):* look at the second verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ), because naming the agent again would repeat it and deleting it is forbidden.^[Naw p.81; the heading printed above this section on that page says «Basran», but the section itself is the Kufan view, as the page text and the next section show.] If it needs an object, you may either delete the object or use a pronoun; the book says the pronoun is the one chosen, so that what is said matches what is meant.
 
 **Verbs of the heart.** When both verbs are verbs of the heart, the object must be shown with the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا. The reason is that the object of a verb of the heart may be neither deleted nor replaced by a pronoun placed before its noun.^[Bu p.34-35.]
 
@@ -45,6 +45,7 @@
 - ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا (the second form): زَيْدًا is the object; on the Basran view of the second verb, the first verb's object is deleted. ^[Bu p.32; iʿrāb not given in the book.]
 - ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا (the third form): the first verb takes an agent, the second an object; زَيْدًا is the object of the second verb. ^[Bu p.32; iʿrāb not given in the book.]
 - ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ (the fourth form): the first verb takes an object, the second an agent; زَيْدٌ is the agent of the second. ^[Bu p.32; iʿrāb not given in the book.]
+- ضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ (Kufan treatment of the first form): the first verb governs, so الزَّيْدَانِ is the agent of ضَرَبَنِي and the dual pronoun ـانِ in أَكْرَمَانِي is the agent of the second verb. ^[Naw p.81.]
 - فَتَحْتُ وَتَلَوْتُ القُرْآنَ الكَرِيمَ: both verbs want القُرْآنَ as object, so this is the second form. ^[Bu p.36, exercise 3(أ); iʿrāb not given in the book.]
 - أَكْرَمْتُ وَضَرَبَنِي زَاهِدٌ: the first wants an object and the second an agent, so this is the fourth form. ^[Bu p.36, exercise 3(ب); iʿrāb not given in the book.]
 - أَطْعَمَنِي وَسَقَانِي زَيْدٌ: the disputed noun is زَيْدٌ, wanted as agent by both verbs (the first form). ^[Bu p.36, exercise 1(د); iʿrāb not given in the book.]
@@ -82,3 +83,4 @@ The Basrans prefer the second verb, for nearness and adjacency; the Kufans the f
 - HN p.25-30 (matn: فصل تنازع الفعلين)
 - Bu p.32-36 (dars 9: matn p.32-35, الخلاصة p.35, الأسئلة والتمارين p.36; p.33-35 read from the page images)
 - Ḥ p.34-40
+- Naw p.73-85

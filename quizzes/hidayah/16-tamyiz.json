@@ -113,6 +113,48 @@
    "ref": "Bu p.59; Bu p.60 (exercise 6)"
   },
   {
+   "type": "classify",
+   "q": "Naw (question 10): classify the تَمْيِيز by what it removes ambiguity from.",
+   "categories": [
+    "A measure (number, capacity, weight, area, comparison)",
+    "A non-measure",
+    "The relation of a sentence"
+   ],
+   "items": [
+    {
+     "text": "عِنْدِي جَرِيبَانِ قُطْنًا",
+     "category": 0
+    },
+    {
+     "text": "هَذَا سِوَارٌ ذَهَبًا",
+     "category": 1
+    },
+    {
+     "text": "طَابَ زَيْدٌ أَبًا",
+     "category": 2
+    },
+    {
+     "text": "عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا",
+     "category": 0
+    }
+   ],
+   "explanation": "جَرِيبَانِ measures area and مِثْلُهَا is a standard of comparison, both measures. سِوَار is a thing whose material is unclear. In طَابَ زَيْدٌ أَبًا the ambiguity is in the relation between the verb and its agent.",
+   "ref": "Naw p.158 (question 10); Naw p.133-134"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw: which of these makes a noun complete (تَامّ) so that it takes a تَمْيِيز?",
+   "choices": [
+    "The nūn of the dual, as in قَفِيزَانِ بُرًّا",
+    "The definite article الـ",
+    "A preposition entering it",
+    "The حَال entering it"
+   ],
+   "answer": 0,
+   "explanation": "Naw gives five: pronounced tanwīn, implied tanwīn, the nūn of the dual, the nūn of the plural, and annexation; the complete noun is one that can no longer be annexed.",
+   "ref": "Naw p.133"
+  },
+  {
    "type": "truefalse",
    "q": "Review (lesson 15): the ḥāl is always indefinite.",
    "answer": true,

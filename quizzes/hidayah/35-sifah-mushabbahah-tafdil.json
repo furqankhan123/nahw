@@ -10,11 +10,26 @@
     "Comparative"
    ],
    "items": [
-    {"text": "أَشَدُّ (هَذَا أَشَدُّ بَيَاضًا)", "category": 1},
-    {"text": "شُجَاعٌ (الحَارِسُ شُجَاعٌ)", "category": 0},
-    {"text": "أَحْسَنُ (سَعِيدٌ أَحْسَنُ أَخْلَاقًا)", "category": 1},
-    {"text": "شَرِيفٌ (أَبُوكَ رَجُلٌ شَرِيفٌ)", "category": 0},
-    {"text": "عَسِيرٌ (وَعَلَيْنَا صَعْبٌ عَسِيرٌ)", "category": 0}
+    {
+     "text": "أَشَدُّ (هَذَا أَشَدُّ بَيَاضًا)",
+     "category": 1
+    },
+    {
+     "text": "شُجَاعٌ (الحَارِسُ شُجَاعٌ)",
+     "category": 0
+    },
+    {
+     "text": "أَحْسَنُ (سَعِيدٌ أَحْسَنُ أَخْلَاقًا)",
+     "category": 1
+    },
+    {
+     "text": "شَرِيفٌ (أَبُوكَ رَجُلٌ شَرِيفٌ)",
+     "category": 0
+    },
+    {
+     "text": "عَسِيرٌ (وَعَلَيْنَا صَعْبٌ عَسِيرٌ)",
+     "category": 0
+    }
    ],
    "explanation": "The adjective-like noun is known by hearing (شُجَاع، شَرِيف are in the book's list); the comparative is on أَفْعَل. The book does not give this classification.",
    "ref": "HN p.80-82; Bu p.130-131; Bu p.133 (التمارين 1)"
@@ -111,6 +126,48 @@
    "answer": false,
    "explanation": "Its pattern is different from the active and passive participles and is known by hearing (حَسَن، صَعْب، شُجَاع).",
    "ref": "HN p.80; Bu p.130; Bu p.127 (lesson 34)"
+  },
+  {
+   "type": "classify",
+   "q": "Naw exercise: in which way is each comparative used?",
+   "categories": [
+    "Annexed",
+    "With الـ",
+    "With مِنْ"
+   ],
+   "items": [
+    {
+     "text": "أَفْضَلُ إِمَامٍ",
+     "category": 0
+    },
+    {
+     "text": "أَخْلَصُ المُعَلِّمَاتِ",
+     "category": 0
+    },
+    {
+     "text": "الأَفْضَلَانِ",
+     "category": 1
+    },
+    {
+     "text": "أَفْتَكُ مِنَ الوُحُوشِ",
+     "category": 2
+    }
+   ],
+   "explanation": "أَفْضَلُ إِمَامٍ and أَخْلَصُ المُعَلِّمَاتِ are annexed to the noun that follows; الأَفْضَلَانِ carries الـ; أَفْتَكُ is followed by مِنْ.",
+   "ref": "Naw p.262 (التمارين 6); Naw p.258"
+  },
+  {
+   "type": "mcq",
+   "q": "Why is the comparative not formed from a verb of colour or defect?",
+   "choices": [
+    "Such verbs are all intransitive",
+    "The adjective-like noun of these verbs already comes on أَفْعَل, so the two would be confused",
+    "Such verbs have more than three letters",
+    "Such verbs have no verbal noun"
+   ],
+   "answer": 1,
+   "explanation": "The adjective-like noun of colour and defect verbs comes on أَفْعَل (أَسْوَد), so a comparative on the same pattern would be confused with it.",
+   "ref": "Naw p.256"
   }
  ]
 }

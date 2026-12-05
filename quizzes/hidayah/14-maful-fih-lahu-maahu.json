@@ -121,6 +121,30 @@
    "ref": "Bu p.53; Bu p.54 (exercise 1)"
   },
   {
+   "type": "classify",
+   "q": "Naw tamrin: classify the underlined noun (time or place; unbounded or limited).",
+   "categories": [
+    "Unbounded time or place",
+    "Limited time or place"
+   ],
+   "items": [
+    {
+     "text": "اليَوْمَ in سِرْتُ اليَوْمَ مِيلًا",
+     "category": 1
+    },
+    {
+     "text": "هَذَا الشَّهْرَ in صُمْتُ هَذَا الشَّهْرَ",
+     "category": 1
+    },
+    {
+     "text": "قُرْبَ in جَلَسْتُ قُرْبَ مَجْلِسِكَ",
+     "category": 0
+    }
+   ],
+   "explanation": "يَوْم and شَهْر have fixed limits. قُرْب has no fixed limit, like خَلْف and أَمَام, so it is an unbounded place in naṣb with an implied «فِي».",
+   "ref": "Naw p.159 (tamrin 4); Naw p.123"
+  },
+  {
    "type": "mcq",
    "q": "Review (lesson 13): which vocative is fixed on ḍammah?",
    "choices": [

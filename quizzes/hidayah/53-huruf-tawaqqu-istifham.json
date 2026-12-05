@@ -138,6 +138,13 @@
    "answer": true,
    "explanation": "The matn of lesson 52: «وَلَهَا صَدْرُ الكَلَامِ»; the urging particles هَلَّا، أَلَّا، لَوْلَا، لَوْمَا take the first place in the sentence.",
    "ref": "Review: lesson 52; Bu p.198; Bu p.201"
+  },
+  {
+   "type": "short",
+   "q": "What is the other name of the particle of expectation, and what are its meanings? Give an example for each. (adapted from Naw question 22)",
+   "model_answer": "The particle of bringing near (حَرْف التَّقْرِيب). With a past verb: bringing near (قَدْ رَكِبَ الأَمِيرُ) and emphasis as an answer (قَدْ قَامَ زَيْدٌ). With a present verb: fewness (إِنَّ الكَذُوبَ قَدْ يَصْدُقُ) and certainty (﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾).",
+   "explanation": "Naw p.344-345 gives the name and the four meanings.",
+   "ref": "Naw p.344-345"
   }
  ]
 }

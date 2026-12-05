@@ -38,9 +38,11 @@
 3. *Inclusion.* Its meaning is something that belongs to the first word: سُلِبَ زَيْدٌ ثَوْبُهُ، أَعْجَبَنِي عَمْرٌو عِلْمُهُ.
 4. *Substitution of error.* It is what is mentioned after an error: جَاءَنِي زَيْدٌ جَعْفَرٌ، رَأَيْتُ رَجُلًا حِمَارًا.
 
-**An indefinite for a definite.** When an indefinite noun is a substitute for a definite one, it must be described, as in بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ. The reverse does not require this, and neither does a substitute between two of the same kind. The khulāṣah puts it as a condition: the indefinite noun must be described.^[Bu p.85-86.]
+**An indefinite for a definite.** When an indefinite noun is a substitute for a definite one, it must be described, as in بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ. The reverse does not require this, and neither does a substitute between two of the same kind. Naw sets out the four possible pairings and notes that the matn names only the third: both definite (جَاءَنِي زَيْدٌ أَخُوكَ), both indefinite (جَاءَنِي رَجُلٌ أَخٌ لَكَ), an indefinite noun for a definite one (needs the description), and a definite noun for an indefinite one (جَاءَنِي رَجُلٌ أَخُوكَ). The reason for the description is that the substitute is the word meant, and a bare indefinite would leave the meaning unclear; the description narrows it and brings it near the definite (كَاذِبَةٍ in the verse).^[Naw p.178-179.] The khulāṣah puts it as a condition: the indefinite noun must be described.^[Bu p.85-86.]
 
 **The explicative apposition.** The fifth appositive, عَطْف البَيَان, is an appositive that is not an adjective and makes the word it follows clear. It is the better known of the two names of one thing: قَامَ أَبُو حَفْصٍ عُمَرُ (أَبُو حَفْصٍ is the nickname of ʿUmar), قَامَ عَبْدُ اللَّهِ ابْنُ عُمَرَ. The matn adds that it is not confused in wording with a substitute in a verse such as أَنَا ابْنُ التَّارِكِ البَكْرِيِّ بِشْرٍ.^[Bu p.85-86.]
+
+**A difference in wording.** Naw adds that some grammarians count only four appositives, treating the explicative apposition as a substitute, but there is a difference in wording as well as in meaning. In أَنَا الضَّارِبُ الرَّجُلِ زَيْدٍ the word زَيْدٍ must be an explicative apposition and cannot be a substitute: a substitute stands as if the governing word were repeated (أَنَا الضَّارِبُ زَيْدٍ), and that is not allowed here, because an adjective with the article is annexed only to a noun with the article. In the verse, بِشْرٍ is likewise an explicative apposition of البَكْرِيِّ, since a substitute would make it «التَّارِكُ بِشْرٍ».^[Naw p.180.]
 
 **How to tell them apart.** In the substitute, the substitute is the one meant; in the explicative apposition the word it follows is the one meant and the second only explains it. Both take the case of the word it follows.^[Ḥ p.74, note 5.]
 
@@ -50,6 +52,8 @@
 - أَعْجَبَنِي عَمْرٌو عِلْمُهُ: عِلْمُهُ is a substitute of inclusion, in rafʿ.^[Bu p.85.]
 - رَأَيْتُ رَجُلًا حِمَارًا: حِمَارًا is a substitute of error, in naṣb.^[Bu p.85.]
 - قَامَ أَبُو حَفْصٍ عُمَرُ: عُمَرُ is an explicative apposition on أَبُو حَفْصٍ, in rafʿ.^[Bu p.85.]
+- جَاءَنِي رَجُلٌ أَخُوكَ: رَجُلٌ is the agent in rafʿ and indefinite; أَخُوكَ is a substitute in rafʿ and definite, so no description is needed.^[Naw p.179.]
+- أَكَلْتُ الرَّغِيفَ ثُلُثَهُ: ثُلُثَهُ is a substitute of a part for the whole, in naṣb, with the pronoun هُ.^[Naw p.183, exercise 4; the book gives no iʿrāb, derived by the rules above.]
 - سَافَرَ خَالِدٌ أَخُوكَ: أَخُوكَ is a substitute (of the whole) in rafʿ, or an explicative apposition; the sentence alone does not decide.^[Bu p.87, exercise 1(د); iʿrāb not given in the book.]
 - أَعْجَبَنِي أَبُوكَ عِلْمُهُ: عِلْمُهُ is a substitute of inclusion, in rafʿ.^[Bu p.87, exercise 1(هـ); iʿrāb not given in the book.]
 - كَسَرْتُ القِنِّينَةَ رَأْسَهَا: رَأْسَهَا is a substitute of a part for the whole, in naṣb.^[Bu p.87, exercise 1(أ); iʿrāb not given in the book.]
@@ -85,4 +89,5 @@ Yes, on condition that the indefinite noun is described: بِالنَّاصِي�
 ## Sources
 - HN p.56-57 (matn: البدل, عطف البيان)
 - Bu p.85-87 (dars 23: matn p.85-86, الخلاصة p.86, الأسئلة p.86, التمارين p.87)
+- Naw p.177-181
 - Ḥ p.73-75

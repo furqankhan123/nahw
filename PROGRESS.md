@@ -18,3 +18,20 @@ Single source of truth for lessons 04-57. Tick a box the moment the step is save
 | C12 | 48-52 | harf II | [x] | [x] | [x] | [x] |
 | C13 | 53-57 | harf III (check misnumbered Bu p207-210) | [x] | [x] | [x] | [x] |
 | C14 | - | wrap-up: glossary conflicts, full browser pass, README roadmap | [x] | [x] | [x] | [x] |
+
+## Nawādir pass
+
+Enrich each lesson's Explanation from Nawādir al-Naḥw (Naw; see `sources/digests/nawadir/map.md`) and add 1-2 quiz items from its asʾilah/tamārīn. Digests: `sources/digests/nawadir/dars-NN.md`.
+
+| Chunk | Durus | digest | lessons | validated | committed |
+|---|---|---|---|---|---|
+| N01 | 01-07 | [x] | [x] | [x] | [x] |
+| N02 | 08-11 | [x] | [x] | [x] | [x] |
+| N03 | 12-18 | [x] | [x] | [x] | [x] |
+| N04 | 19-23 | [x] | [x] | [x] | [x] |
+| N05 | 24-29 | [x] | [x] | [x] | [x] |
+| N06 | 30-35 | [x] | [x] | [x] | [x] |
+| N07 | 36-42 | [x] | [x] | [x] | [x] |
+| N08 | 43-49 | [x] | [x] | [x] | [x] |
+| N09 | 50-57 | [x] | [x] | [x] | [x] |
+| N10 | - | wrap-up: word counts, glossary conflicts, browser pass | [x] | [x] | [x] | [x] |

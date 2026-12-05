@@ -27,11 +27,11 @@
 ## Explanation
 **What it is.** The second appositive is joined to the noun before it by a particle. As the matn puts it, what is credited to the first word is credited to the one that follows, and both are meant by that crediting. In قَامَ زَيْدٌ وَعَمْرٌو, both Zayd and ʿAmr stand. The condition is that one of the conjunctions comes between them. The khulāṣah says the same more briefly and adds the other name, عَطْف النَّسَق.^[Matn, Bu p.77; khulāṣah, Bu p.78.]
 
-**What it takes.** The coordinated noun has the same ruling as the one it is joined to: if the first is an adjective, a predicate, a state or a relative clause, the second is the same. The test given is that where the coordinated noun could stand in the place of the first, the coordination is allowed; where it could not, it is not.
+**What it takes.** The coordinated noun has the same ruling as the one it is joined to: if the first is an adjective, a predicate, a state or a relative clause, the second is the same: in جَاءَنِي زَيْدٌ العَالِمُ وَالعَاقِلُ both are adjectives of زَيْدٌ, and in زَيْدٌ عَالِمٌ وَشَاعِرٌ both are predicates, the first and the second.^[Naw p.169.] The test given is that where the coordinated noun could stand in the place of the first, the coordination is allowed; where it could not, it is not.
 
 **Joining to a pronoun.** There are two rules.
-1. When a noun is joined to an attached pronoun in rafʿ, the pronoun must first be confirmed by an independent pronoun: ضَرَبْتُ أَنَا وَزَيْدٌ. No independent pronoun is needed if something separates the two: ضَرَبْتُ اليَوْمَ وَزَيْدٌ.
-2. When a noun is joined to a pronoun in jarr, the preposition must be repeated: مَرَرْتُ بِكَ وَبِزَيْدٍ.
+1. When a noun is joined to an attached pronoun in rafʿ, the pronoun must first be confirmed by an independent pronoun: ضَرَبْتُ أَنَا وَزَيْدٌ. No independent pronoun is needed if something separates the two: ضَرَبْتُ اليَوْمَ وَزَيْدٌ.^[Naw p.168.] The rule holds for a implicit pronoun too: in اسْكُنْ أَنْتَ وَزَوْجُكَ الجَنَّةَ the implicit pronoun in اسْكُنْ is confirmed by أَنْتَ before the noun is joined to it.^[Naw p.168.] Naw's reason is that the attached pronoun is joined so strongly to the verb that it becomes a part of it, and a part is not independent, while the coordinated noun is independent; joining an independent word to a non-independent one is not allowed, and the independent pronoun or the separating word makes up for it. The separating word stands in the place of the confirmation.^[Naw p.168.]
+2. When a noun is joined to a pronoun in jarr, the preposition must be repeated: مَرَرْتُ بِكَ وَبِزَيْدٍ. The attached pronoun in jarr is likewise so close to the preposition that it is like a part of one word, so the preposition is repeated for the coordinated noun.^[Naw p.168-169.]
 
 **Two different governing words.** The matn allows joining to the two governed words of two different governing words when the first is in jarr and placed before the one in rafʿ, and the joined pair is the same: فِي الدَّارِ زَيْدٌ وَالحُجْرَةِ عَمْرٌو. It names two other views: Farrāʾ allows it with no condition, and Sībawayh does not allow it at all.
 
@@ -43,6 +43,8 @@
 - ضَرَبْتُ اليَوْمَ وَزَيْدٌ: اليَوْمَ separates them, so no independent pronoun is needed.^[Bu p.77.]
 - مَرَرْتُ بِكَ وَبِزَيْدٍ: the preposition is repeated before the coordinated noun, which is in jarr.^[Bu p.77.]
 - فِي الدَّارِ زَيْدٌ وَالحُجْرَةِ عَمْرٌو: الحُجْرَةِ is joined to الدَّارِ in jarr, and عَمْرٌو to زَيْدٌ in rafʿ.^[Bu p.77.]
+- اسْكُنْ أَنْتَ وَزَوْجُكَ الجَنَّةَ: the implicit pronoun in اسْكُنْ is confirmed by the independent أَنْتَ, then زَوْجُكَ is joined to it in rafʿ.^[Naw p.168.]
+- زَيْدٌ عَالِمٌ وَشَاعِرٌ: عَالِمٌ is the first predicate of زَيْدٌ in rafʿ; شَاعِرٌ is joined to it by وَ and is a second predicate in rafʿ.^[Naw p.169.]
 - خُذْ هَذَا لَكَ وَلِأَبِيكَ: the coordinated noun is أَبِيكَ with its preposition repeated, joined to the pronoun كَ in jarr.^[Bu p.79, exercise 4(أ); iʿrāb not given in the book.]
 - خَرَجْتُ أَنَا وَسَعِيدٌ مِنَ الدَّارِ: سَعِيدٌ is joined to the confirmed pronoun in rafʿ.^[Bu p.79, exercise 4(ب); iʿrāb not given in the book.]
 - الشِّتَاءُ بَارِدٌ، وَالصَّيْفُ حَارٌّ: the second sentence is joined to the first by وَ.^[Bu p.80, exercise 4(هـ); iʿrāb not given in the book.]
@@ -78,4 +80,5 @@ The coordinated noun has the ruling of the noun it is joined to: عَمْرٌو 
 ## Sources
 - HN p.52-54 (matn: العطف بالحرف; the syllabus row 52-53 is one page short, see the hashiya digest)
 - Bu p.77-80 (dars 21: matn p.77-78, الخلاصة p.78, الأسئلة p.78-79, التمارين p.79-80)
+- Naw p.167-171
 - Ḥ p.69-70

@@ -100,6 +100,26 @@
   },
   {
    "type": "mcq",
+   "q": "Naw (question 14): why is لَا repeated in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو?",
+   "choices": [
+    "So that the answer matches the question «أَزَيْدٌ فِي الدَّارِ أَمْ عَمْرٌو؟»",
+    "Because a definite noun needs two negations",
+    "Because the khabar is dropped",
+    "Because لَا here is like لَيْسَ"
+   ],
+   "answer": 0,
+   "explanation": "Naw gives this reason for the repetition when the noun after لَا is definite or separated from it; the noun is then in rafʿ.",
+   "ref": "Naw p.158 (question 14); Naw p.144"
+  },
+  {
+   "type": "short",
+   "q": "Naw (question 15): state the Hijazi and Tamīmī views on مَا and لَا, and which Naw prefers and why.",
+   "model_answer": "The people of the Hijaz make them work like لَيْسَ (مَا هَذَا بَشَرًا, as the Qurʾān was revealed in their dialect); Banū Tamīm do not make them work, so the noun and khabar stay mubtadaʾ and khabar, citing a verse. Naw prefers the Hijazi view because its proof is the Qurʾān.",
+   "explanation": "The Tamīmī evidence is the verse of Zuhayr al-Tamīmī with حَرَامُ in rafʿ.",
+   "ref": "Naw p.158 (question 15); Naw p.147-148"
+  },
+  {
+   "type": "mcq",
    "q": "Review (lesson 11): after إِنَّ, what happens to the khabar?",
    "choices": [
     "It stays in rafʿ",

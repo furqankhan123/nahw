@@ -144,6 +144,19 @@
    "answer": 0,
    "explanation": "The whole for the whole, a part for the whole, inclusion, and error.",
    "ref": "Bu p.85-86 (lesson 23)"
+  },
+  {
+   "type": "mcq",
+   "q": "In إِنَّكَ أَنْتَ السَّمِيعُ العَلِيمُ (Naw exercise), what is أَنْتَ?",
+   "choices": [
+    "The separating pronoun between the noun of إِنَّ and its khabar",
+    "The pronoun of the fact",
+    "An attached pronoun in rafʿ",
+    "The khabar of إِنَّ"
+   ],
+   "answer": 0,
+   "explanation": "The khabar السَّمِيعُ is definite, so an independent pronoun is put between the two to show that the khabar is not an adjective.",
+   "ref": "Naw p.220 (exercise); Naw p.193-194"
   }
  ]
 }

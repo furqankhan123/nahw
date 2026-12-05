@@ -5,7 +5,12 @@
   {
    "type": "mcq",
    "q": "In إِنَّ زَيْدًا قَائِمٌ, which noun is in rafʿ?",
-   "choices": ["زَيْدًا, the ism of إِنَّ", "قَائِمٌ, the khabar of إِنَّ", "Both", "Neither"],
+   "choices": [
+    "زَيْدًا, the ism of إِنَّ",
+    "قَائِمٌ, the khabar of إِنَّ",
+    "Both",
+    "Neither"
+   ],
    "answer": 1,
    "explanation": "إِنَّ puts the mubtadaʾ in naṣb (اسْم إِنَّ) and keeps the khabar in rafʿ (خَبَر إِنَّ).",
    "ref": "HN p.33; Bu p.41; Bu p.43 (questions 1-2)"
@@ -18,10 +23,22 @@
     "Keeps the subject in rafʿ and puts the khabar in naṣb"
    ],
    "items": [
-    {"text": "إِنَّ", "category": 0},
-    {"text": "لَيْتَ", "category": 0},
-    {"text": "كَانَ", "category": 1},
-    {"text": "أَصْبَحَ", "category": 1}
+    {
+     "text": "إِنَّ",
+     "category": 0
+    },
+    {
+     "text": "لَيْتَ",
+     "category": 0
+    },
+    {
+     "text": "كَانَ",
+     "category": 1
+    },
+    {
+     "text": "أَصْبَحَ",
+     "category": 1
+    }
    ],
    "explanation": "إِنَّ and its sisters enter the nominal sentence and put the subject in naṣb; كَانَ and its sisters keep the subject in rafʿ and put the khabar in naṣb.",
    "ref": "Bu p.41; Bu p.43 (question 1)"
@@ -36,7 +53,12 @@
   {
    "type": "mcq",
    "q": "For which of these may the khabar be placed before the verb itself?",
-   "choices": ["مَا زَالَ", "كَانَ", "مَا بَرِحَ", "مَا انْفَكَّ"],
+   "choices": [
+    "مَا زَالَ",
+    "كَانَ",
+    "مَا بَرِحَ",
+    "مَا انْفَكَّ"
+   ],
    "answer": 1,
    "explanation": "The book allows this from كَانَ to رَاحَ, but not for those beginning with مَا (قَائِمًا مَا زَالَ زَيْدٌ is not said).",
    "ref": "Bu p.42; Bu p.43 (questions 6-7); Ḥ p.45"
@@ -51,7 +73,12 @@
   {
    "type": "mcq",
    "q": "In صَارَ العَجِينُ خُبْزًا, what is العَجِينُ?",
-   "choices": ["The khabar of صَارَ, in naṣb", "The ism of صَارَ, in rafʿ", "The agent of an active verb in naṣb", "The ism of إِنَّ"],
+   "choices": [
+    "The khabar of صَارَ, in naṣb",
+    "The ism of صَارَ, in rafʿ",
+    "The agent of an active verb in naṣb",
+    "The ism of إِنَّ"
+   ],
    "answer": 1,
    "explanation": "صَارَ is one of the sisters of كَانَ: its ism is in rafʿ and its khabar (خُبْزًا) in naṣb. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 1)"
@@ -66,10 +93,35 @@
   {
    "type": "mcq",
    "q": "In وَمَا رَبُّكَ بِظَلَّامٍ لِلْعَبِيدِ, which word is the ism of مَا?",
-   "choices": ["رَبُّكَ", "ظَلَّامٍ", "العَبِيدِ", "بِ"],
+   "choices": [
+    "رَبُّكَ",
+    "ظَلَّامٍ",
+    "العَبِيدِ",
+    "بِ"
+   ],
    "answer": 0,
    "explanation": "مَا works like لَيْسَ, so the noun right after it, رَبُّكَ, is its ism, in rafʿ. The book does not give the iʿrāb.",
    "ref": "Bu p.43 (التمارين 2)"
+  },
+  {
+   "type": "mcq",
+   "q": "In كَأَنَّ المُعَلِّمِينَ آبَاءٌ, which word is the خَبَر of كَأَنَّ?",
+   "choices": [
+    "المُعَلِّمِينَ, in naṣb",
+    "آبَاءٌ, in rafʿ",
+    "كَأَنَّ itself",
+    "المُعَلِّمِينَ, in rafʿ"
+   ],
+   "answer": 1,
+   "explanation": "كَأَنَّ puts the مُبْتَدَأ (المُعَلِّمِينَ) in naṣb as its اسْم and keeps the خَبَر (آبَاءٌ) in rafʿ as its خَبَر.",
+   "ref": "Naw p.105 (exercise: the khabars of inna and its sisters, 2); Naw p.98"
+  },
+  {
+   "type": "short",
+   "q": "Why may the book's «first nine» verbs of كَانَ put their خَبَر before the verb, but not مَا زَالَ? (give the reason Naw gives)",
+   "model_answer": "The verbs beginning with مَا (مَا زَالَ، مَا بَرِحَ، مَا فَتِئَ، مَا انْفَكَّ، مَا دَامَ) cannot have the خَبَر placed before them, because this مَا, whether negating or meaning «as long as», must stand at the head of the sentence; so قَائِمًا مَا زَالَ زَيْدٌ is not said, while قَائِمًا كَانَ زَيْدٌ is.",
+   "explanation": "Naw counts eleven verbs that allow it (all those not beginning with مَا) and calls the book's «nine» a copyist's error; the rule is the same.",
+   "ref": "Naw p.101 (matn: Naw p.100)"
   },
   {
    "type": "truefalse",
@@ -81,7 +133,12 @@
   {
    "type": "mcq",
    "q": "Review (lesson 08): how many marfūʿ nouns does the book list in all?",
-   "choices": ["Four", "Six", "Eight", "Ten"],
+   "choices": [
+    "Four",
+    "Six",
+    "Eight",
+    "Ten"
+   ],
    "answer": 2,
    "explanation": "The book lists eight; this lesson covers the last four.",
    "ref": "Bu p.27; Bu p.30 (question 1)"

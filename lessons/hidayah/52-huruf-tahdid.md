@@ -26,12 +26,15 @@
 
 **A noun after them.** If a noun follows, a verb is understood before it. The example is said to a man who struck some people: هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا, so زَيْدًا is the object of the implied verb and is in naṣb.
 
+**Why the name, and the meaning of urging.** Naw explains that التَّحْضِيض means encouraging or urging another person. It renders «هَلَّا تَأْكُلُ» as «why do you not eat?» and «هَلَّا ضَرَبْتَ زَيْدًا» as «why did you not strike Zayd?». ^[Naw p.342-343.] The particles enter a verb because the urging or reproach relates to the verb, whether the act has happened or is only supposed to happen. ^[Naw p.343.]
+
 **How they are made.** The matn says that all of them are compounds of two parts. The second part is the particle of negation, and the first is the particle of condition, or of asking, or the particle of the verbal noun. The matn does not say which part belongs to which particle.
 
-**The other meaning of لَوْلَا and لَوْمَا.** These two have another meaning: the second sentence is ruled out because the first holds, as in لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ. In this meaning they need two sentences, and the first is always nominal. The ḥāshiyah glosses the example as «لَوْلَا عَلِيٌّ مَوْجُودٌ» (had Ali not been there).
+**The other meaning of لَوْلَا and لَوْمَا.** These two have another meaning: the second sentence is ruled out because the first holds, as in لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ. In this meaning they need two sentences, and the first is always nominal. The ḥāshiyah glosses the example as «لَوْلَا عَلِيٌّ مَوْجُودٌ» (had Ali not been there); Naw says the same in other words: the existence of Ali is what prevented the death of Umar. It adds that the second sentence may be nominal or verbal, and calls this use لَوْلَا الامْتِنَاعِيَّة and the urging use لَوْلَا التَّحْضِيضِيَّة. ^[Naw p.343; the digest flagged the naming and the image confirms it.]
 
 ## Worked examples
 - هَلَّا تَأْكُلُ: هَلَّا is an urging particle at the head of the speech; تَأْكُلُ is a present verb, so the sense is urging. ^[Bu p.198; iʿrāb not given in the book.]
+- هَلَّا زَيْدًا: said to one who struck some people; زَيْدًا is the direct object of an implied verb after هَلَّا, which is «ضَرَبْتَ» («why did you not strike Zayd?»). ^[Naw p.343.]
 - هَلَّا ضَرَبْتَ زَيْدًا: the verb is past, so the sense is reproach; ضَرَبْتَ is the verb with تَ its agent, and زَيْدًا the direct object in naṣb. ^[Bu p.198; iʿrāb not given in the book.]
 - لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ: عَلِيٌّ is a مُبْتَدَأ whose خَبَر is understood («مَوْجُودٌ», as the ḥāshiyah has it); the second sentence is لَهَلَكَ عُمَرُ. ^[Bu p.198; the خَبَر is from Ḥ p.145; iʿrāb not given in the book.]
 - هَلَّا أَكْرَمْتَ أَخَاكَ: past verb, so reproach. ^[Bu p.199-200, exercise 1 (ج); iʿrāb not given in the book.]
@@ -72,6 +75,7 @@ Yes: the second sentence is ruled out because the first holds (لَوْلَا ع
 :::
 
 ## Sources
+- Naw p.342-343
 - HN p.120-121 (matn: حروف التحضيض; the digest says the فصل starts at the foot of HN 120 and that حرف التوقع, at the foot of HN 121, is dars 53)
 - Bu p.198-200 (dars 52: matn p.198, الخلاصة p.198-199, الأسئلة p.199, التمارين p.199-200)
 - Ḥ p.144-145

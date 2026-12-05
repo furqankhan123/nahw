@@ -137,6 +137,19 @@
    "answer": true,
    "explanation": "Lesson 01: the first branch of the division of الكَلِمَة.",
    "ref": "HN p.7; Bu p.6"
+  },
+  {
+   "type": "mcq",
+   "q": "Which school derives اسْم from وَسْم (a mark), and which view does the author prefer?",
+   "choices": [
+    "The Kufans derive it from وَسْم; the author prefers the Basran view (from سُمُوّ)",
+    "The Basrans derive it from وَسْم; the author prefers the Kufan view",
+    "The Kufans derive it from وَسْم, and the author prefers the Kufan view",
+    "Both schools derive it from سُمُوّ"
+   ],
+   "answer": 0,
+   "explanation": "Adapted from Naw question 7 (p.28): the Kufans say وَسْم, because the noun is a sign on its meaning; the Basrans say سُمُوّ; the author prefers the Basran view and mentions it first (Naw p.23).",
+   "ref": "Naw p.28; Naw p.23"
   }
  ]
 }

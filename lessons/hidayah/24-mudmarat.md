@@ -39,11 +39,11 @@
 
 **The pronoun.** The pronoun is a noun made to point to a speaker, an addressee or a third person already mentioned in wording, in meaning or in judgment. It has two kinds. The attached pronoun is not used alone, and it is in rafʿ (ضَرَبْتُ to ضَرَبْنَ), in naṣb (ضَرَبَنِي، إِنَّنِي) or in jarr (غُلَامِي، لِي). The independent pronoun is used alone, and it is in rafʿ (أَنَا to هُنَّ) or in naṣb (إِيَّايَ to إِيَّاهُنَّ). Together they make sixty.
 
-**The implicit pronoun.** Only the attached pronoun in rafʿ may be implicit. It is implicit in the past tense for the third-person man and woman (ضَرَبَ is هُوَ, ضَرَبَتْ is هِيَ); in the present tense for the speaker in every case (أَضْرِبُ is أَنَا, نَضْرِبُ is نَحْنُ); for the addressee (تَضْرِبُ is أَنْتَ); for the third person (يَضْرِبُ is هُوَ, تَضْرِبُ is هِيَ); and in the adjective, meaning the active and passive participle and the like.
+**The implicit pronoun.** Only the attached pronoun in rafʿ may be implicit. It is implicit in the past tense for the third-person man and woman (ضَرَبَ is هُوَ, ضَرَبَتْ is هِيَ); in the present tense for the speaker in every case (أَضْرِبُ is أَنَا, نَضْرِبُ is نَحْنُ); for the addressee (تَضْرِبُ is أَنْتَ); for the third person (يَضْرِبُ is هُوَ, تَضْرِبُ is هِيَ); and in the adjective, meaning the active and passive participle and the like, provided the adjective is not attributed to an apparent noun: in ضَارِبٌ the implicit pronoun is هُوَ, in ضَارِبَانِ it is هُمَا, in ضَارِبُونَ it is هُمْ and in ضَارِبَةٌ it is هِيَ.^[Naw p.191-192.]
 
 **When the independent form is used.** The independent pronoun is used only when the attached one is impossible: ﴿إِيَّاكَ نَعْبُدُ﴾، مَا ضَرَبَكَ إِلَّا أَنَا، أَنَا زَيْدٌ.
 
-**Three special pronouns.** The ضَمِير الشَّأْن (masculine) and the ضَمِير القِصَّة (feminine) are third-person pronouns that come before a sentence which explains them: ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾، إِنَّهَا زَيْنَبُ قَائِمَةٌ. The ضَمِير الفَصْل is an independent pronoun in rafʿ that matches the mubtadaʾ and is put between the mubtadaʾ and the khabar when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا. It is called separation because it separates the khabar from an adjective.^[Bu p.89.]
+**Three special pronouns.** The ضَمِير الشَّأْن (masculine) and the ضَمِير القِصَّة (feminine) are third-person pronouns that come before a sentence which explains them: ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾، إِنَّهَا زَيْنَبُ قَائِمَةٌ. The ضَمِير الفَصْل is an independent pronoun in rafʿ that matches the mubtadaʾ and is put between the mubtadaʾ and the khabar when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا. It is called separation because it separates the khabar from an adjective.^[Bu p.89.] The point is to avoid confusion: when the khabar is definite, one could take it as an adjective of the mubtadaʾ, so the pronoun is mentioned to make clear that the next word is the khabar, as in زَيْدٌ هُوَ القَائِمُ. The pronoun matches the mubtadaʾ in everything (number, gender and person), and it also appears after a governing word, as in كَانَ زَيْدٌ هُوَ أَفْضَلَ مِنْ عَمْرٍو.^[Naw p.193-194.]
 
 ## Worked examples
 - ضَرَبْتُ: the تُ is an attached pronoun in rafʿ; ضَرَبَ has an implicit هُوَ, and ضَرَبَتْ an implicit هِيَ.^[Bu p.89.]
@@ -88,3 +88,4 @@ It is not used where the attached pronoun is possible; it is used only when the 
 - HN p.57-60 (matn: الباب الثاني، المضمرات)
 - Bu p.88-92 (dars 24: matn p.88-89, الخلاصة p.90-91, الأسئلة p.91, التمارين p.92)
 - Ḥ p.75-78
+- Naw p.184-194

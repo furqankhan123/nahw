@@ -32,7 +32,7 @@
 وَيَجِبُ حَذْفُ نُونِهِ عِنْدَ الإِضَافَةِ، تَقُولُ: «جَاءَنِي غُلَامَا زَيْدٍ وَمُسْلِمَا مِصْرَ»، وَكَذَلِكَ تُحْذَفُ تَاءُ التَّأْنِيثِ فِي تَثْنِيَةِ «الخُصْيَةِ» وَ«الأَلْيَةِ» خَاصَّةً، تَقُولُ: «خُصْيَانِ» وَ«أَلْيَانِ» ^[The digest had «الخصيصة / الأليلة» and «حصيصان / أليان»; the image has «الخُصْيَة» و«الأَلْيَة» and «خُصْيَان» و«أَلْيَان». Bu p.120.] لِأَنَّهُمَا مُتَلَازِمَانِ، فَكَأَنَّهُمَا شَيْءٌ وَاحِدٌ. وَاعْلَمْ: أَنَّهُ إِذَا أُرِيدَ ^[The digest has «إذا أردت إضافة»; the image has «إذا أريد إضافة مثنّى إلى المثنّى». Bu p.120.] إِضَافَةُ مُثَنًّى إِلَى المُثَنَّى، يُعَبَّرُ عَنِ الأَوَّلِ بِلَفْظِ الجَمْعِ، كَقَوْلِهِ تَعَالَى: ﴿وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا﴾ (المائدة: ٣٨)؛ وَذَلِكَ لِكَرَاهَةِ اجْتِمَاعِ تَثْنِيَتَيْنِ فِيمَا تَأَكَّدَ الاتِّصَالُ بَيْنَهُمَا لَفْظًا وَمَعْنًى. ^[Two small digest typos are fixed: «مَا بِإِزَائِهِ» (the digest copied «يإزائه») and «مَا فِيهِ» (printed joined as «مافيه» in the image, written here as two words). The vowelling is supplied following the grammar.]
 
 ## Explanation
-**Masculine and feminine.** Every noun is masculine or feminine. The feminine is what has the sign of the feminine, in wording or in thought; the masculine is what lacks it. The signs are three: the tāʾ (طَلْحَة), the short alif (حُبْلَى), the long alif (حَمْرَاء). A sign that is only understood can only be the tāʾ, as in أَرْض and دَار, and the proof is their diminutives أُرَيْضَة and دُوَيْرَة, where the tāʾ appears.
+**Masculine and feminine.** Every noun is masculine or feminine. The feminine is what has the sign of the feminine, in wording or in thought; the masculine is what lacks it. The signs are three: the tāʾ (طَلْحَة), the short alif (حُبْلَى), the long alif (حَمْرَاء). A sign that is only understood can only be the tāʾ, as in أَرْض and دَار, and the proof is their diminutives أُرَيْضَة and دُوَيْرَة, where the tāʾ appears. The diminutive works as proof because it returns a noun to its origin and brings back all the letters of its original form.^[Naw p.231.] The apparent tāʾ stands at the end of nouns and turns to hāʾ when one stops, as in طَلْحَة.^[Naw p.231.]
 
 **The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in wording (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given in lesson 8.
 
@@ -42,7 +42,7 @@
 
 **Dual of the mamdūd.** The hamzah stays if it is original (قُرَّاءَانِ), turns to wāw if it is the feminine sign (حَمْرَاوَانِ), and allows both if it is a substitute for a wāw or a yāʾ (كِسَاوَانِ and كِسَاءَانِ).
 
-**Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in wording and meaning.
+**Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The reason is that the nūn of the dual is like tanwīn; tanwīn counts among the marks of separation, while annexation requires connection, so the nūn goes (غُلَامَا زَيْدٍ was originally غُلَامَانِ).^[Naw p.234.] The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Naw adds that this goes against the regular way, which would keep the tāʾ as in شَجَرَةٌ, شَجَرَتَانِ. But each of the two is bound to the other and cannot be separated, so the dual is treated like a single word, and keeping the tāʾ would leave it in the middle of a word, whereas the tāʾ of the feminine stands only at the end.^[Naw p.234-235.] Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in wording and meaning. The link is in wording because of the annexation itself, and in meaning because the first noun is a part of the second: the hearts and the hands belong to the two people addressed.^[Naw p.235.]
 
 ## Worked examples
 - «طَلْحَة» (tāʾ), «حُبْلَى» (short alif), «حَمْرَاء» (long alif): the three signs. ^[Bu p.119.]
@@ -53,6 +53,8 @@
 - حَمْرَاء ← حَمْرَاوَانِ; خَضْرَاء ← خَضْرَاوَانِ; صَحْرَاء ← صَحْرَاوَانِ; حَلْوَاء ← حَلْوَاوَانِ (the hamzah is the feminine sign); مُصْطَفَى ← مُصْطَفَيَانِ; صُغْرَى ← صُغْرَيَانِ (more than three letters, so yāʾ); بِنَاء ← بِنَاءَانِ or بِنَاوَانِ and ثَنَاء ← ثَنَاءَانِ or ثَنَاوَانِ (the hamzah is a substitute, so both forms). ^[Bu p.121, exercise 2; the answers are worked from the matn rules and are not given in the book.]
 - مَنْ تَسَاوَى يَوْمَاهُ فَهُوَ مَغْبُونٌ: يَوْمَاهُ is the subject (فَاعِل) in rafʿ with the alif; its nūn dropped because it is annexed to the pronoun هُ. ^[Bu p.121, exercise 3(هـ); iʿrāb not given in the book.]
 - فِي البَيْتِ سَاحَةٌ خَضْرَاءُ: سَاحَةٌ is the delayed مُبْتَدَأ in rafʿ; خَضْرَاءُ is its adjective in rafʿ and is not given the tanwīn (feminine long alif). ^[Bu p.121, exercise 3(د); iʿrāb not given in the book.]
+- إِنَّ الكَبْشَيْنِ ثَمِينَانِ: الكَبْشَيْنِ is the noun of إِنَّ in naṣb, shown by the yāʾ of the dual; ثَمِينَانِ is its predicate in rafʿ, shown by the alif. ^[Naw p.262, exercise 3(1); iʿrāb not given in the book.]
+- كَانَتِ الحُجْرَتَانِ ضَيِّقَتَيْنِ: الحُجْرَتَانِ is the noun of كَانَ in rafʿ with the alif; ضَيِّقَتَيْنِ is its predicate in naṣb with the yāʾ. ^[Naw p.262, exercise 3(4); iʿrāb not given in the book.]
 
 ## Common confusions
 - **Not every feminine has a visible sign.** أَرْض and دَار have an understood tāʾ; the diminutive shows it.
@@ -88,3 +90,4 @@ The nūn must be dropped (غُلَامَا زَيْدٍ). When one dual is annex
 - HN p.73-75 (matn: المذكر والمؤنث، المثنى)
 - Bu p.119-121 (dars 32: matn p.119-120, الخلاصة p.120, الأسئلة p.120-121, التمارين p.121)
 - Ḥ p.96-98
+- Naw p.231-235

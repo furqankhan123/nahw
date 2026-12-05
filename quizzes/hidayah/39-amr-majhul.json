@@ -158,6 +158,26 @@
    "answer": 2,
    "explanation": "The final-weak verbs ending in alif, yāʾ or wāw have an implied ḍammah; the dual and the plural have the staying of the nūn.",
    "ref": "HN p.86 (lesson 36); Bu p.137"
+  },
+  {
+   "type": "short",
+   "q": "Define the command and explain how it is made (Naw p.302, question 8).",
+   "model_answer": "The command is a form by which an action is asked of an addressed agent. Drop the letter of the present from the present verb and look at the next letter. If it is vowelless, add a connecting hamzah: with ḍammah if the third letter has ḍammah (اُنْصُرْ), with kasrah if it has fatḥah or kasrah (اِعْلَمْ، اِضْرِبْ). If it moves, add nothing (عِدْ، حَاسِبْ).",
+   "explanation": "This is the rule of the matn, with Naw's definition on p.280.",
+   "ref": "Naw p.302; Naw p.280"
+  },
+  {
+   "type": "mcq",
+   "q": "Why is the command of تُكْرِمُ أَكْرِمْ with an open hamzah and not اِكْرِمْ with a connecting hamzah?",
+   "choices": [
+    "Because the hamzah of the إِفْعَال pattern is a cutting hamzah, and the letter after the dropped prefix already moves",
+    "Because the third letter has ḍammah",
+    "Because the command is made from the past verb here",
+    "Because the verb is intransitive"
+   ],
+   "answer": 0,
+   "explanation": "After the prefix is dropped the next letter is the moving hamzah, so no connecting hamzah is needed, and the verb keeps its form.",
+   "ref": "Naw p.281"
   }
  ]
 }

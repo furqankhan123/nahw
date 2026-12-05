@@ -128,6 +128,19 @@
    "answer": 0,
    "explanation": "In lesson 8, زَيْنَبُ is the agent and the verb is feminine; this lesson names the tā' as the vowelless feminine tā' that shows it.",
    "ref": "Review: lesson 8; Bu p.30; Bu p.209"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw lists three difficulties if the dual or plural sign were put on a verb whose agent is a stated noun. Which one of these is NOT among them?",
+   "choices": [
+    "The verb would lose its tense",
+    "The sign would be needless and useless",
+    "It would be a pronoun before the thing it stands for",
+    "The agent would be repeated"
+   ],
+   "answer": 0,
+   "explanation": "Naw p.354 names three: the sign is needless, it would be a pronoun before its referent, and the agent would be repeated (a pronoun and a stated noun).",
+   "ref": "Naw p.354"
   }
  ]
 }

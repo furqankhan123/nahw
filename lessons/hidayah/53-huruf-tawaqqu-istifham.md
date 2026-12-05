@@ -32,9 +32,11 @@
 
 **Two further points.** An oath may stand between قَدْ and the verb: «قَدْ وَاللهِ أَحْسَنْتَ». And the verb after قَدْ may be dropped when a clue shows it. The matn gives a verse ending «وَكَأَنْ قَدِ» and glosses it «وَكَأَنْ قَدْ زَالَتْ»: the verb زَالَتْ is understood after قَدْ.
 
+**What Naw adds on قَدْ.** Naw says that قَدْ can come before a past verb only if that verb can be brought near the present; that is why «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» are not said, since a time long past cannot be brought near the present. ^[Naw p.344.]
+
 **The two question particles.** There are two: الهَمْزَة and هَلْ. Both take the head of the speech, so a question is known from its first word. Both enter a nominal sentence or a verbal one, but the matn says they enter the verbal one more often, because a question is better asked with the verb.
 
-**Where only the hamzah enters.** The matn lists places where الهَمْزَة may enter and هَلْ may not: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. It ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; the ḥāshiyah lists the positions (see below).
+**Where only the hamzah enters.** The matn lists places where الهَمْزَة may enter and هَلْ may not: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Naw adds two places where هَلْ is used and the hamzah is not: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.347.] It ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; the ḥāshiyah lists the positions (see below).
 
 ## Worked examples
 - قَدْ رَكِبَ الأَمِيرُ: قَدْ is the particle of expectation; رَكِبَ is a past verb; الأَمِيرُ is the agent in rafʿ. ^[Bu p.201; iʿrāb not given in the book.]
@@ -84,5 +86,6 @@ Only the hamzah. The matn lists it among the places where the hamzah may enter a
 
 ## Sources
 - HN p.121-123 (matn: حرف التوقع begins at the foot of HN 121; حرفا الاستفهام start on HN 122 and end on HN 123 at «وههنا بحث», per the digest)
+- Naw p.344-347
 - Bu p.201-203 (dars 53: matn p.201-202, الخلاصة p.202, الأسئلة p.202-203, التمارين p.203)
 - Ḥ p.145-147

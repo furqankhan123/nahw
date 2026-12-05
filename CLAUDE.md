@@ -1,6 +1,6 @@
 # Nahw study project: conventions
 
-Objective: synthesize Hidāyat al-Naḥw into bite-sized lessons and quizzes that build and test understanding. **HidaayatunNahw-clean.pdf (HN) is the main text.** Order and page refs: `syllabus.md`. Digests: `sources/digests/` (`matn/`, `structure/`, `bushra/dars-NN.md`, `hashiya/dars-NN.md`). Page images (gitignored): `sources/pages/{hn,bu,hash}/pNNN.png`, regenerate with `scripts/render_pages.py`. Page refs: **HN p** (printed = scan + 1, to check), **Bu p** (printed = pdf - 1), **Ḥ p** (printed = pdf - 1).
+Objective: synthesize Hidāyat al-Naḥw into bite-sized lessons and quizzes that build and test understanding. **HidaayatunNahw-clean.pdf (HN) is the main text.** Order and page refs: `syllabus.md`. Digests: `sources/digests/` (`matn/`, `structure/`, `bushra/dars-NN.md`, `hashiya/dars-NN.md`). Page images (gitignored): `sources/pages/{hn,bu,hash}/pNNN.png`, regenerate with `scripts/render_pages.py`. Page refs: **HN p** (printed = scan + 1, to check), **Bu p** (printed = pdf - 1), **Ḥ p** (printed = pdf - 1), **Naw p** (Nawādir al-Naḥw, printed = pdf - 1; images `sources/pages/naw/`, digests `sources/digests/nawadir/`).
 
 ## Terms
 The Key terms table gives Arabic script, transliteration, meaning (ṣ ḍ ṭ ẓ ḥ ʿ ʾ, macrons ā ī ū). Elsewhere write terms in vowelled Arabic with the English gloss, e.g. اِسْم (noun); no transliteration outside the table. One gloss per term across lessons (`glossary.json`; check with `python scripts/build_glossary.py --conflicts`).

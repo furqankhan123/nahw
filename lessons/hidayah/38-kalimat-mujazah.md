@@ -37,9 +37,13 @@
 - If only the result is past, jazm is a must in the condition (إِنْ تَضْرِبْنِي ضَرَبْتُكَ).
 - If only the condition is past, both ways are allowed in the result, jazm or rafʿ (إِنْ جِئْتَنِي أُكْرِمُكَ).
 
+Naw gives the reasons. A past verb is indeclinable, so the effect does not show on it. In the last case jazm is allowed because the result is declinable, and rafʿ because the condition is past and not in jazm, so the result may be raised to follow it.^[Naw p.275-276.]
+
+**لَمْ against لَمَّا.** In قَامَ الأَمِيرُ لَمَّا يَرْكَبْ the prince has not yet mounted, but mounting is expected; with لَمْ (قَامَ الأَمِيرُ لَمْ يَرْكَبْ) there is only negation.^[Naw p.275.]
+
 **The fā' of the result.** The matn gives three rulings. First, the fā' may not enter when the result is a past verb without قَدْ (إِنْ أَكْرَمْتَنِي أَكْرَمْتُكَ, and ﴿وَمَنْ دَخَلَهُ كَانَ آمِنًا﴾). Second, both ways are allowed when the result is an affirmative present verb, or one negated by لَا (إِنْ تَضْرِبْنِي أَضْرِبْكَ or فَأَضْرِبُكَ). Third, in every other case the fā' is a must, and the matn gives four forms of this: a past verb with قَدْ (﴿فَقَدْ سَرَقَ أَخٌ لَهُ﴾), a present verb negated by something other than لَا (﴿فَلَنْ يُقْبَلَ مِنْهُ﴾), a nominal sentence (﴿فَلَهُ عَشْرُ أَمْثَالِهَا﴾), and a sentence that is not a statement: a command, a prohibition, a question or a supplication. The matn adds that إِذَا may stand in the place of the fā' before a nominal sentence (﴿إِذَا هُمْ يَقْنَطُونَ﴾).
 
-**The understood إِنْ.** An إِنْ is understood after five kinds of verbal sentence: the command (تَعَلَّمْ تَنْجُ), the prohibition (لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ), the question (هَلْ تَزُورُنَا نُكْرِمْكَ), the wish (لَيْتَكَ عِنْدِي أَخْدُمْكَ) and the offer (أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا). The matn adds that it is understood after a negation in some places. This holds when the first is meant as the cause of the second: تَعَلَّمْ تَنْجُ means إِنْ تَتَعَلَّمْ تَنْجُ, and the others are the same. For this reason one cannot say لَا تَكْفُرْ تَدْخُلُ النَّارَ, since the first cannot be the cause of the second: إِنْ لَا تَكْفُرْ تَدْخُلُ النَّارَ is not sound.
+**The understood إِنْ.** An إِنْ is understood after five kinds of verbal sentence: the command (تَعَلَّمْ تَنْجُ), the prohibition (لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ), the question (هَلْ تَزُورُنَا نُكْرِمْكَ), the wish (لَيْتَكَ عِنْدِي أَخْدُمْكَ) and the offer (أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا). Naw spells out the full form of each, for example هَلْ تَزُورُنَا إِنْ تَزُرْنَا نُكْرِمْكَ and لَيْتَكَ عِنْدِي إِنْ تَكُنْ عِنْدِي أَخْدُمْكَ.^[Naw p.278-279.] The matn adds that it is understood after a negation in some places (لَا تَفْعَلُ شَرًّا يَكُنْ خَيْرًا لَكَ); Naw disagrees and calls this a scribe's slip found in no corrected copy, since إِنْ is only understood where the sentence carries a request, and a negation here is a plain report.^[Naw p.279; Bu p.146 keeps it.] The rule holds when the first is meant as the cause of the second: تَعَلَّمْ تَنْجُ means إِنْ تَتَعَلَّمْ تَنْجُ, and the others are the same. For this reason one cannot say لَا تَكْفُرْ تَدْخُلُ النَّارَ, since the first cannot be the cause of the second: إِنْ لَا تَكْفُرْ تَدْخُلُ النَّارَ is not sound: not disbelieving is no cause of entering Hell.^[Naw p.279.]
 
 ## Worked examples
 - «إِنْ تُكْرِمْنِي أُكْرِمْكَ»: both verbs are present, so both are in jazm, with sukūn. ^[Bu p.144.]
@@ -80,6 +84,7 @@ A must: a past verb with قَدْ, a present verb negated by something other tha
 :::
 
 ## Sources
+- Naw p.274-279
 - HN p.89-93 (matn: المجزوم وكلمة المجازاة; the digest says the section begins on HN 89 and ends before «الثالث: الأمر» on HN 93)
 - Bu p.144-148 (dars 38: matn p.144-146, الخلاصة p.146, الأسئلة p.147, التمارين p.147-148)
 - Ḥ p.112-116

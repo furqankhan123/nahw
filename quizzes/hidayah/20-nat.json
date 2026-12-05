@@ -113,6 +113,19 @@
    "answer": true,
    "explanation": "The matn of lesson 16: وَهُوَ نَكِرَةٌ تُذْكَرُ بَعْدَ مِقْدَارٍ.",
    "ref": "Bu p.59 (lesson 16)"
+  },
+  {
+   "type": "mcq",
+   "q": "In هَذَا كِتَابٌ كَثِيرَةٌ فَوَائِدُهُ, which kind of naʿt is كَثِيرَةٌ, and what is its use?",
+   "choices": [
+    "The kind that shows a meaning in the noun itself; clarifying",
+    "The kind that shows a meaning in what belongs to the noun; specification",
+    "A predicate; confirmation",
+    "A naʿt of the pronoun; praise"
+   ],
+   "answer": 1,
+   "explanation": "كَثِيرَةٌ describes فَوَائِدُهُ, which belongs to كِتَابٌ, so it is the second kind and agrees only in case and definiteness (it is feminine beside a masculine noun). Both nouns are indefinite, so its use is specification.",
+   "ref": "Naw p.183 (exercise 1); Naw p.164"
   }
  ]
 }

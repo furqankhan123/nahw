@@ -28,11 +28,13 @@
 
 **The other uses.** كَلَّا may mean «truly», as in ﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾. Then, the matn says, it is a noun and is indeclinable, because it resembles the particle كَلَّا. The matn also reports a saying (marked by «وَقِيلَ», it is said) that it can be a particle in the sense of إِنَّ, making the sentence sure: ﴿كَلَّا إِنَّ الإِنْسَانَ لَيَطْغَى﴾. The matn does not choose between the two.
 
+**Two points from Naw on كَلَّا.** It explains that the noun كَلَّا resembles the particle in wording (and so is indeclinable) and also in meaning, because the noun too can carry deterrence and prohibition. ^[Naw p.352.] It also calls the view that كَلَّا is a particle in the sense of إِنَّ weak, which is why the book introduces it with «it is said». ^[Naw p.352.]
+
 **The vowelless feminine tā'.** The tā' joins the past verb to show that what the verb is attributed to is feminine: «ضُرِبَتْ هِنْدٌ». The matn does not repeat the places where it is required, and refers back to what the reader has already learned.
 
-**When a vowelless letter follows.** If a vowelless letter comes right after the tā', the tā' must be moved, and it takes a kasrah, because a vowelless letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ». This vowel does not bring back what was dropped because of the tā''s silence. One does not say «رَمَاتِ المَرْأَةُ», because the vowel is accidental, not original, and comes only to prevent two vowelless letters meeting. The dual form «المَرْأَتَانِ رَمَاتَا» is called weak.
+**When a vowelless letter follows.** If a vowelless letter comes right after the tā', the tā' must be moved, and it takes a kasrah, because a vowelless letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ». This vowel does not bring back what was dropped because of the tā''s silence. One does not say «رَمَاتِ المَرْأَةُ», because the vowel is accidental, not original, and comes only to prevent two vowelless letters meeting. Naw states the objection in full: if the dropped alif went because two vowelless letters met, why does it not come back once the tā' is moved? The answer is that the tā' is still vowelless in reality, as its vowel is only accidental and counts as a sukūn, so the cause of the dropping remains. ^[Naw p.353.] The dual form «المَرْأَتَانِ رَمَاتَا», in which the alif does return, is called an irregular case against analogy. ^[Naw p.354.]
 
-**The signs of the dual and the plural.** Putting the sign of the dual, of the masculine plural or of the feminine plural on the verb is called weak: one does not say «قَامَا الزَّيْدَانِ»، «قَامُوا الزَّيْدُونَ»، «قَمْنَ النِّسَاءُ». If such a sign were put on, it would not be a pronoun, since then the pronoun would come before the noun it stands for; it would be a sign showing the state of the agent, like the tā'.
+**The signs of the dual and the plural.** Putting the sign of the dual, of the masculine plural or of the feminine plural on the verb is called weak: one does not say «قَامَا الزَّيْدَانِ»، «قَامُوا الزَّيْدُونَ»، «قَمْنَ النِّسَاءُ». Naw lists three difficulties if the sign were put on a verb whose agent is a stated noun: it would be needless and useless, since the agent already shows the dual or plural; it would be a pronoun before the thing it stands for; and the agent would be repeated, a pronoun in the verb and a stated noun. So such signs would be only marks showing the state of the agent, like the tā'; and if the tā' were a pronoun, it would have to be dropped when the agent is a stated noun. The majority say «قَامَ الزَّيْدَانِ، قَامَ الزَّيْدُونَ، قَامَتِ النِّسَاءُ». ^[Naw p.354.]
 
 ## Worked examples
 - ضُرِبَتْ هِنْدٌ: ضُرِبَتْ is a past verb with the vowelless tā'; هِنْدٌ is the subject of the passive verb (nāʾib al-fāʿil), in rafʿ, feminine, which is why the tā' is there. ^[Bu p.209; iʿrāb not given in the book. The Bu image prints «ضربت هند» without vowels; the vowels follow the matn digest.]
@@ -78,5 +80,6 @@ Because the vowel of the tā' is accidental, to avoid two vowelless letters, and
 
 ## Sources
 - HN p.126-128 (matn: حرف الردع starts at the top of HN 126; تاء التأنيث الساكنة starts on HN 127; التنوين starts on HN 128, per the digest)
+- Naw p.351-354
 - Bu p.209-211 (dars 55: matn p.209-210, الخلاصة and الأسئلة p.210, التمارين p.211). The scan pages of Bu are out of order (pdf p208-211 carry printed 210, 209, 208, 207); I cite by the printed number.
 - Ḥ p.150-151

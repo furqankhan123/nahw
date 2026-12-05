@@ -38,12 +38,29 @@
   {
    "type": "classify",
    "q": "Classify the khabar in each example:",
-   "categories": ["Nominal clause", "Verbal clause", "Adverbial", "Conditional clause"],
+   "categories": [
+    "Nominal clause",
+    "Verbal clause",
+    "Adverbial",
+    "Conditional clause"
+   ],
    "items": [
-    {"text": "زَيْدٌ أَبُوهُ قَائِمٌ", "category": 0},
-    {"text": "زَيْدٌ قَامَ أَبُوهُ", "category": 1},
-    {"text": "زَيْدٌ خَلْفَكَ", "category": 2},
-    {"text": "زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ", "category": 3}
+    {
+     "text": "زَيْدٌ أَبُوهُ قَائِمٌ",
+     "category": 0
+    },
+    {
+     "text": "زَيْدٌ قَامَ أَبُوهُ",
+     "category": 1
+    },
+    {
+     "text": "زَيْدٌ خَلْفَكَ",
+     "category": 2
+    },
+    {
+     "text": "زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ",
+     "category": 3
+    }
    ],
    "explanation": "The book's four examples of a clause khabar (and the adverbial).",
    "ref": "Bu p.37; Bu p.39 (question 5, exercise 1)"
@@ -89,6 +106,19 @@
    "ref": "Bu p.39 (التمارين 1)"
   },
   {
+   "type": "mcq",
+   "q": "Which of these gives the clause-khabar its link back to the mubtadaʾ in نِعْمَ الرَّجُلُ زَيْدٌ?",
+   "choices": [
+    "A pronoun in the clause",
+    "The الـ of الرَّجُلُ",
+    "A demonstrative noun",
+    "A repeated overt noun"
+   ],
+   "answer": 1,
+   "explanation": "In نِعْمَ الرَّجُلُ زَيْدٌ the clause نِعْمَ الرَّجُلُ is the khabar put first and زَيْدٌ the mubtadaʾ put last; the الـ of الرَّجُلُ is the link. A pronoun is the commonest link, but it is one of six.",
+   "ref": "Naw p.92-93"
+  },
+  {
    "type": "truefalse",
    "q": "Review (lesson 08): an agent is in rafʿ and so is a mubtadaʾ.",
    "answer": true,
@@ -98,7 +128,12 @@
   {
    "type": "mcq",
    "q": "Review (lesson 05): how is the dual الزَّيْدَانِ in مَا قَائِمٌ الزَّيْدَانِ marked for rafʿ?",
-   "choices": ["A ḍammah", "The alif", "The wāw", "An implied ḍammah"],
+   "choices": [
+    "A ḍammah",
+    "The alif",
+    "The wāw",
+    "An implied ḍammah"
+   ],
    "answer": 1,
    "explanation": "Kind 5: the dual takes the alif in rafʿ.",
    "ref": "HN p.14; Bu p.17"

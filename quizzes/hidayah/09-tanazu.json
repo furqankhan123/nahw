@@ -19,10 +19,22 @@
     "First verb wants the object, second the agent"
    ],
    "items": [
-    {"text": "ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ", "category": 0},
-    {"text": "ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا", "category": 1},
-    {"text": "ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا", "category": 2},
-    {"text": "ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ", "category": 3}
+    {
+     "text": "ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ",
+     "category": 0
+    },
+    {
+     "text": "ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا",
+     "category": 1
+    },
+    {
+     "text": "ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا",
+     "category": 2
+    },
+    {
+     "text": "ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ",
+     "category": 3
+    }
    ],
    "explanation": "The book's four examples, in order.",
    "ref": "HN p.25; Bu p.32; Bu p.35; Bu p.36 (question 2)"
@@ -30,7 +42,12 @@
   {
    "type": "mcq",
    "q": "Which verb do the Basrans choose to let work?",
-   "choices": ["The first, for precedence", "The second, for nearness", "Both together", "Neither"],
+   "choices": [
+    "The first, for precedence",
+    "The second, for nearness",
+    "Both together",
+    "Neither"
+   ],
    "answer": 1,
    "explanation": "The Basrans choose the second verb for nearness and adjacency; the Kufans choose the first for precedence and entitlement.",
    "ref": "Bu p.32; Bu p.36 (question 5); Ḥ p.35"
@@ -70,6 +87,26 @@
    "ref": "Bu p.36 (التمارين 3)"
   },
   {
+   "type": "mcq",
+   "q": "In زُرْتُ وَحَيَّانِي مَحْمُودٌ, which form of the conflict of two verbs is this?",
+   "choices": [
+    "First form: both verbs want an agent",
+    "Second form: both verbs want an object",
+    "Third form: the first wants an agent, the second an object",
+    "Fourth form: the first wants an object, the second an agent"
+   ],
+   "answer": 3,
+   "explanation": "زُرْتُ already has its agent (the ـتُ) and wants an object; حَيَّانِي already has its object (the ـنِي) and wants an agent. مَحْمُودٌ is wanted as object by the first and as agent by the second, which is the fourth form.",
+   "ref": "Naw p.105 (exercise: the disputed nouns and their form, 2); Naw p.74"
+  },
+  {
+   "type": "short",
+   "q": "Apply the Basran view to اسْتَقْبَلَنِي وَجَاءَنِي أَخُوكَ: which verb governs أَخُوكَ, and what happens to the other verb?",
+   "model_answer": "Both verbs want an agent (the first form). On the Basran view the second verb, جَاءَنِي, governs أَخُوكَ as its agent, and the first verb, اسْتَقْبَلَنِي, takes a pronoun agent (هُوَ) implicit in it.",
+   "explanation": "The Basrans prefer the second verb; when the first verb needs an agent, a pronoun agent is put in it.",
+   "ref": "Naw p.105 (exercise: apply the Basran view, 4); Naw p.76-77"
+  },
+  {
    "type": "truefalse",
    "q": "With two verbs of the heart, the object is deleted from the first verb.",
    "answer": false,
@@ -79,7 +116,12 @@
   {
    "type": "mcq",
    "q": "Review (lesson 08): in ضَرَبَ الزَّيْدَانِ, how does the verb agree with its overt agent?",
-   "choices": ["It is dual", "It is singular", "It is plural", "It is feminine"],
+   "choices": [
+    "It is dual",
+    "It is singular",
+    "It is plural",
+    "It is feminine"
+   ],
    "answer": 1,
    "explanation": "With an overt agent the verb stays singular always.",
    "ref": "Bu p.27; Ḥ p.31"

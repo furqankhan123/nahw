@@ -134,6 +134,19 @@
    "answer": 0,
    "explanation": "The khulāṣah of lesson 38: the first sentence is called فِعْل الشَّرْط and the second جَزَاء الشَّرْط. This lesson adds that after an oath at the start the second sentence is the answer of the oath instead.",
    "ref": "Review: lesson 38; Bu p.146; Bu p.204-205"
+  },
+  {
+   "type": "mcq",
+   "q": "In «وَاللهِ إِنْ لَمْ تَأْتِنِي لَأَهْجُرَنَّكَ», why is the verb after the conditional particle counted as past, according to Naw?",
+   "choices": [
+    "Because the negation with لَمْ gives the present verb the sense of the past",
+    "Because the oath changes every verb into the past",
+    "Because إِنْ is a particle for the past",
+    "Because the verb is a command"
+   ],
+   "answer": 0,
+   "explanation": "Naw p.350: the verb after لَمْ is past in meaning, as the negation with لَمْ gives the present verb the meaning of the past, so the oath-first rule is met.",
+   "ref": "Naw p.350"
   }
  ]
 }

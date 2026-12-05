@@ -99,6 +99,26 @@
   },
   {
    "type": "mcq",
+   "q": "What simple test shows that بِ is for accompaniment in «خَرَجَ زَيْدٌ بِعَشِيرَتِهِ»?",
+   "choices": [
+    "بِ can be replaced by «with» and the meaning stays sound",
+    "The word «some» can stand in its place",
+    "الَّذِي can stand in its place",
+    "Dropping it spoils nothing"
+   ],
+   "answer": 0,
+   "explanation": "Nawādir: if «with» can replace the bāʾ and the meaning stays correct, the bāʾ is for accompaniment.",
+   "ref": "Naw p.311"
+  },
+  {
+   "type": "short",
+   "q": "Why must the verb of رُبَّ be past, and how is «رُبَّمَا يَوَدُّ الَّذِينَ كَفَرُوا» explained?",
+   "model_answer": "رُبَّ states certain fewness, which can only be pictured in the past. يَوَدُّ is used as if it were وَدَّ, because a true promise is treated as already fulfilled.",
+   "explanation": "The matn says رُبَّ needs a past verb because it is for certain fewness; Nawādir raises the verse as the problem and gives this answer.",
+   "ref": "Naw p.316"
+  },
+  {
+   "type": "mcq",
    "q": "Review (lesson 16): in «رُبَّهُ رَجُلًا» the word رَجُلًا is the tamyīz. What is the tamyīz?",
    "choices": [
     "A definite noun in jarr",

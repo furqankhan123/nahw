@@ -134,6 +134,19 @@
    "answer": 0,
    "explanation": "The khulāṣah of lesson 27: الجَرُّ، إِذَا كَانَ مَا قَبْلَهَا حَرْفَ جَرٍّ أَوْ مُضَافًا.",
    "ref": "Bu p.103 (lesson 27)"
+  },
+  {
+   "type": "mcq",
+   "q": "In لَكَ الرَّأْيُ مِنْ قَبْلُ وَمِنْ بَعْدُ (Naw exercise), why are قَبْلُ and بَعْدُ fixed on ḍamm?",
+   "choices": [
+    "The second term of the annexation is dropped, but its meaning is in the speaker's mind",
+    "The second term of the annexation is stated",
+    "The second term is dropped and forgotten",
+    "They follow a verb"
+   ],
+   "answer": 0,
+   "explanation": "Naw's fourth situation: the dropped term is meant in the mind, so the adverb needs it as a particle would, and the ḍamm makes up for the loss caused by dropping it. If the term were stated or forgotten, the adverb would be declinable.",
+   "ref": "Naw p.220 (exercise); Naw p.211"
   }
  ]
 }

@@ -43,9 +43,13 @@
 
 **The terms.** الإِعْرَاب is whatever makes the last letter of a declinable word change: the ḍammah, fatḥah and kasrah, or the wāw, alif and yāʾ. A noun's إِعْرَاب has three kinds: الرَّفْع، النَّصْب and الجَرّ. The العَامِل is what brings about rafʿ, naṣb or jarr, and مَحَلّ الإِعْرَاب is the last letter of the noun. In قَامَ زَيْدٌ, قَامَ is the governing word, زَيْدٌ is the declinable noun, the ḍammah is the إِعْرَاب and the دَال is its place. In Arabic only the declinable noun and the present verb (المُضَارِع) take إِعْرَاب; the verb is treated in the second part of the book.
 
+**A note on the definition.** Most grammarians define the declinable noun as "what has an ending that changes as the governing words change". The Hidāyah instead follows Ibn al-Ḥājib in the Kāfiyah: it defines it by compounding and by not resembling an indeclinable word, and treats the changing ending as the noun's rule.^[Naw p.35.]
+
+**Nine kinds, or sixteen.** Those who count the kinds of declinable noun, as the author of Nahw Mīr does, reach sixteen. The Hidāyah counts the kinds of إِعْرَاب instead, and reaches nine.^[Naw p.37.]
+
 **The nine kinds.** The book lists nine kinds (أَصْنَاف) of noun إِعْرَاب. This lesson gives the first four:
 
-1. **ḍammah, fatḥah, kasrah.** For the sound singular that takes full declension (a noun with no weak letter at its end), for the noun treated as sound (ending in a wāw or yāʾ preceded by a vowelless letter), and for the broken plural that takes full declension.
+1. **ḍammah, fatḥah, kasrah.** For the sound singular that takes full declension (a noun that is neither dual nor plural and has no weak letter at its end), for the noun treated as sound (ending in a wāw or yāʾ preceded by a vowelless letter, such as دَلْو and ظَبْي), and for the broken plural that takes full declension (such as رِجَال, where the singular's form is no longer kept intact).^[Naw p.38.]
 2. **ḍammah for rafʿ, kasrah for naṣb and jarr.** For the sound feminine plural.
 3. **ḍammah for rafʿ, fatḥah for naṣb and jarr.** For the diptote.
 4. **wāw, alif, yāʾ.** For the six nouns (أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُوكَ، فُوكَ، ذُو مَالٍ), provided they are not diminutive (مُكَبَّرَة), are singular (مُوَحَّدَة) and are annexed (مُضَافَة) to something other than the speaker's yāʾ.
@@ -55,6 +59,7 @@ The other five kinds are in the next lesson.
 ## Worked examples
 - قَامَ زَيْدٌ: قَامَ is a past verb and the governing word; زَيْدٌ is a declinable noun in rafʿ, with the ḍammah as its sign (kind 1). ^[HN p.11; iʿrāb not given in the book.]
 - جَاءَنِي زَيْدٌ، وَرَأَيْتُ زَيْدًا، وَمَرَرْتُ بِزَيْدٍ: the same noun in rafʿ (ḍammah), naṣb (fatḥah) and jarr (kasrah), each pronounced. ^[HN p.12.]
+- جَاءَنِي دَلْوٌ، وَرَأَيْتُ دَلْوًا، وَمَرَرْتُ بِدَلْوٍ: a noun treated as sound, since its wāw is preceded by a vowelless letter; the three signs are pronounced like those of زَيْدٌ. ^[Naw p.38; the book gives no iʿrāb here.]
 - جَاءَنِي مُوسَى، وَرَأَيْتُ مُوسَى، وَمَرَرْتُ بِمُوسَى: rafʿ, naṣb and jarr are all implied. ^[HN p.12.]
 - جَاءَ أَبُو حَسَنٍ مِنْ دِمَشْقَ: أَبُو is in rafʿ with the wāw (one of the six nouns, annexed to حَسَن); حَسَنٍ is in jarr by the kasrah. ^[Bu p.16, exercise 1(د); iʿrāb not given in the book; the case of دِمَشْقَ is left open here.]
 - هَذَا الأُسْتَاذُ ذُو عِلْمٍ بِالمَوْضُوعِ: ذُو is in rafʿ with the wāw, one of the six nouns, annexed to عِلْمٍ. ^[Bu p.16, exercise 1(هـ); iʿrāb not given in the book.]
@@ -90,4 +95,5 @@ The six nouns are أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُو�
 ## Sources
 - HN p.11-14 (matn: تعريف المعرب، حكمه، الإعراب، أصناف الإعراب 1-4)
 - Bu p.13-16 (dars 4: matn p.13-15, الأسئلة p.15-16, التمارين p.16)
+- Naw p.32-39
 - Ḥ p.14-16

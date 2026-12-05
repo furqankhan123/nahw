@@ -98,6 +98,48 @@
    "ref": "Bu p.44; Bu p.47 (exercise 3)"
   },
   {
+   "type": "classify",
+   "q": "Naw tamrin on the absolute object: classify each by its purpose.",
+   "categories": [
+    "Emphasis",
+    "Showing the kind",
+    "Showing the number"
+   ],
+   "items": [
+    {
+     "text": "سَجَدْتُ سَجْدَتَيْنِ مُتَتَالِيَتَيْنِ",
+     "category": 2
+    },
+    {
+     "text": "عِشْتُ فِي بَلَدِكَ عِيشَةً مَرْضِيَّةً",
+     "category": 1
+    },
+    {
+     "text": "سِرْتُ سَيْرَ الوَاثِقِينَ",
+     "category": 1
+    },
+    {
+     "text": "ضَرَبْتُ ضَرْبًا",
+     "category": 0
+    }
+   ],
+   "explanation": "The dual سَجْدَتَيْنِ counts the acts (twice); عِيشَةً has the pattern فِعْلَة that shows a manner, and سَيْرَ الوَاثِقِينَ names the manner by its annexation; ضَرْبًا only confirms the verb.",
+   "ref": "Naw p.159 (tamrin 1); Naw p.109"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw: someone asks «كَيْفَ ضَرَبْتَ؟» and you answer «ضَرْبًا شَدِيدًا». What allows the verb to be dropped here?",
+   "choices": [
+    "A spoken clue: the question itself",
+    "A situational clue: the speaker's state",
+    "It is a necessary deletion heard from the Arabs",
+    "The noun is the direct object"
+   ],
+   "answer": 0,
+   "explanation": "Naw calls this the مَقَالِيَّة clue (the words of the question); the situational clue is the case of the arriving traveller in خَيْرَ مَقْدَمٍ.",
+   "ref": "Naw p.110"
+  },
+  {
    "type": "mcq",
    "q": "Review (lesson 8): in ضَرَبَ الزَّيْدَانِ, what form does the verb take?",
    "choices": [

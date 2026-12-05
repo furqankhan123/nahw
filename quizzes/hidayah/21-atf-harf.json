@@ -105,6 +105,13 @@
    "answer": true,
    "explanation": "The naʿt is an appositive; it follows in case and definiteness.",
    "ref": "Bu p.73 (lesson 20)"
+  },
+  {
+   "type": "short",
+   "q": "In قَدِمَ الحُجَّاجُ حَتَّى المُشَاةُ, name the coordinated noun, the noun it is joined to and the conjunction.",
+   "model_answer": "The coordinated noun is المُشَاةُ, joined to الحُجَّاجُ, by the conjunction حَتَّى; it is in rafʿ like the noun it is joined to.",
+   "explanation": "The coordinated noun has the ruling of the noun it follows (here the agent in rafʿ), and حَتَّى is one of the ten conjunctions of the matn.",
+   "ref": "Naw p.183 (exercise 3 on coordination)"
   }
  ]
 }

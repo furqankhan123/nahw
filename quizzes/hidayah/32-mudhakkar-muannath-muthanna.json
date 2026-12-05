@@ -121,6 +121,32 @@
    "answer": true,
    "explanation": "This is the same definition as the book's feminine in the real sense in lesson 8.",
    "ref": "HN p.22-25; Bu p.27-29 (lesson 8)"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw exercise: «إِنَّ الكَبْشَيْنِ ثَمِينَانِ». What is the case of الكَبْشَيْنِ, and what shows it?",
+   "choices": [
+    "Rafʿ, shown by the alif",
+    "Naṣb, shown by the yāʾ",
+    "Jarr, shown by the kasrah",
+    "Naṣb, shown by the fatḥah"
+   ],
+   "answer": 1,
+   "explanation": "الكَبْشَيْنِ is a dual and the noun of إِنَّ, so it is in naṣb, shown by the yāʾ. Its predicate ثَمِينَانِ is in rafʿ, shown by the alif.",
+   "ref": "Naw p.262 (التمارين 3); Naw p.233"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw exercise: «كَانَتِ الحُجْرَتَانِ ضَيِّقَتَيْنِ». Why is الحُجْرَتَانِ written with the alif and ضَيِّقَتَيْنِ with the yāʾ?",
+   "choices": [
+    "The first is in rafʿ as the noun of كَانَ; the second is in naṣb as its predicate",
+    "The first is in naṣb; the second is in rafʿ",
+    "Both are in jarr",
+    "The first is a singular and the second a dual"
+   ],
+   "answer": 0,
+   "explanation": "The dual takes the alif in rafʿ and the yāʾ in naṣb and jarr. The noun of كَانَ is in rafʿ and its predicate is in naṣb.",
+   "ref": "Naw p.262 (التمارين 3); Naw p.233"
   }
  ]
 }

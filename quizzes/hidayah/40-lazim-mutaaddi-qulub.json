@@ -128,6 +128,32 @@
    "answer": 1,
    "explanation": "The agent is زَيْدٌ; عَمْرًا is the direct object in naṣb.",
    "ref": "Review: lesson 8 (المفعول به); HN p.96; Bu p.153"
+  },
+  {
+   "type": "mcq",
+   "q": "In وَجَدْتُ الفَرَاغَ مَفْسَدَةً (adapted from the exercise on Naw p.303), what are the two objects of the verb of the heart?",
+   "choices": [
+    "الفَرَاغَ and مَفْسَدَةً, which were the mubtadaʾ and the khabar",
+    "وَجَدْتُ and الفَرَاغَ",
+    "مَفْسَدَةً only",
+    "The verb has no object"
+   ],
+   "answer": 0,
+   "explanation": "A verb of the heart enters a nominal sentence and puts both of its parts in naṣb as objects: الفَرَاغُ مَفْسَدَةٌ becomes الفَرَاغَ مَفْسَدَةً.",
+   "ref": "Naw p.303; Naw p.288"
+  },
+  {
+   "type": "mcq",
+   "q": "With one object only, ظَنَنْتُ زَيْدًا means:",
+   "choices": [
+    "I thought Zayd to be a scholar",
+    "I accused Zayd",
+    "I knew Zayd",
+    "I saw Zayd with the eye"
+   ],
+   "answer": 1,
+   "explanation": "When ظَنَّ means «accuse» it is not a verb of the heart, so it takes one object. In its true sense it takes two (ظَنَنْتُ زَيْدًا فَاضِلًا).",
+   "ref": "Naw p.289"
   }
  ]
 }

@@ -118,6 +118,13 @@
    "answer": true,
    "explanation": "Lesson 6 names it المُنْصَرِف; this lesson's tanwin of full declension is the tanwin that such a noun takes (زَيْدٌ).",
    "ref": "Review: lesson 6; Bu p.25; Bu p.212"
+  },
+  {
+   "type": "short",
+   "q": "Define the tanwin and name its five kinds with an example of each. (adapted from Naw question 23)",
+   "model_answer": "The tanwin is a vowelless nūn that follows the vowel of the last letter of a word and is not for emphasizing a verb. Five kinds: full declension (زَيْدٌ), indefiniteness (صَهٍ), compensation (حِينَئِذٍ), correspondence (مُسْلِمَاتٌ), rhyme (وَالعِتَابَنْ).",
+   "explanation": "Naw p.355-357 gives the definition and the five kinds with these examples.",
+   "ref": "Naw p.355-357"
   }
  ]
 }

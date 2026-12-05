@@ -98,6 +98,26 @@
    "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة)"
   },
   {
+   "type": "short",
+   "q": "What are the two senses of مُذْ and مُنْذُ? Give the matn's example of each.",
+   "model_answer": "The start of a time in the past (مَا رَأَيْتُهُ مُذْ رَجَبٍ, said in Shaʿbān) and being within a present time (مَا رَأَيْتُهُ مُذْ شَهْرِنَا وَمُنْذُ يَوْمِنَا, meaning «in our month and in our day»).",
+   "explanation": "The matn gives both uses; Nawādir adds that in the second the whole period of not seeing is the present month or day.",
+   "ref": "Naw p.321; HN p.108; Bu p.173"
+  },
+  {
+   "type": "mcq",
+   "q": "In «تَاللَّهِ تَفْتَؤُا تَذْكُرُ يُوسُفَ», how can one tell that the answer to the oath is negative although لَا is dropped?",
+   "choices": [
+    "The lām that a present-tense positive answer would carry is missing",
+    "إِنَّ is present",
+    "The verb is past",
+    "The oath is in the form of the bāʾ"
+   ],
+   "answer": 0,
+   "explanation": "Nawādir: the present-tense answer to an oath takes the lām, so its absence shows the sentence is negative and لَا is dropped; the meaning is لَا تَفْتَؤُ.",
+   "ref": "Naw p.319"
+  },
+  {
    "type": "mcq",
    "q": "Review (lesson 17): which word is the excepted noun in «جَاءَ القَوْمُ إِلَّا زَيْدًا»?",
    "choices": [

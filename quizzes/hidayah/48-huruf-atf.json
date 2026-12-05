@@ -106,6 +106,13 @@
    "ref": "Ḥ p.137 (note 1); Bu p.184"
   },
   {
+   "type": "short",
+   "q": "How many conjunctions are there, and what are the four that are for joining? How do they differ in use?",
+   "model_answer": "Ten: الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا، أَمْ، لَا، بَلْ، لَكِنْ. The first four are for joining. الوَاو joins without order (جَاءَ زَيْدٌ وَعَمْرٌو); الفَاء gives order with no gap (قَامَ زَيْدٌ فَعَمْرٌو); ثُمَّ gives order with a gap (دَخَلَ زَيْدٌ ثُمَّ عَمْرٌو); حَتَّى gives order with a shorter gap, its coordinated noun being part of the first and showing strength or weakness (مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ، قَدِمَ الحَاجُّ حَتَّى المُشَاةُ).",
+   "explanation": "The matn lists the ten and gives the four uses; Nawādir's exercise asks for the same summary.",
+   "ref": "Naw p.361 (question 16); Naw p.330-332"
+  },
+  {
    "type": "mcq",
    "q": "Review (lesson 21): in «جَاءَ زَيْدٌ وَعَمْرٌو» which word is the المَعْطُوف?",
    "choices": [

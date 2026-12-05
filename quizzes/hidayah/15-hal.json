@@ -95,6 +95,19 @@
   },
   {
    "type": "mcq",
+   "q": "Naw tamrin: in أَقْبَلَ ضَاحِكًا صَبِيٌّ, why does the حَال come before its owner?",
+   "choices": [
+    "Because the owner (صَبِيٌّ) is indefinite, and putting the حَال after it would risk confusion with an adjective",
+    "Because the حَال is a clause",
+    "Because the owner is the direct object",
+    "Because the governing word is dropped"
+   ],
+   "answer": 0,
+   "explanation": "The owner is indefinite, so the حَال is put first. Naw's reason: a حَال may precede its owner while an adjective may not precede the noun it describes, so the order removes the doubt.",
+   "ref": "Naw p.159 (tamrin 5); Naw p.131"
+  },
+  {
+   "type": "mcq",
    "q": "Review (lesson 14): in صُمْتُ شَهْرًا what is implied?",
    "choices": [
     "فِي",

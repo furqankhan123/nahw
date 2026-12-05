@@ -26,17 +26,17 @@
 وَقَدْ تَكُونُ الحَالُ جُمْلَةً خَبَرِيَّةً، نَحْوُ: «جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ أَوْ يَرْكَبُ غُلَامُهُ». وَمِثَالُ مَا كَانَ عَامِلُهَا مَعْنَى الفِعْلِ، نَحْوُ: «هَذَا زَيْدٌ قَائِمًا» مَعْنَاهُ: أُنَبِّهُ وَأُشِيرُ ^[The Bu digest prints «أشبهه وأشير»; the image (Bu p.56) reads «أُنَبِّهُ وَأُشِيرُ», which agrees with the matn digest.]. وَقَدْ يُحْذَفُ العَامِلُ لِقِيَامِ قَرِينَةٍ، كَمَا تَقُولُ لِلمُسَافِرِ: «سَالِمًا غَانِمًا» أَيْ تَرْجِعُ سَالِمًا غَانِمًا. ^[Bu p.56. Small digest typos were corrected against the image, for example «جاء ني» joined as جَاءَنِي.]
 
 ## Explanation
-**What it is.** The الحَال is a word that shows the state of the agent, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا (the state of the agent), ضَرَبْتُ زَيْدًا مَشْدُودًا (the state of the object), and لَقِيتُ عَمْرًا رَاكِبَيْنِ (the state of both). It is one of the twelve nouns in naṣb.
+**What it is.** The الحَال is a word that shows the state of the agent, of the direct object, or of both: جَاءَنِي زَيْدٌ رَاكِبًا (the state of the agent), ضَرَبْتُ زَيْدًا مَشْدُودًا (the state of the object), and لَقِيتُ عَمْرًا رَاكِبَيْنِ (the state of both). It is one of the twelve nouns in naṣb. Naw reads the definition word by word: «لَفْظ» is the genus; «يَدُلُّ عَلَى بَيَانِ هَيْئَةٍ» excludes the التَّمْيِيز, which shows an entity and not a state; and «هَيْئَةِ الفَاعِلِ أَوِ المَفْعُولِ بِهِ» excludes a word that describes something else, such as العَالِمُ in زَيْدٌ العَالِمُ أَخُوكَ, which describes زَيْد and is neither agent nor object. In ضَرَبْتُ زَيْدًا مَشْدُودًا it is the object who is bound, since the one who strikes is not bound.^[Naw p.129.]
 
 **The agent or object in meaning.** The agent or object whose state is shown may be present only in meaning. In زَيْدٌ فِي الدَّارِ قَائِمًا the meaning is «زَيْدٌ اسْتَقَرَّ فِي الدَّارِ قَائِمًا», so the agent is the one understood in «اسْتَقَرَّ». In هَذَا زَيْدٌ قَائِمًا the meaning is «المُشَارُ إِلَيْهِ قَائِمًا هُوَ زَيْدٌ», so the state belongs to the one pointed at.
 
-**The governing word.** What governs the حَال is a verb or the sense of a verb. In هَذَا زَيْدٌ قَائِمًا the sense is «أُنَبِّهُ وَأُشِيرُ» (I alert and I point). The ḥāshiyah lists other carriers of such a sense, below.
+**The governing word.** What governs the حَال is a verb or the sense of a verb. Naw gives زَيْدٌ مُسَافِرٌ مَاشِيًا as an example of a word resembling a verb (a derived adjective such as the active participle, the passive participle, the مَصْدَر and so on), and يَا زَيْدُ قَائِمًا, where the sense is «أَدْعُو».^[Naw p.130.] In هَذَا زَيْدٌ قَائِمًا the sense is «أُنَبِّهُ وَأُشِيرُ» (I alert and I point). The ḥāshiyah lists other carriers of such a sense, below.
 
-**Indefinite and definite.** The حَال is always indefinite, while its owner is usually definite, as in the examples above. If the owner is indefinite, the حَال must come before it: جَاءَنِي رَاكِبًا رَجُلٌ. The book gives the reason: otherwise the حَال would be confused with an adjective in naṣb, as in رَأَيْتُ رَجُلًا رَاكِبًا.
+**Indefinite and definite.** The حَال is always indefinite, while its owner is usually definite, as in the examples above. If the owner is indefinite, the حَال must come before it: جَاءَنِي رَاكِبًا رَجُلٌ. The book gives the reason: otherwise the حَال would be confused with an adjective in naṣb, as in رَأَيْتُ رَجُلًا رَاكِبًا. Naw adds the reasons. The حَال is in essence a خَبَر, and what is said about something should be indefinite, while its owner is the one spoken about and should be definite. In رَأَيْتُ رَجُلًا رَاكِبًا the word رَاكِبًا could be a حَال or an adjective of رَجُلًا; رَأَيْتُ رَاكِبًا رَجُلًا settles that it is a حَال, because a حَال may come before its owner while an adjective may not come before the noun it describes.^[Naw p.131.]
 
 **A clause as ḥāl.** The حَال may also be a statement clause: جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ، أَوْ يَرْكَبُ غُلَامُهُ.
 
-**Dropping the governing word.** The governing word may be dropped when a clue shows it. To a traveller you say سَالِمًا غَانِمًا, meaning «you will return safe and with gain».
+**Dropping the governing word.** The governing word may be dropped when a clue shows it. To a traveller you say سَالِمًا غَانِمًا, meaning «you will return safe and with gain».^[Naw p.132.]
 
 ## Worked examples
 - جَاءَنِي زَيْدٌ رَاكِبًا: رَاكِبًا is the حَال in naṣb; its owner is زَيْدٌ, the agent; the governing word is جَاءَ. ^[Bu p.56; the book does not parse the governing word.]
@@ -77,6 +77,7 @@ When the owner is indefinite: جَاءَنِي رَاكِبًا رَجُلٌ, so
 :::
 
 ## Sources
+- Naw p.128-132
 - HN p.41-43 (matn: الحال)
 - Bu p.56-58 (dars 15: matn p.56, الخلاصة والأسئلة p.57, التمارين p.57-58)
 - Ḥ p.53-55

@@ -113,6 +113,37 @@
    "ref": "Bu p.62; Bu p.63 (question 7)"
   },
   {
+   "type": "classify",
+   "q": "Naw tamrin: classify the case of the exception in each sentence.",
+   "categories": [
+    "Fixed naṣb (positive sentence, genuine exception)",
+    "Mufarragh (case given by the governing word)"
+   ],
+   "items": [
+    {
+     "text": "قَرَأْتُ الكِتَابَ إِلَّا كُرَّاسَةً",
+     "category": 0
+    },
+    {
+     "text": "لَا أَتَّبِعُ إِلَّا الحَقَّ",
+     "category": 1
+    },
+    {
+     "text": "لَا يَقَعُ فِي السُّوءِ إِلَّا فَاعِلُهُ",
+     "category": 1
+    }
+   ],
+   "explanation": "In the first the sentence is positive and the noun excepted from (الكِتَاب) is mentioned, so naṣb. The other two are negative with no noun excepted from, so the noun after إِلَّا takes the case its governing word gives: الحَقَّ is an object in naṣb, فَاعِلُهُ an agent in rafʿ.",
+   "ref": "Naw p.159 (tamrin 6); Naw p.137-138"
+  },
+  {
+   "type": "short",
+   "q": "Naw: why can إِلَّا in لَا إِلَهَ إِلَّا اللَّهُ not be a true exception, and what does it mean instead?",
+   "model_answer": "If the exception were of the same kind, Allah would first be counted among the gods and then taken out, which breaks tawḥīd; if of a different kind, false gods would be affirmed, which breaks it too. So إِلَّا means غَيْر: there is no god other than Allah.",
+   "explanation": "Naw also adds that exception from an indefinite plural (آلِهَة) is not allowed.",
+   "ref": "Naw p.140"
+  },
+  {
    "type": "truefalse",
    "q": "Review (lesson 16): the tamyīz is an indefinite noun.",
    "answer": true,

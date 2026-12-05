@@ -26,7 +26,7 @@
 ## Explanation
 The book opens with an introduction (مُقَدِّمَة) of three sections (فُصُول): the definition of النَّحْو, the definition of الكَلِمَة, and the definition of الكَلَام. This lesson covers the first two.
 
-**What naḥw is.** النَّحْو is knowledge of the principles by which we learn the states of the endings of the three kinds of words, in respect of الإِعْرَاب and البِنَاء, and how they are put together with one another. So it looks at two things. The first is the last letter of a word: does it change with the word's role in the sentence (الإِعْرَاب) or stay fixed (البِنَاء)? The second is how words are combined (تَرْكِيب) into speech.
+**What naḥw is.** Literally, النَّحْو means aim or intention (القَصْد وَالإِرَادَة).^[Naw p.17.] In the technical sense it is knowledge of the principles by which we learn the states of the endings of the three kinds of words, in respect of الإِعْرَاب and البِنَاء, and how they are put together with one another. So it looks at two things. The first is the last letter of a word: does it change with the word's role in the sentence (الإِعْرَاب) or stay fixed (البِنَاء)? The second is how words are combined (تَرْكِيب) into speech.
 
 **Its aim.** The aim (الغَرَض) is to guard the mind against verbal error in Arabic speech. The Bushra summary calls this its benefit (فَائِدَة).
 
@@ -37,7 +37,11 @@ The book opens with an introduction (مُقَدِّمَة) of three sections (ف
 1. Does the word have a meaning in itself? If **not**, it is a حَرْف.
 2. If **yes**, is that meaning tied to one of the three times (past, present, future)? If **yes**, it is a فِعْل; if **not**, it is an اسْم.
 
-So the division is exhaustive: every word falls into exactly one of the three kinds.
+So the division is exhaustive: every word falls into exactly one of the three kinds.^[Naw p.21.]
+
+**How the definition is put together.** A definition names a general class and then the features that narrow it. Here the class is "utterance" (لَفْظ), which covers meaningless sounds and meaningful words, single words and compounds alike. "Set for a meaning" is the first narrowing and excludes meaningless sounds; "single" is the second and excludes compounds.^[Naw p.18.]
+
+**Three points on the wording.** First, the الـ at the start of الكَلِمَة is either the generic الـ or the one pointing to something already known, here the grammatical word.^[Naw p.20.] Second, a puzzle: الكَلِمَة is feminine and its predicate لَفْظ is masculine. The answer is that the two must agree in gender only when the predicate is derived from a verb, and لَفْظ is not.^[Naw p.20.] Third, the تاء in الكَلِمَة suggests "one", while الـ suggests the whole genus. They do not clash, because only oneness of an individual opposes the genus, and here the oneness is of a kind.^[Naw p.20.] Finally, مُفْرَد can be read in three ways: مُفْرَدٌ, a second adjective of لَفْظ; مُفْرَدٍ, an adjective of مَعْنًى, which is in the genitive; or مُفْرَدًا, a حَال meaning "set for a meaning while it is single".^[Naw p.21.]
 
 ## Worked examples
 The book gives no example sentences in these two sections. It does give examples in the next two lessons: رَجُل and عَلَم are اسْم; ضَرَبَ، يَضْرِبُ، اِضْرِبْ are فِعْل; مِنْ is حَرْف. Test each with the two questions above. مِنْ has no independent meaning, so it is a حَرْف at once. رَجُل has an independent meaning and no tense, so it is an اسْم. ضَرَبَ has an independent meaning (striking) tied to the past, so it is a فِعْل. ^[Examples from HN pp.8-10 and Bu pp.8-10 (lessons 2-3); the two-step test applied to them is not spelled out in the book.]
@@ -71,4 +75,5 @@ Definition: knowledge of principles by which the states of the endings of words 
 ## Sources
 - HN p.7-8 (matn: فصل النحو، فصل الكلمة)
 - Bu p.6-7 (dars 1: text, الخلاصة p.6, الأسئلة p.7)
+- Naw p.17-21
 - Ḥ p.7-8

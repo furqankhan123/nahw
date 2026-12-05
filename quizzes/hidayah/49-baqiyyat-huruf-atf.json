@@ -114,6 +114,19 @@
   },
   {
    "type": "mcq",
+   "q": "Why may a question with أَوْ, as in «أَجَاءَكَ زَيْدٌ أَوْ عَمْرٌو؟», be answered «نَعَمْ» or «لَا», though a question with أَمْ may not?",
+   "choices": [
+    "The asker only wants to know whether either of them came, not which one",
+    "The asker already knows which one came",
+    "أَوْ always asks for a choice between two things",
+    "The answer must repeat the question"
+   ],
+   "answer": 0,
+   "explanation": "Nawādir: with أَوْ and إِمَّا the question is whether one of them came at all, so yes or no answers it; with the equative أَمْ the asker knows one holds and asks which, so the answer must name one.",
+   "ref": "Naw p.333-334"
+  },
+  {
+   "type": "mcq",
    "q": "Review (lesson 48): which conjunction is for order with a gap?",
    "choices": [
     "الوَاو",

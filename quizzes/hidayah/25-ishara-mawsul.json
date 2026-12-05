@@ -152,6 +152,49 @@
    "answer": false,
    "explanation": "The matn of lesson 24: it is used only when the attached one is impossible.",
    "ref": "Bu p.89 (lesson 24)"
+  },
+  {
+   "type": "classify",
+   "q": "Classify each demonstrative from the Naw exercise.",
+   "categories": [
+    "Masculine singular",
+    "Feminine singular",
+    "Dual",
+    "Plural"
+   ],
+   "items": [
+    {
+     "text": "هَذَا كِتَابٌ نَافِعٌ",
+     "category": 0
+    },
+    {
+     "text": "ذِهِ امْرَأَةٌ تَعْتَنِي بِأَوْلَادِهَا",
+     "category": 1
+    },
+    {
+     "text": "وَذَانِ وَلَدَانِ مُهَذَّبَانِ",
+     "category": 2
+    },
+    {
+     "text": "وَأُولَاءِ بَنَاتٌ نَظِيفَةٌ",
+     "category": 3
+    }
+   ],
+   "explanation": "ذَا is the masculine singular; ذِهِ is one of the feminine singular forms; ذَانِ and تَانِ are duals; أُولَاءِ is the plural for both genders.",
+   "ref": "Naw p.220 (exercise)"
+  },
+  {
+   "type": "mcq",
+   "q": "In رَأَيْتُ القَرْيَتَيْنِ اللَّتَيْنِ فَوْقَ الجَبَلِ (Naw exercise), what is اللَّتَيْنِ?",
+   "choices": [
+    "The feminine dual relative, in the form used for naṣb and jarr",
+    "The masculine dual relative",
+    "The feminine plural relative",
+    "The feminine singular relative"
+   ],
+   "answer": 0,
+   "explanation": "اللَّتَانِ is the feminine dual in rafʿ and اللَّتَيْنِ in naṣb and jarr; here it follows a noun in naṣb. The clause فَوْقَ الجَبَلِ is its صِلَة.",
+   "ref": "Naw p.220 (exercise); Naw p.198"
   }
  ]
 }

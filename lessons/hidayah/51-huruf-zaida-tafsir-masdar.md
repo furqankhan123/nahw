@@ -27,13 +27,16 @@
 ## Explanation
 **The redundant particles.** The matn says that some particles may come into speech as extras, so that dropping them leaves the meaning unchanged. There are seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. The last three were met among the prepositions (lessons 43 to 45), so the matn does not repeat them.
 
+**What «redundant» does and does not mean.** Naw adds that such a particle has other benefits in speech even though its absence does not change the meaning: embellishment, balance in the metre of a line, or emphasis. ^[Naw p.339.] It also stresses for مَا that it is redundant after the conditional words only while they are really conditional; if they are not conditional, مَا is not redundant. ^[Naw p.339.] (Naw's heading puts the first example, «لَمَّا إِنْ جَلَسْتَ», under «with لَا»; the matn and Bu put it with لَمَّا, as above.)
+
 **Where each is made redundant.** إِنْ is added after the negating مَا (مَا إِنْ زَيْدٌ قَائِمٌ), rarely after the مَا that makes a verbal noun (انْتَظِرْ مَا إِنْ يَجْلِسُ الأَمِيرُ), and after لَمَّا (لَمَّا إِنْ جَلَسْتَ جَلَسْتُ). أَنْ is added after لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that comes before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ). مَا is added after the conditional words إِذَا، مَتَى، أَيٍّ، أَنَّى، أَيْنَ، إِنْ (إِذَا مَا صُمْتَ صُمْتُ), and after some prepositions (﴿فَبِمَا رَحْمَةٍ﴾، ﴿عَمَّا قَلِيلٍ﴾، ﴿مِمَّا خَطِيئَاتِهِمْ﴾). لَا is added with the wāw of joining after a negation (مَا جَاءَنِي زَيْدٌ وَلَا عَمْرٌو), after أَنِ المَصْدَرِيَّة (﴿مَا مَنَعَكَ أَنْ لَا تَسْجُدَ﴾) and before the oath (﴿لَا أُقْسِمُ بِهَذَا البَلَدِ﴾, meaning «I swear»).
 
 **The two particles of explaining.** أَيْ explains: ﴿وَاسْأَلِ القَرْيَةَ﴾ means «the people of the village», as if you were explaining it with أَهْلَ القَرْيَةِ. أَنْ explains only a verb that has the meaning of saying, as in ﴿وَنَادَيْنَاهُ أَنْ يَا إِبْرَاهِيمُ﴾. One does not say «قُلْتُ لَهُ: أَنِ اكْتُبْ», because there the verb is the word «saying» itself, not its meaning. The khulāṣah states this as the condition: the explaining must be of the meaning of saying, not of its wording.
 
-**The particles of the verbal noun.** There are three: مَا، أَنْ، أَنَّ. The first two go with a verbal sentence: ﴿بِمَا رَحُبَتْ﴾ means «by its width», and ﴿إِلَّا أَنْ قَالُوا﴾ means «except their saying». The matn also quotes a line of verse for مَا: يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي. أَنَّ goes with a nominal sentence: عَلِمْتُ أَنَّكَ قَائِمٌ means «I knew your standing». In each case the particle and its sentence are turned into a single verbal noun.
+**The particles of the verbal noun.** There are three: مَا، أَنْ، أَنَّ. The first two go with a verbal sentence: ﴿بِمَا رَحُبَتْ﴾ means «by its width», and ﴿إِلَّا أَنْ قَالُوا﴾ means «except their saying». The matn also quotes a line of verse for مَا: يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي. أَنَّ goes with a nominal sentence: عَلِمْتُ أَنَّكَ قَائِمٌ means «I knew your standing». Naw defines these particles as those that put what follows them in the meaning of a verbal noun. ^[Naw p.341, 342.] The verse يَسُرُّ المَرْءَ means that a man is made glad by the passing of the nights although their passing is itself the passing of his life; here يَسُرُّ is in the sense of يُسْعِدُ. ^[Naw p.341.] In each case the particle and its sentence are turned into a single verbal noun.
 
 ## Worked examples
+- يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي: يَسُرُّ is a verb; المَرْءَ is the direct object; مَا is a particle of the verbal noun; ذَهَبَ is a verb and اللَّيَالِي its agent; وَكَانَ ذَهَابُهُنَّ لَهُ ذَهَابًا is a circumstantial clause (the wāw is circumstantial), with كَانَ an incomplete verb, ذَهَابُ its noun, a verbal noun annexed to the pronoun هُنَّ, and the jār-majrūr لَهُ attached to its predicate; the circumstantial clause belongs to اللَّيَالِي, the one it describes. ^[Naw p.341-342.]
 - مَا إِنْ زَيْدٌ قَائِمٌ: مَا is the particle of negation; إِنْ is redundant after it; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر. ^[Bu p.194; iʿrāb not given in the book.]
 - إِذَا مَا صُمْتَ صُمْتُ: مَا is redundant after إِذَا; the first verb is the condition and the second is the result. ^[Bu p.194; iʿrāb not given in the book.]
 - عَلِمْتُ أَنَّكَ قَائِمٌ: أَنَّ and its sentence are in the sense of «قِيَامُكَ», the verbal noun that fills the place of the object. ^[Bu p.195; iʿrāb not given in the book.]
@@ -78,5 +81,6 @@ Because أَنْ explains only a verb that has the meaning of saying; here the v
 
 ## Sources
 - HN p.118-120 (matn: حروف الزيادة، حرفا التفسير، حروف المصدر; the digest says حروف الزيادة starts in the middle of HN 118, حرفا التفسير at the foot of HN 119 and حروف المصدر near the top of HN 120)
+- Naw p.338-342
 - Bu p.194-197 (dars 51: matn p.194-195, الخلاصة p.195-196, الأسئلة p.196, التمارين p.196-197)
 - Ḥ p.142-144

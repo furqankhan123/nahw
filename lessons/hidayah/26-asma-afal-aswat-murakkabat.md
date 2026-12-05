@@ -29,12 +29,14 @@
 ## Explanation
 **The verb-like noun.** The author defines it as any noun that carries the meaning of a command or of a past verb. رُوَيْدَ زَيْدًا means «give him time», a command, and هَيْهَاتَ زَيْدٌ means «he is far», a past. A verb-like noun can also follow the pattern فَعَالِ with the meaning of a command, and this pattern is regular when formed from a bare triliteral verb: نَزَالِ means «come down» and تَرَاكِ means «leave».^[Bu p.99; Bu p.100, khulāṣah.]
 
-**What is joined to it.** Three further uses of the pattern فَعَالِ are attached to the verb-like noun: a definite verbal noun (فَجَارِ, meaning الفُجُور), an epithet of the feminine (يَا فَسَاقِ for فَاسِقَة, يَا لَكَاعِ for لَاكِعَة), and a proper name of feminine persons (قَطَامِ، غَلَابِ، حَضَارِ). The author says plainly that these last three are not verb-like nouns; he mentions them here only because they fit the discussion.
+**What is joined to it.** Three further uses of the pattern فَعَالِ are attached to the verb-like noun: a definite verbal noun (فَجَارِ, meaning الفُجُور), an epithet of the feminine (يَا فَسَاقِ for فَاسِقَة, يَا لَكَاعِ for لَاكِعَة), and a proper name of feminine persons (قَطَامِ، غَلَابِ، حَضَارِ). The author says plainly that these last three are not verb-like nouns; he mentions them here only because they fit the discussion. Naw explains why they fit: they resemble the commanding فَعَالِ in pattern, and also in being "turned aside" (عَدْل) from another form to give emphasis. So فَجَارِ is turned from الفُجُور, and قَطَامِ and غَلَابِ from قَاطِمَة and غَالِبَة.^[Naw p.202.] This is also why قَطَامِ and غَلَابِ are indeclinable yet are not verb-like nouns.^[Naw p.202; Naw p.219, question 8.]
 
 **The onomatopoeic word.** This is any word with which a sound is imitated, such as غَاقَ for the crow, or with which animals are called or driven, such as نَخّ to make a camel kneel.
 
-**The compound.** A compound is a noun made of two words with no relation between them, neither that of annexation nor that of predication. Two cases follow.
-1. If the second word includes the meaning of a particle, both words are fixed on the fatḥah: أَحَدَ عَشَرَ up to تِسْعَةَ عَشَرَ. The exception is اثْنَا عَشَرَ, which is declinable like the dual.
+Onomatopoeic words are indeclinable because they do not enter a compound with other words; if one appears in a sentence, the sentence does not act on it, and it is only quoted as a sound.^[Naw p.204.]
+
+**The compound.** A compound is a noun made of two words with no relation between them, neither that of annexation nor that of predication.^[Naw p.204.] Two cases follow.
+1. If the second word includes the meaning of a particle, both words are fixed on the fatḥah: أَحَدَ عَشَرَ up to تِسْعَةَ عَشَرَ. The first word is fixed because it stands in the middle of what is treated as one word, and the middle of a word is no place for iʿrāb, which belongs to the last letter; the second is fixed because a word that includes a particle is indeclinable.^[Naw p.204.] The exception is اثْنَا عَشَرَ, which is declinable like the dual.
 2. If it does not, there are three dialects. The most eloquent builds the first word on the fatḥah and declines the second like a diptote: جَاءَنِي بَعْلَبَكُّ، رَأَيْتُ بَعْلَبَكَّ، مَرَرْتُ بِبَعْلَبَكَّ. The matn does not list the other two; the ḥāshiyah does (below).
 ## Worked examples
 - رُوَيْدَ زَيْدًا: رُوَيْدَ is a verb-like noun with the meaning أَمْهِلْ. ^[Bu p.99.]
@@ -82,3 +84,4 @@ When the second part does not include a particle: بَعْلَبَكُّ، بَ�
 - HN p.62-63 (matn: أسماء الأفعال، الأصوات، المركبات)
 - Bu p.99-101 (dars 26: matn p.99-100, الخلاصة والأسئلة p.100, التمارين p.101)
 - Ḥ p.82-83
+- Naw p.201-204

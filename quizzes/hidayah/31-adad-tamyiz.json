@@ -129,6 +129,32 @@
    "answer": true,
    "explanation": "The تَمْيِيز is an indefinite noun that removes the ambiguity from what comes before it; this is why the counted noun after a number is indefinite.",
    "ref": "HN p.43; Bu p.59 (lesson 16)"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw exercise: «اشْتَرَيْتُ ... بُرْتُقَالَةً» (thirteen oranges). Which form of the number is correct, since بُرْتُقَالَة is feminine?",
+   "choices": [
+    "ثَلَاثَةَ عَشَرَ",
+    "ثَلَاثَ عَشْرَةَ",
+    "ثَلَاثَةَ عَشْرَةَ",
+    "ثَلَاثَ عَشَرَ"
+   ],
+   "answer": 1,
+   "explanation": "For thirteen to nineteen the first part is opposite to the counted noun and the second part agrees. A feminine noun therefore takes the first part without tāʾ (ثَلَاثَ) and the second part with it (عَشْرَةَ). The tamyīz is a singular in naṣb.",
+   "ref": "Naw p.262 (التمارين 2); Naw p.224"
+  },
+  {
+   "type": "mcq",
+   "q": "Naw exercise: «ذَبَحَ الجَزَّارُ إِحْدَى وَخَمْسِينَ شَاةً». What is the tamyīz of the number, and in what form?",
+   "choices": [
+    "شَاةً: singular, in naṣb",
+    "شَاةٍ: singular, in jarr",
+    "شِيَاهٍ: plural, in jarr",
+    "شَاةٌ: singular, in rafʿ"
+   ],
+   "answer": 0,
+   "explanation": "From eleven to ninety-nine the tamyīz is singular and in naṣb. The first part إِحْدَى agrees with the feminine noun, and the ten stays as it is.",
+   "ref": "Naw p.262 (التمارين 2); Naw p.228"
   }
  ]
 }

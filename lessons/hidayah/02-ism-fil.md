@@ -43,6 +43,10 @@ The previous lesson divided words by two questions. This lesson defines the two 
 
 To be spoken about means to be the one the statement is made on, whether as a فَاعِل, a مَفْعُول مَا لَمْ يُسَمَّ فَاعِلُهُ or a مُبْتَدَأ. The name اسْم comes from سُمُوّ (loftiness): the noun is above its two partners, the verb and the particle. It does not come from وَسْم, a mark on the meaning.
 
+**The two schools on the name.** The Basrans derive اسْم from سُمُوّ (loftiness): the noun rises above the verb and particle because it can be both the thing spoken about and the thing said. On their account the wāw was dropped, the sīn was made vowelless, and a connecting hamzah was added at the front. The Kufans derive it from وَسْم (a mark): the noun is a sign on its meaning, and on their account a wāw with a kasrah was replaced by a hamzah. The author prefers the Basran view and mentions it first.^[Naw p.23.] Every mark listed above belongs to the noun alone, and every mark listed for the verb belongs to the verb alone.^[Naw p.23, p.25.]
+
+**What each definition adds.** Both definitions begin with "a word", so each is a kind of الكَلِمَة. Both say it shows its meaning "by itself", which separates them from the particle. The one thing that divides the noun from the verb is the tie to a time.^[Naw p.22, p.24.]
+
 **الفِعْل.** A verb is a word that has a meaning of its own, tied to one of the three times: ضَرَبَ (past), يَضْرِبُ (present or future) and اِضْرِبْ (command). Its marks:
 
 1. It can be used to say something, but never be spoken about.
@@ -88,4 +92,5 @@ Because of its سُمُوّ (loftiness) over its two partners, the verb and the 
 ## Sources
 - HN p.8-10 (matn: حد الاسم، حد الفعل)
 - Bu p.8-9 (dars 2: text; الأسئلة والتمارين p.9; الخلاصة cited from p.11)
+- Naw p.22-25
 - Ḥ p.9-10

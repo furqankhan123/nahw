@@ -138,6 +138,19 @@
    "answer": true,
    "explanation": "Lesson 01.",
    "ref": "Bu p.6"
+  },
+  {
+   "type": "mcq",
+   "q": "In كَتَبْتُ بِالقَلَمِ, which word is the particle, and what does it do?",
+   "choices": [
+    "بِ: it links the verb كَتَبْتُ with the noun القَلَم",
+    "بِ: it links two nouns",
+    "كَتَبْتُ: it links two sentences",
+    "القَلَم: it links the verb with a noun"
+   ],
+   "answer": 0,
+   "explanation": "Adapted from Naw exercise 6 on the particle (p.29). The particle بِ links a verb and a noun, as in the book's example ضَرَبْتُ بِالخَشَبَةِ (Naw p.27).",
+   "ref": "Naw p.29; Naw p.27"
   }
  ]
 }

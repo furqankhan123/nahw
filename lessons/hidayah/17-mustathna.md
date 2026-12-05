@@ -48,15 +48,18 @@
 3. *By the governing words.* This is the mufarragh (المُفَرَّغ): a non-positive sentence in which the noun excepted from is not mentioned. The noun after إِلَّا takes whatever case its governing word gives: مَا جَاءَنِي إِلَّا زَيْدٌ (fāʿil (agent), rafʿ), مَا رَأَيْتُ إِلَّا زَيْدًا (object, naṣb), مَا مَرَرْتُ إِلَّا بِزَيْدٍ (jarr, by the preposition).
 4. *Jarr.* The noun after غَيْر، سِوَى، سَوَاء and حَاشَا (according to most) is in jarr.^[Matn, Bu p.61-62.]
 
+**Why naṣb.** Naw gives the reason: in the cases of naṣb the exception resembles a direct object, being a mere complement (فَضْلَة), and cannot be a badal. After عَدَا and خَلَا it is in naṣb because most grammarians take them as verbs (from عَدَا يَعْدُو and خَلَا يَخْلُو) with a ضَمِير مُسْتَتِر (a pronoun implicit in the verb) that returns to the verbal noun, so the word after them is a direct object.^[Naw p.137.]
+
 **غَيْر.** The book says that غَيْر takes the iʿrāb that the noun after إِلَّا would take: naṣb in جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ, rafʿ in مَا جَاءَنِي غَيْرُ زَيْدٍ, and jarr after a preposition in مَا مَرَرْتُ بِغَيْرِ زَيْدٍ. The noun that follows غَيْر is itself always in jarr, as in case 4.^[Bu p.62.]
 
-**Adjective or exception.** غَيْر is set for the adjective but can be used for the exception, while إِلَّا is set for the exception but can be used for the adjective. So in لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ the إِلَّا means «other than Allah», and likewise in لَا إِلَهَ إِلَّا اللَّهُ.^[Bu p.62.]
+**Adjective or exception.** غَيْر is set for the adjective but can be used for the exception, while إِلَّا is set for the exception but can be used for the adjective. So in لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ the إِلَّا means «other than Allah», and likewise in لَا إِلَهَ إِلَّا اللَّهُ.^[Bu p.62.] Naw gives the reasons: آلِهَة is an indefinite plural and exception from an indefinite plural is not allowed; and as an exception the sentence would say that Allah was among the gods and was then taken out (which breaks tawḥīd), or, if the exception is of a different kind, that false gods are affirmed (which breaks it too). Hence the meaning is «لَا إِلَهَ غَيْرُ اللَّهِ».^[Naw p.140.]
 
 ## Worked examples
 - جَاءَنِي القَوْمُ إِلَّا زَيْدًا: زَيْدًا is the genuine exception in naṣb; القَوْمُ is the noun excepted from.^[Bu p.61.]
 - جَاءَنِي القَوْمُ إِلَّا حِمَارًا: the exception of a different kind, in naṣb.^[Bu p.61.]
 - مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ: the exception comes before the noun excepted from, so it is in naṣb.^[Bu p.61.]
 - مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا / إِلَّا زَيْدٌ: naṣb, or badal from أَحَدٌ.^[Bu p.61.]
+- جَاءَنِي القَوْمُ مَا خَلَا زَيْدًا: زَيْدًا is in naṣb after مَا خَلَا, which always takes naṣb; القَوْمُ is the noun excepted from.^[Naw p.137.]
 - مَا مَرَرْتُ إِلَّا بِزَيْدٍ: the mufarragh; زَيْدٍ is in jarr by the preposition بِ.^[Bu p.62.]
 - مَا جَاءَ إِلَّا سَعِيدٌ: the mufarragh; سَعِيدٌ is the agent in rafʿ, and no noun excepted from is mentioned.^[Bu p.64, exercise 1(أ); iʿrāb not given in the book.]
 - جَاءَ المُسَافِرُونَ عَدَا سَعِيدًا: المُسَافِرُونَ is the noun excepted from; سَعِيدًا is the genuine exception in naṣb after عَدَا (naṣb according to most, as the matn says).^[Bu p.64, exercise 1(ب); iʿrāb not given in the book.]
@@ -91,6 +94,7 @@ In a non-positive sentence with the noun excepted from mentioned, two forms are 
 :::
 
 ## Sources
+- Naw p.135-140
 - HN p.43-46 (matn: المستثنى)
 - Bu p.61-65 (dars 17: matn p.61-62, الخلاصة p.62-63, الأسئلة p.63-64, التمارين p.64-65)
 - Ḥ p.56-59

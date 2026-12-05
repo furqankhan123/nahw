@@ -132,6 +132,13 @@
    "answer": true,
    "explanation": "The matn of lesson 16 gives خَاتَمُ حَدِيدٍ as the commoner form.",
    "ref": "Bu p.59 (lesson 16)"
+  },
+  {
+   "type": "short",
+   "q": "Define the formal annexation (الإِضَافَة اللَّفْظِيَّة), state its benefit, and apply it to ضَارِبُ زَيْدٍ.",
+   "model_answer": "It is an adjective annexed to what it governs (its agent or object). Its only benefit is lightness in the wording. In ضَارِبُ زَيْدٍ the first noun is an adjective, زَيْدٍ is in sense its object, and the tanwīn of ضَارِبٌ drops for lightness.",
+   "explanation": "Naw: the two nouns look joined, but in meaning they are separate (زَيْدٍ is the object), so the annexation gives neither definiteness nor specification.",
+   "ref": "Naw p.158 (question 18); Naw p.153"
   }
  ]
 }

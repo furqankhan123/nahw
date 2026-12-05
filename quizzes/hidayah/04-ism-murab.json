@@ -131,6 +131,19 @@
    "answer": false,
    "explanation": "It begins with a verb, so it is a verbal sentence.",
    "ref": "HN p.11; Bu p.11"
+  },
+  {
+   "type": "mcq",
+   "q": "Which noun is a \"noun treated as sound\" (الجَارِي مَجْرَى الصَّحِيح), taking ḍammah, fatḥah and kasrah?",
+   "choices": [
+    "دَلْو (a wāw preceded by a vowelless letter)",
+    "مُسْلِمَات",
+    "عُمَر",
+    "مُوسَى"
+   ],
+   "answer": 0,
+   "explanation": "The noun treated as sound ends in a wāw or yāʾ with a vowelless letter before it, such as دَلْو and ظَبْي (Naw p.38). مُسْلِمَات is a sound feminine plural, عُمَر is a diptote, and مُوسَى ends in an alif.",
+   "ref": "Naw p.38"
   }
  ]
 }

@@ -124,6 +124,26 @@
    "answer": true,
    "explanation": "The matn of lesson 20: وَالمُضْمَرُ لَا يُوصَفُ وَلَا يُوصَفُ بِهِ.",
    "ref": "Bu p.74 (lesson 20)"
+  },
+  {
+   "type": "mcq",
+   "q": "In جَاءَنِي رَجُلٌ أَخُوكَ the substitute is definite and the noun it replaces is indefinite. Must the substitute be described?",
+   "choices": [
+    "Yes, always",
+    "No, the description is needed only when an indefinite substitute replaces a definite noun",
+    "Yes, but only with a pronoun",
+    "No, a substitute is never described"
+   ],
+   "answer": 1,
+   "explanation": "Naw gives this as the reverse of the third pairing: رَجُلٌ is the indefinite noun replaced and أَخُوكَ the definite substitute, so no description is needed. The same holds when both are definite or both indefinite.",
+   "ref": "Naw p.179; Naw p.182 (question 17)"
+  },
+  {
+   "type": "short",
+   "q": "Name the substitute and its kind in أَكَلْتُ الرَّغِيفَ ثُلُثَهُ.",
+   "model_answer": "ثُلُثَهُ is a substitute of a part for the whole of الرَّغِيفَ, in naṣb.",
+   "explanation": "A third is a part of the loaf, and the pronoun هُ returns to it, as in ضَرَبْتُ زَيْدًا رَأْسَهُ.",
+   "ref": "Naw p.183 (exercise 4); Naw p.178"
   }
  ]
 }

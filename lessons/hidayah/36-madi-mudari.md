@@ -42,7 +42,9 @@
 ## Explanation
 **The three kinds.** The verb has already been defined. It comes in three kinds: the past verb (مَاضِي), the present verb (مُضَارِع) and the command (أَمْر). The past verb shows a time before your own time. It is fixed on fatḥah when no raised moving pronoun and no wāw is attached to it (ضَرَبَ), on sukūn when a raised moving pronoun is attached (ضَرَبْتُ), and on ḍammah when the wāw is attached (ضَرَبُوا).
 
-**The present verb.** It is a verb that resembles the noun through one of the letters أَتَيْنَ at its start. The resemblance has two sides. In wording, the vowels and vowelless letters agree (يَضْرِبُ is like ضَارِبٌ, and يَسْتَخْرِجُ is like مُسْتَخْرِجٌ), the lām of emphasis can enter the start of both (إِنَّ زَيْدًا لَيَقُومُ، إِنَّ زَيْدًا لَقَائِمٌ), and the two have the same number of letters. In meaning, the present verb is shared between the present time and the future, as the active participle is, and for this reason it was called مُضَارِع. The letters السِّين and سَوْف restrict it to the future (سَيَضْرِبُ، سَوْفَ يَضْرِبُ), and the open lām restricts it to the present (لَيَضْرِبُ). The letter of the present takes ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in all the others (يَضْرِبُ، يَسْتَخْرِجُ).
+**Why exactly three.** A verb is either informative or constructive (an order). If it is constructive it is the command. If it is informative, it is a present verb when one of the letters أَتَيْنَ stands at its start, and otherwise a past verb.^[Naw p.265.] The sukūn of ضَرَبْتُ has a reason: the moving pronoun is the agent and is tied so closely to the verb that the two are like one word, and four moving letters in a row cannot come together in one word, so the last letter of the verb is read with sukūn.^[Naw p.265.]
+
+**The present verb.** It is a verb that resembles the noun through one of the letters أَتَيْنَ at its start. The resemblance has two sides. In wording, the vowels and vowelless letters agree (يَضْرِبُ is like ضَارِبٌ, and يَسْتَخْرِجُ is like مُسْتَخْرِجٌ), the lām of emphasis can enter the start of both (إِنَّ زَيْدًا لَيَقُومُ، إِنَّ زَيْدًا لَقَائِمٌ), and the two have the same number of letters. In meaning, the present verb is shared between the present time and the future, as the active participle is, and for this reason it was called مُضَارِع. The letters السِّين and سَوْف restrict it to the future (سَيَضْرِبُ، سَوْفَ يَضْرِبُ), السِّين for the near future and سَوْف for the distant one, and the open lām restricts it to the present (لَيَضْرِبُ).^[Naw p.266-267.] The letter of the present takes ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in all the others (يَضْرِبُ، يَسْتَخْرِجُ). A four-letter verb is one whose past has four letters, whether all are radical (دَحْرَجَ) or one is added (أَخْرَجَ).^[Naw p.267.]
 
 **Why it is declinable.** The original state of the verb is indeclinability. The present verb is given case endings only because it resembles the noun, and the original state of the noun is to take case endings, so long as no nūn of emphasis and no nūn of the feminine plural is attached to it. Its iʿrāb has three kinds: rafʿ, naṣb and جَزْم (the jussive), as in هُوَ يَضْرِبُ، وَلَنْ يَضْرِبَ، وَلَمْ يَضْرِبْ.
 
@@ -90,6 +92,7 @@ For the sound singular: ḍammah, fatḥah, sukūn (هُوَ يَضْرِبُ، 
 :::
 
 ## Sources
+- Naw p.263-267
 - HN p.84-86 (matn: القسم الثاني: الماضي، المضارع، أصناف إعراب الفعل; the digest says the section on the classes of iʿrāb starts on HN 86 and the syllabus row's «83» is still dars 35)
 - Bu p.135-139 (dars 36: matn p.135-137, الخلاصة p.137, الأسئلة p.138, التمارين p.138-139)
 - Ḥ p.108-109

@@ -37,15 +37,17 @@
 
 
 ## Explanation
-**The eight marfūʿ nouns.** The book opens the first section on the nouns in rafʿ with a list of eight: the agent, the subject of the passive verb, the مُبْتَدَأ, the خَبَر, the khabar of إِنَّ and its sisters, the ism of كَانَ and its sisters, the ism of مَا and لَا that resemble لَيْسَ, and the khabar of لَا that denies the whole class. This lesson takes the first two; lessons 10 and 11 take the rest.
+**The eight marfūʿ nouns.** The book opens the first section on the nouns in rafʿ with a list of eight: the agent, the subject of the passive verb, the مُبْتَدَأ, the خَبَر, the khabar of إِنَّ and its sisters, the ism of كَانَ and its sisters, the ism of مَا and لَا that resemble لَيْسَ, and the khabar of لَا that denies the whole class. This lesson takes the first two; lessons 10 and 11 take the rest. Rafʿ comes first because it is the strongest case: the marfūʿ nouns include the agent and the مُبْتَدَأ, the two parts the sentence cannot do without, while the manṣūb and majrūr nouns are extras.^[Naw p.66.]
 
 **The agent.** The الفَاعِل is any noun that has a verb (or a verb-like word, such as the active participle ضَارِب) before it, with the verb attributed to it in the sense that the agent performed the act and the act did not fall on it. Every verb needs an agent in rafʿ, which comes in one of three forms: an overt noun (ذَهَبَ زَيْدٌ), a pronoun that shows (ضَرَبْتُ), or an implicit pronoun (زَيْدٌ ذَهَبَ). A transitive verb also takes a direct object in naṣb (ضَرَبَ زَيْدٌ عَمْرًا).
+
+**What each word in the definition does.** Each phrase shuts out one wrong candidate. «قَبْلَهُ فِعْلٌ أَوْ صِفَةٌ» rules out a noun placed before the verb, as in زَيْدٌ قَامَ, where زَيْدٌ is not the agent but the مُبْتَدَأ. «أُسْنِدَ إِلَيْهِ» rules out a noun the verb is not attributed to: in ضَرَبَ زَيْدٌ عَمْرًا, عَمْرًا is not the agent, because ضَرَبَ is attributed to زَيْدٌ. «قَامَ بِهِ لَا وَقَعَ عَلَيْهِ» rules out the noun the act falls on: in ضُرِبَ زَيْدٌ the act falls on زَيْدٌ, so it is the subject of the passive verb, not an agent.^[Naw p.67.]
 
 **Number.** When the agent is an overt noun, the verb always stays singular: ضَرَبَ زَيْدٌ، ضَرَبَ الزَّيْدَانِ، ضَرَبَ الزَّيْدُونَ. When the agent is a pronoun, the verb matches it in number: زَيْدٌ ضَرَبَ، الزَّيْدَانِ ضَرَبَا، الزَّيْدُونَ ضَرَبُوا.
 
 **Gender.** If the agent is a real feminine (one that has a male counterpart among animals), the verb is always feminine as long as nothing comes between verb and agent (قَامَتْ هِنْدٌ). If something comes between them, either form is allowed (ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ). The same holds for the non-real feminine (طَلَعَتِ الشَّمْسُ or طَلَعَ الشَّمْسُ), and the broken plural is treated like it (قَامَ الرِّجَالُ or قَامَتِ الرِّجَالُ). All this is when the verb is attributed to an overt noun; when it is attributed to a pronoun, the verb is always feminine (الشَّمْسُ طَلَعَتْ).
 
-**Order and omission.** The agent must come before the object when both are nouns ending in a fixed alif (مَقْصُور) and confusion is feared (ضَرَبَ مُوسَى عِيسَى). Otherwise the object may come first (ضَرَبَ عَمْرًا زَيْدٌ). The verb may be dropped when a clue makes it clear, as when «زَيْدٌ» answers «مَنْ ضَرَبَ؟». The verb and the agent may also be dropped together, as «نَعَمْ» answers «أَقَامَ زَيْدٌ؟».
+**Order and omission.** The agent must come before the object when both are nouns ending in a fixed alif (مَقْصُور) and confusion is feared (ضَرَبَ مُوسَى عِيسَى). Otherwise the object may come first (ضَرَبَ عَمْرًا زَيْدٌ). A clue can be of meaning or of wording. In أَكَلَ الكُمَّثْرَى يَحْيَى the object comes first, but only a person eats and only a pear is eaten, so meaning gives the clue; in ضَرَبَ عَمْرًا زَيْدٌ the endings give it.^[Naw p.71.] The verb may be dropped when a clue makes it clear, as when «زَيْدٌ» answers «مَنْ ضَرَبَ؟». The verb and the agent may also be dropped together, as «نَعَمْ» answers «أَقَامَ زَيْدٌ؟».
 
 **The passive subject.** When the verb is passive, the agent is deleted and the object is set up in its place. This noun is the نَائِب الفَاعِل (ضُرِبَ زَيْدٌ). Its verb agrees with it in number and gender just as it does with an agent.
 
@@ -57,6 +59,7 @@
 - ضُرِبَ زَيْدٌ: the verb is passive and زَيْدٌ is the subject of the passive verb, in rafʿ. ^[Bu p.28-29.]
 - كُتِبَ عَلَيْكُمُ الصِّيَامُ: الصِّيَامُ is the subject of the passive verb, in rafʿ, because the verb is passive. ^[Bu p.30, exercise 1(أ); iʿrāb not given in the book.]
 - أَدَّتْ زَيْنَبُ الصَّلَاةَ: زَيْنَبُ is the agent (the verb is feminine); الصَّلَاةَ is the object. ^[Bu p.30, exercise 1(هـ); iʿrāb not given in the book.]
+- أَكَلَ الكُمَّثْرَى يَحْيَى: الكُمَّثْرَى is the object and يَحْيَى the agent, even though the object comes first, because meaning shows who eats; both end in a fixed alif, so the endings are understood, not written (rafʿ for يَحْيَى, naṣb for الكُمَّثْرَى). ^[Naw p.71.]
 - أَكَلْتُ التُّفَّاحَةَ becomes أُكِلَتِ التُّفَّاحَةُ: the agent is deleted and the object becomes the passive subject. ^[Bu p.31, exercise 2(أ); the converted sentence is not printed in the book.]
 ## Common confusions
 - **A plural agent does not give a plural verb.** Only a pronoun agent makes the verb dual or plural (الزَّيْدُونَ ضَرَبُوا). This is the rule of the matn; the ḥāshiyah gives the reason below.
@@ -90,3 +93,4 @@ Name the subject of the passive verb in كُتِبَ عَلَيْكُمُ الص
 - HN p.22-25, 30 (matn: المرفوعات, الفاعل, مفعول ما لم يسم فاعله)
 - Bu p.27-31 (dars 8: matn p.27-29, الخلاصة p.29, الأسئلة p.30, التمارين p.30-31)
 - Ḥ p.30-33, 40
+- Naw p.66-72, 85-87

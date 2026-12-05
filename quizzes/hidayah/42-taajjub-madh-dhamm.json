@@ -124,6 +124,26 @@
    "answer": 1,
    "explanation": "The matn: they are formed only from what أَفْعَلُ التَّفْضِيلِ is formed from, as in the lesson on the comparative.",
    "ref": "Review: lesson 35 (HN p.80-84); HN p.101; Bu p.161"
+  },
+  {
+   "type": "short",
+   "q": "Define the verb of wonder and give its two forms (Naw p.302, question 16).",
+   "model_answer": "It is the verb set down to express wonder. Its forms are مَا أَفْعَلَهُ (مَا أَحْسَنَ زَيْدًا) and أَفْعِلْ بِهِ (أَحْسِنْ بِزَيْدٍ). In the second the shape is a command but the meaning is past, the bāʾ is added and زَيْدٌ is the agent.",
+   "explanation": "Naw p.297-298 gives the definition and the two forms with their analysis.",
+   "ref": "Naw p.302; Naw p.297-298"
+  },
+  {
+   "type": "mcq",
+   "q": "In نِعْمَ رَجُلًا زَيْدٌ, how does Naw explain the meaning?",
+   "choices": [
+    "Zayd is good in that he is a man",
+    "Zayd is a bad man",
+    "Zayd is the best of all men without limit",
+    "Zayd praised a man"
+   ],
+   "answer": 0,
+   "explanation": "The agent is an implicit pronoun and رَجُلًا specifies it; Naw glosses it as «Zayd is good in that he is a man». With the article, نِعْمَ الرَّجُلُ زَيْدٌ means «Zayd is a good man».",
+   "ref": "Naw p.300"
   }
  ]
 }

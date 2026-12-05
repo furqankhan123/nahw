@@ -142,6 +142,26 @@
    "answer": true,
    "explanation": "The khulāṣah of lesson 27: single or plural and majrūr.",
    "ref": "Bu p.103 (lesson 27)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which statement about أَمْسِ is correct, according to Naw?",
+   "choices": [
+    "In the Ḥijāzī speech it is indeclinable on kasrah, but it is declinable by agreement when annexed, with الـ, or indefinite",
+    "It is always declinable",
+    "It is indeclinable on fatḥ in all cases",
+    "It is indeclinable even when annexed"
+   ],
+   "answer": 0,
+   "explanation": "Naw says أَمْسِ is indeclinable on kasrah and definite for the people of the Ḥijāz, but declinable by agreement in مَضَى أَمْسُنَا, مَضَى الأَمْسُ المُبَارَكُ and كُلُّ غَدٍ صَارَ أَمْسًا.",
+   "ref": "Naw p.217-218"
+  },
+  {
+   "type": "short",
+   "q": "What do قَطُّ and عَوْضُ mean? Give an example of each.",
+   "model_answer": "قَطُّ is used for the past after a negation, as in مَا رَأَيْتُهُ قَطُّ (I have never seen him). عَوْضُ is used for the future after a negation, as in لَا أَضْرِبُهُ عَوْضُ (I will never hit him).",
+   "explanation": "Naw glosses قَطُّ as «never» in the past and عَوْضُ as «never» in the future; both are indeclinable adverbs.",
+   "ref": "Naw p.219 (question 18); Naw p.217"
   }
  ]
 }

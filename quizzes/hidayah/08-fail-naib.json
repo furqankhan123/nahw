@@ -5,7 +5,12 @@
   {
    "type": "mcq",
    "q": "How many kinds of marfūʿ nouns does the book list?",
-   "choices": ["Five", "Six", "Eight", "Nine"],
+   "choices": [
+    "Five",
+    "Six",
+    "Eight",
+    "Nine"
+   ],
    "answer": 2,
    "explanation": "The fāʿil, the subject of the passive verb, the mubtadaʾ, the khabar, the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا like لَيْسَ, and the khabar of لَا for denying the class.",
    "ref": "HN p.22; Bu p.27, p.29; Bu p.30, question 1"
@@ -20,11 +25,24 @@
   {
    "type": "classify",
    "q": "Classify the agent in each example:",
-   "categories": ["Overt noun (مُظْهَر)", "Pronoun that shows (ضَمِير بَارِز)", "Implicit pronoun (مُسْتَتِر)"],
+   "categories": [
+    "Overt noun (مُظْهَر)",
+    "Pronoun that shows (ضَمِير بَارِز)",
+    "Implicit pronoun (مُسْتَتِر)"
+   ],
    "items": [
-    {"text": "ذَهَبَ زَيْدٌ", "category": 0},
-    {"text": "ضَرَبْتُ زَيْدًا", "category": 1},
-    {"text": "زَيْدٌ ذَهَبَ", "category": 2}
+    {
+     "text": "ذَهَبَ زَيْدٌ",
+     "category": 0
+    },
+    {
+     "text": "ضَرَبْتُ زَيْدًا",
+     "category": 1
+    },
+    {
+     "text": "زَيْدٌ ذَهَبَ",
+     "category": 2
+    }
    ],
    "explanation": "The book's three examples of the three forms of the agent.",
    "ref": "HN p.22-23; Bu p.27; Bu p.30, question 3"
@@ -32,7 +50,12 @@
   {
    "type": "mcq",
    "q": "Which verb is correct with an overt dual agent?",
-   "choices": ["ضَرَبَا الزَّيْدَانِ", "ضَرَبَ الزَّيْدَانِ", "ضَرَبُوا الزَّيْدَانِ", "ضَرَبَتَا الزَّيْدَانِ"],
+   "choices": [
+    "ضَرَبَا الزَّيْدَانِ",
+    "ضَرَبَ الزَّيْدَانِ",
+    "ضَرَبُوا الزَّيْدَانِ",
+    "ضَرَبَتَا الزَّيْدَانِ"
+   ],
    "answer": 1,
    "explanation": "With an overt agent the verb stays singular always. It is dual only when the agent is a pronoun: الزَّيْدَانِ ضَرَبَا.",
    "ref": "Bu p.27; Bu p.30, question 5"
@@ -60,7 +83,12 @@
   {
    "type": "mcq",
    "q": "In كُتِبَ عَلَيْكُمُ الصِّيَامُ, what is الصِّيَامُ?",
-   "choices": ["The agent", "The subject of the passive verb", "The direct object of an active verb", "A khabar"],
+   "choices": [
+    "The agent",
+    "The subject of the passive verb",
+    "The direct object of an active verb",
+    "A khabar"
+   ],
    "answer": 1,
    "explanation": "The verb is passive, so الصِّيَامُ is the subject of the passive verb, in rafʿ.",
    "ref": "Bu p.30, exercise 1(أ)"
@@ -73,9 +101,21 @@
    "ref": "Bu p.31, exercise 2(أ)"
   },
   {
+   "type": "short",
+   "q": "Why must the agent come first in أَكْرَمَتْ سَلْمَى سُعْدَى?",
+   "model_answer": "Both سَلْمَى and سُعْدَى are مَقْصُور nouns (ending in a fixed alif), so no ending shows which is the agent and which the object, and confusion is feared. The first noun is therefore the agent (سَلْمَى), and the order cannot be reversed.",
+   "explanation": "The same rule as ضَرَبَ مُوسَى عِيسَى: with two مَقْصُور nouns and no clue, the agent is placed first.",
+   "ref": "Naw p.71, p.105 (exercise: reason for putting the agent first, 1)"
+  },
+  {
    "type": "mcq",
    "q": "Review (lesson 05): by which sign is أَبُو in عَلَّمَ أَبُو لَيْلَى مُوسَى القُرْآنَ marked for rafʿ?",
-   "choices": ["A ḍammah", "The wāw", "The alif", "An implied ḍammah"],
+   "choices": [
+    "A ḍammah",
+    "The wāw",
+    "The alif",
+    "An implied ḍammah"
+   ],
    "answer": 1,
    "explanation": "أَبُو is one of the six nouns, which show rafʿ with the wāw.",
    "ref": "HN p.13-14; Bu p.17; Bu p.19, exercise"

@@ -127,6 +127,50 @@
    "answer": 1,
    "explanation": "This is the definition of the verb that this lesson recalls («وَقَدْ سَبَقَ تَعْرِيفُهُ»); the noun is the one not tied to a tense.",
    "ref": "HN p.8-10 (lesson 2); HN p.84; Bu p.8-9"
+  },
+  {
+   "type": "classify",
+   "q": "On what is each past verb fixed? (adapted from the exercise on Naw p.303)",
+   "categories": [
+    "fatḥah",
+    "ḍammah",
+    "sukūn"
+   ],
+   "items": [
+    {
+     "text": "رَكِبَ (رَكِبَ خَضِرٌ السَّفِينَةَ)",
+     "category": 0
+    },
+    {
+     "text": "جَاءَ (جَاءَ المُجَاهِدُونَ)",
+     "category": 0
+    },
+    {
+     "text": "هَزَمُوا (وَهَزَمُوا جُنُودَ الكُفَّارِ)",
+     "category": 1
+    },
+    {
+     "text": "دَرَسُوا (إِنَّ هَؤُلَاءِ دَرَسُوا الفِقْهَ)",
+     "category": 1
+    },
+    {
+     "text": "شَرَحْتُ (شَرَحْتُ لَكَ الدَّرْسَ)",
+     "category": 2
+    },
+    {
+     "text": "طَلَبْتُ (طَلَبْتُ العَفْوَ)",
+     "category": 2
+    }
+   ],
+   "explanation": "Fatḥah when no raised moving pronoun and no wāw is attached; ḍammah with the wāw of the group; sukūn with the raised moving pronoun (تُ).",
+   "ref": "Naw p.303; Naw p.265"
+  },
+  {
+   "type": "short",
+   "q": "Why does the past verb take sukūn when a raised moving pronoun is attached, as in ضَرَبْتُ?",
+   "model_answer": "The pronoun is the agent and is tied so closely to the verb that the two are like one word; four moving letters cannot come together in one word, so the last letter of the verb is read with sukūn.",
+   "explanation": "This is the reason Naw gives on p.265 for the sukūn.",
+   "ref": "Naw p.265"
   }
  ]
 }

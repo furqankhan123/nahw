@@ -36,9 +36,9 @@
 ## Explanation
 **The twelve.** The second part of the syntax deals with the nouns in naṣb, and the book counts twelve: the absolute object, the direct object, and the objects "in it", "for it" and "with it", then the حَال, the تَمْيِيز, the مُسْتَثْنَى, the خَبَر of كَانَ, the اسْم of إِنَّ, the noun put in naṣb by لَا that denies the class, and the خَبَر of مَا and لَا when they resemble لَيْسَ. This lesson takes the first two; the following lessons take the rest.
 
-**The absolute object.** The المَفْعُول المُطْلَق is a maṣdar with the sense of a verb mentioned before it. It is mentioned for one of three purposes: to emphasise, as in ضَرَبْتُ ضَرْبًا; to show the kind of the act, as in جَلَسْتُ جِلْسَةَ القَارِي; or to show the number of times, as in جَلَسْتُ جَلْسَةً أَوْ جَلْسَتَيْنِ أَوْ جَلَسَاتٍ. It may also be a word other than the verb's own, as in قَعَدْتُ جُلُوسًا.
+**The absolute object.** The المَفْعُول المُطْلَق is a maṣdar with the sense of a verb mentioned before it. It is mentioned for one of three purposes: to emphasise, as in ضَرَبْتُ ضَرْبًا; to show the kind of the act, as in جَلَسْتُ جِلْسَةَ القَارِي; or to show the number of times, as in جَلَسْتُ جَلْسَةً أَوْ جَلْسَتَيْنِ أَوْ جَلَسَاتٍ. It may also be a word other than the verb's own, as in قَعَدْتُ جُلُوسًا. Naw adds that the name المُطْلَق (unrestricted) is because this object carries no restriction, while the others (بِهِ، فِيهِ، لَهُ، مَعَهُ) are each tied to a specific one; this is also why it is listed first.^[Naw p.108.] The verb it confirms need not be spoken: it may be implied, as in فَضَرْبَ الرِّقَابِ (originally فَاضْرِبُوا ضَرْبَ الرِّقَابِ), or an اسْم الفَاعِل with the sense of a verb may stand before it, as in زَيْدٌ ضَارِبٌ ضَرْبًا.^[Naw p.108.] The difference from the verb is of two kinds: in the letters (قَعَدْتُ جُلُوسًا) or in the verb's pattern, as in أَنْبَتَ نَبَاتًا, where the verb is of the form أَفْعَلَ and the maṣdar belongs to the pattern of نَصَرَ يَنْصُرُ.^[Naw p.110.]
 
-**Dropping its verb.** The verb may be dropped, optionally, when a clue shows it: to someone arriving you say خَيْرَ مَقْدَمٍ, meaning "you have come, an arrival better than any arrival". In some expressions heard from the Arabs the verb must be dropped: سَقْيًا، شُكْرًا، حَمْدًا، رَعْيًا.
+**Dropping its verb.** The verb may be dropped, optionally, when a clue shows it: to someone arriving you say خَيْرَ مَقْدَمٍ, meaning "you have come, an arrival better than any arrival". Naw divides the clue (القَرِينَة) in two: the situation, as with the traveller who has just returned, or the spoken words, as when someone asks «كَيْفَ ضَرَبْتَ؟» and you answer «ضَرْبًا شَدِيدًا», where the question shows the dropped verb.^[Naw p.110.] In some expressions heard from the Arabs the verb must be dropped: سَقْيًا، شُكْرًا، حَمْدًا، رَعْيًا.
 
 **The direct object.** The المَفْعُول بِهِ is the noun that the agent's act falls on: ضَرَبَ زَيْدٌ عَمْرًا. It may come before the fāʿil (agent): ضَرَبَ عَمْرًا زَيْدٌ. Its verb, too, may be dropped when a clue shows it, as when you answer «مَنْ أَضْرِبُ؟» with «زَيْدًا».
 
@@ -48,6 +48,7 @@
 - ضَرَبْتُ ضَرْبًا: ضَرْبًا is the absolute object in naṣb, for emphasis. ^[Bu p.44.]
 - جَلَسْتُ جِلْسَةَ القَارِي: جِلْسَةَ is the absolute object in naṣb, showing the kind. ^[Bu p.44.]
 - قَعَدْتُ جُلُوسًا: the maṣdar is from a different word than the verb. ^[Bu p.44.]
+- فَضَرْبَ الرِّقَابِ: ضَرْبَ is an absolute object in naṣb, first word of a muḍāf (الرِّقَابِ is in jarr as the muḍāf ilayhi); its verb «فَاضْرِبُوا» is dropped, and what is dropped counts as mentioned.^[Naw p.108.]
 - ضَرَبَ عَمْرًا زَيْدٌ: عَمْرًا is the direct object in naṣb, put first; زَيْدٌ is the agent in rafʿ. ^[Bu p.45.]
 - زَيْدًا ضَرَبْتُهُ: زَيْدًا is in naṣb by an implied verb «ضَرَبْتُ» that the shown «ضَرَبْتُهُ» explains. ^[Bu p.45.]
 - ﴿وَرَتِّلِ القُرْآنَ تَرْتِيلًا﴾: تَرْتِيلًا is an absolute object for emphasis; القُرْآنَ is the direct object. ^[Bu p.47, exercise 1(أ); iʿrāb not given in the book.]
@@ -85,6 +86,7 @@ An implied verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْ
 :::
 
 ## Sources
+- Naw p.106-116
 - HN p.35-37 (matn: المقصد الثاني، المفعول المطلق، المفعول به)
 - Bu p.44-47 (dars 12: matn p.44-45, الخلاصة والأسئلة p.46, التمارين p.47)
 - Ḥ p.46-48

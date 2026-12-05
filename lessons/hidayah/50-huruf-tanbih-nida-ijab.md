@@ -36,9 +36,12 @@
 - إِيْ affirms after a question, and an oath must go with it: «هَلْ كَانَ كَذَا؟» «إِي وَاللهِ».
 - أَجَلْ، جَيْرِ، إِنَّ are for crediting a statement. After «جَاءَ زَيْدٌ» one says أَجَلْ, or جَيْرِ, or إِنَّ, meaning «I credit you in this report».
 
+**More on the alert and the calling.** Naw adds that the alert also serves to warn the addressee, so that nothing of the speaker's words escapes him; it renders «أَلَا إِنَّهُمْ هُمُ المُفْسِدُونَ» as «beware, they are the corrupters indeed» and the verse أَمَا وَالَّذِي أَبْكَى as «beware, I swear by the One who makes weep and laugh». ^[Naw p.335.] It also says that يَا, besides the near, the far and the middle one, is used for الاسْتِغَاثَة (calling for help) and النُّدْبَة (lament). ^[Naw p.336.] For the affirmation particles it says that نَعَمْ confirms a statement before it, positive or negative, and whether that statement is a question or a report, while أَجَلْ، جَيْرِ، إِنَّ credit a report whether it is positive or negative. ^[Naw p.337-338.] (Naw's own example for them is a reply to «أَجَاءَ زَيْدٌ؟»; the matn puts it after the report «جَاءَ زَيْدٌ», which is the form followed above.)
+
 **The wording of the alert.** The matn says the alert is so that nothing of «الكَلَام» (the speech) escapes the addressee, while the khulāṣah says nothing of «الحُكْم» (the ruling). Both describe the same purpose. For the three alert particles the matn gives examples for أَلَا and أَمَا with a nominal sentence and with a verbal one, and for هَا with a nominal sentence and with a single word.
 
 ## Worked examples
+- أَمَا وَالَّذِي أَبْكَى وَأَضْحَكَ: أَمَا is a particle of alert; the wāw is for the oath; الَّذِي is a relative noun; أَبْكَى is a verb joined with أَضْحَكَ by the wāw of joining; the relative noun with its clause is in jarr, and the jār-majrūr is attached to the omitted «أُقْسِمُ». ^[Naw p.335-336.]
 - هَا زَيْدٌ قَائِمٌ: هَا is a particle of alert; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر. ^[Bu p.191; iʿrāb not given in the book.]
 - أَلَا إِنَّهُمْ هُمُ المُفْسِدُونَ: أَلَا is a particle of alert before a nominal sentence; إِنَّ has the pronoun هُمْ as its اسْم and the sentence هُمُ المُفْسِدُونَ as its خَبَر. ^[Bu p.191; iʿrāb not given in the book.]
 - سَافَرَ سَعِيدٌ. إِنَّ: crediting the report. ^[Bu p.193, exercise 2 (أ); iʿrāb not given in the book.]
@@ -82,5 +85,6 @@ Which particles of calling are for the near, which for the far, and which are sh
 
 ## Sources
 - HN p.117-118 (matn: حروف التنبيه، النداء، الإيجاب; the digest says فصل حروف الزيادة starts in the middle of HN 118)
+- Naw p.335-338
 - Bu p.191-193 (dars 50: matn p.191-192, الخلاصة p.192, الأسئلة p.192-193, التمارين p.193)
 - Ḥ p.140-141

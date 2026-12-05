@@ -27,11 +27,13 @@
 1. *By wording.* The first word itself is repeated: جَاءَنِي زَيْدٌ زَيْدٌ، جَاءَ جَاءَ زَيْدٌ. Particles may be repeated too: إِنَّ إِنَّ زَيْدًا قَائِمٌ.
 2. *By meaning.* This is done with a fixed list of words:
    - نَفْس and عَيْن, for the singular, the dual and the plural, with the form and the pronoun changing: نَفْسُهُ، أَنْفُسُهُمَا أَوْ نَفْسَاهُمَا، أَنْفُسُهُمْ; and for the feminine نَفْسُهَا، أَنْفُسُهُنَّ.
-   - كِلَا and كِلْتَا, for the dual only.
+   - كِلَا and كِلْتَا, for the dual only, and always annexed to a pronoun: قَامَ الرَّجُلَانِ كِلَاهُمَا.^[Naw p.174.]
    - كُلّ، أَجْمَع، أَكْتَع، أَبْتَع، أَبْصَع, for what is not dual. The pronoun changes in كُلّ (كُلُّهُمْ، كُلُّهُنَّ), and the form changes in the others.
 
+**How the words change.** Naw draws the contrast between كُلّ and the rest. كُلّ keeps one form whatever it confirms, and only its pronoun agrees with the confirmed word: قَرَأْتُ الكِتَابَ كُلَّهُ، قَرَأْتُ الصَّحِيفَةَ كُلَّهَا، جَاءَنِي القَوْمُ كُلُّهُمْ، قَامَتِ النِّسَاءُ كُلُّهُنَّ. The other four change their form with the confirmed word and have no pronoun: for the singular feminine جَمْعَاءُ، كَتْعَاءُ، بَتْعَاءُ، بَصْعَاءُ, for the masculine plural أَجْمَعُونَ، أَكْتَعُونَ، أَبْتَعُونَ، أَبْصَعُونَ.^[Naw p.174-175.] With نَفْس and عَيْن it is the other way round: a feminine noun does not change their form, only the pronoun, as in جَاءَتْنِي هِنْدُ نَفْسُهَا. A dual may be confirmed with the plural form (أَنْفُسُهُمَا) or the dual form (نَفْسَاهُمَا, originally نَفْسَانِ with the nūn dropped by annexation).^[Naw p.174.]
+
 **Conditions.**
-- To confirm an attached pronoun in rafʿ with نَفْس or عَيْن, the independent pronoun must come first: ضَرَبْتَ أَنْتَ نَفْسُكَ.
+- To confirm an attached pronoun in rafʿ with نَفْس or عَيْن, the independent pronoun must come first: ضَرَبْتَ أَنْتَ نَفْسُكَ. Naw's reason is to avoid doubt: in زَيْدٌ أَكْرَمَنِي نَفْسُهُ one cannot tell whether نَفْسُهُ is the agent or a confirmation of a implicit pronoun, so one says زَيْدٌ ضَرَبَ هُوَ نَفْسُهُ.^[Naw p.176.]
 - كُلّ and أَجْمَع confirm only what has parts that can really be separated, whether in fact (القَوْم) or in ruling. One says اشْتَرَيْتُ العَبْدَ كُلَّهُ, but not أَكْرَمْتُ العَبْدَ كُلَّهُ.
 - أَكْتَع، أَبْتَع، أَبْصَع follow أَجْمَع and have no meaning without it, so they are not put before it and are not mentioned without it.
 
@@ -39,6 +41,8 @@
 - جَاءَنِي زَيْدٌ نَفْسُهُ: نَفْسُهُ is a confirmation of زَيْدٌ in rafʿ, with the pronoun هُ.^[Bu p.81.]
 - قَامَ الرَّجُلَانِ كِلَاهُمَا: كِلَاهُمَا is a confirmation of الرَّجُلَانِ in rafʿ; كِلَا is a dual noun, in rafʿ with the alif.^[Bu p.81.]
 - جَاءَنِي القَوْمُ كُلُّهُمْ أَجْمَعُونَ: كُلُّهُمْ is a confirmation of القَوْمُ in rafʿ, and أَجْمَعُونَ a second confirmation in rafʿ with the wāw.^[Bu p.82.]
+- جَاءَتْنِي الهِنْدَانِ نَفْسَاهُمَا: نَفْسَاهُمَا is a confirmation of الهِنْدَانِ in rafʿ with the alif, annexed to the dual pronoun; the nūn dropped by annexation.^[Naw p.174.]
+- اشْتَرَيْتُ البَيْتَ كُلَّهُ: كُلَّهُ is a confirmation of البَيْتَ in naṣb, with the pronoun هُ; it is allowed because a house has parts that can be separated in ruling.^[Naw p.183, exercise 4; the book gives no iʿrāb, derived by the rules above.]
 - جَاءَ جَاءَ سَعِيدٌ: verbal emphasis, the verb being repeated.^[Bu p.84, exercise 1(ب); iʿrāb not given in the book.]
 - ذَهَبَ الطِّفْلَانِ كِلَاهُمَا: semantic emphasis, with كِلَاهُمَا for the dual.^[Bu p.84, exercise 1(ز); iʿrāb not given in the book.]
 - وَعَلَّمَ آدَمَ الأَسْمَاءَ كُلَّهَا: كُلَّهَا is a confirmation of الأَسْمَاءَ in naṣb, with the pronoun هَا.^[Bu p.84, exercise 3(ج); iʿrāb not given in the book.]
@@ -75,4 +79,5 @@ Confirm it first with an independent pronoun in rafʿ: ضَرَبْتَ أَنْ
 ## Sources
 - HN p.54-56 (matn: التأكيد; the syllabus row 54-55 is one page short, see the hashiya digest)
 - Bu p.81-84 (dars 22: matn p.81-82, الخلاصة p.82-83, الأسئلة p.83, التمارين p.83-84)
+- Naw p.172-177
 - Ḥ p.71-73

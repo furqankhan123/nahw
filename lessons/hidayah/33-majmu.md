@@ -39,13 +39,15 @@
 
 **The sound masculine plural.** It is made by adding to the end a wāw preceded by a ḍammah and a nūn with a fatḥah (مُسْلِمُونَ), or a yāʾ preceded by a kasrah and the same nūn (مُسْلِمِينَ), to show that there is more than one. This applies to the sound noun. The مَنْقُوص drops its yāʾ (قَاضُونَ، دَاعُونَ), and the مَقْصُور drops its alif but keeps the fatḥah before it, to point to the dropped alif (مُصْطَفَوْنَ). It is restricted to people of knowledge. The forms سِنُونَ، أَرَضُونَ، ثُبُونَ، قُلُونَ are anomalous.
 
-The book also sets conditions on the singular. It must not be an أَفْعَل whose feminine is فَعْلَاء (أَحْمَر، حَمْرَاء), nor a فَعْلَان whose feminine is فُعْلَى (سَكْرَان، سُكْرَى), nor a فَعِيل meaning مَفْعُول (جَرِيح for مَجْرُوح), nor a فَعُول meaning فَاعِل (صَبُور for صَابِر). Its nūn must be dropped in annexation (مُسْلِمُو مِصْرَ).
+Naw explains the conditions by first asking what kind of noun is being pluralised: a noun of a thing (اِسْم ذَات) such as زَيْد, or an adjective (صِفَة) such as ضَارِب or قَائِم. A noun of a thing takes the wāw and nūn only if it is masculine with no tāʾ, written or understood (so طَلْحَة and عَيْن are out), is a proper name (so رَجُل is out), and is the name of a rational being (so أَعْوَج, the name of a horse, is out). An adjective must be masculine and rational, and masculine in wording (so عَلَّامَة is out).^[Naw p.239.] The reason given is that the sound plural is among the noblest plurals and a masculine name of a rational being is among the noblest names, so the noblest plural is kept for the noblest noun: the sound plural of زَيْد is الزَّيْدُونَ.^[Naw p.239.]
+
+The book also sets further conditions on the singular for the adjective. It must not be an أَفْعَل whose feminine is فَعْلَاء (أَحْمَر، حَمْرَاء), nor a فَعْلَان whose feminine is فُعْلَى (سَكْرَان، سُكْرَى), nor a فَعِيل meaning مَفْعُول (جَرِيح for مَجْرُوح), nor a فَعُول meaning فَاعِل (صَبُور for صَابِر). Its nūn must be dropped in annexation (مُسْلِمُو مِصْرَ).
 
 **The sound feminine plural.** It is made by adding an alif and a tāʾ (مُسْلِمَات). If the word is an adjective with a masculine form, that masculine must itself be pluralised with the wāw and nūn (مُسْلِمُونَ). If it has no masculine form, it must not be a feminine without the tāʾ (الحَائِض، الحَامِل). A noun that is not an adjective takes this plural without any condition (هِنْدَات).
 
 **The broken plural.** For the bare trilateral its patterns are many and are known by hearing (رِجَال، أَفْرَاس، فُلُوس). For other nouns the regular patterns are فَعَالِل (جَعَافِر، جَدَاوِل) and فَعَالِيل (دَنَانِير).
 
-**Fewness and abundance.** The plural of fewness is used for ten or less. Its patterns are أَفْعُل، أَفْعَال، أَفْعِلَة، فِعْلَة, together with the two sound plurals without the article (زَيْدُونَ، مُسْلِمَات). The plural of abundance is used for more than ten, and its patterns are all the others. Each may be used in the place of the other by borrowing, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾, although أَقْرَاء exists.
+**Fewness and abundance.** The plural of fewness is used for ten or less. Its patterns are أَفْعُل، أَفْعَال، أَفْعِلَة، فِعْلَة, together with the two sound plurals without the article (زَيْدُونَ، مُسْلِمَات). The plural of abundance is used for more than ten, and its patterns are all the others. The two sound plurals, when made definite with الـ, are counted as plurals of abundance.^[Naw p.241.] Each may be used in the place of the other by borrowing, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾, although أَقْرَاء exists.
 
 ## Worked examples
 - «رِجَال» from «رَجُل»: the broken plural, change in wording; «فُلْك»: change in thought. ^[Bu p.122.]
@@ -54,6 +56,8 @@ The book also sets conditions on the singular. It must not be an أَفْعَل 
 - (أ) «الأَعْرَابُ» broken plural; (ب) «النَّاجِحِينَ» sound masculine plural; (ج) «الكُتُبَ» broken plural; (د) «التَّلَامِيذِ» broken plural; (هـ) «نِسْوَةٌ» broken plural and «مُهَذَّبَاتٌ» sound feminine plural. ^[Bu p.125, exercise 1; classification not given in the book.]
 - مُوَظَّفُو الجَمَارِكِ يُفَتِّشُونَ أَمْتِعَةَ المُسَافِرِينَ: «مُوَظَّفُو» is the subject (مُبْتَدَأ) in rafʿ with the wāw, a sound masculine plural whose nūn dropped for annexation; «الجَمَارِكِ» is the second noun of the annexation (مُضَاف إِلَيْهِ) in jarr; «يُفَتِّشُونَ» is a present verb in rafʿ with the nūn kept, the wāw its agent; «أَمْتِعَةَ» is a direct object in naṣb, annexed; «المُسَافِرِينَ» is in jarr with the yāʾ, a sound masculine plural. ^[Bu p.125, exercise 4(د); iʿrāb not given in the book.]
 - جَاءَتْ بَائِعَاتُ اللَّبَنِ: «بَائِعَاتُ» is the agent in rafʿ with the ḍammah (the sound feminine plural takes ḍammah in rafʿ), annexed; «اللَّبَنِ» is in jarr as the second noun of the annexation. ^[Bu p.125, exercise 4(هـ); iʿrāb not given in the book.]
+- «أَعْوَجُ»: the name of a horse, so not of a rational being, and it cannot take the sound plural with wāw and nūn. ^[Naw p.239.]
+- «أَفْلُس» from «فَلْس», «غِلْمَة» from «غُلَام», «أَرْغِفَة» from «رَغِيف»: broken plurals of fewness, on the patterns أَفْعُل، فِعْلَة، أَفْعِلَة. ^[Naw p.241.]
 
 ## Common confusions
 - **A group word is not a plural.** قَوْمٌ and رَهْطٌ, like بَقَرٌ and إِبِلٌ, point to units but have no singular, so the book does not count them as plurals.
@@ -88,3 +92,4 @@ The nūn must be dropped (مُسْلِمُو مِصْرَ). Either plural may st
 - HN p.75-78 (matn: المجموع; the section ends on the first line of HN p.78)
 - Bu p.122-125 (dars 33: matn p.122-123, الخلاصة p.124, الأسئلة p.124-125, التمارين p.125)
 - Ḥ p.98-100
+- Naw p.236-241

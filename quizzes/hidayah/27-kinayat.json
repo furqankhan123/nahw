@@ -142,6 +142,19 @@
    "answer": 0,
    "explanation": "The matn of lesson 26: بِنَاءُ الأَوَّلِ عَلَى الفَتْحِ، وَإِعْرَابُ الثَّانِي إِعْرَابَ غَيْرِ المُنْصَرِفِ.",
    "ref": "Bu p.100 (lesson 26)"
+  },
+  {
+   "type": "mcq",
+   "q": "Why can the تَمْيِيز be dropped in كَمْ مَالُكَ؟ (from كَمْ دِينَارًا مَالُكَ)?",
+   "choices": [
+    "Because كَمْ does not come before a definite noun, so an indefinite تَمْيِيز must be understood",
+    "Because كَمْ is always followed by a verb",
+    "Because the تَمْيِيز of كَمْ is never stated",
+    "Because مَالُكَ is the خَبَر"
+   ],
+   "answer": 0,
+   "explanation": "Naw gives this as the clue: كَمْ does not enter a definite noun, and مَالُكَ is annexed to a pronoun and so is definite; hence a تَمْيِيز such as دِينَارًا is understood.",
+   "ref": "Naw p.219 (question 11); Naw p.206"
   }
  ]
 }

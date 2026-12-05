@@ -125,6 +125,26 @@
    "answer": true,
    "explanation": "The matn of lesson 25: قَامَ الَّذِي ضَرَبْتُ, meaning ضَرَبْتُهُ.",
    "ref": "Bu p.94 (lesson 25)"
+  },
+  {
+   "type": "mcq",
+   "q": "In هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ (Naw exercise), what is هَيْهَاتَ?",
+   "choices": [
+    "A verb-like noun with the meaning of the past, بَعُدَ",
+    "A verb-like noun with the meaning of a command",
+    "An onomatopoeic word",
+    "A compound of two words"
+   ],
+   "answer": 0,
+   "explanation": "The author gives هَيْهَاتَ زَيْدٌ as the example of a verb-like noun in the sense of a past verb, in contrast to رُوَيْدَ, which has the sense of a command.",
+   "ref": "Naw p.220 (exercise); Naw p.201"
+  },
+  {
+   "type": "truefalse",
+   "q": "قَطَامِ and غَلَابِ are verb-like nouns.",
+   "answer": false,
+   "explanation": "They are indeclinable proper names of women on the pattern فَعَالِ, turned aside from قَاطِمَة and غَالِبَة; they are not verb-like nouns.",
+   "ref": "Naw p.219 (question 8); Naw p.202"
   }
  ]
 }

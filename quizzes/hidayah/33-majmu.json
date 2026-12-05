@@ -11,10 +11,22 @@
     "Sound feminine plural"
    ],
    "items": [
-    {"text": "النَّاجِحِينَ (كَرَّمْتُ النَّاجِحِينَ فِي الصَّفِّ)", "category": 1},
-    {"text": "الكُتُبَ (اشْتَرَيْتُ الكُتُبَ مِنَ المَكْتَبَةِ)", "category": 0},
-    {"text": "التَّلَامِيذِ (عَدَدٌ كَثِيرٌ مِنَ التَّلَامِيذِ)", "category": 0},
-    {"text": "مُهَذَّبَاتٌ (هَؤُلَاءِ نِسْوَةٌ مُهَذَّبَاتٌ)", "category": 2}
+    {
+     "text": "النَّاجِحِينَ (كَرَّمْتُ النَّاجِحِينَ فِي الصَّفِّ)",
+     "category": 1
+    },
+    {
+     "text": "الكُتُبَ (اشْتَرَيْتُ الكُتُبَ مِنَ المَكْتَبَةِ)",
+     "category": 0
+    },
+    {
+     "text": "التَّلَامِيذِ (عَدَدٌ كَثِيرٌ مِنَ التَّلَامِيذِ)",
+     "category": 0
+    },
+    {
+     "text": "مُهَذَّبَاتٌ (هَؤُلَاءِ نِسْوَةٌ مُهَذَّبَاتٌ)",
+     "category": 2
+    }
    ],
    "explanation": "The sound masculine plural has the yāʾ and nūn (here in naṣb); the sound feminine plural has the alif and tāʾ; الكُتُب and التَّلَامِيذ change the form of the singular, so they are broken.",
    "ref": "HN p.76-77; Bu p.122-123; Bu p.125 (التمارين 1)"
@@ -111,6 +123,54 @@
    "answer": 0,
    "explanation": "The sixth type of iʿrāb: rafʿ with the wāw, naṣb and jarr with the yāʾ.",
    "ref": "HN p.15-16; Bu p.17-18 (lesson 5)"
+  },
+  {
+   "type": "classify",
+   "q": "Naw exercise: sort these plurals taken from its sentences.",
+   "categories": [
+    "Broken plural (مُكَسَّر)",
+    "Sound masculine plural",
+    "Sound feminine plural"
+   ],
+   "items": [
+    {
+     "text": "العُمَّالُ",
+     "category": 0
+    },
+    {
+     "text": "جِبَالٌ",
+     "category": 0
+    },
+    {
+     "text": "البُغَاةَ",
+     "category": 0
+    },
+    {
+     "text": "مُجْتَهِدُونَ",
+     "category": 1
+    },
+    {
+     "text": "المُجَاهِدُونَ",
+     "category": 1
+    },
+    {
+     "text": "الظَّبَيَاتُ",
+     "category": 2
+    },
+    {
+     "text": "شَامِخَاتٌ",
+     "category": 2
+    }
+   ],
+   "explanation": "العُمَّال، جِبَال and البُغَاة change the form of their singular, so they are broken. مُجْتَهِدُونَ and المُجَاهِدُونَ keep the singular and add wāw and nūn. الظَّبَيَات and شَامِخَات keep the singular and add alif and tāʾ.",
+   "ref": "Naw p.262 (التمارين 4); Naw p.237"
+  },
+  {
+   "type": "truefalse",
+   "q": "When المُسْلِمُونَ and المُسْلِمَاتُ are made definite with الـ, they are counted as plurals of abundance.",
+   "answer": true,
+   "explanation": "Without الـ the two sound plurals belong to the plural of fewness (ten or less); with الـ they are counted as plurals of abundance.",
+   "ref": "Naw p.241"
   }
  ]
 }

@@ -144,6 +144,47 @@
    "answer": true,
    "explanation": "Lesson 29 gave أَيْنَ، أَنَّى and مَتَى as indeclinable adverbs that may mean a question or a condition; this lesson uses such words as conditional words.",
    "ref": "HN p.67-69 (lesson 29); Bu p.108-109"
+  },
+  {
+   "type": "classify",
+   "q": "Is the fā' a must or only allowed in the result? (adapted from the exercise on Naw p.303)",
+   "categories": [
+    "a must",
+    "allowed (both ways)"
+   ],
+   "items": [
+    {
+     "text": "إِنْ تَجْتَهِدْ فَالأُسْتَاذُ يَفْرَحُ (nominal sentence)",
+     "category": 0
+    },
+    {
+     "text": "مَا تَعْمَلْ مِنْ خَيْرٍ فَاللهُ يَعْلَمُهُ (nominal sentence)",
+     "category": 0
+    },
+    {
+     "text": "إِنْ تَقُلْ صِدْقًا فَلَا أَضْرِبُكَ (present negated by لَا)",
+     "category": 1
+    },
+    {
+     "text": "إِنْ تَغِبْ كَثِيرًا تَفُتْكَ الدُّرُوسُ (affirmative present)",
+     "category": 1
+    }
+   ],
+   "explanation": "A nominal sentence as the result needs the fā'. An affirmative present verb, or one negated by لَا, allows both ways.",
+   "ref": "Naw p.303; Naw p.277"
+  },
+  {
+   "type": "mcq",
+   "q": "What is the difference between لَمْ and لَمَّا in قَامَ الأَمِيرُ لَمْ يَرْكَبْ and قَامَ الأَمِيرُ لَمَّا يَرْكَبْ? (Naw p.302, question 3)",
+   "choices": [
+    "لَمَّا only negates, and لَمْ expects the act to happen",
+    "لَمْ only negates, and لَمَّا negates while expecting the act to happen later",
+    "Both are the same in every way",
+    "لَمْ is for the future and لَمَّا for the past"
+   ],
+   "answer": 1,
+   "explanation": "Both give the present verb the sense of a negated past. With لَمَّا mounting has not happened yet but is expected; with لَمْ there is only the negation. Only after لَمَّا may the verb be dropped.",
+   "ref": "Naw p.302; Naw p.275"
   }
  ]
 }

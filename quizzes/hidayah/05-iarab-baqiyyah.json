@@ -123,6 +123,19 @@
    "answer": 1,
    "explanation": "Kinds 1 and 4 show their endings openly; مُوسَى, العَصَا and غُلَامِي are implied.",
    "ref": "HN p.12; Bu p.13"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is a dual in meaning only, with neither the dual's shape nor a singular?",
+   "choices": [
+    "رَجُلَانِ",
+    "اثْنَانِ",
+    "كِلَا",
+    "عِشْرُونَ"
+   ],
+   "answer": 2,
+   "explanation": "رَجُلَانِ is a true dual. اثْنَانِ has the dual's shape but no singular. عِشْرُونَ has the plural's shape. كِلَا is dual only in meaning (Naw p.40).",
+   "ref": "Naw p.40"
   }
  ]
 }

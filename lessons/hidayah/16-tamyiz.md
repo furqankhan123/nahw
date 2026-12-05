@@ -29,11 +29,13 @@
 ## Explanation
 **What it is.** The تَمْيِيز is an indefinite noun mentioned after a measure, which removes the ambiguity in that measure. The measure may be a number, a measure of capacity, a weight, an area, or anything else that carries ambiguity. In one line, the khulāṣah says it removes the ambiguity «عَنِ المُفْرَدِ أَوِ النِّسْبَةِ», that is, from a single word or from a relation.
 
+**The complete noun.** Naw names the word whose ambiguity is removed المُمَيَّز, and says it must be a "complete noun" (اسْم تَامّ), one that can no longer be annexed to another noun. Just as a verb that has its agent takes an object, a complete noun takes the تَمْيِيز in naṣb. A noun becomes complete in five ways: by a pronounced tanwīn (عِنْدِي رَطْلٌ زَيْتًا), by an implied tanwīn (أَحَدَ عَشَرَ دِرْهَمًا, originally «أَحَدٌ وَعَشَرَ»), by the nūn of the dual (قَفِيزَانِ بُرًّا), by the nūn of the plural (هَلْ أُنَبِّئُكُمْ بِالأَخْسَرِينَ أَعْمَالًا), or by annexation, as مِثْلُهَا in عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا, since it is not annexed again.^[Naw p.133.]
+
 **After a measure.** The book gives these examples: عِنْدِي عِشْرُونَ دِرْهَمًا, وَقَفِيزَانِ بُرًّا (two qafīz of wheat), وَمَنَوَانِ سَمْنًا (two manā of ghee) and وَجَرِيبَانِ قُطْنًا (two jarīb of cotton). In each, the measure alone leaves a question open, and the indefinite noun in naṣb after it answers it. The book also gives مَا فِي السَّمَاءِ قَدْرُ رَاحَةٍ سَحَابًا (in the sky there is not a palm's measure of cloud) and عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا (on the date is its like of butter).
 
-**After a non-measure.** It may also come where no measure is involved: هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا. The book adds that the jarr form is more common here: خَاتَمُ حَدِيدٍ.
+**After a non-measure.** It may also come where no measure is involved: هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا. The book adds that the jarr form is more common here: خَاتَمُ حَدِيدٍ. Naw explains the ambiguity (is the ring of gold, silver or iron?) and the reason for the jarr: the word specified is annexed here, and the تَمْيِيز is its muḍāf ilayhi.^[Naw p.134.]
 
-**After a clause.** The تَمْيِيز may also follow a whole sentence, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا. The sentence says that Zayd is good; the word after it says in what respect.
+**After a clause.** The تَمْيِيز may also follow a whole sentence, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا. The sentence says that Zayd is good; the word after it says in what respect: in his self, in his knowledge, or in his father.^[Naw p.134.]
 
 **Where the ambiguity lies.** According to the ḥāshiyah, the ambiguity is in the counted or weighed item, not in the unit itself (see below).
 
@@ -75,6 +77,7 @@ Yes, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَف�
 :::
 
 ## Sources
+- Naw p.132-134
 - HN p.43 (matn: التمييز)
 - Bu p.59-60 (dars 16: matn, الخلاصة, الأسئلة p.59, التمارين p.59-60)
 - Ḥ p.55-56

@@ -95,6 +95,26 @@
    "ref": "HN p.111; Bu p.178 (matn and الخلاصة)"
   },
   {
+   "type": "short",
+   "q": "Name the six verb-like particles, say what they do, and give one reason why they are called verb-like.",
+   "model_answer": "إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They enter the noun-sentence, putting the noun in naṣb and the predicate in rafʿ (إِنَّ زَيْدًا قَائِمٌ). They resemble the verb in form (إِنَّ and أَنَّ are of three letters, لَكِنَّ and لَعَلَّ of four) and in meaning (affirming, likeness, correction, wishing, hoping).",
+   "explanation": "Nawādir gives the likeness in form and in meaning; the matn and khulāṣah give the list and the work.",
+   "ref": "Naw p.323-324; Naw p.360 (question 15)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is a place where إِنَّ takes kasrah according to Nawādir, though the matn does not list it?",
+   "choices": [
+    "After لَوْ",
+    "After the vocative particle (يَا بَنِيَّ إِنَّ اللهَ اصْطَفَى لَكُمُ الدِّينَ)",
+    "When it is the agent",
+    "When it is a noun in jarr"
+   ],
+   "answer": 1,
+   "explanation": "Nawādir counts eight places for the kasrah; the matn gives four. After the vocative is one of the other four. After لَوْ and the agent and jarr places are fatḥah places.",
+   "ref": "Naw p.324"
+  },
+  {
    "type": "mcq",
    "q": "Review (lesson 11): in «إِنَّ زَيْدًا قَائِمٌ», what is قَائِمٌ?",
    "choices": [

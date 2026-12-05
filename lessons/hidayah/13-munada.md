@@ -32,17 +32,20 @@
 ## Explanation
 **What it is.** The المُنَادَى is a noun that is called by a particle of calling, which is pronounced. In يَا عَبْدَ اللهِ the meaning is «أَدْعُو عَبْدَ اللهِ» (I call ʿAbd Allāh): the particle stands in place of «أَدْعُو» and «أَطْلُبُ». This is the fourth place where the verb of the direct object must be dropped (see lesson 12). There are five particles of calling: يَا، أَيَا، هَيَا، أَيْ and the hamzah with fatḥah. The particle itself may sometimes be dropped, as in ﴿يُوسُفُ أَعْرِضْ عَنْ هَذَا﴾.
 
-**The four kinds, and which take naṣb.** The vocative falls into four kinds:^[The list of four is from the khulāṣah, Bu p.49.] the single definite noun, which is fixed on the sign of rafʿ, such as the ḍammah (يَا زَيْدُ، يَا رَجُلُ، يَا زَيْدَانِ، يَا زَيْدُونَ); the annexed noun (يَا عَبْدَ اللهِ); the noun resembling the annexed (يَا طَالِعًا جَبَلًا); and the indefinite noun not aimed at anyone in particular (يَا رَجُلًا خُذْ بِيَدِي, the words of a blind man). The last three are in naṣb. The book adds that with the lām of calling for help the noun takes kasrah (يَا لَزَيْدٍ), and with an alif added to it, fatḥah (يَا زَيْدَاهْ). If the noun is made definite by الـ, one says يَا أَيُّهَا الرَّجُلُ and يَا أَيَّتُهَا المَرْأَةُ.
+**The four kinds, and which take naṣb.** The vocative falls into four kinds:^[The list of four is from the khulāṣah, Bu p.49.] the single definite noun, which is fixed on the sign of rafʿ, such as the ḍammah (يَا زَيْدُ، يَا رَجُلُ، يَا زَيْدَانِ، يَا زَيْدُونَ); the annexed noun (يَا عَبْدَ اللهِ); the noun resembling the annexed (يَا طَالِعًا جَبَلًا); and the indefinite noun not aimed at anyone in particular (يَا رَجُلًا خُذْ بِيَدِي, the words of a blind man). The last three are in naṣb. The book adds that with the lām of calling for help the noun takes kasrah (يَا لَزَيْدٍ), and with an alif added to it, fatḥah (يَا زَيْدَاهْ). If the noun is made definite by الـ, one says يَا أَيُّهَا الرَّجُلُ and يَا أَيَّتُهَا المَرْأَةُ. Naw explains why: the particle of calling and الـ both make a noun definite, and two such makers may not meet, so أَيُّهَا is brought in between.^[Naw p.120.]
 
-**Shortening.** The vocative may be shortened by dropping something at its end, for lightness: مَالِكٌ becomes يَا مَالِ, مَنْصُورٌ becomes يَا مَنْصُ, and عُثْمَانُ becomes يَا عُثْمُ. The last remaining letter may take a ḍammah or its original vowel, so حَارِثٌ gives يَا حَارُ or يَا حَارِ. The khulāṣah states the condition: the name must be a proper name that is not annexed and has more than three letters, or a feminine noun ending in the tāʾ of the feminine.^[Bu p.49.]
+**Calling for help.** In يَا لَزَيْدٍ لِلمَظْلُومِ, زَيْد is the one called on (المُسْتَغَاث) and المَظْلُوم the one for whom help is sought. Naw gives the reason for the jarr: two governing words (عَامِل) compete over the noun, the particle of calling (which stands in for a verb and would give naṣb or ḍammah) and the preposition-lām, which governs by itself and is closer to the noun, so the lām wins. The lām takes fatḥah and not kasrah so that it is not confused with the lām of jarr in لِلمَظْلُومِ.^[Naw p.119.]
 
-**The lamented noun.** The المَنْدُوب is the one lamented with يَا or وَا, as in يَا زَيْدَاهْ and وَا زَيْدَاهْ. وَا belongs only to the lament, while يَا is shared between calling and lament. Its rule of case and indeclinability is the same as the vocative's.
+**Shortening.** The vocative may be shortened by dropping something at its end, for lightness: مَالِكٌ becomes يَا مَالِ, مَنْصُورٌ becomes يَا مَنْصُ, and عُثْمَانُ becomes يَا عُثْمُ. The last remaining letter may take a ḍammah or its original vowel, so حَارِثٌ gives يَا حَارُ or يَا حَارِ. Naw gives the reason: with the ḍammah, the shortened noun is treated as a vocative standing on its own and the dropped letter as forgotten; with the kasrah, the vowel that stood before the dropped letter simply stays, as if nothing had been dropped. It also shows three forms: one letter dropped (مَالِكٌ), two letters when the last is a sound letter after a long vowel (مَنْصُورٌ), and the two added letters of عُثْمَانُ, which go together.^[Naw p.121.] The khulāṣah states the condition: the name must be a proper name that is not annexed and has more than three letters, or a feminine noun ending in the tāʾ of the feminine.^[Bu p.49.]
+
+**The lamented noun.** The المَنْدُوب is the one lamented with يَا or وَا, as in يَا زَيْدَاهْ and وَا زَيْدَاهْ. وَا belongs only to the lament, while يَا is shared between calling and lament. The lamented person is the dead one whose praises are recalled with grief, and the final هْ lengthens the sound.^[Naw p.121-122.] Its rule of case and indeclinability is the same as the vocative's.
 
 ## Worked examples
 - يَا عَبْدَ اللهِ: the vocative is annexed, so it is in naṣb; the verb «أَدْعُو» is implied. ^[Bu p.48.]
 - يَا زَيْدُ: the single definite noun, fixed on ḍammah. ^[Bu p.48.]
 - يَا طَالِعًا جَبَلًا: resembling the annexed, in naṣb. ^[Bu p.48.]
 - يَا رَجُلًا خُذْ بِيَدِي: indefinite, not aimed at a particular man, in naṣb. ^[Bu p.48.]
+- يَا لَزَيْدٍ لِلمَظْلُومِ: زَيْدٍ is the vocative in jarr by the lām of calling for help; لِلمَظْلُومِ shows the one helped.^[Naw p.119.]
 - يَا خَيْرَ الرَّازِقِينَ: خَيْرَ is annexed to الرَّازِقِينَ, so it is in naṣb. ^[Bu p.50, exercise 2(أ); iʿrāb not given in the book.]
 - يَا حَارُ: the shortened form of حَارِث, with the ḍammah kept. ^[Bu p.50, exercise 2(هـ); iʿrāb not given in the book.]
 - وَا مُحَمَّدَاهْ: a lament with وَا; its rule is that of the vocative. ^[Bu p.51, exercise 3(ج); iʿrāb not given in the book.]
@@ -78,6 +81,7 @@ Which particle belongs only to the lamented noun, and which is shared? ^[Bu p.50
 :::
 
 ## Sources
+- Naw p.117-122
 - HN p.37-39 (matn: المنادى)
 - Bu p.48-51 (dars 13: matn p.48-49, الخلاصة p.49, الأسئلة p.50, التمارين p.50-51)
 - Ḥ p.49-51

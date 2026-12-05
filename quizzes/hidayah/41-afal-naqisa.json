@@ -116,6 +116,26 @@
    "answer": 1,
    "explanation": "زَيْدٌ is the ism in rafʿ and قَائِمًا the khabar in naṣb.",
    "ref": "Review: lesson 11 (HN p.33-35); HN p.98; Bu p.157"
+  },
+  {
+   "type": "short",
+   "q": "Define the incomplete verbs and give the reason for their name (Naw p.302, question 12).",
+   "model_answer": "They are verbs set down to fix the agent in a state other than the one named by their own verbal noun; they enter a nominal sentence, raise the first part as their ism and put the second in naṣb as their khabar. They are called incomplete because the agent alone does not complete their meaning: they need a khabar too.",
+   "explanation": "The phrase «other than the one named by their own verbal noun» separates them from verbs like ضَرَبَ; in كَانَ زَيْدٌ قَائِمًا the standing is not the verbal noun of كَانَ.",
+   "ref": "Naw p.302; Naw p.290-291"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does مَا زَالَ زَيْدٌ أَمِيرًا mean that Zayd was and still is a commander?",
+   "choices": [
+    "Because زَالَ means «end» and the negation of a negation gives an affirmation",
+    "Because مَا is a conditional word",
+    "Because the verb is complete and needs no khabar",
+    "Because زَالَ means «become»"
+   ],
+   "answer": 0,
+   "explanation": "The base meanings of زَالَ، بَرِحَ، فَتِئَ and انْفَكَّ are «end», «leave», «part» and «move away»; with a negation they give continuity: مَا زَالَ means «he stayed and did not change».",
+   "ref": "Naw p.294"
   }
  ]
 }
