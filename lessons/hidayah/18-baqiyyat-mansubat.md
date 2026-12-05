@@ -74,7 +74,7 @@
 - **"After its entry".** The note calls these the counterparts of كَانَ. "After entry" means after كَانَ or a sister, so the definition is not broken by كَانَ زَيْدٌ يَضْرِبُ أَخُوهُ, where a verb stands inside the khabar.^[Ḥ p.59, note 5.]
 - **Rule of the khabar of كَانَ.** It is like the khabar of the mubtadaʾ in its kinds, its rules and its conditions; the matn then states the one difference, that it may precede its ism even when definite.^[Ḥ p.59, note 6.]
 - **Why the single indefinite is fixed on fatḥah.** لَا carries the sense of the «مِنْ» of totality (مِنْ الاسْتِغْرَاقِيَّة): لَا رَجُلَ فِي الدَّارِ answers the question «هَلْ مِنْ رَجُلٍ فِي الدَّارِ؟», and the مِنْ is dropped for lightness.^[Ḥ p.60, note 3.]
-- **Why a definite noun is raised and لَا is repeated.** لَا loses its naṣb effect there, and repeating it makes the negation general, as in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.^[Ḥ p.60, note 4; the digest marks the full reasoning as compressed.]
+- **Why a definite noun takes rafʿ and لَا is repeated.** لَا loses its naṣb effect there, and repeating it makes the negation general, as in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.^[Ḥ p.60, note 4; the digest marks the full reasoning as compressed.]
 
 ## Khulāṣah
 وَإِنْ وَقَعَ الخَبَرُ بَعْدَ «إِلَّا»، أَوْ تَقَدَّمَ الخَبَرُ عَلَى الاسْمِ، أَوْ زِيدَتْ «إِنْ» بَعْدَ «مَا» بَطَلَ العَمَلُ.^[No khulāṣah is printed in this dars; the nearest statement is the matn's closing rule for مَا and لَا, Bu p.67.]

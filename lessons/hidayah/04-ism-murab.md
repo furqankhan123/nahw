@@ -41,7 +41,7 @@
 
 **Its rule.** The ending of a declinable noun changes as the governing words (العَوَامِل) acting on it change. The change is either لَفْظِيّ, pronounced (زَيْدٌ، زَيْدًا، زَيْدٍ), or تَقْدِيرِيّ, only understood, as in مُوسَى.
 
-**The terms.** الإِعْرَاب is whatever makes the last letter of a declinable word change: the ḍammah, fatḥah and kasrah, or the wāw, alif and yāʾ. A noun's إِعْرَاب has three kinds: الرَّفْع، النَّصْب and الجَرّ. The العَامِل is what brings about rafʿ, naṣb or jarr, and مَحَلّ الإِعْرَاب is the last letter of the noun. In قَامَ زَيْدٌ, قَامَ is the governing word, زَيْدٌ is the declinable noun, the ḍammah is the إِعْرَاب and the دَال is its place. In Arabic only the declinable noun and the present verb (المُضَارِع) take إِعْرَاب; the verb is treated in the second part of the book.
+**The terms.** الإِعْرَاب is whatever makes the last letter of a declinable word change: the ḍammah, fatḥah and kasrah, or the wāw, alif and yāʾ. A noun's إِعْرَاب has three kinds: الرَّفْع، النَّصْب and الجَرّ. The العَامِل is what brings about rafʿ, naṣb or jarr, and مَحَلّ الإِعْرَاب is the last letter of the noun. In قَامَ زَيْدٌ, قَامَ is the governing word, زَيْدٌ is the declinable noun, the ḍammah is the إِعْرَاب and the دَال carries it. In Arabic only the declinable noun and the present verb (المُضَارِع) take إِعْرَاب; the verb is treated in the second part of the book.
 
 **A note on the definition.** Most grammarians define the declinable noun as "what has an ending that changes as the governing words change". The Hidāyah instead follows Ibn al-Ḥājib in the Kāfiyah: it defines it by compounding and by not resembling an indeclinable word, and treats the changing ending as the noun's rule.^[Naw p.35.]
 

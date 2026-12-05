@@ -24,17 +24,17 @@
   },
   {
    "type": "truefalse",
-   "q": "The ḥāl is always indefinite and its owner is usually definite.",
+   "q": "The ḥāl is always indefinite and the noun it describes is usually definite.",
    "answer": true,
    "explanation": "The matn: وَالحَالُ نَكِرَةٌ أَبَدًا، وَذُو الحَالِ مَعْرِفَةٌ غَالِبًا.",
    "ref": "Bu p.56; Bu p.57 (question 3)"
   },
   {
    "type": "mcq",
-   "q": "When must the ḥāl come before its owner?",
+   "q": "When must the ḥāl come before the noun it describes?",
    "choices": [
-    "When the owner is definite",
-    "When the owner is indefinite",
+    "When the noun it describes is definite",
+    "When the noun it describes is indefinite",
     "Never",
     "When the ḥāl is a clause"
    ],
@@ -95,15 +95,15 @@
   },
   {
    "type": "mcq",
-   "q": "Naw tamrin: in أَقْبَلَ ضَاحِكًا صَبِيٌّ, why does the حَال come before its owner?",
+   "q": "Naw tamrin: in أَقْبَلَ ضَاحِكًا صَبِيٌّ, why does the حَال come before the noun it describes?",
    "choices": [
-    "Because the owner (صَبِيٌّ) is indefinite, and putting the حَال after it would risk confusion with an adjective",
+    "Because the noun described (صَبِيٌّ) is indefinite, and putting the حَال after it would risk confusion with an adjective",
     "Because the حَال is a clause",
-    "Because the owner is the direct object",
+    "Because the noun described is the direct object",
     "Because the governing word is dropped"
    ],
    "answer": 0,
-   "explanation": "The owner is indefinite, so the حَال is put first. Naw's reason: a حَال may precede its owner while an adjective may not precede the noun it describes, so the order removes the doubt.",
+   "explanation": "The noun described is indefinite, so the حَال is put first. Naw's reason: a حَال may precede the noun it describes while an adjective may not precede the noun it describes, so the order removes the doubt.",
    "ref": "Naw p.159 (tamrin 5); Naw p.131"
   },
   {

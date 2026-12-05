@@ -44,7 +44,7 @@ Onomatopoeic words are indeclinable because they do not enter a compound with ot
 - نَزَالِ and تَرَاكِ: the pattern فَعَالِ with the meaning of a command. ^[Bu p.99.]
 - غَاقَ and نَخّ: onomatopoeic words, the first for a crow and the second for making a camel kneel. ^[Bu p.99.]
 - جَاءَنِي بَعْلَبَكُّ: the first part is fixed on fatḥ and the second is declined as a diptote, here in rafʿ. ^[Bu p.100.]
-- هَيْهَاتَ مِنَّا الذِّلَّةُ: هَيْهَاتَ is a verb-like noun in the sense of بَعُدَ. ^[Bu p.101, exercise 1(هـ); هَيْهَاتَ is the matn's example, Bu p.99; iʿrāb not given in the book.]
+- هَيْهَاتَ مِنَّا الذِّلَّةُ: هَيْهَاتَ is a verb-like noun meaning بَعُدَ. ^[Bu p.101, exercise 1(هـ); هَيْهَاتَ is the matn's example, Bu p.99; iʿrāb not given in the book.]
 - نَزَالِ عِنْدَ رَأْيِهِ: نَزَالِ is a verb-like noun of the pattern فَعَالِ. ^[Bu p.101, exercise 2(ب); نَزَالِ is the matn's example, Bu p.99; iʿrāb not given in the book.]
 - مَكَانَكَ يَا سَعِيدُ: مَكَانَكَ is a verb-like noun with the sense «stay in your place». ^[Bu p.101, exercise 1(ج); iʿrāb not given in the book.]
 - آمِينَ رَبَّ العَالَمِينَ: آمِينَ is a verb-like noun with the sense «answer». ^[Bu p.101, exercise 2(أ); iʿrāb not given in the book.]

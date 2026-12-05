@@ -32,7 +32,7 @@
 
 **The alif in the feminine plural.** The alif is added before the nūn in the feminine plural to avoid three nūns coming together: the nūn of the pronoun and the two emphatic nūns. Naw explains that the heavy nūn, being doubled, counts as two nūns, and that the alif is put between them because it is the lightest letter. ^[Naw p.359.]
 
-**The light nūn.** It does not enter the dual at all, nor the feminine plural. If the nūn were moved it would no longer be light and would not stay in its original form; if it were left vowelless, two vowelless letters would meet in a way that is not good.
+**The light nūn.** It does not enter the dual at all, nor the feminine plural. If the nūn took a vowel it would no longer be light and would not stay in its original form; if it were left vowelless, two vowelless letters would meet in a way that is not good.
 
 **The end of the matn.** This lesson completes the matn of Hidāyat al-Naḥw. Bu ends on printed p.218 with the words «تَمَّتْ بِمَنِّهِ تَعَالَى» (completed by His grace), and the digest of the HN text records the closing words «تمت بالخير» on HN p.132.
 
@@ -76,7 +76,7 @@ A ḍammah in the masculine plural, to point to the dropped wāw; a kasrah in th
 :::question
 Why does the light nūn not enter the dual and the feminine plural? ^[Bu p.217, question 8]
 
-If the nūn were moved it would no longer be light and would not keep its original form; if it were left vowelless, two vowelless letters (the alif and the nūn) would meet in a way that is not good.
+If the nūn took a vowel it would no longer be light and would not keep its original form; if it were left vowelless, two vowelless letters (the alif and the nūn) would meet in a way that is not good.
 :::
 
 ## Sources

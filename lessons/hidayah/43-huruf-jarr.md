@@ -12,8 +12,8 @@
 | إِفْضَاء الفِعْل | ifḍāʾ al-fiʿl | carrying the verb, or what resembles it, across to the noun after it: what the preposition does |
 | ابْتِدَاء الغَايَة | ibtidāʾ al-ghāyah | the starting point: the use of مِنْ whose sign is that the end point fits against it |
 | انْتِهَاء الغَايَة | intihāʾ al-ghāyah | the end point: the use of إِلَى, and of حَتَّى when it is like إِلَى |
-| التَّبْيِين | at-tabyīn | the explaining use: the use of مِنْ whose sign is that الَّذِي can stand in its place |
-| التَّبْعِيض | at-tabʿīḍ | the partitive use: the use of مِنْ whose sign is that the word بَعْض can stand in its place |
+| التَّبْيِين | at-tabyīn | the explaining use: the use of مِنْ whose sign is that الَّذِي can replace it |
+| التَّبْعِيض | at-tabʿīḍ | the partitive use: the use of مِنْ whose sign is that the word بَعْض can replace it |
 | زَائِدَة | zāʾidah | redundant: a particle whose dropping does not spoil the meaning |
 | الظَّرْفِيَّة | aẓ-ẓarfiyyah | containment: the use of فِي, for a thing being in what holds it |
 | الكَلَام المُوجَب | al-kalām al-mūjab | the positive sentence: a sentence with no negation, prohibition or question at its start |
@@ -36,11 +36,11 @@
 
 **Where this lesson stands.** Here the book begins its third part, the particles. It recalls that the particle is a word that has a meaning only together with another word, and then lists the kinds of particle, the prepositions being the first. The matn counts nineteen prepositions, but this lesson takes only the first four: مِنْ، إِلَى، حَتَّى، فِي.
 
-**مِنْ.** The matn gives مِنْ four uses and attaches a sign to each. For the starting point, the sign is that the end point can be set against it (سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ). For explaining, the sign is that الَّذِي can be put in its place, as in «avoid the filth that is the idols». For the partitive, the sign is that the word «some» can be put in its place: أَخَذْتُ مِنَ الدَّرَاهِمِ means «I took some of the dirhams». For the redundant use, the sign is that dropping it does not spoil the meaning (مَا جَاءَنِي مِنْ أَحَدٍ). The matn adds that مِنْ is not made redundant in the positive sentence, against the Kufans, and that a saying such as «قَدْ كَانَ مِنْ مَطَرٍ» has to be explained away. Nawādir explains the Basran reasoning: the Kufans hold that مِنْ is redundant even in a positive sentence, citing «قَدْ كَانَ مِنْ مَطَرٍ», while the matn replies that here مِنْ is really partitive («some rain»), or explaining, or part of an answer to the question «هَلْ كَانَ مِنْ مَطَرٍ؟».^[Naw p.307-308.] Besides the four uses, Nawādir lists further senses of مِنْ: «in» (مِنْ يَوْمِ الجُمُعَةِ), «with» بِ (يَنْظُرُونَ مِنْ طَرْفٍ خَفِيٍّ), «instead of» (أَرَضِيتُمْ بِالحَيَاةِ الدُّنْيَا مِنَ الآخِرَةِ), «on» (وَنَصَرْنَاهُ مِنَ القَوْمِ), the oath (مِنْ رَبِّي لَأَفْعَلَنَّ كَذَا), and separating two opposites (يَعْلَمُ المُفْسِدَ مِنَ المُصْلِحِ).^[Naw p.308.]
+**مِنْ.** The matn gives مِنْ four uses and attaches a sign to each. For the starting point, the sign is that the end point can be set against it (سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ). For explaining, the sign is that الَّذِي can be put in its place, as in «avoid the filth that is the idols». For the partitive, the sign is that the word «some» can be put in its place: أَخَذْتُ مِنَ الدَّرَاهِمِ means «I took some of the dirhams». For the redundant use, the sign is that dropping it does not spoil the meaning (مَا جَاءَنِي مِنْ أَحَدٍ). The matn adds that مِنْ is not made redundant in the positive sentence, against the Kufans, and that an expression such as «قَدْ كَانَ مِنْ مَطَرٍ» has to be explained away. Nawādir explains the Basran reasoning: the Kufans hold that مِنْ is redundant even in a positive sentence, citing «قَدْ كَانَ مِنْ مَطَرٍ», while the matn replies that here مِنْ is really partitive («some rain»), or explaining, or part of an answer to the question «هَلْ كَانَ مِنْ مَطَرٍ؟».^[Naw p.307-308.] Besides the four uses, Nawādir lists further senses of مِنْ: «in» (مِنْ يَوْمِ الجُمُعَةِ), «with» بِ (يَنْظُرُونَ مِنْ طَرْفٍ خَفِيٍّ), «instead of» (أَرَضِيتُمْ بِالحَيَاةِ الدُّنْيَا مِنَ الآخِرَةِ), «on» (وَنَصَرْنَاهُ مِنَ القَوْمِ), the oath (مِنْ رَبِّي لَأَفْعَلَنَّ كَذَا), and separating two opposites (يَعْلَمُ المُفْسِدَ مِنَ المُصْلِحِ).^[Naw p.308.]
 
 **إِلَى.** It is for the end point, as already seen under مِنْ. Rarely it has the sense of «with», as in the verse about washing the hands «up to the elbows».
 
-**حَتَّى.** It is like إِلَى in giving the end point (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), but it very often has the sense of «with» (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ). It enters only an apparent noun, never a pronoun, so one does not say حَتَّاهُ, though al-Mubarrad differs. The verse with حَتَّاكَ is called odd. Nawādir sets out the difference between the two: إِلَى enters both an apparent noun and a pronoun (إِلَى زَيْدٍ، إِلَيْهِ), but حَتَّى only an apparent noun. Al-Mubarrad cites the verse as proof; the author and most grammarians call it odd and not a pattern to copy. The verse means «by God no one will remain, not even you, son of Abū Ziyād».^[Naw p.309.]
+**حَتَّى.** It is like إِلَى in giving the end point (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), but it very often has the sense of «with» (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ). It is used only with an overt noun, never with a pronoun, so one does not say حَتَّاهُ, though al-Mubarrad differs. The verse with حَتَّاكَ is called odd. Nawādir sets out the difference between the two: إِلَى is used with both an overt noun and a pronoun (إِلَى زَيْدٍ، إِلَيْهِ), but حَتَّى only with an overt noun. Al-Mubarrad cites the verse as proof; the author and most grammarians call it odd and not a pattern to copy. The verse means «by God no one will remain, not even you, son of Abū Ziyād».^[Naw p.309.]
 
 **فِي.** It is for containment (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ) and, rarely, has the sense of «on», as in the verse about crucifying «in the trunks of the palm trees».
 
@@ -71,13 +71,13 @@
 :::question
 Name the four uses of مِنْ with the sign of each. ^[Bu p.166, question 3]
 
-The starting point (the end point fits against it), explaining (الَّذِي can stand in its place), the partitive (the word «some» can stand in its place) and redundant (dropping it does not spoil the meaning).
+The starting point (the end point fits against it), explaining (الَّذِي can replace مِنْ), the partitive (the word «some» can replace it) and redundant (dropping it does not spoil the meaning).
 :::
 
 :::question
 Does حَتَّى enter a pronoun? What are its two senses? ^[Bu p.166, questions 5 and 6]
 
-No: it enters only an apparent noun, so one does not say حَتَّاهُ. Its senses are the end point, like إِلَى (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), and «with», which is common (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ).
+No: it is used only with an overt noun, so one does not say حَتَّاهُ. Its senses are the end point, like إِلَى (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), and «with», which is common (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ).
 :::
 
 ## Sources

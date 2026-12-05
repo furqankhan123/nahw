@@ -60,7 +60,7 @@
 - **The verbal pattern needs more than shape.** يَعْمَل looks like a verb, but it accepts the tā, so it is a triptote.
 
 ## From the ḥāshiyah
-- **"وَتَجْتَمِع مَعَ غَيْرِ الوَصْف".** The adjective names an indefinite thing and a proper name names a specific one; they are opposites, so they cannot be in one place. ^[Ḥ p.26, note 1.]
+- **"وَتَجْتَمِع مَعَ غَيْرِ الوَصْف".** The adjective names an indefinite thing and a proper name names a specific one; they are opposites, so they cannot occur together. ^[Ḥ p.26, note 1.]
 - **"بِلَا إِضَافَة".** Annexation moves the first term under the rules of the second term, so it cannot carry a cause of its own; the note applies the same to predication, as such names belong to the fixed. ^[Ḥ p.27, note 4.]
 - **"شَمَّر" and "ضُرِبَ".** The first is the active past with doubling, the second the passive past; both weights belong only to verbs. As a man's name they are diptote (name and verbal pattern); as a woman's name the verbal pattern alone is not enough. ^[Ḥ p.28, note 5.]
 - **"يَدْخُلُهُ الكَسْرَة".** The annex and الـ are marks of the noun; they strengthen its noun side, move it from the verb and weaken the verb-likeness. ^[Ḥ p.29, entry on "يَدْخُلُهُ الكَسْرَة".]

@@ -27,7 +27,7 @@
    "q": "Classify each annexation.",
    "categories": [
     "In meaning (مَعْنَوِيَّة)",
-    "In wording (لَفْظِيَّة)"
+    "In form (لَفْظِيَّة)"
    ],
    "items": [
     {
@@ -71,7 +71,7 @@
    "type": "mcq",
    "q": "What is the benefit of formal annexation?",
    "choices": [
-    "Lightness in the wording only",
+    "Lighter pronunciation only",
     "Definiteness",
     "Specification",
     "Emphasis"
@@ -136,7 +136,7 @@
   {
    "type": "short",
    "q": "Define the formal annexation (الإِضَافَة اللَّفْظِيَّة), state its benefit, and apply it to ضَارِبُ زَيْدٍ.",
-   "model_answer": "It is an adjective annexed to what it governs (its agent or object). Its only benefit is lightness in the wording. In ضَارِبُ زَيْدٍ the first noun is an adjective, زَيْدٍ is in sense its object, and the tanwīn of ضَارِبٌ drops for lightness.",
+   "model_answer": "It is an adjective annexed to what it governs (its agent or object). Its only benefit is lighter pronunciation. In ضَارِبُ زَيْدٍ the first noun is an adjective, زَيْدٍ is in sense its object, and the tanwīn of ضَارِبٌ drops for lightness.",
    "explanation": "Naw: the two nouns look joined, but in meaning they are separate (زَيْدٍ is the object), so the annexation gives neither definiteness nor specification.",
    "ref": "Naw p.158 (question 18); Naw p.153"
   }

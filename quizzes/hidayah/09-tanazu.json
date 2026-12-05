@@ -49,7 +49,7 @@
     "Neither"
    ],
    "answer": 1,
-   "explanation": "The Basrans choose the second verb for nearness and adjacency; the Kufans choose the first for precedence and entitlement.",
+   "explanation": "The Basrans choose the second verb for nearness and adjacency; the Kufans choose the first because it comes first and has the stronger claim.",
    "ref": "Bu p.32; Bu p.36 (question 5); Ḥ p.35"
   },
   {
@@ -62,7 +62,7 @@
   {
    "type": "short",
    "q": "What is al-Farrāʾ's objection, and what is his proof?",
-   "model_answer": "In the first and third forms he allows only the first verb to govern. His proof: letting the second verb govern forces either deleting the first verb's agent or a pronoun before its noun, and both are forbidden.",
+   "model_answer": "In the first and third forms he allows only the first verb to govern. His proof: letting the second verb govern forces either deleting the first verb's agent or a pronoun before its antecedent, and both are forbidden.",
    "explanation": "From the matn and Ḥ p.35 note 1.",
    "ref": "Bu p.32; Bu p.36 (question 4); Ḥ p.34-35"
   },
@@ -110,7 +110,7 @@
    "type": "truefalse",
    "q": "With two verbs of the heart, the object is deleted from the first verb.",
    "answer": false,
-   "explanation": "The object must be shown on the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا, because an object cannot be deleted from verbs of the heart nor replaced by a pronoun before its noun.",
+   "explanation": "The object must be shown on the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا, because an object cannot be deleted from verbs of the heart nor replaced by a pronoun before its antecedent.",
    "ref": "Bu p.33-35; Ḥ p.36"
   },
   {

@@ -13,7 +13,7 @@
 | الجُمْلَة | al-jumlah | clause/sentence |
 | جُمْلَة اسْمِيَّة | jumlah ismiyyah | nominal sentence (noun + noun) |
 | جُمْلَة فِعْلِيَّة | jumlah fiʿliyyah | verbal sentence (verb + noun) |
-| فَائِدَة تَامَّة | fāʾidah tāmmah | complete benefit |
+| فَائِدَة تَامَّة | fāʾidah tāmmah | a complete meaning (a meaning the listener can rest on) |
 | السُّكُوت | as-sukūt | silence (by the speaker) |
 | اسْم | ism | noun: a word with an independent meaning, not tied to a tense |
 | فِعْل | fiʿl | verb: a word with an independent meaning, tied to a tense |
@@ -36,7 +36,7 @@ Particles have many uses. The book mentions linking (الرَّبْط): two noun
 
 **Why mention the uses at all?** The definition raises a doubt: a particle can be neither the thing said nor the thing spoken about, and it takes none of the marks of the noun or the verb, so what does it contribute to speech? The author answers by listing its uses.^[Naw p.27.] The picture behind the name is that the noun and the verb sit at one side of the speech, as its core, and the particle at the other side.^[Naw p.27.] The example مِنْ also shows the definition in use: the particle means "beginning" only once the starting point (البَصْرَة) is named.^[Naw p.26.]
 
-**الكَلَام.** It is an utterance made of two words joined by الإِسْنَاد (attributing one word to the other), so that the listener gets a complete benefit and the speaker can stop there (السُّكُوت). Examples: زَيْدٌ قَائِمٌ and قَامَ زَيْدٌ. It is also called جُمْلَة. The attribution goes like this: in زَيْدٌ قَائِمٌ the word قَائِم is attributed to زَيْد, and in قَامَ زَيْدٌ the word قَامَ is attributed to زَيْد, and in both the listener gains a benefit.^[Naw p.30.] A sentence has at least two words, and it arises from two or more. It can therefore be made only from:
+**الكَلَام.** It is an utterance made of two words joined by الإِسْنَاد (attributing one word to the other), so that the listener gets a complete meaning and the speaker can stop there (السُّكُوت). Examples: زَيْدٌ قَائِمٌ and قَامَ زَيْدٌ. It is also called جُمْلَة. The attribution goes like this: in زَيْدٌ قَائِمٌ the word قَائِم is attributed to زَيْد, and in قَامَ زَيْدٌ the word قَامَ is attributed to زَيْد, and in both the listener gains a benefit.^[Naw p.30.] A sentence has at least two words, and it arises from two or more. It can therefore be made only from:
 
 - **two nouns**: a جُمْلَة اسْمِيَّة, such as زَيْدٌ قَائِمٌ;
 - **a verb and a noun**: a جُمْلَة فِعْلِيَّة, such as قَامَ زَيْدٌ.
@@ -60,7 +60,7 @@ The reason given is that the musnad and the musnad ilayhi are found together onl
 :::question
 Why is يَا زَيْدُ! accepted as a sentence though it has no verb?
 
-The vocative particle stands in the place of the verb أَدْعُو or أَطْلُبُ, so the sentence is a verb plus a noun after all.
+The vocative particle stands in for the verb أَدْعُو or أَطْلُبُ, so the sentence is a verb plus a noun after all.
 :::
 
 :::question

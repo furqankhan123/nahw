@@ -5,8 +5,8 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| المُذَكَّر | al-mudhakkar | the masculine: what has no feminine sign, in wording or in thought |
-| المُؤَنَّث | al-muʾannath | the feminine: what has the sign of the feminine, in wording or in thought |
+| المُذَكَّر | al-mudhakkar | the masculine: what has no explicit or implied sign of the feminine |
+| المُؤَنَّث | al-muʾannath | the feminine: what has an explicit or implied sign of the feminine |
 | عَلَامَة التَّأْنِيث | ʿalāmat at-taʾnīth | the sign of the feminine (the tāʾ, the short alif, the long alif) |
 | التَّاء | at-tāʾ | the tāʾ of the feminine (طَلْحَة) |
 | الأَلِف المَقْصُورَة | al-alif al-maqṣūrah | the short feminine alif (ـى) |
@@ -14,7 +14,7 @@
 | المُقَدَّرَة | al-muqaddarah | the sign understood but not written: only the tāʾ, as in أَرْض and دَار |
 | المُؤَنَّث الحَقِيقِيّ | al-muʾannath al-ḥaqīqī | the real feminine: what has a male counterpart among animals |
 | المُؤَنَّث غَيْر الحَقِيقِيّ | al-muʾannath ghayr al-ḥaqīqī | the non-real feminine (such as الشَّمْس) |
-| المُؤَنَّث اللَّفْظِيّ | al-muʾannath al-lafẓī | the feminine in wording only (the book's name for the non-real feminine: ظُلْمَة، عَيْن) |
+| المُؤَنَّث اللَّفْظِيّ | al-muʾannath al-lafẓī | the feminine in form only (the book's name for the non-real feminine: ظُلْمَة، عَيْن) |
 | المُثَنَّى | al-muthanná | the dual |
 | المَقْصُور | al-maqṣūr | the noun ending in a fixed alif (عَصًا) |
 | المَمْدُود | al-mamdūd | the noun ending in the long alif with hamzah (قُرَّاء، حَمْرَاء) |
@@ -32,9 +32,9 @@
 وَيَجِبُ حَذْفُ نُونِهِ عِنْدَ الإِضَافَةِ، تَقُولُ: «جَاءَنِي غُلَامَا زَيْدٍ وَمُسْلِمَا مِصْرَ»، وَكَذَلِكَ تُحْذَفُ تَاءُ التَّأْنِيثِ فِي تَثْنِيَةِ «الخُصْيَةِ» وَ«الأَلْيَةِ» خَاصَّةً، تَقُولُ: «خُصْيَانِ» وَ«أَلْيَانِ» ^[The digest had «الخصيصة / الأليلة» and «حصيصان / أليان»; the image has «الخُصْيَة» و«الأَلْيَة» and «خُصْيَان» و«أَلْيَان». Bu p.120.] لِأَنَّهُمَا مُتَلَازِمَانِ، فَكَأَنَّهُمَا شَيْءٌ وَاحِدٌ. وَاعْلَمْ: أَنَّهُ إِذَا أُرِيدَ ^[The digest has «إذا أردت إضافة»; the image has «إذا أريد إضافة مثنّى إلى المثنّى». Bu p.120.] إِضَافَةُ مُثَنًّى إِلَى المُثَنَّى، يُعَبَّرُ عَنِ الأَوَّلِ بِلَفْظِ الجَمْعِ، كَقَوْلِهِ تَعَالَى: ﴿وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا﴾ (المائدة: ٣٨)؛ وَذَلِكَ لِكَرَاهَةِ اجْتِمَاعِ تَثْنِيَتَيْنِ فِيمَا تَأَكَّدَ الاتِّصَالُ بَيْنَهُمَا لَفْظًا وَمَعْنًى. ^[Two small digest typos are fixed: «مَا بِإِزَائِهِ» (the digest copied «يإزائه») and «مَا فِيهِ» (printed joined as «مافيه» in the image, written here as two words). The vowelling is supplied following the grammar.]
 
 ## Explanation
-**Masculine and feminine.** Every noun is masculine or feminine. The feminine is what has the sign of the feminine, in wording or in thought; the masculine is what lacks it. The signs are three: the tāʾ (طَلْحَة), the short alif (حُبْلَى), the long alif (حَمْرَاء). A sign that is only understood can only be the tāʾ, as in أَرْض and دَار, and the proof is their diminutives أُرَيْضَة and دُوَيْرَة, where the tāʾ appears. The diminutive serves as proof because it returns a noun to its origin and brings back all the letters of its original form.^[Naw p.231.] The apparent tāʾ stands at the end of nouns and turns to hāʾ when one stops, as in طَلْحَة.^[Naw p.231.]
+**Masculine and feminine.** Every noun is masculine or feminine. The feminine is what has an explicit or implied sign of the feminine; the masculine is what lacks it. The signs are three: the tāʾ (طَلْحَة), the short alif (حُبْلَى), the long alif (حَمْرَاء). A sign that is only understood can only be the tāʾ, as in أَرْض and دَار, and the proof is their diminutives أُرَيْضَة and دُوَيْرَة, where the tāʾ appears. The diminutive serves as proof because it returns a noun to its origin and brings back all the letters of its original form.^[Naw p.231.] The apparent tāʾ stands at the end of nouns and turns to hāʾ when one stops, as in طَلْحَة.^[Naw p.231.]
 
-**The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in wording (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given in lesson 8.
+**The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in form (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given in lesson 8.
 
 **The dual.** The dual is a noun with an alif or a yāʾ (with fatḥah before it) and a kasrah nūn added to its end, showing that it has with it another like it, equal in unity and in kind: رَجُلَانِ, رَجُلَيْنِ. This is for the sound noun.
 
@@ -42,12 +42,12 @@
 
 **Dual of the mamdūd.** The hamzah stays if it is original (قُرَّاءَانِ), turns to wāw if it is the feminine sign (حَمْرَاوَانِ), and allows both if it is a substitute for a wāw or a yāʾ (كِسَاوَانِ and كِسَاءَانِ).
 
-**Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The reason is that the nūn of the dual is like tanwīn; tanwīn counts among the marks of separation, while annexation requires connection, so the nūn goes (غُلَامَا زَيْدٍ was originally غُلَامَانِ).^[Naw p.234.] The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Naw adds that this goes against the regular way, which would keep the tāʾ as in شَجَرَةٌ, شَجَرَتَانِ. But each of the two is bound to the other and cannot be separated, so the dual is treated like a single word, and keeping the tāʾ would leave it in the middle of a word, whereas the tāʾ of the feminine stands only at the end.^[Naw p.234-235.] Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in wording and meaning. The link is in wording because of the annexation itself, and in meaning because the first noun is a part of the second: the hearts and the hands belong to the two people addressed.^[Naw p.235.]
+**Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The reason is that the nūn of the dual is like tanwīn; tanwīn counts among the marks of separation, while annexation requires connection, so the nūn goes (غُلَامَا زَيْدٍ was originally غُلَامَانِ).^[Naw p.234.] The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Naw adds that this goes against the regular way, which would keep the tāʾ as in شَجَرَةٌ, شَجَرَتَانِ. But each of the two is bound to the other and cannot be separated, so the dual is treated like a single word, and keeping the tāʾ would leave it in the middle of a word, whereas the tāʾ of the feminine stands only at the end.^[Naw p.234-235.] Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in form and meaning. The link is in form because of the annexation itself, and in meaning because the first noun is a part of the second: the hearts and the hands belong to the two people addressed.^[Naw p.235.]
 
 ## Worked examples
 - «طَلْحَة» (tāʾ), «حُبْلَى» (short alif), «حَمْرَاء» (long alif): the three signs. ^[Bu p.119.]
 - «أَرْض» ← «أُرَيْضَة»: the implied tāʾ shows in the diminutive. ^[Bu p.119.]
-- «امْرَأَة، نَاقَة» real feminine; «ظُلْمَة، عَيْن» feminine in wording. ^[Bu p.119.]
+- «امْرَأَة، نَاقَة» real feminine; «ظُلْمَة، عَيْن» feminine in form. ^[Bu p.119.]
 - «عَصًا» ← «عَصَوَانِ»; «رَحًى» ← «رَحَيَانِ»; «حُبْلَى» ← «حُبْلَيَانِ». ^[Bu p.119.]
 - «قُرَّاء» ← «قُرَّاءَانِ»; «حَمْرَاء» ← «حَمْرَاوَانِ»; «كِسَاء» ← «كِسَاوَانِ / كِسَاءَانِ». ^[Bu p.119-120.]
 - حَمْرَاء ← حَمْرَاوَانِ; خَضْرَاء ← خَضْرَاوَانِ; صَحْرَاء ← صَحْرَاوَانِ; حَلْوَاء ← حَلْوَاوَانِ (the hamzah is the feminine sign); مُصْطَفَى ← مُصْطَفَيَانِ; صُغْرَى ← صُغْرَيَانِ (more than three letters, so yāʾ); بِنَاء ← بِنَاءَانِ or بِنَاوَانِ and ثَنَاء ← ثَنَاءَانِ or ثَنَاوَانِ (the hamzah is a substitute, so both forms). ^[Bu p.121, exercise 2; the answers are derived from the matn rules and are not given in the book.]
@@ -76,7 +76,7 @@
 :::question
 Define the feminine noun and give the three signs of the feminine with an example of each. ^[Bu p.121, question 2]
 
-The feminine is what has the sign of the feminine in wording or in thought. The signs are the tāʾ (طَلْحَة), the short alif (حُبْلَى) and the long alif (حَمْرَاء).
+The feminine is what has an explicit or implied sign of the feminine. The signs are the tāʾ (طَلْحَة), the short alif (حُبْلَى) and the long alif (حَمْرَاء).
 :::
 
 :::question

@@ -119,7 +119,7 @@
   {
    "type": "short",
    "q": "Why may the book's «first nine» verbs of كَانَ put their خَبَر before the verb, but not مَا زَالَ? (give the reason Naw gives)",
-   "model_answer": "The verbs beginning with مَا (مَا زَالَ، مَا بَرِحَ، مَا فَتِئَ، مَا انْفَكَّ، مَا دَامَ) cannot have the خَبَر placed before them, because this مَا, whether negating or meaning «as long as», must stand at the head of the sentence; so قَائِمًا مَا زَالَ زَيْدٌ is not said, while قَائِمًا كَانَ زَيْدٌ is.",
+   "model_answer": "The verbs beginning with مَا (مَا زَالَ، مَا بَرِحَ، مَا فَتِئَ، مَا انْفَكَّ، مَا دَامَ) cannot have the خَبَر placed before them, because this مَا, whether negating or meaning «as long as», must come first in its sentence; so قَائِمًا مَا زَالَ زَيْدٌ is not said, while قَائِمًا كَانَ زَيْدٌ is.",
    "explanation": "Naw counts eleven verbs that allow it (all those not beginning with مَا) and calls the book's «nine» a copyist's error; the rule is the same.",
    "ref": "Naw p.101 (matn: Naw p.100)"
   },

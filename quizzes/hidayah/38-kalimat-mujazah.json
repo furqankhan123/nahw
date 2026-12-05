@@ -19,10 +19,10 @@
    "type": "classify",
    "q": "What is the rule of jazm in each sentence?",
    "categories": [
-    "jazm is a must in both",
+    "jazm is required in both",
     "no visible effect on the wording",
-    "jazm is a must in the condition only",
-    "both ways in the result"
+    "jazm is required in the condition only",
+    "jazm or rafʿ in the result"
    ],
    "items": [
     {
@@ -42,15 +42,15 @@
      "category": 3
     }
    ],
-   "explanation": "Two present verbs: both in jazm. Two past verbs: no sign. A past result alone: jazm in the condition. A past condition alone: both ways in the result. The book does not give this classification.",
+   "explanation": "Two present verbs: both in jazm. Two past verbs: no sign. A past result alone: jazm in the condition. A past condition alone: jazm or rafʿ in the result. The book does not give this classification.",
    "ref": "HN p.90; Bu p.144; Bu p.148 (التمارين 2)"
   },
   {
    "type": "classify",
    "q": "What is the rule of the fā' in the result?",
    "categories": [
-    "a must",
-    "allowed or not (both ways)",
+    "required",
+    "allowed or not (either form)",
     "not allowed"
    ],
    "items": [
@@ -75,7 +75,7 @@
      "category": 1
     }
    ],
-   "explanation": "A past result without قَدْ forbids the fā'; an affirmative present, or one negated by لَا, allows both ways; a past with قَدْ, a present negated by لَنْ, a nominal sentence and a sentence that is not a statement need it. The book does not give this classification.",
+   "explanation": "A past result without قَدْ forbids the fā'; an affirmative present, or one negated by لَا, allows either form; a past with قَدْ, a present negated by لَنْ, a nominal sentence and a sentence that is not a statement need it. The book does not give this classification.",
    "ref": "HN p.91-92; Bu p.144-145; Bu p.146 (الخلاصة); Bu p.148 (التمارين 3)"
   },
   {
@@ -107,7 +107,7 @@
   },
   {
    "type": "mcq",
-   "q": "In what case may إِذَا stand in the place of the fā' in the result?",
+   "q": "In what case can إِذَا take the place of the fā' in the result?",
    "choices": [
     "With a past verb",
     "With a nominal sentence (إِذَا هُمْ يَقْنَطُونَ)",
@@ -122,7 +122,7 @@
    "type": "truefalse",
    "q": "When the condition and the result are both past verbs, the conditional word puts them in jazm.",
    "answer": false,
-   "explanation": "Both are indeclinable, so the word does not govern them in wording (إِنْ ضَرَبْتَ ضَرَبْتُ).",
+   "explanation": "Both are indeclinable, so the word does not govern them in form (إِنْ ضَرَبْتَ ضَرَبْتُ).",
    "ref": "HN p.89-90; Bu p.144; Bu p.147 (question 5)"
   },
   {
@@ -147,10 +147,10 @@
   },
   {
    "type": "classify",
-   "q": "Is the fā' a must or only allowed in the result? (adapted from the exercise on Naw p.303)",
+   "q": "Is the fā' required or only allowed in the result? (adapted from the exercise on Naw p.303)",
    "categories": [
-    "a must",
-    "allowed (both ways)"
+    "required",
+    "allowed (either form)"
    ],
    "items": [
     {
@@ -170,7 +170,7 @@
      "category": 1
     }
    ],
-   "explanation": "A nominal sentence as the result needs the fā'. An affirmative present verb, or one negated by لَا, allows both ways.",
+   "explanation": "A nominal sentence as the result needs the fā'. An affirmative present verb, or one negated by لَا, allows either form.",
    "ref": "Naw p.303; Naw p.277"
   },
   {

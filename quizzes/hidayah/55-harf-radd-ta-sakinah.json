@@ -37,10 +37,10 @@
   },
   {
    "type": "classify",
-   "q": "Is the vowelless tā' moved with kasrah or left vowelless?",
+   "q": "Does the vowelless tā' take kasrah or stay vowelless?",
    "categories": [
-    "Left vowelless",
-    "Moved with kasrah"
+    "Stays vowelless",
+    "Takes kasrah"
    ],
    "items": [
     {
@@ -60,7 +60,7 @@
      "category": 1
     }
    ],
-   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a vowelless letter after the tā' makes it move with kasrah; in (ج) a vowelled letter follows, so it stays vowelless. The sorting and the vowels are not given in the book, which prints no answer.",
+   "explanation": "The sentences are exercise 3 (أ), (ج), (د), (ه). The matn: a vowelless letter after the tā' makes it take kasrah; in (ج) a vowelled letter follows, so it stays vowelless. The sorting and the vowels are not given in the book, which prints no answer.",
    "ref": "HN p.126-128; Bu p.209; Bu p.211 (التمارين 3)"
   },
   {
@@ -79,7 +79,7 @@
   {
    "type": "short",
    "q": "What happens to the vowelless tā' when a vowelless letter meets it after it? Give the matn's example and reason.",
-   "model_answer": "It must be moved with a kasrah, because a vowelless letter that is moved is moved with a kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
+   "model_answer": "It must take kasrah, because a vowelless letter that is given a vowel takes kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
    "explanation": "The matn: «وَإِذَا لَقِيَهَا سَاكِنٌ بَعْدَهَا، وَجَبَ تَحْرِيكُهَا بِالكَسْرِ؛ لِأَنَّ السَّاكِنَ إِذَا حُرِّكَ، حُرِّكَ بِالكَسْرِ».",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 6)"
   },

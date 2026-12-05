@@ -11,7 +11,7 @@
 | إِعْمَال الفِعْل الثَّانِي | iʿmāl al-fiʿl ath-thānī | letting the second verb govern the noun (the Basran choice) |
 | المُتَوَافِقَان | al-mutawāfiqān | the two verbs that agree: both ask for the same role |
 | المُتَخَالِفَان | al-mutakhālifān | the two verbs that differ: they ask for different roles |
-| الإِضْمَار قَبْلَ الذِّكْر | al-iḍmār qabla adh-dhikr | a pronoun before its noun is mentioned |
+| الإِضْمَار قَبْلَ الذِّكْر | al-iḍmār qabla adh-dhikr | a pronoun before its antecedent |
 | أَفْعَال القُلُوب | afʿāl al-qulūb | verbs of the heart (such as حَسِبَ, to suppose) |
 | الفَاعِل | al-fāʿil | fāʿil (agent): a noun after a verb or verb-like word, to which the verb is attributed as done by it, not as falling on it |
 | المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
@@ -30,9 +30,9 @@
 
 **The four forms.** In the first, both verbs want the noun as fāʿil (agent): ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. In the second, both want it as object: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. In the third, the first verb wants an agent and the second an object: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. The fourth is the reverse: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. The first two are the مُتَوَافِقَان (the two verbs ask for the same role); the last two are the مُتَخَالِفَان.
 
-**Either verb may govern.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may govern, because letting the second govern would force either deleting the first verb's agent or placing a pronoun before its noun, and both are forbidden. Naw puts it more sharply: deleting the agent removes the essential part of the sentence, and an implicit pronoun would come before the noun it refers to.^[Naw p.75.]
+**Either verb may govern.** In all four forms the first verb may govern the noun, or the second. Al-Farrāʾ disagrees in the first and third forms: he holds that only the first verb may govern, because letting the second govern would force either deleting the first verb's agent or placing a pronoun before its antecedent, and both are forbidden. Naw puts it more sharply: deleting the agent removes the essential part of the sentence, and an implicit pronoun would come before the noun it refers to.^[Naw p.75.]
 
-**What is preferred.** Beyond what is permitted, the Basrans prefer the second verb, out of regard for nearness and adjacency; the Kufans prefer the first, out of regard for precedence and entitlement. The book then says what follows from each choice.
+**What is preferred.** Beyond what is permitted, the Basrans prefer the second verb, out of regard for nearness and adjacency; the Kufans prefer the first, because it comes first and has the stronger claim. The book then says what follows from each choice.
 
 *If the second verb governs (the Basran view):* look at the first verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). If it needs an object, you delete the object from it (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both verbs are verbs of the heart.
 
@@ -60,8 +60,8 @@
 ## From the ḥāshiyah
 - **Why two verbs.** Conflict can also happen with words other than verbs (the note's example is زَيْدٌ مُعْطٍ وَمُكْرِمٌ عَمْرًا), but the author limits it to verbs because they are the basic case, and to two because two is the least number that can compete. ^[Ḥ p.34, note 1.]
 - **Al-Farrāʾ.** He disagrees in the first and third forms and holds that only the first verb may govern; the note says the report that he permits the second verb is not well known. ^[Ḥ p.34, notes 6-7.]
-- **His proof.** Letting the second verb govern forces one of two things: deleting the first verb's agent, or a pronoun before its noun. Both are forbidden. ^[Ḥ p.35, note 1.]
-- **Basrans and Kufans.** The Basrans choose the second verb for nearness; the Kufans choose the first for precedence and entitlement, the point being to avoid a pronoun before its mention. ^[Ḥ p.35, notes 4-5.]
+- **His proof.** Letting the second verb govern forces one of two things: deleting the first verb's agent, or a pronoun before its antecedent. Both are forbidden. ^[Ḥ p.35, note 1.]
+- **Basrans and Kufans.** The Basrans choose the second verb for nearness; the Kufans choose the first because it comes first and has the stronger claim, the point being to avoid a pronoun before its antecedent. ^[Ḥ p.35, notes 4-5.]
 
 ## Khulāṣah
 تَنَازُعُ الفِعْلَيْنِ: هُوَ أَنْ يَتَنَازَعَا فِي اسْمٍ ظَاهِرٍ بَعْدَهُمَا بِأَنْ يُرِيدَ كُلُّ وَاحِدٍ مِنَ الفِعْلَيْنِ أَنْ يَعْمَلَ فِي ذَلِكَ الاسْمِ. وَلَهُ أَرْبَعُ صُوَرٍ: الأَوَّلُ: أَنْ يَتَنَازَعَا فِي الفَاعِلِيَّةِ فَقَطْ، نَحْوُ: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. الثَّانِي: فِي المَفْعُولِيَّةِ فَقَطْ، نَحْوُ: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. الثَّالِثُ: فِي الفَاعِلِيَّةِ وَالمَفْعُولِيَّةِ، وَيَقْتَضِي الأَوَّلُ الفَاعِلَ وَالثَّانِي المَفْعُولَ، نَحْوُ: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. الرَّابِعُ: عَكْسُهُ، نَحْوُ: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. ^[Bu p.35.]
@@ -76,7 +76,7 @@ Name the four forms of تَنَازُع الفِعْلَيْنِ (the conflict o
 :::question
 Which verb do the Basrans prefer to let govern, and which do the Kufans? What reason does each have? ^[Bu p.36, question 5]
 
-The Basrans prefer the second verb, for nearness and adjacency; the Kufans the first, for precedence and entitlement.
+The Basrans prefer the second verb, for nearness and adjacency; the Kufans the first, because it comes first and has the stronger claim.
 :::
 
 ## Sources

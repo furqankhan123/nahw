@@ -56,7 +56,7 @@
   },
   {
    "type": "mcq",
-   "q": "When is it a must to pronounce أَنْ with the present verb?",
+   "q": "When is it required to pronounce أَنْ with the present verb?",
    "choices": [
     "After حَتَّى",
     "After the lām of «so that» when it is joined to لَا (لِئَلَّا يَعْلَمَ)",
@@ -64,7 +64,7 @@
     "After أَوْ"
    ],
    "answer": 1,
-   "explanation": "The matn says it is allowed to pronounce أَنْ with the lām of «so that» and the coordinating wāw, and a must when that lām is joined to the negative لَا.",
+   "explanation": "The matn says it is allowed to pronounce أَنْ with the lām of «so that» and the coordinating wāw, and required when that lām is joined to the negative لَا.",
    "ref": "HN p.88; Bu p.141; Bu p.142 (question 4)"
   },
   {
@@ -72,12 +72,12 @@
    "q": "What is the rule of أَنْ after a verb of knowing and after a verb of thinking?",
    "choices": [
     "It puts naṣb in both",
-    "It does not put naṣb after knowing; both ways are allowed after thinking",
-    "It puts naṣb after knowing only",
+    "It does not put naṣb after a verb of knowing; either reading is allowed after a verb of thinking",
+    "It puts naṣb only after a verb of knowing",
     "It puts jazm after both"
    ],
    "answer": 1,
-   "explanation": "After knowing it is the softened form of the heavy أَنَّ (عَلِمَ أَنْ سَيَكُونُ); after thinking it may put naṣb or be treated like the one after knowing (ظَنَنْتُ أَنْ سَيَقُومُ).",
+   "explanation": "After a verb of knowing it is the softened form of the heavy أَنَّ (عَلِمَ أَنْ سَيَكُونُ); after a verb of thinking it may put naṣb or be treated like the one after a verb of knowing (ظَنَنْتُ أَنْ سَيَقُومُ).",
    "ref": "HN p.88-89; Bu p.141; Bu p.142 (الخلاصة); Bu p.143 (questions 5 and 6)"
   },
   {

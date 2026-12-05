@@ -33,13 +33,13 @@
 
 **The two particles of explaining.** أَيْ explains: ﴿وَاسْأَلِ القَرْيَةَ﴾ means «the people of the village», as if you were explaining it with أَهْلَ القَرْيَةِ. أَنْ explains only a verb that has the meaning of saying, as in ﴿وَنَادَيْنَاهُ أَنْ يَا إِبْرَاهِيمُ﴾. One does not say «قُلْتُ لَهُ: أَنِ اكْتُبْ», because there the verb is the word «saying» itself, not its meaning. The khulāṣah states this as the condition: the explaining must be of the meaning of saying, not of its wording.
 
-**The particles of the verbal noun.** There are three: مَا، أَنْ، أَنَّ. The first two go with a verbal sentence: ﴿بِمَا رَحُبَتْ﴾ means «by its width», and ﴿إِلَّا أَنْ قَالُوا﴾ means «except their saying». The matn also quotes a line of verse for مَا: يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي. أَنَّ goes with a nominal sentence: عَلِمْتُ أَنَّكَ قَائِمٌ means «I knew your standing». Naw defines these particles as those that put what follows them in the meaning of a verbal noun. ^[Naw p.341, 342.] The verse يَسُرُّ المَرْءَ means that a man is made glad by the passing of the nights although their passing is itself the passing of his life; here يَسُرُّ is in the sense of يُسْعِدُ. ^[Naw p.341.] In each case the particle and its sentence are turned into a single verbal noun.
+**The particles of the verbal noun.** There are three: مَا، أَنْ، أَنَّ. The first two go with a verbal sentence: ﴿بِمَا رَحُبَتْ﴾ means «by its width», and ﴿إِلَّا أَنْ قَالُوا﴾ means «except their saying». The matn also quotes a line of verse for مَا: يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي. أَنَّ goes with a nominal sentence: عَلِمْتُ أَنَّكَ قَائِمٌ means «I knew your standing». Naw defines these particles as those that put what follows them in the meaning of a verbal noun. ^[Naw p.341, 342.] The verse يَسُرُّ المَرْءَ means that a man is made glad by the passing of the nights although their passing is itself the passing of his life; here يَسُرُّ means يُسْعِدُ. ^[Naw p.341.] In each case the particle and its sentence are turned into a single verbal noun.
 
 ## Worked examples
 - يَسُرُّ المَرْءَ مَا ذَهَبَ اللَّيَالِي: يَسُرُّ is a verb; المَرْءَ is the direct object; مَا is a particle of the verbal noun; ذَهَبَ is a verb and اللَّيَالِي its agent; وَكَانَ ذَهَابُهُنَّ لَهُ ذَهَابًا is a circumstantial clause (the wāw is circumstantial), with كَانَ an incomplete verb, ذَهَابُ its noun, a verbal noun annexed to the pronoun هُنَّ, and the jār-majrūr لَهُ attached to its predicate; the circumstantial clause belongs to اللَّيَالِي, the one it describes. ^[Naw p.341-342.]
 - مَا إِنْ زَيْدٌ قَائِمٌ: مَا is the particle of negation; إِنْ is redundant after it; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر. ^[Bu p.194; iʿrāb not given in the book.]
 - إِذَا مَا صُمْتَ صُمْتُ: مَا is redundant after إِذَا; the first verb is the condition and the second is the result. ^[Bu p.194; iʿrāb not given in the book.]
-- عَلِمْتُ أَنَّكَ قَائِمٌ: أَنَّ and its sentence are in the sense of «قِيَامُكَ», the verbal noun that fills the place of the object. ^[Bu p.195; iʿrāb not given in the book.]
+- عَلِمْتُ أَنَّكَ قَائِمٌ: أَنَّ and its sentence are equivalent to «قِيَامُكَ», the verbal noun that fills the place of the object. ^[Bu p.195; iʿrāb not given in the book.]
 - مَتَى مَا جَلَسْتَ جَلَسْتُ: مَا is redundant after مَتَى. ^[Bu p.196, exercise 1 (أ); iʿrāb not given in the book.]
 - مَا سَافَرَ سَعِيدٌ وَلَا خَالِدٌ: لَا is redundant with the wāw after the negation. ^[Bu p.196, exercise 1 (ب); iʿrāb not given in the book.]
 - ﴿لَا أُقْسِمُ بِيَوْمِ القِيَامَةِ﴾: لَا is redundant before the oath. ^[Bu p.196, exercise 1 (ج); iʿrāb not given in the book.]
@@ -48,7 +48,7 @@
 - وَاللهِ أَنْ لَوْ أَتَيْتَ أَتَيْتُ: أَنْ is redundant between the oath and لَوْ. ^[Bu p.196, exercise 1 (و); iʿrāb not given in the book.]
 - عَلِمْتُ أَنَّكَ مُسَافِرٌ: «عَلِمْتُ سَفَرَكَ». ^[Bu p.197, exercise 4 (أ); the book asks for the verbal noun and prints no answer.]
 - رَأَيْتُ أَنَّ العَمَلَ وَاجِبٌ: «رَأَيْتُ وُجُوبَ العَمَلِ». ^[Bu p.197, exercise 4 (د); the book asks for the verbal noun and prints no answer.]
-- ﴿مَا دُمْتُ فِيهِمْ﴾: مَا is a particle of the verbal noun with دُمْتُ, in the sense of «my staying among them». ^[Bu p.197, exercise 4 (ج); the book prints no answer.]
+- ﴿مَا دُمْتُ فِيهِمْ﴾: مَا is a particle of the verbal noun with دُمْتُ, equivalent to «my staying among them». ^[Bu p.197, exercise 4 (ج); the book prints no answer.]
 
 ## Common confusions
 - **Redundant does not mean useless everywhere.** The particle is redundant only where the matn names the use; elsewhere it has its meaning. ^[Ḥ p.142, note 1.]

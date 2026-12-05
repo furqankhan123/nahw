@@ -92,7 +92,7 @@
   },
   {
    "type": "truefalse",
-   "q": "«لِلَّهِ مَاذَا فَعَلْتَ» has a lām in the sense of the oath-wāw, for wonder.",
+   "q": "«لِلَّهِ مَاذَا فَعَلْتَ» has a lām used like the oath-wāw, expressing wonder.",
    "answer": true,
    "explanation": "The matn gives the lām «بِمَعْنَى الوَاوِ فِي القَسَمِ لِلتَّعَجُّبِ» (the line of the Hudhalī begins with لِلَّهِ).",
    "ref": "HN p.106; Bu p.169; Bu p.171 (التمارين 1)"
@@ -102,8 +102,8 @@
    "q": "What simple test shows that بِ is for accompaniment in «خَرَجَ زَيْدٌ بِعَشِيرَتِهِ»?",
    "choices": [
     "بِ can be replaced by «with» and the meaning stays sound",
-    "The word «some» can stand in its place",
-    "الَّذِي can stand in its place",
+    "The word «some» can replace it",
+    "الَّذِي can replace it",
     "Dropping it spoils nothing"
    ],
    "answer": 0,

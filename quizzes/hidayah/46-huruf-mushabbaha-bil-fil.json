@@ -36,7 +36,7 @@
   },
   {
    "type": "mcq",
-   "q": "What do the verb-like particles do to the noun-sentence?",
+   "q": "What do the verb-like particles do to the nominal sentence?",
    "choices": [
     "Put the first noun in rafʿ and the second in naṣb",
     "Put the first noun in naṣb and keep the second in rafʿ",
@@ -83,7 +83,7 @@
   {
    "type": "short",
    "q": "Why must the hamzah take fatḥah in «بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ»?",
-   "model_answer": "Because أَنَّ with its noun and predicate is in the sense of a single noun, here the agent: «بَلَغَنِي قِيَامُ زَيْدٍ».",
+   "model_answer": "Because أَنَّ with its noun and predicate is equivalent to a single noun, here the agent: «بَلَغَنِي قِيَامُ زَيْدٍ».",
    "explanation": "The matn: «أَنَّ المَفْتُوحَةَ مَعَ مَا بَعْدَهَا ... فِي حُكْمِ المُفْرَدِ»; the ḥāshiyah takes the clause as the verbal noun of the predicate.",
    "ref": "HN p.110; Bu p.177; Bu p.179 (question 5); Ḥ p.133 (note 5)"
   },
@@ -97,7 +97,7 @@
   {
    "type": "short",
    "q": "Name the six verb-like particles, say what they do, and give one reason why they are called verb-like.",
-   "model_answer": "إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They enter the noun-sentence, putting the noun in naṣb and the predicate in rafʿ (إِنَّ زَيْدًا قَائِمٌ). They resemble the verb in form (إِنَّ and أَنَّ are of three letters, لَكِنَّ and لَعَلَّ of four) and in meaning (affirming, likeness, correction, wishing, hoping).",
+   "model_answer": "إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They come before the nominal sentence, putting the noun in naṣb and the predicate in rafʿ (إِنَّ زَيْدًا قَائِمٌ). They resemble the verb in form (إِنَّ and أَنَّ are of three letters, لَكِنَّ and لَعَلَّ of four) and in meaning (affirming, likeness, correction, wishing, hoping).",
    "explanation": "Nawādir gives the likeness in form and in meaning; the matn and khulāṣah give the list and what they govern.",
    "ref": "Naw p.323-324; Naw p.360 (question 15)"
   },

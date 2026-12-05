@@ -28,7 +28,7 @@
 ## Explanation
 **The particle of expectation.** With a past verb, قَدْ first of all brings the past near the present. In «قَدْ رَكِبَ الأَمِيرُ» the sense is «a little before now». For this reason it is also called the particle of bringing near, and the matn adds that قَدْ stays with the past verb so that the verb can fall as a حَال.
 
-**The other meanings.** The matn then lists the other uses in turn. It may serve as emphasis, when it answers someone who asks «هَلْ قَامَ زَيْدٌ؟»: you say «قَدْ قَامَ زَيْدٌ». With a present verb it is for fewness, as in «إِنَّ الكَذُوبَ قَدْ يَصْدُقُ» and «إِنَّ الجَوَادَ قَدْ يَبْخَلُ». It may also be for certainty, as in ﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾. The khulāṣah sums it up: قَدْ enters the past and brings it near the present, enters the present and gives fewness, and may also come for certainty.
+**The other meanings.** The matn then lists the other uses in turn. It may serve as emphasis, when it answers someone who asks «هَلْ قَامَ زَيْدٌ؟»: you say «قَدْ قَامَ زَيْدٌ». With a present verb it expresses a small number (rarity), as in «إِنَّ الكَذُوبَ قَدْ يَصْدُقُ» and «إِنَّ الجَوَادَ قَدْ يَبْخَلُ». It may also be for certainty, as in ﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾. The khulāṣah sums it up: قَدْ enters the past and brings it near the present, comes before the present and expresses rarity, and may also come for certainty.
 
 **Two further points.** An oath may stand between قَدْ and the verb: «قَدْ وَاللهِ أَحْسَنْتَ». And the verb after قَدْ may be dropped when a clue shows it. The matn gives a verse ending «وَكَأَنْ قَدِ» and glosses it «وَكَأَنْ قَدْ زَالَتْ»: the verb زَالَتْ is understood after قَدْ.
 
@@ -56,7 +56,7 @@
 - هَلْ تَعَلَّمْتَ القِرَاءَةَ؟ and هَلْ صُمْتَ آخِرَ الشَّهْرِ؟: هَلْ, with a verbal sentence. ^[Bu p.203, exercise 2 (و) and (ز); vowels and sorting not given in the book.]
 
 ## Common confusions
-- **قَدْ is not only for emphasis.** With the past verb it is for nearness, with the present for fewness, and emphasis is its use as an answer.
+- **قَدْ is not only for emphasis.** With a past verb it shows the action is recent, with a present verb it expresses rarity, and emphasis is its use as an answer.
 - **قَدْ stays with the past verb for the sake of the حَال.** The matn gives this as the reason; the ḥāshiyah adds that the past verb must be one that can fall as a state. ^[Ḥ p.146, note 1.]
 - **هَلْ cannot replace the hamzah everywhere.** In «أَزَيْدًا ضَرَبْتَ؟» the noun comes before its verb, and هَلْ is not used.
 - **Nominal against verbal.** The matn says the verbal is more frequent; the khulāṣah says the same as «قَلِيلًا» for the nominal and «كَثِيرًا» for the verbal.
@@ -75,7 +75,7 @@
 :::question
 In «إِنَّ الجَوَادَ قَدْ يَبْخَلُ» what does قَدْ give, and why? ^[Bu p.202, question 4]
 
-Fewness: قَدْ enters a present verb, and the matn says that with the present it is for fewness.
+Rarity: قَدْ comes before a present verb, and the matn says that with the present it expresses rarity.
 :::
 
 :::question

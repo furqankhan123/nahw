@@ -34,14 +34,14 @@
      "category": 4
     }
    ],
-   "explanation": "The wāw enters the apparent noun, the tāʾ the name of God, the bāʾ the apparent noun or the pronoun; عَنْ is for passing beyond (رَمَيْتُ السَّهْمَ عَنِ القَوْسِ); the كَاف compares (زَيْدٌ كَعَمْرٍو).",
+   "explanation": "The wāw is used with the overt noun, the tāʾ with the name of God, the bāʾ with the overt noun or the pronoun; عَنْ is for passing beyond (رَمَيْتُ السَّهْمَ عَنِ القَوْسِ); the كَاف compares (زَيْدٌ كَعَمْرٍو).",
    "ref": "HN p.108-109; Bu p.172-173; Bu p.175-176 (التمارين 1)"
   },
   {
    "type": "mcq",
    "q": "The oath-tāʾ is confined to what?",
    "choices": [
-    "Any apparent noun",
+    "Any overt noun",
     "The name of God alone",
     "The pronoun only",
     "A noun of time"
@@ -54,7 +54,7 @@
    "type": "truefalse",
    "q": "The oath-wāw may enter a pronoun, so one may say «وَكَ».",
    "answer": false,
-   "explanation": "The wāw is confined to the apparent noun, so «وَكَ» is not said; the oath-bāʾ is the one that enters the pronoun (بِكَ).",
+   "explanation": "The wāw is confined to the overt noun, so «وَكَ» is not said; the oath-bāʾ is the one used with the pronoun (بِكَ).",
    "ref": "HN p.108; Bu p.172; Bu p.174 (الخلاصة, question 2)"
   },
   {
@@ -67,7 +67,7 @@
     "قَدْ"
    ],
    "answer": 1,
-   "explanation": "«وَإِنْ كَانَتْ مَنْفِيَّةً، وَجَبَ دُخُولُ مَا وَلَا»; the positive answer needs the lām (and إِنَّ in a noun-sentence).",
+   "explanation": "«وَإِنْ كَانَتْ مَنْفِيَّةً، وَجَبَ دُخُولُ مَا وَلَا»; the positive answer needs the lām (and إِنَّ in a nominal sentence).",
    "ref": "HN p.108; Bu p.172; Bu p.174 (question 7)"
   },
   {

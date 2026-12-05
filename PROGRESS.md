@@ -35,3 +35,8 @@ Enrich each lesson's Explanation from Nawādir al-Naḥw (Naw; see `sources/dige
 | N08 | 43-49 | [x] | [x] | [x] | [x] |
 | N09 | 50-57 | [x] | [x] | [x] | [x] |
 | N10 | - | wrap-up: word counts, glossary conflicts, browser pass | [x] | [x] | [x] | [x] |
+
+## Wording passes
+
+- [x] 2026-12-05: "work" calque for عَمَل replaced with "govern / governing effect" in lessons, quizzes and glossary; `scripts/term_map.json` now bans `work(s|ed|ing)` (allow: "## Worked examples"). Commit 9ebdecd, pushed.
+- [x] 2026-12-05: second fluency pass: ~330 literal renderings (both ways, a must, in wording, owner of the ḥāl, noun-sentence, apparent noun, enters, in thought, stands in the place of, moving pronoun, etc.) rewritten; 28 new bans in `scripts/term_map.json`.

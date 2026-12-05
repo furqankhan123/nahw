@@ -34,7 +34,7 @@
   {
    "type": "short",
    "q": "How is the sound masculine plural made, and what are its conditions?",
-   "model_answer": "A wāw with ḍammah before it and a fatḥah nūn (or a yāʾ with kasrah before it and a nūn) is added to the sound noun. The singular must not be أَفْعَل with feminine فَعْلَاء, nor فَعْلَان with feminine فُعْلَى, nor فَعِيل in the sense of مَفْعُول, nor فَعُول in the sense of فَاعِل. The nūn drops in annexation (مُسْلِمُو مِصْرَ).",
+   "model_answer": "A wāw with ḍammah before it and a fatḥah nūn (or a yāʾ with kasrah before it and a nūn) is added to the sound noun. The singular must not be أَفْعَل with feminine فَعْلَاء, nor فَعْلَان with feminine فُعْلَى, nor فَعِيل meaning مَفْعُول, nor فَعُول meaning فَاعِل. The nūn drops in annexation (مُسْلِمُو مِصْرَ).",
    "explanation": "These are the conditions the matn lists after the anomalous forms سِنُون وَأَرَضُون وَثُبُون وَقُلُون.",
    "ref": "HN p.76; Bu p.122-123; Bu p.124 (question 3)"
   },
@@ -61,7 +61,7 @@
     "دَنَانِير"
    ],
    "answer": 1,
-   "explanation": "قَوْم and رَهْط point to units but have no singular, so the book says they are not plurals. فُلْك is a plural in thought.",
+   "explanation": "قَوْم and رَهْط point to units but have no singular, so the book says they are not plurals. فُلْك is a plural by assumption.",
    "ref": "HN p.75; Bu p.122; Ḥ p.98 (note 5)"
   },
   {

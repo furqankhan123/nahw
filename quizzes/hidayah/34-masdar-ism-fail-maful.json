@@ -32,7 +32,7 @@
      "category": 1
     }
    ],
-   "explanation": "الإِسْلَام is on the pattern الإِفْعَال; المُحَاسِب and كَاتِب are the agents' forms; مَرْسُومَة and مُسْتَخْرَج are the forms of the one on whom the action fell. The book does not give this classification.",
+   "explanation": "الإِسْلَام is on the pattern الإِفْعَال; المُحَاسِب and كَاتِب are the agents' forms; مَرْسُومَة and مُسْتَخْرَج are the forms of the one the action is done to. The book does not give this classification.",
    "ref": "HN p.78-80; Bu p.126-127; Bu p.129 (التمارين 1)"
   },
   {
@@ -78,12 +78,12 @@
     "The preposition مِنْ"
    ],
    "answer": 3,
-   "explanation": "The matn gives the subject, the owner of the state, a relative, a qualified noun, the question hamzah and a negative.",
+   "explanation": "The matn gives the subject, the noun the ḥāl describes, a relative, a qualified noun, the question hamzah and a negative.",
    "ref": "HN p.79; Bu p.127; Bu p.128 (question 7)"
   },
   {
    "type": "truefalse",
-   "q": "When the active participle means the past and has no article, annexation is a must in meaning, as in زَيْدٌ ضَارِبُ عَمْرٍو أَمْسِ.",
+   "q": "When the active participle means the past and has no article, annexation is required in meaning, as in زَيْدٌ ضَارِبُ عَمْرٍو أَمْسِ.",
    "answer": true,
    "explanation": "With the article the participle is the same for every time (الآنَ أَوْ غَدًا أَوْ أَمْسِ).",
    "ref": "HN p.79-80; Bu p.127; Bu p.128 (question 8)"
@@ -105,7 +105,7 @@
    "type": "short",
    "q": "Fill the blank with a suitable participle or verbal noun and name it: الكِتَابُ ... عَلَى المِنْضَدَةِ.",
    "model_answer": "مَوْضُوعٌ (a passive participle): الكِتَابُ مَوْضُوعٌ عَلَى المِنْضَدَةِ.",
-   "explanation": "The book is the one on whom the action of putting fell, so the passive participle fits. Any suitable passive participle is acceptable.",
+   "explanation": "The book is what the action of putting is done to, so the passive participle fits. Any suitable passive participle is acceptable.",
    "ref": "HN p.80; Bu p.127; Bu p.129 (التمارين 2)"
   },
   {
@@ -157,12 +157,12 @@
      "category": 1
     }
    ],
-   "explanation": "سَارِق، آكِلُو، تَارِك and آخِذُو name the agent (the pattern فَاعِل). مَقْطُوعَة names the one on whom the cutting fell (the pattern مَفْعُول). The nūn of آكِلُو and آخِذُو dropped because of annexation.",
+   "explanation": "سَارِق، آكِلُو، تَارِك and آخِذُو name the agent (the pattern فَاعِل). مَقْطُوعَة names the one the cutting is done to (the pattern مَفْعُول). The nūn of آكِلُو and آخِذُو dropped because of annexation.",
    "ref": "Naw p.262 (التمارين 5); Naw p.245, 247"
   },
   {
    "type": "mcq",
-   "q": "The definition of ism al-fāʿil says it is derived «in the sense of occurrence». What does this phrase set it apart from?",
+   "q": "The definition of ism al-fāʿil says it is derived «as something that happens». What does this phrase set it apart from?",
    "choices": [
     "The verbal noun",
     "The ṣifah mushabbahah",

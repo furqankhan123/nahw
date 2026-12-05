@@ -30,7 +30,7 @@
   },
   {
    "type": "truefalse",
-   "q": "هَا enters only a sentence, never a single word.",
+   "q": "هَا comes only before a sentence, never before a single word.",
    "answer": false,
    "explanation": "The matn: هَا enters the nominal sentence (هَا زَيْدٌ قَائِمٌ) and the single word (هَذَا وَهَؤُلَاءِ).",
    "ref": "HN p.117; Bu p.191; Bu p.192 (question 3)"

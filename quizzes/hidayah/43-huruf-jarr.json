@@ -54,8 +54,8 @@
    "q": "What is the sign of مِنْ for explaining?",
    "choices": [
     "The end point can be set against it",
-    "The word بَعْض can stand in its place",
-    "الَّذِي can stand in its place",
+    "The word بَعْض can replace it",
+    "الَّذِي can replace it",
     "Dropping it does not spoil the meaning"
    ],
    "answer": 2,
@@ -72,7 +72,7 @@
   {
    "type": "short",
    "q": "Does حَتَّى enter pronouns? Give the matn's example of what one does not say.",
-   "model_answer": "No. It enters only an apparent noun, so one does not say حَتَّاهُ (al-Mubarrad differs).",
+   "model_answer": "No. It is used only with an overt noun, so one does not say حَتَّاهُ (al-Mubarrad differs).",
    "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الظَّاهِرِ، فَلَا يُقَالُ: حَتَّاهُ، خِلَافًا لِلمُبَرِّدِ»; the verse with حَتَّاكَ is called odd.",
    "ref": "HN p.104-105; Bu p.165; Bu p.166 (الخلاصة, question 6)"
   },

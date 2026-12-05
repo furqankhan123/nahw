@@ -46,7 +46,7 @@ So the division is exhaustive: every word falls into exactly one of the three ki
 ## Worked examples
 The book gives no example sentences in these two sections. It does give examples in the next two lessons: رَجُل and عَلَم are اسْم; ضَرَبَ، يَضْرِبُ، اِضْرِبْ are فِعْل; مِنْ is حَرْف. Test each with the two questions above. مِنْ has no independent meaning, so it is a حَرْف at once. رَجُل has an independent meaning and no tense, so it is an اسْم. ضَرَبَ has an independent meaning (striking) tied to the past, so it is a فِعْل. ^[Examples from HN pp.8-10 and Bu pp.8-10 (lessons 2-3); the two-step test applied to them is not spelled out in the book.]
 ## Common confusions
-- **الكَلِمَة is not the sentence.** In naḥw a كَلِمَة is a single word of one meaning; a combination giving a complete benefit is الكَلَام (lesson 03).
+- **الكَلِمَة is not the sentence.** In naḥw a كَلِمَة is a single word of one meaning; a combination giving a complete meaning is الكَلَام (lesson 03).
 - **"Independent meaning" is not "any meaning".** A حَرْف has a meaning, but only in another word, not by itself (lesson 03).
 - **The error guarded against is verbal**, not an error of fact or meaning (see the ḥāshiyah below).
 

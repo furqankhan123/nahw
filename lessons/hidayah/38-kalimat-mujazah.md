@@ -32,39 +32,39 @@
 **What it is.** The conditional words, whether particles or nouns, enter two sentences to show that the first is the cause of the second. The first is called the condition and the second the result. These words were listed with the governing words of jazm in lesson 37: إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى and the understood إِنْ.
 
 **The effect on the two verbs.** The matn gives four cases, according to the tense of the two verbs.
-- If the condition and the result are both present verbs, jazm is a must in both, in the wording (إِنْ تُكْرِمْنِي أُكْرِمْكَ).
-- If both are past, the conditional word does not govern them in the wording (إِنْ ضَرَبْتَ ضَرَبْتُ).
-- If only the result is past, jazm is a must in the condition (إِنْ تَضْرِبْنِي ضَرَبْتُكَ).
-- If only the condition is past, both ways are allowed in the result, jazm or rafʿ (إِنْ جِئْتَنِي أُكْرِمُكَ).
+- If the condition and the result are both present verbs, jazm is required in both, in form (إِنْ تُكْرِمْنِي أُكْرِمْكَ).
+- If both are past, the conditional word does not govern them in form (إِنْ ضَرَبْتَ ضَرَبْتُ).
+- If only the result is past, jazm is required in the condition (إِنْ تَضْرِبْنِي ضَرَبْتُكَ).
+- If only the condition is past, the result may take jazm or rafʿ (إِنْ جِئْتَنِي أُكْرِمُكَ).
 
-Naw gives the reasons. A past verb is indeclinable, so the effect does not show on it. In the last case jazm is allowed because the result is declinable, and rafʿ because the condition is past and not in jazm, so the result may be raised to follow it.^[Naw p.275-276.]
+Naw gives the reasons. A past verb is indeclinable, so the effect does not show on it. In the last case jazm is allowed because the result is declinable, and rafʿ because the condition is past and not in jazm, so the result may take rafʿ to follow it.^[Naw p.275-276.]
 
 **لَمْ against لَمَّا.** In قَامَ الأَمِيرُ لَمَّا يَرْكَبْ the prince has not yet mounted, but mounting is expected; with لَمْ (قَامَ الأَمِيرُ لَمْ يَرْكَبْ) there is only negation.^[Naw p.275.]
 
-**The fā' of the result.** The matn gives three rulings. First, the fā' may not enter when the result is a past verb without قَدْ (إِنْ أَكْرَمْتَنِي أَكْرَمْتُكَ, and ﴿وَمَنْ دَخَلَهُ كَانَ آمِنًا﴾). Second, both ways are allowed when the result is an affirmative present verb, or one negated by لَا (إِنْ تَضْرِبْنِي أَضْرِبْكَ or فَأَضْرِبُكَ). Third, in every other case the fā' is a must, and the matn gives four forms of this: a past verb with قَدْ (﴿فَقَدْ سَرَقَ أَخٌ لَهُ﴾), a present verb negated by something other than لَا (﴿فَلَنْ يُقْبَلَ مِنْهُ﴾), a nominal sentence (﴿فَلَهُ عَشْرُ أَمْثَالِهَا﴾), and a sentence that is not a statement: a command, a prohibition, a question or a supplication. The matn adds that إِذَا may stand in the place of the fā' before a nominal sentence (﴿إِذَا هُمْ يَقْنَطُونَ﴾).
+**The fā' of the result.** The matn gives three rulings. First, the fā' may not enter when the result is a past verb without قَدْ (إِنْ أَكْرَمْتَنِي أَكْرَمْتُكَ, and ﴿وَمَنْ دَخَلَهُ كَانَ آمِنًا﴾). Second, either form is allowed when the result is an affirmative present verb, or one negated by لَا (إِنْ تَضْرِبْنِي أَضْرِبْكَ or فَأَضْرِبُكَ). Third, in every other case the fā' is required, and the matn gives four forms of this: a past verb with قَدْ (﴿فَقَدْ سَرَقَ أَخٌ لَهُ﴾), a present verb negated by something other than لَا (﴿فَلَنْ يُقْبَلَ مِنْهُ﴾), a nominal sentence (﴿فَلَهُ عَشْرُ أَمْثَالِهَا﴾), and a sentence that is not a statement: a command, a prohibition, a question or a supplication. The matn adds that إِذَا can take the place of the fā' before a nominal sentence (﴿إِذَا هُمْ يَقْنَطُونَ﴾).
 
 **The understood إِنْ.** An إِنْ is understood after five kinds of verbal sentence: the command (تَعَلَّمْ تَنْجُ), the prohibition (لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ), the question (هَلْ تَزُورُنَا نُكْرِمْكَ), the wish (لَيْتَكَ عِنْدِي أَخْدُمْكَ) and the offer (أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا). Naw spells out the full form of each, for example هَلْ تَزُورُنَا إِنْ تَزُرْنَا نُكْرِمْكَ and لَيْتَكَ عِنْدِي إِنْ تَكُنْ عِنْدِي أَخْدُمْكَ.^[Naw p.278-279.] The matn adds that it is understood after a negation in some places (لَا تَفْعَلُ شَرًّا يَكُنْ خَيْرًا لَكَ); Naw disagrees and calls this a scribe's slip found in no corrected copy, since إِنْ is only understood where the sentence carries a request, and a negation here is a plain report.^[Naw p.279; Bu p.146 keeps it.] The rule holds when the first is meant as the cause of the second: تَعَلَّمْ تَنْجُ means إِنْ تَتَعَلَّمْ تَنْجُ, and the others are the same. For this reason one cannot say لَا تَكْفُرْ تَدْخُلُ النَّارَ, since the first cannot be the cause of the second: إِنْ لَا تَكْفُرْ تَدْخُلُ النَّارَ is not sound: not disbelieving is no cause of entering Hell.^[Naw p.279.]
 
 ## Worked examples
 - «إِنْ تُكْرِمْنِي أُكْرِمْكَ»: both verbs are present, so both are in jazm, with sukūn. ^[Bu p.144.]
 - «إِنْ ضَرَبْتَ ضَرَبْتُ»: both are past, so both are indeclinable and no sign shows. ^[Bu p.144.]
-- «إِنْ تَضْرِبْنِي ضَرَبْتُكَ»: only the result is past, so jazm is a must in the condition «تَضْرِبْ». ^[Bu p.144.]
-- «مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا»: the result is a nominal sentence, so the fā' is a must. ^[Bu p.145.]
+- «إِنْ تَضْرِبْنِي ضَرَبْتُكَ»: only the result is past, so jazm is required in the condition «تَضْرِبْ». ^[Bu p.144.]
+- «مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا»: the result is a nominal sentence, so the fā' is required. ^[Bu p.145.]
 - «تَعَلَّمْ تَنْجُ»: the command has an understood إِنْ; «تَنْجُ» is in jazm by dropping its last letter. ^[Bu p.145.]
-- إِنْ تَذْهَبْ أَذْهَبْ: both present, jazm is a must. إِنْ قَرَأْتَ قَرَأْتُ: both past, no visible effect on the wording. إِنْ تَكْتُبْ لِي كَتَبْتُ لَكَ: jazm is a must in the condition alone. إِنْ زُرْتَنِي أَحْتَرِمْكَ (or أَحْتَرِمُكَ): the condition is past alone, so both ways in the result. إِنْ أَكْرَمْتَنِي فَجَزَاكَ اللهُ خَيْرًا: the result is a supplication, a sentence that is not a statement. ^[Bu p.148, exercise 2 (أ-هـ); iʿrāb not given in the book.]
-- إِنْ زُرْتَنِي زُرْتُكَ: the fā' may not enter (past without قَدْ). إِنْ تَحْتَرِمْنِي أَحْتَرِمْكَ: both ways (affirmative present). إِنْ تَشْتِمْنِي فَلَا أَضْرِبُكَ: both ways (present negated by لَا). ﴿إِنْ يَسْرِقْ فَقَدْ سَرَقَ أَخٌ لَهُ مِنْ قَبْلُ﴾: a must (past with قَدْ). ﴿فَلَنْ يُقْبَلَ مِنْهُ﴾: a must (present negated by لَنْ). إِنْ تَذْهَبْ فَهَلْ يَبْقَى أَحَدٌ هُنَا؟: a must (a question). ^[Bu p.148, exercise 3 (أ، ب، ج، د، و، ط); the ruling on each is not given in the book.]
+- إِنْ تَذْهَبْ أَذْهَبْ: both present, jazm is required. إِنْ قَرَأْتَ قَرَأْتُ: both past, no visible effect. إِنْ تَكْتُبْ لِي كَتَبْتُ لَكَ: jazm is required in the condition only. إِنْ زُرْتَنِي أَحْتَرِمْكَ (or أَحْتَرِمُكَ): only the condition is past, so the result may take jazm or rafʿ. إِنْ أَكْرَمْتَنِي فَجَزَاكَ اللهُ خَيْرًا: the result is a supplication, a sentence that is not a statement. ^[Bu p.148, exercise 2 (أ-هـ); iʿrāb not given in the book.]
+- إِنْ زُرْتَنِي زُرْتُكَ: the fā' may not enter (past without قَدْ). إِنْ تَحْتَرِمْنِي أَحْتَرِمْكَ: either form (affirmative present). إِنْ تَشْتِمْنِي فَلَا أَضْرِبُكَ: either form (present negated by لَا). ﴿إِنْ يَسْرِقْ فَقَدْ سَرَقَ أَخٌ لَهُ مِنْ قَبْلُ﴾: required (past with قَدْ). ﴿فَلَنْ يُقْبَلَ مِنْهُ﴾: required (present negated by لَنْ). إِنْ تَذْهَبْ فَهَلْ يَبْقَى أَحَدٌ هُنَا؟: required (a question). ^[Bu p.148, exercise 3 (أ، ب، ج، د، و، ط); the ruling on each is not given in the book.]
 
 ## Common confusions
 - **A past verb does not show the jazm.** An indeclinable past verb shows no sign of jazm; the conditional word governs a present verb in its wording, but a past verb only in position.
 - **The fā' and the past verb.** A past result takes the fā' only with قَدْ.
-- **لَا against the other negatives.** A result negated by لَا allows both ways; one negated by لَنْ or مَا needs the fā'.
+- **لَا against the other negatives.** A result negated by لَا allows either form; one negated by لَنْ or مَا needs the fā'.
 - **The understood إِنْ is a cause.** It is only understood when the first sentence can be the cause of the second (تَعَلَّمْ تَنْجُ, not لَا تَكْفُرْ تَدْخُلُ النَّارَ).
 - **إِذَا of sudden surprise.** It replaces the fā' only before a nominal sentence.
 
 ## From the ḥāshiyah
 - **What لَمْ does to the present verb.** The note explains «مَاضِيًا» in the matn as a description of the present verb, which takes a past meaning under negation; its example is لَمْ يَضْرِبْ زَيْدٌ, meaning مَا ضَرَبَ زَيْدٌ. ^[Ḥ p.113, note 1; lesson 37 gave the matn on لَمْ.]
 - **Why the first is the condition and the second the result.** The first clause is called condition because the second depends on it, and the second is called result because it follows the first. ^[Ḥ p.113, note 5; the digest marks its report of Sībawayh's view as partly compressed.]
-- **Why إِذَا stands for the fā'.** It is the إِذَا of sudden surprise, and it stands in the place of the fā' because it shows immediate following, as the fā' does. ^[Ḥ p.115, note 2.]
+- **Why إِذَا can replace the fā'.** It is the إِذَا of sudden surprise, and it takes the place of the fā' because it shows immediate following, as the fā' does. ^[Ḥ p.115, note 2.]
 - **The offer is positive in sense.** The note says أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا is an offer that means إِنْ تَنْزِلْ بِنَا تُصِبْ خَيْرًا; the offer uses a negative particle but the implied condition is read as affirmative. ^[Ḥ p.115, note 5.]
 
 ## Khulāṣah
@@ -72,15 +72,15 @@ Naw gives the reasons. A past verb is indeclinable, so the effect does not show 
 
 ## Check yourself
 :::question
-When is jazm a must in both the condition and the result, and when does the conditional word show no visible effect on the wording? Give an example of each. ^[Bu p.147, questions 4 and 5]
+When is jazm required in both the condition and the result, and when does the conditional word show no visible effect? Give an example of each. ^[Bu p.147, questions 4 and 5]
 
-Jazm is a must in both when both are present verbs (إِنْ تُكْرِمْنِي أُكْرِمْكَ). The word has no visible effect on the wording when both are past verbs, because they are indeclinable (إِنْ ضَرَبْتَ ضَرَبْتُ).
+Jazm is required in both when both are present verbs (إِنْ تُكْرِمْنِي أُكْرِمْكَ). The word has no visible effect when both are past verbs, because they are indeclinable (إِنْ ضَرَبْتَ ضَرَبْتُ).
 :::
 
 :::question
-In which four forms of the result is the fā' a must, and when may it not enter? ^[Bu p.147, questions 8 and 10]
+In which four forms of the result is the fā' required, and when may it not enter? ^[Bu p.147, questions 8 and 10]
 
-A must: a past verb with قَدْ, a present verb negated by something other than لَا, a nominal sentence, and a sentence that is not a statement (a command, a prohibition, a question or a supplication). It may not enter when the result is a past verb without قَدْ (إِنْ أَكْرَمْتَنِي أَكْرَمْتُكَ).
+Required: a past verb with قَدْ, a present verb negated by something other than لَا, a nominal sentence, and a sentence that is not a statement (a command, a prohibition, a question or a supplication). It may not enter when the result is a past verb without قَدْ (إِنْ أَكْرَمْتَنِي أَكْرَمْتُكَ).
 :::
 
 ## Sources

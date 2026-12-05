@@ -135,7 +135,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 8): in the passive verb, what stands in the place of the agent?",
+   "q": "Review (lesson 8): in the passive verb, what takes the place of the agent?",
    "choices": [
     "The subject of the passive verb (nāʾib al-fāʿil)",
     "The subject",
@@ -143,7 +143,7 @@
     "The predicate"
    ],
    "answer": 0,
-   "explanation": "The object stands in the place of the agent and takes its rafʿ; lesson 8 named it the subject of the passive verb (nāʾib al-fāʿil).",
+   "explanation": "The object takes the place of the agent and takes its rafʿ; lesson 8 named it the subject of the passive verb (nāʾib al-fāʿil).",
    "ref": "HN p.22-25, 30 (lesson 8); Bu p.27-31; Bu p.149"
   },
   {
@@ -176,7 +176,7 @@
     "Because the verb is intransitive"
    ],
    "answer": 0,
-   "explanation": "After the prefix is dropped the next letter is the moving hamzah, so no connecting hamzah is needed, and the verb keeps its form.",
+   "explanation": "After the prefix is dropped the next letter is the vowelled hamzah, so no connecting hamzah is needed, and the verb keeps its form.",
    "ref": "Naw p.281"
   }
  ]

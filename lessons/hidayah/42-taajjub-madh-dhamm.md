@@ -50,7 +50,7 @@
 ## Common confusions
 - **Wonder is not praise.** The wonder forms are مَا أَفْعَلَهُ and أَفْعِلْ بِهِ; the praise and blame verbs are four separate verbs.
 - **The agent against the one praised.** In نِعْمَ الرَّجُلُ زَيْدٌ the agent is الرَّجُلُ; زَيْدٌ is the name that the praise is meant for.
-- **The tamyīz with an implicit agent.** When the agent is an implicit pronoun, the tamyīz is a must, and it is indefinite and in naṣb (نِعْمَ رَجُلًا زَيْدٌ).
+- **The tamyīz with an implicit agent.** When the agent is an implicit pronoun, the tamyīz is required, and it is indefinite and in naṣb (نِعْمَ رَجُلًا زَيْدٌ).
 - **حَبَّذَا is two words in one.** حَبَّ is the verb and ذَا its agent; a specifier or a ḥāl may stand before or after the one praised.
 - **No freedom of word order.** The wonder forms admit no fronting, delaying or separation (al-Māzinī allowed an adverbial between).
 

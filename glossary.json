@@ -188,7 +188,7 @@
  "فَائِدَة تَامَّة": {
   "arabic": "فَائِدَة تَامَّة",
   "translit": "fāʾidah tāmmah",
-  "meaning": "complete benefit",
+  "meaning": "a complete meaning (a meaning the listener can rest on)",
   "lesson": "03-harf-kalam"
  },
  "السُّكُوت": {
@@ -452,7 +452,7 @@
  "نَائِب الفَاعِل": {
   "arabic": "نَائِب الفَاعِل",
   "translit": "nāʾib al-fāʿil",
-  "meaning": "the subject of the passive verb (nāʾib al-fāʿil): an object whose agent is deleted and which stands in its place",
+  "meaning": "the subject of the passive verb (nāʾib al-fāʿil): an object whose agent is deleted and which takes the agent's place",
   "lesson": "08-fail-naib"
  },
  "مَفْعُولُ مَا لَمْ يُسَمَّ فَاعِلُهُ": {
@@ -554,7 +554,7 @@
  "الإِضْمَار قَبْلَ الذِّكْر": {
   "arabic": "الإِضْمَار قَبْلَ الذِّكْر",
   "translit": "al-iḍmār qabla adh-dhikr",
-  "meaning": "a pronoun before its noun is mentioned",
+  "meaning": "a pronoun before its antecedent",
   "lesson": "09-tanazu"
  },
  "أَفْعَال القُلُوب": {
@@ -818,7 +818,7 @@
  "ذُو الحَال": {
   "arabic": "ذُو الحَال",
   "translit": "dhū al-ḥāl",
-  "meaning": "the owner of the state: the noun whose state the ḥāl shows",
+  "meaning": "the noun the ḥāl describes",
   "lesson": "15-hal"
  },
  "مَعْنَى الفِعْل": {
@@ -1010,7 +1010,7 @@
  "الإِضَافَة اللَّفْظِيَّة": {
   "arabic": "الإِضَافَة اللَّفْظِيَّة",
   "translit": "al-iḍāfah al-lafẓiyyah",
-  "meaning": "formal annexation: the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lightness in the wording",
+  "meaning": "formal annexation: the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lighter pronunciation",
   "lesson": "19-majrurat"
  },
  "التَّعْرِيف": {
@@ -1028,7 +1028,7 @@
  "التَّخْفِيف": {
   "arabic": "التَّخْفِيف",
   "translit": "at-takhfīf",
-  "meaning": "lightness (in the wording)",
+  "meaning": "lighter pronunciation",
   "lesson": "19-majrurat"
  },
  "التَّابِع": {
@@ -1502,13 +1502,13 @@
  "المُذَكَّر": {
   "arabic": "المُذَكَّر",
   "translit": "al-mudhakkar",
-  "meaning": "the masculine: what has no feminine sign, in wording or in thought",
+  "meaning": "the masculine: what has no explicit or implied sign of the feminine",
   "lesson": "32-mudhakkar-muannath-muthanna"
  },
  "المُؤَنَّث": {
   "arabic": "المُؤَنَّث",
   "translit": "al-muʾannath",
-  "meaning": "the feminine: what has the sign of the feminine, in wording or in thought",
+  "meaning": "the feminine: what has an explicit or implied sign of the feminine",
   "lesson": "32-mudhakkar-muannath-muthanna"
  },
  "عَلَامَة التَّأْنِيث": {
@@ -1532,7 +1532,7 @@
  "المُؤَنَّث اللَّفْظِيّ": {
   "arabic": "المُؤَنَّث اللَّفْظِيّ",
   "translit": "al-muʾannath al-lafẓī",
-  "meaning": "the feminine in wording only (the book's name for the non-real feminine: ظُلْمَة، عَيْن)",
+  "meaning": "the feminine in form only (the book's name for the non-real feminine: ظُلْمَة، عَيْن)",
   "lesson": "32-mudhakkar-muannath-muthanna"
  },
  "المَمْدُود": {
@@ -1562,7 +1562,7 @@
  "أُولُو العِلْم": {
   "arabic": "أُولُو العِلْم",
   "translit": "ulū al-ʿilm",
-  "meaning": "the people of knowledge (those with intellect): the sound masculine plural is only for them",
+  "meaning": "rational beings: the sound masculine plural is only for them",
   "lesson": "33-majmu"
  },
  "الحَدَث": {
@@ -1574,13 +1574,13 @@
  "اسْم الفَاعِل": {
   "arabic": "اسْم الفَاعِل",
   "translit": "ism al-fāʿil",
-  "meaning": "the active participle: a noun derived from a verb to show the one by whom the verb stands, in the sense of occurring",
+  "meaning": "the active participle: a noun derived from a verb to show the one who does the action, as something that happens",
   "lesson": "34-masdar-ism-fail-maful"
  },
  "اسْم المَفْعُول": {
   "arabic": "اسْم المَفْعُول",
   "translit": "ism al-mafʿūl",
-  "meaning": "the passive participle: a noun derived from a transitive verb to show the one on whom the verb fell",
+  "meaning": "the passive participle: a noun derived from a transitive verb to show the one the action is done to",
   "lesson": "34-masdar-ism-fail-maful"
  },
  "الاعْتِمَاد": {
@@ -1592,7 +1592,7 @@
  "الصِّفَة المُشَبَّهَة": {
   "arabic": "الصِّفَة المُشَبَّهَة",
   "translit": "aṣ-ṣifah al-mushabbahah",
-  "meaning": "the adjective-like noun: a noun derived from an intransitive verb to show the one in whom the verb is fixed, in the sense of permanence",
+  "meaning": "the adjective-like noun: a noun derived from an intransitive verb to show the one who has the quality permanently",
   "lesson": "35-sifah-mushabbahah-tafdil"
  },
  "الثُّبُوت": {
@@ -1676,7 +1676,7 @@
  "العَامِل المَعْنَوِيّ": {
   "arabic": "العَامِل المَعْنَوِيّ",
   "translit": "al-ʿāmil al-maʿnawī",
-  "meaning": "the abstract governing factor: for the raised present verb, its being free of any governing word of naṣb or jazm",
+  "meaning": "the abstract governing factor: for the present verb that takes rafʿ, its being free of any governing word of naṣb or jazm",
   "lesson": "37-mudari-marfu-mansub"
  },
  "النَّوَاصِب": {
@@ -1850,19 +1850,19 @@
  "الإِلْغَاء": {
   "arabic": "الإِلْغَاء",
   "translit": "al-ilghāʾ",
-  "meaning": "cancellation: a verb of the heart or a softened particle does not govern, in wording or in meaning",
+  "meaning": "cancellation: a verb of the heart or a softened particle does not govern, in form or in meaning",
   "lesson": "40-lazim-mutaaddi-qulub"
  },
  "التَّعْلِيق": {
   "arabic": "التَّعْلِيق",
   "translit": "at-taʿlīq",
-  "meaning": "suspension: a verb of the heart does not govern in wording but still governs in meaning",
+  "meaning": "suspension: a verb of the heart does not govern in form but still governs in meaning",
   "lesson": "40-lazim-mutaaddi-qulub"
  },
  "لَام الِابْتِدَاء": {
   "arabic": "لَام الِابْتِدَاء",
   "translit": "lām al-ibtidāʾ",
-  "meaning": "the lām of beginning: the lām put before a mubtadaʾ for emphasis (لَزَيْدٌ مُنْطَلِقٌ)",
+  "meaning": "the inceptive lām: the lām put before a mubtadaʾ for emphasis (لَزَيْدٌ مُنْطَلِقٌ)",
   "lesson": "40-lazim-mutaaddi-qulub"
  },
  "كَانَ النَّاقِصَة": {
@@ -1994,13 +1994,13 @@
  "التَّبْيِين": {
   "arabic": "التَّبْيِين",
   "translit": "at-tabyīn",
-  "meaning": "the explaining use: the use of مِنْ whose sign is that الَّذِي can stand in its place",
+  "meaning": "the explaining use: the use of مِنْ whose sign is that الَّذِي can replace it",
   "lesson": "43-huruf-jarr"
  },
  "التَّبْعِيض": {
   "arabic": "التَّبْعِيض",
   "translit": "at-tabʿīḍ",
-  "meaning": "the partitive use: the use of مِنْ whose sign is that the word بَعْض can stand in its place",
+  "meaning": "the partitive use: the use of مِنْ whose sign is that the word بَعْض can replace it",
   "lesson": "43-huruf-jarr"
  },
  "زَائِدَة": {
@@ -2060,13 +2060,13 @@
  "رُبَّ": {
   "arabic": "رُبَّ",
   "translit": "rubba",
-  "meaning": "the preposition of fewness: it takes the head of the sentence and enters an indefinite noun that is described",
+  "meaning": "the preposition expressing a small number: it must come first in its sentence and is used with an indefinite noun that is described",
   "lesson": "44-tatimmat-huruf-jarr"
  },
  "التَّقْلِيل": {
   "arabic": "التَّقْلِيل",
   "translit": "at-taqlīl",
-  "meaning": "fewness: the sense of رُبَّ, as the reporting كَمْ is for plenty",
+  "meaning": "small number: the sense of رُبَّ, as the reporting كَمْ expresses a large number",
   "lesson": "44-tatimmat-huruf-jarr"
  },
  "مَا الكَافَّة": {
@@ -2084,7 +2084,7 @@
  "وَاو القَسَم": {
   "arabic": "وَاو القَسَم",
   "translit": "wāw al-qasam",
-  "meaning": "the oath-wāw: it is confined to the apparent noun (وَاللهِ)",
+  "meaning": "the oath-wāw: it is confined to the overt noun (وَاللهِ)",
   "lesson": "45-baqiyyat-huruf-jarr"
  },
  "تَاء القَسَم": {
@@ -2096,7 +2096,7 @@
  "بَاء القَسَم": {
   "arabic": "بَاء القَسَم",
   "translit": "bāʾ al-qasam",
-  "meaning": "the oath-bāʾ: it enters the apparent noun and the pronoun (بِاللهِ، بِكَ)",
+  "meaning": "the oath-bāʾ: it is used with the overt noun and the pronoun (بِاللهِ، بِكَ)",
   "lesson": "45-baqiyyat-huruf-jarr"
  },
  "جَوَاب القَسَم": {
@@ -2138,7 +2138,7 @@
  "أَنَّ المَفْتُوحَة": {
   "arabic": "أَنَّ المَفْتُوحَة",
   "translit": "anna al-maftūḥah",
-  "meaning": "the fatḥah أَنَّ: with its noun and predicate it is in the sense of a single noun",
+  "meaning": "the fatḥah أَنَّ: with its noun and predicate it is equivalent to a single noun",
   "lesson": "46-huruf-mushabbaha-bil-fil"
  },
  "العَطْف عَلَى المَحَلّ وَاللَّفْظ": {
@@ -2426,7 +2426,7 @@
  "كَلَّا بِمَعْنَى حَقًّا": {
   "arabic": "كَلَّا بِمَعْنَى حَقًّا",
   "translit": "kallā bi-maʿnā ḥaqqan",
-  "meaning": "كَلَّا in the sense of «truly»: then an indeclinable noun, not a particle",
+  "meaning": "كَلَّا meaning «truly»: then an indeclinable noun, not a particle",
   "lesson": "55-harf-radd-ta-sakinah"
  },
  "التِقَاء السَّاكِنَيْنِ": {

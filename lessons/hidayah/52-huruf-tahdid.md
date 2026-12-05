@@ -42,7 +42,7 @@
 - هَلَّا تَشْتَرِكُ مَعَهُمْ فِي الأَمْرِ؟: present verb, so urging. ^[Bu p.199-200, exercise 1 (هـ); iʿrāb not given in the book.]
 - لَوْلَا الحِجَابُ، لَتَشِيعُ الفَوَاحِشُ: لَوْلَا with a nominal first sentence, so the second meaning. ^[Bu p.199-200, exercise 1 (و); iʿrāb not given in the book.]
 - لَوْمَا مُحَمَّدٌ، لَرَسَبْتُ: the same. ^[Bu p.199-200, exercise 1 (ز); iʿrāb not given in the book.]
-- لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ: أَنْ and the verb after it are in the sense of a verbal noun («مَشَقَّتِي»), which is the مُبْتَدَأ of the nominal first sentence. ^[Bu p.200, exercise 3 (ج); iʿrāb not given in the book.]
+- لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ: أَنْ and the verb after it are equivalent to a verbal noun («مَشَقَّتِي»), which is the مُبْتَدَأ of the nominal first sentence. ^[Bu p.200, exercise 3 (ج); iʿrāb not given in the book.]
 - ﴿فَأَوْحَيْنَا إِلَيْهِ أَنِ اصْنَعِ الفُلْكَ﴾: أَنْ explains the meaning of «وَحْي» as a saying (lesson 51). ^[Bu p.200, exercise 3 (هـ); iʿrāb not given in the book.]
 - ﴿لَوْلَا أَخَّرْتَنِي إِلَى أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ﴾: لَوْلَا with a past verb, so reproach. ^[Bu p.200, exercise 3 (ب), printed «فَأَصَّدَّقَ» with the shaddah; iʿrāb not given in the book.]
 
@@ -50,7 +50,7 @@
 - **لَوْلَا has two meanings.** Before a verb it is urging or reproach; before a nominal sentence it means that the second sentence is ruled out because the first holds.
 - **Urging particles enter only a verb.** A noun after them means an implied verb, not a direct entry.
 - **A past verb gives reproach, not urging.** The matn says that the sense of urging holds only in view of what has been missed.
-- **أَلَّا with a shaddah is not the alert أَلَا.** The alert particle of lesson 50 is printed without a shaddah and enters a sentence to alert; the urging one is printed with a shaddah and enters a verb.
+- **أَلَّا with a shaddah is not the alert أَلَا.** The alert particle of lesson 50 is printed without a shaddah and comes before a sentence to alert; the urging one is printed with a shaddah and comes before a verb.
 
 ## From the ḥāshiyah
 - **Why they take the head of the speech.** The note says the kind of speech they signal, exhortation or reproach, must be known from the start so that the hearer knows what kind of sentence it is. ^[Ḥ p.144, note 4; the digest marks the reason as partly read.]

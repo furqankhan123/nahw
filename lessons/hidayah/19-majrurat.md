@@ -1,6 +1,6 @@
 # 19. المَجْرُورَات: the nouns in jarr and the annexation
 
-**Objective:** Learn that the only noun in jarr is the المُضَاف إِلَيْهِ, the two kinds of annexation (in meaning and in wording), what the annexed noun must lose, and what happens to a noun annexed to the speaker's yāʾ.
+**Objective:** Learn that the only noun in jarr is the المُضَاف إِلَيْهِ, the two kinds of annexation (in meaning and in form), what the annexed noun must lose, and what happens to a noun annexed to the speaker's yāʾ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -11,10 +11,10 @@
 | المُضَاف | al-muḍāf | the first noun of an annexation |
 | الإِضَافَة | al-iḍāfah | annexation (noun joined to a following noun) |
 | الإِضَافَة المَعْنَوِيَّة | al-iḍāfah al-maʿnawiyyah | genuine annexation: the first noun is not an adjective annexed to what it governs; it gives definiteness or specification |
-| الإِضَافَة اللَّفْظِيَّة | al-iḍāfah al-lafẓiyyah | formal annexation: the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lightness in the wording |
+| الإِضَافَة اللَّفْظِيَّة | al-iḍāfah al-lafẓiyyah | formal annexation: the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lighter pronunciation |
 | التَّعْرِيف | at-taʿrīf | making definite |
 | التَّخْصِيص | at-takhṣīṣ | specification (reducing the commonness of an indefinite) |
-| التَّخْفِيف | at-takhfīf | lightness (in the wording) |
+| التَّخْفِيف | at-takhfīf | lighter pronunciation |
 | التَّنْوِين | at-tanwīn | nunation |
 | نُون التَّثْنِيَة | nūn at-tathniyah | the nūn of the dual |
 | نُون جَمْع السَّلَامَة | nūn jamʿ as-salāmah | the nūn of the sound plural |
@@ -44,9 +44,9 @@
 ## Explanation
 **The only noun in jarr.** The only nouns in jarr are those that are the مُضَاف إِلَيْهِ: every noun to which something is ascribed by means of a preposition. If the preposition is pronounced, as in مَرَرْتُ بِزَيْدٍ, the pair is called جَارّ وَمَجْرُور. If it is only understood, as in غُلَامُ زَيْدٍ (meaning غُلَامٌ لِزَيْدٍ), the pair is called مُضَاف وَمُضَاف إِلَيْهِ. The khulāṣah sums it up: the noun in jarr is of two kinds, in jarr by a preposition or in jarr by annexation.
 
-**What the annexed noun must lose.** The مُضَاف must be free of tanwīn, or of what stands in its place, the nūn of the dual and the plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ. The definite article cannot enter it either, for the same reason, since it too marks the completeness of the word: الغُلَامُ annexed to زَيْدٍ becomes غُلَامُ زَيْدٍ.^[Naw p.151.]
+**What the annexed noun must lose.** The مُضَاف must be free of tanwīn, or of what replaces it, the nūn of the dual and the plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ. The definite article cannot enter it either, for the same reason, since it too marks the completeness of the word: الغُلَامُ annexed to زَيْدٍ becomes غُلَامُ زَيْدٍ.^[Naw p.151.]
 
-**Two kinds of annexation.** The annexation is مَعْنَوِيَّة when the first noun is not an adjective annexed to what it governs. It carries the sense of لِ (غُلَامُ زَيْدٍ), of مِنْ (خَاتَمُ فِضَّةٍ) or of فِي (صَلَاةُ اللَّيْلِ). Its benefit is to make the first noun definite when it is annexed to a definite noun, or to specify it when it is annexed to an indefinite (غُلَامُ رَجُلٍ). It is لَفْظِيَّة when the first noun is an adjective annexed to what it governs, as in ضَارِبُ زَيْدٍ and حَسَنُ الوَجْهِ. This kind is in the sense of separation, and its only benefit is lightness in the wording. The separation is in meaning: in ضَارِبُ زَيْدٍ the word زَيْدٍ is in sense the object of the striking.^[Naw p.153.] The lightness takes three forms: in the first noun only (the tanwīn or the nūn of the dual and plural drops: ضَارِبُ زَيْدٍ), in the second only (a pronoun drops and the adjective carries it implicit: القَائِمُ الغُلَامِ from القَائِمُ غُلَامُهُ), or in both (حَسَنُ الوَجْهِ from حَسَنٌ وَجْهُهُ).^[Naw p.154.]
+**Two kinds of annexation.** The annexation is مَعْنَوِيَّة when the first noun is not an adjective annexed to what it governs. It carries the sense of لِ (غُلَامُ زَيْدٍ), of مِنْ (خَاتَمُ فِضَّةٍ) or of فِي (صَلَاةُ اللَّيْلِ). Its benefit is to make the first noun definite when it is annexed to a definite noun, or to specify it when it is annexed to an indefinite (غُلَامُ رَجُلٍ). It is لَفْظِيَّة when the first noun is an adjective annexed to what it governs, as in ضَارِبُ زَيْدٍ and حَسَنُ الوَجْهِ. This kind counts as separate, and its only benefit is lighter pronunciation. The separation is in meaning: in ضَارِبُ زَيْدٍ the word زَيْدٍ is in sense the object of the striking.^[Naw p.153.] The lightness takes three forms: in the first noun only (the tanwīn or the nūn of the dual and plural drops: ضَارِبُ زَيْدٍ), in the second only (a pronoun drops and the adjective carries it implicit: القَائِمُ الغُلَامِ from القَائِمُ غُلَامُهُ), or in both (حَسَنُ الوَجْهِ from حَسَنٌ وَجْهُهُ).^[Naw p.154.]
 
 **Three names for genuine annexation.** Naw divides it by the understood preposition: with لِ when the first noun is not of the same class as the second nor contained in it (غُلَامُ زَيْدٍ); of explanation, with مِنْ understood, when the first noun is of the same class as the second (خَاتَمُ فِضَّةٍ); and of container, with فِي understood, when the second noun is the time or place of the first (صَلَاةُ اللَّيْلِ).^[Naw p.152.]
 
@@ -63,10 +63,10 @@
 - كَرِيمُ البَلَدِ: the first noun has the form of an adjective, but البَلَدِ is a place word, not its agent (a city is not generous), so it is a مُضَاف إِلَيْهِ in jarr and the annexation is in meaning.^[Naw p.152.]
 - القَائِمُ الغُلَامِ: القَائِمُ is the مُضَاف and الغُلَامِ the مُضَاف إِلَيْهِ in jarr; the pronoun of غُلَامُهُ is dropped for lightness and is implicit in القَائِمُ.^[Naw p.154.]
 - ضَارِبُ زَيْدٍ: formal annexation; the first noun is an adjective annexed to what it governs.^[Bu p.69.]
-- جَاءَ حَاصِدُ الزَّرْعِ الآنَ: حَاصِدُ is an adjective (an active participle) annexed to its object, so the annexation is in wording.^[Bu p.72, exercise 1(أ); iʿrāb not given in the book.]
+- جَاءَ حَاصِدُ الزَّرْعِ الآنَ: حَاصِدُ is an adjective (an active participle) annexed to its object, so the annexation is in form.^[Bu p.72, exercise 1(أ); iʿrāb not given in the book.]
 - مُحَمَّدٌ رَسُولُ اللَّهِ: رَسُولُ is annexed to the name of Allah; the first noun is not an adjective annexed to what it governs, so the annexation is in meaning.^[Bu p.72, exercise 1(ج); iʿrāb not given in the book.]
 - هَذَا سِوَارُ ذَهَبٍ: سِوَارُ is the مُضَاف and ذَهَبٍ the مُضَاف إِلَيْهِ in jarr, with the sense of مِنْ (compare خَاتَمُ فِضَّةٍ).^[Bu p.72, exercise 3(د); iʿrāb not given in the book.]
-- أَكْرِمْ عَالِمَ البَلَدِ: عَالِمَ is the object in naṣb and the مُضَاف; البَلَدِ is the مُضَاف إِلَيْهِ in jarr. If عَالِمَ is read as an active participle (an adjective) governing البَلَدِ, the annexation is in wording; if it is read as the noun «scholar», it is in meaning.^[Bu p.72, exercise 3(هـ); iʿrāb not given in the book.]
+- أَكْرِمْ عَالِمَ البَلَدِ: عَالِمَ is the object in naṣb and the مُضَاف; البَلَدِ is the مُضَاف إِلَيْهِ in jarr. If عَالِمَ is read as an active participle (an adjective) governing البَلَدِ, the annexation is in form; if it is read as the noun «scholar», it is in meaning.^[Bu p.72, exercise 3(هـ); iʿrāb not given in the book.]
 
 ## Common confusions
 - **Jarr by a preposition is not annexation.** In jarr by a preposition the preposition is pronounced; in annexation it is understood (غُلَامٌ لِزَيْدٍ).
@@ -87,7 +87,7 @@
 :::question
 What are the two kinds of annexation, and what does each give? ^[Bu p.71, question 4]
 
-In meaning (مَعْنَوِيَّة): it gives definiteness or specification to the first noun (غُلَامُ زَيْدٍ، غُلَامُ رَجُلٍ). In wording (لَفْظِيَّة): the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lightness in the wording.
+In meaning (مَعْنَوِيَّة): it gives definiteness or specification to the first noun (غُلَامُ زَيْدٍ، غُلَامُ رَجُلٍ). In form (لَفْظِيَّة): the first noun is an adjective annexed to what it governs (ضَارِبُ زَيْدٍ); it gives only lighter pronunciation.
 :::
 
 :::question

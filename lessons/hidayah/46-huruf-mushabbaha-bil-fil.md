@@ -10,7 +10,7 @@
 | خَبَر إِنَّ | khabar inna | the predicate left in rafʿ after إِنَّ or one of its sisters |
 | مَا الكَافَّة | mā al-kāffah | the restraining mā: a mā joined to a particle that stops it from governing, so that it can enter a sentence |
 | إِنَّ المَكْسُورَة | inna al-maksūrah | the kasrah إِنَّ: it does not change the meaning of the sentence but confirms it |
-| أَنَّ المَفْتُوحَة | anna al-maftūḥah | the fatḥah أَنَّ: with its noun and predicate it is in the sense of a single noun |
+| أَنَّ المَفْتُوحَة | anna al-maftūḥah | the fatḥah أَنَّ: with its noun and predicate it is equivalent to a single noun |
 | الاسْم المَوْصُول | al-ism al-mawṣūl | the relative: a noun that is not a complete part of a sentence unless a clause follows it |
 | العَطْف عَلَى المَحَلّ وَاللَّفْظ | al-ʿaṭf ʿalā al-maḥall wa-al-lafẓ | joining to the place or to the form: the coordinated noun may follow the place (rafʿ) or the form (naṣb) of the noun of إِنَّ |
 
@@ -22,7 +22,7 @@
 وَيَجِبُ الفَتْحُ حَيْثُ يَقَعُ فَاعِلًا، نَحْوُ: «بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ»، وَحَيْثُ يَقَعُ مَفْعُولًا، نَحْوُ: «كَرِهْتُ أَنَّكَ قَائِمٌ»، وَحَيْثُ يَقَعُ مُبْتَدَأً، نَحْوُ: «عِنْدِي أَنَّكَ قَائِمٌ»، وَحَيْثُ يَقَعُ مُضَافًا إِلَيْهِ، نَحْوُ: «عَجِبْتُ مِنْ طُولِ أَنَّ بَكْرًا قَائِمٌ»، وَحَيْثُ يَقَعُ مَجْرُورًا، نَحْوُ: «عَجِبْتُ مِنْ أَنَّ بَكْرًا قَائِمٌ»، وَبَعْدَ لَوْ نَحْوُ: «لَوْ أَنَّكَ عِنْدَنَا لَأَكْرَمْتُكَ»، وَبَعْدَ لَوْلَا نَحْوُ: «لَوْلَا أَنَّهُ حَاضِرٌ لَغَابَ زَيْدٌ ^[The seven places of fatḥah are given in the order agent, object, mubtadaʾ, annexed noun, noun in jarr, after لَوْ, after لَوْلَا; the khulāṣah puts the annexed noun before the mubtadaʾ. The Bu matn has the examples «كَرِهْتُ أَنَّكَ قَائِمٌ» and «عِنْدِي أَنَّكَ قَائِمٌ» and puts «عَجِبْتُ مِنْ طُولِ أَنَّ بَكْرًا قَائِمٌ» under the annexed noun; the HN matn digest has that example under the object and no case for the mubtadaʾ.]». وَيَجُوزُ العَطْفُ عَلَى اسْمِ «إِنَّ» المَكْسُورَةِ (دُونَ المَفْتُوحَةِ)، بِالرَّفْعِ، وَالنَّصْبِ بِاعْتِبَارِ المَحَلِّ وَاللَّفْظِ، نَحْوُ: «إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو وَعَمْرًا ^[The print «عمرٌو وعمرًا» is faint at the end; written by grammar, since the matn allows rafʿ and naṣb.]». ^[Bu p.177-178.]
 
 ## Explanation
-**The six and what they govern.** There are six particles that resemble verbs: إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They enter a noun-sentence, put its first noun in naṣb and keep its second in rafʿ, which is the reverse of كَانَ and its sisters: إِنَّ زَيْدًا قَائِمٌ. In this lesson the matn gives no meaning for any of the six, except to say that the kasrah إِنَّ confirms the sentence; the meanings of the others come in the next lesson. Nawādir explains the name «resembling the verb»: they resemble it in form, since إِنَّ and أَنَّ are of three letters and لَكِنَّ and لَعَلَّ of four, as verbs are; and in meaning, since إِنَّ and أَنَّ affirm, كَأَنَّ gives likeness, لَكِنَّ correction of what was understood, لَيْتَ wishing and لَعَلَّ hoping.^[Naw p.323-324.]
+**The six and what they govern.** There are six particles that resemble verbs: إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They come before a nominal sentence, put its first noun in naṣb and keep its second in rafʿ, which is the reverse of كَانَ and its sisters: إِنَّ زَيْدًا قَائِمٌ. In this lesson the matn gives no meaning for any of the six, except to say that the kasrah إِنَّ confirms the sentence; the meanings of the others come in the next lesson. Nawādir explains the name «resembling the verb»: they resemble it in form, since إِنَّ and أَنَّ are of three letters and لَكِنَّ and لَعَلَّ of four, as verbs are; and in meaning, since إِنَّ and أَنَّ affirm, كَأَنَّ gives likeness, لَكِنَّ correction of what was understood, لَيْتَ wishing and لَعَلَّ hoping.^[Naw p.323-324.]
 
 **The restraining مَا.** مَا may attach to them, and then it holds them back from governing, so that they can enter verbs: إِنَّمَا قَامَ زَيْدٌ. The sense that results is limiting and emphasis.^[Naw p.324.]
 
@@ -36,11 +36,11 @@ It takes **fatḥah in seven places**: when it stands as the fāʿil (agent) (ب
 
 **Joining to the noun of إِنَّ.** A noun may be joined to the noun of the kasrah إِنَّ in rafʿ or in naṣb, the first following its place and the second its form: إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو وَعَمْرًا. The matn excludes the fatḥah أَنَّ from this. Nawādir gives the reason for the two readings: رَفْعٌ follows the place of زَيْدًا, which was originally a mubtadaʾ; نَصْبٌ follows its form, since it is the noun of إِنَّ. The lām of confirmation may also enter the predicate of the kasrah إِنَّ, because the lām and إِنَّ agree in meaning, both confirming.^[Naw p.325.]
 
-**Summing up.** The khulāṣah gives the list of the six, says that they enter the noun-sentence and put the noun in naṣb and the predicate in rafʿ, and that the restraining مَا holds them back from governing. It then lists the four places of the kasrah and the seven of the fatḥah, and ends with the permission to join in rafʿ or naṣb to the noun of إِنَّ, following its place or its form. It gives no meanings for the particles.
+**Summing up.** The khulāṣah gives the list of the six, says that they come before the nominal sentence and put the noun in naṣb and the predicate in rafʿ, and that the restraining مَا holds them back from governing. It then lists the four cases where the hamzah takes kasrah and the seven where it takes fatḥah, and ends with the permission to join in rafʿ or naṣb to the noun of إِنَّ, following its place or its form. It gives no meanings for the particles.
 
 ## Worked examples
 - إِنَّ زَيْدًا قَائِمٌ: زَيْدًا is اسْم إِنَّ in naṣb and قَائِمٌ is خَبَر إِنَّ in rafʿ; the kasrah is at the start of speech. ^[Bu p.177; iʿrāb not given in the book.]
-- إِنَّمَا قَامَ زَيْدٌ: the restraining مَا stops إِنَّ from governing, so it enters a verb. ^[Bu p.177; iʿrāb not given in the book.]
+- إِنَّمَا قَامَ زَيْدٌ: the restraining مَا stops إِنَّ from governing, so it can come before a verb. ^[Bu p.177; iʿrāb not given in the book.]
 - بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ: the clause after أَنَّ is the agent of بَلَغَ; the meaning is «the news of Zayd's standing reached me». ^[Bu p.177; Ḥ p.133, note 5; the parsing of the parts is not given in the book.]
 - عَجِبْتُ مِنْ أَنَّ بَكْرًا قَائِمٌ: the clause is a single noun in jarr after مِنْ; hence the fatḥah. ^[Bu p.177; iʿrāb not given in the book.]
 - إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو وَعَمْرًا: عَمْرٌو is joined to the place of the noun of إِنَّ (rafʿ), and عَمْرًا to its form (naṣb). ^[Bu p.178; iʿrāb not given in the book.]
@@ -67,7 +67,7 @@ It takes **fatḥah in seven places**: when it stands as the fāʿil (agent) (ب
 :::question
 Name the six verb-like particles and say what they do. ^[Bu p.179, question 1]
 
-إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They enter the noun-sentence, put the first noun in naṣb and keep the second in rafʿ.
+إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They come before the nominal sentence, put the first noun in naṣb and keep the second in rafʿ.
 :::
 
 :::question

@@ -12,8 +12,8 @@
 | المُقَابَلَة | al-muqābalah | exchange: the use of بِ shown by بِعْتُ هَذَا بِذَاكَ |
 | التَّعْدِيَة | at-taʿdiyah | carrying across: the use of بِ shown by ذَهَبْتُ بِزَيْدٍ |
 | الاخْتِصَاص | al-ikhtiṣāṣ | specification: the use of لِ shown by المَالُ لِزَيْدٍ |
-| رُبَّ | rubba | the preposition of fewness: it takes the head of the sentence and enters an indefinite noun that is described |
-| التَّقْلِيل | at-taqlīl | fewness: the sense of رُبَّ, as the reporting كَمْ is for plenty |
+| رُبَّ | rubba | the preposition expressing a small number: it must come first in its sentence and is used with an indefinite noun that is described |
+| التَّقْلِيل | at-taqlīl | small number: the sense of رُبَّ, as the reporting كَمْ expresses a large number |
 | النَّكِرَة المَوْصُوفَة | an-nakirah al-mawṣūfah | the indefinite noun that is described (needed when an indefinite noun is substituted for a definite) |
 | مَا الكَافَّة | mā al-kāffah | the restraining mā: a mā joined to a particle that stops it from governing, so that it can enter a sentence |
 | زَائِدَة | zāʾidah | redundant: a particle whose dropping does not spoil the meaning |
@@ -33,11 +33,11 @@ The redundant بِ is regular in the predicate after a negation (مَا زَيْ
 
 **The lām.** The matn gives لِ five uses. It is for specification (الجُلُّ لِلفَرَسِ، وَالمَالُ لِزَيْدٍ) and for the reason (ضَرَبْتُهُ لِلتَّأْدِيبِ). It can be redundant, as in رَدِفَ لَكُمْ, meaning رَدِفَكُمْ. It has the sense of «about» when used with saying or what is derived from it, as in the verse where those who disbelieved speak of the believers, though the matn adds that this view invites discussion. And it has the sense of the oath-wāw for wonder, as in the line of the Hudhalī that begins with لِلَّهِ.
 
-**رُبَّ.** It is for fewness, just as the reporting كَمْ is for plenty. It claims the head of the sentence. It enters only an indefinite noun that is described (رُبَّ رَجُلٍ كَرِيمٍ لَقِيتُهُ), or an implicit pronoun that is vague, single and always masculine, which is specified by an indefinite noun in naṣb (رُبَّهُ رَجُلًا، رُبَّهُ رَجُلَيْنِ، رُبَّهُ رِجَالًا، رُبَّهُ امْرَأَةً، رُبَّهُ امْرَأَتَيْنِ). The Kufans, by contrast, require the pronoun to agree with what it stands for (رُبَّهُمَا رَجُلَيْنِ، رُبَّهُمْ رِجَالًا، رُبَّهَا امْرَأَةً).
+**رُبَّ.** It expresses a small number, just as the reporting كَمْ expresses a large number. It must come first in its sentence. It is used only with an indefinite noun that is described (رُبَّ رَجُلٍ كَرِيمٍ لَقِيتُهُ), or an implicit pronoun that is vague, single and always masculine, which is specified by an indefinite noun in naṣb (رُبَّهُ رَجُلًا، رُبَّهُ رَجُلَيْنِ، رُبَّهُ رِجَالًا، رُبَّهُ امْرَأَةً، رُبَّهُ امْرَأَتَيْنِ). The Kufans, by contrast, require the pronoun to agree with what it stands for (رُبَّهُمَا رَجُلَيْنِ، رُبَّهُمْ رِجَالًا، رُبَّهَا امْرَأَةً).
 
 The restraining مَا may attach to it, and it then holds رُبَّ back from governing so that it can enter both kinds of sentence (رُبَّمَا قَامَ زَيْدٌ، رُبَّمَا زَيْدٌ قَائِمٌ). رُبَّ must have a past verb, because fewness that is certain is only certain through a verb, but that verb is usually deleted. The matn's case is someone who asks «هَلْ لَقِيتَ مَنْ أَكْرَمَكَ؟» and is answered «رُبَّ رَجُلٍ أَكْرَمَنِي». Here أَكْرَمَنِي describes رَجُلٍ, and the deleted verb of رُبَّ is لَقِيتُهُ. Nawādir gives the reasoning. According to the Basrans the pronoun in رُبَّهُ is always single and masculine because it returns to something present in the mind, not to a noun mentioned before. The verb must be past because certain fewness can only be pictured in the past. In «رُبَّمَا يَوَدُّ الَّذِينَ كَفَرُوا» يَوَدُّ stands for وَدَّ, a true promise being treated as already fulfilled.^[Naw p.315-316.]
 
-**Summing up.** The khulāṣah restates the uses of the bāʾ in seven items and those of the lām in five, and says that رُبَّ is for fewness, enters only an indefinite noun or a vague single masculine pronoun specified by an indefinite noun in naṣb, and may be followed by the restraining مَا so that it can enter a sentence.
+**Summing up.** The khulāṣah restates the uses of the bāʾ in seven items and those of the lām in five, and says that رُبَّ expresses a small number, is used only with an indefinite noun or a vague single masculine pronoun specified by an indefinite noun in naṣb, and may be followed by the restraining مَا so that it can come before a sentence.
 
 ## Worked examples
 - بِحَسْبِكَ زَيْدٌ: following the ḥāshiyah, بِحَسْبِكَ is the mubtadaʾ, زَيْدٌ is the khabar, and the bāʾ is redundant. ^[Bu p.168; Ḥ p.128, note 4.]
@@ -48,14 +48,14 @@ The restraining مَا may attach to it, and it then holds رُبَّ back from 
 - رُبَّهُ رَجُلًا: the pronoun is in jarr after رُبَّ and رَجُلًا specifies it in naṣb. ^[Bu p.169; iʿrāb not given in the book.]
 - رُبَّمَا قَامَ زَيْدٌ: the restraining مَا stops رُبَّ from governing, so a sentence may follow it. ^[Bu p.169; iʿrāb not given in the book.]
 - لِلَّهِ يَبْقَى عَلَى الأَيَّامِ ذُو حَيَدٍ / بِمُشْمَخِرٍّ بِهِ الظَّيَّانُ وَالآسُ: the lām is the oath-lām for wonder, connected with a deleted «أُقْسِمُ»; يَبْقَى is a verb and عَلَى الأَيَّامِ is connected with it; ذُو حَيَدٍ (the knot in the horn of a mountain goat) is its agent; the bāʾ of بِمُشْمَخِرٍّ (a lofty mountain) is a preposition and مُشْمَخِرٍّ is the qualified noun; بِهِ is the advanced predicate and الظَّيَّانُ وَالآسُ (two fragrant plants) the delayed subject; this whole clause describes مُشْمَخِرٍّ, and the qualified noun with its description is in jarr after the bāʾ, so that the sentence is the answer to the oath. ^[Naw p.314. On بِحَسْبِكَ زَيْدٌ Nawādir (p.312) makes زَيْدٌ the mubtadaʾ with the bāʾ redundant, where the lesson follows the ḥāshiyah; the two readings differ in which word is the mubtadaʾ.]
-- (أ) رَجَعْتُ بِسَعِيدٍ: carrying across. (ب) اشْتَرَيْتُ الدَّارَ بِأَفْرِشَتِهَا: accompaniment. (ج) كَفَى بِاللهِ حَسِيبًا: the bāʾ is redundant in the agent. (د) هَلْ سَعِيدٌ بِرَاكِبٍ؟: the bāʾ is redundant after a question. (هـ) أَعْطَيْتُهُ الكِتَابَ لِلأَمَانَةِ: لِ for the reason. (و) لِلَّهِ مَاذَا فَعَلْتَ: لِ in the sense of the oath for wonder. (ز) رُبَّ أَكْلَةٍ مَنَعَتْ أَكَلَاتٍ: رُبَّ for fewness before an indefinite that is described. (ك) قَرَأْتُ بِضَوْءِ الفَانُوسِ: the tool. (ل) ﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ﴾: لِ for specification. ^[Bu p.171, exercise 1; iʿrāb not given in the book. Item (ي) is read «ذَكَرْتُ بِمَجِيئِكَ الكَرَمَ» in the image, where the digest has «بمحيّاك». Exercise 1 is lettered (أ) to (ل) and exercise 2 is headed only «٢-» (sub-items (أ) to (ج)), as printed.]
+- (أ) رَجَعْتُ بِسَعِيدٍ: carrying across. (ب) اشْتَرَيْتُ الدَّارَ بِأَفْرِشَتِهَا: accompaniment. (ج) كَفَى بِاللهِ حَسِيبًا: the bāʾ is redundant in the agent. (د) هَلْ سَعِيدٌ بِرَاكِبٍ؟: the bāʾ is redundant after a question. (هـ) أَعْطَيْتُهُ الكِتَابَ لِلأَمَانَةِ: لِ for the reason. (و) لِلَّهِ مَاذَا فَعَلْتَ: لِ used as the oath particle, expressing wonder. (ز) رُبَّ أَكْلَةٍ مَنَعَتْ أَكَلَاتٍ: رُبَّ expressing a small number before an indefinite that is described. (ك) قَرَأْتُ بِضَوْءِ الفَانُوسِ: the tool. (ل) ﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ﴾: لِ for specification. ^[Bu p.171, exercise 1; iʿrāb not given in the book. Item (ي) is read «ذَكَرْتُ بِمَجِيئِكَ الكَرَمَ» in the image, where the digest has «بمحيّاك». Exercise 1 is lettered (أ) to (ل) and exercise 2 is headed only «٢-» (sub-items (أ) to (ج)), as printed.]
 
 ## Common confusions
 - **The redundant بِ is regular only in two places.** After a negation and after a question; elsewhere it is only heard.
 - **Adhesion in fact against adhesion in figure.** «بِهِ دَاءٌ» is real; «مَرَرْتُ بِزَيْدٍ» is figurative.
 - **The khulāṣah is shorter than the matn.** The matn gives بِ a use for the reason that the khulāṣah leaves out; the question lists in the exercises follow the khulāṣah.
-- **رُبَّ is not for plenty.** It is for fewness; plenty is for the reporting كَمْ.
-- **رُبَّ and the sentence.** Alone it enters a noun; with the restraining مَا it enters a sentence.
+- **رُبَّ does not express a large number.** It expresses a small number; the reporting كَمْ expresses a large number.
+- **رُبَّ and the sentence.** Alone it comes before a noun; with the restraining مَا it comes before a sentence.
 
 ## From the ḥāshiyah
 - **The two kinds of adhesion.** Real, as in «بِهِ دَاءٌ» (the illness clings to him); figurative, as in «مَرَرْتُ بِزَيْدٍ», where the passing is read as an act that sticks to a place near Zayd. ^[Ḥ p.128, note 2.]
@@ -76,7 +76,7 @@ Regularly in the predicate after a negation (مَا زَيْدٌ بِقَائِ�
 :::question
 What does رُبَّ enter, and when does it enter a sentence? ^[Bu p.170, questions 5 and 7]
 
-It enters an indefinite noun that is described, or an implicit vague pronoun, single and masculine, specified by an indefinite noun in naṣb (رُبَّهُ رَجُلًا). It enters a sentence when the restraining مَا joins it (رُبَّمَا قَامَ زَيْدٌ).
+It is used with an indefinite noun that is described, or an implicit vague pronoun, single and masculine, specified by an indefinite noun in naṣb (رُبَّهُ رَجُلًا). It comes before a sentence when the restraining مَا joins it (رُبَّمَا قَامَ زَيْدٌ).
 :::
 
 ## Sources
