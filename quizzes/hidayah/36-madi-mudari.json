@@ -90,7 +90,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The letters سِين and سَوْف make the present verb special to the future, and the open lām makes it special to the present.",
+   "q": "The letters سِين and سَوْف limit the present verb to the future, and the open lām limits it to the present.",
    "answer": true,
    "explanation": "The matn gives سَيَضْرِبُ، سَوْفَ يَضْرِبُ for the future and لَيَضْرِبُ for the present.",
    "ref": "HN p.85; Bu p.135; Bu p.137 (الخلاصة)"

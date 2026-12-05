@@ -64,7 +64,7 @@
   {
    "type": "short",
    "q": "How is the active participle formed from a verb of more than three letters? Give an example.",
-   "model_answer": "On the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last: مُدْخِل، مُسْتَخْرِج.",
+   "model_answer": "It follows the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last: مُدْخِل، مُسْتَخْرِج.",
    "explanation": "From the bare trilateral it is on فَاعِل (ضَارِب، نَاصِر).",
    "ref": "HN p.79; Bu p.127; Bu p.128 (question 6)"
   },

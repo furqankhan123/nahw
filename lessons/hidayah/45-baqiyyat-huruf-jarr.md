@@ -35,9 +35,9 @@
 
 **The three oath particles.** The oath-wāw is confined to the overt noun (وَاللهِ وَالرَّحْمَنِ), so one does not say «وَكَ». The oath-tāʾ is confined to the name of God alone, so one does not say «تَالرَّحْمَنِ»; the expression «تَرَبِّ الكَعْبَةِ» is irregular. The oath-bāʾ is used with both the overt noun and the pronoun (بِاللهِ، وَبِالرَّحْمَنِ، وَبِكَ).
 
-**The answer to the oath.** Every oath needs an answer, a sentence that is the thing sworn to. If the answer is positive, the lām must enter it, whether it is a nominal sentence or a verbal sentence (وَاللهِ لَزَيْدٌ قَائِمٌ، وَاللهِ لَأَفْعَلَنَّ كَذَا), and إِنَّ may also come before the nominal sentence (وَاللهِ إِنَّ زَيْدًا لَقَائِمٌ). If it is negative, مَا or لَا must enter (وَاللهِ مَا زَيْدٌ بِقَائِمٍ، وَاللهِ لَا يَقُومُ زَيْدٌ). The negative particle is sometimes dropped when no confusion can arise, as in the verse تَاللهِ تَفْتَؤُا تَذْكُرُ يُوسُفَ, which means «لَا تَفْتَؤُ». Nawādir explains why dropping the negative is safe: a present-tense answer to an oath normally carries the lām, so when the lām is missing the sentence can only be negative.^[Naw p.319; Nawādir's phrase that إِنَّ enters «in place of the lām» is loose, since the example وَاللهِ إِنَّ زَيْدًا لَقَائِمٌ keeps the lām on the predicate.] The answer itself is dropped when something before it points to it (زَيْدٌ قَائِمٌ وَاللهِ), or when the oath stands in the middle (زَيْدٌ وَاللهِ قَائِمٌ).
+**The answer to the oath.** Every oath needs an answer, a sentence that is the thing sworn to. If the answer is positive, the lām must be added to it, whether it is a nominal sentence or a verbal sentence (وَاللهِ لَزَيْدٌ قَائِمٌ، وَاللهِ لَأَفْعَلَنَّ كَذَا), and إِنَّ may also come before the nominal sentence (وَاللهِ إِنَّ زَيْدًا لَقَائِمٌ). If it is negative, مَا or لَا must be used (وَاللهِ مَا زَيْدٌ بِقَائِمٍ، وَاللهِ لَا يَقُومُ زَيْدٌ). The negative particle is sometimes dropped when no confusion can arise, as in the verse تَاللهِ تَفْتَؤُا تَذْكُرُ يُوسُفَ, which means «لَا تَفْتَؤُ». Nawādir explains why dropping the negative is safe: a present-tense answer to an oath normally carries the lām, so when the lām is missing the sentence can only be negative.^[Naw p.319; Nawādir's phrase that إِنَّ is used «in place of the lām» is loose, since the example وَاللهِ إِنَّ زَيْدًا لَقَائِمٌ keeps the lām on the predicate.] The answer itself is dropped when something before it points to it (زَيْدٌ قَائِمٌ وَاللهِ), or when the oath stands in the middle (زَيْدٌ وَاللهِ قَائِمٌ).
 
-**عَنْ and عَلَى.** عَنْ is for passing beyond, as in رَمَيْتُ السَّهْمَ عَنِ القَوْسِ, and عَلَى is for rising on, as in زَيْدٌ عَلَى السَّطْحِ. When مِنْ enters them, both become nouns: عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ). Nawādir stresses that the entering of a preposition is itself the proof that they are nouns, and that the rising of عَلَى may be real (زَيْدٌ عَلَى السَّطْحِ) or figurative (عَلَيْهِ دَيْنٌ).^[Naw p.321.]
+**عَنْ and عَلَى.** عَنْ is for passing beyond, as in رَمَيْتُ السَّهْمَ عَنِ القَوْسِ, and عَلَى is for rising on, as in زَيْدٌ عَلَى السَّطْحِ. When مِنْ comes before them, both become nouns: عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ). Nawādir stresses that a preposition coming before them is itself the proof that they are nouns, and that the rising of عَلَى may be real (زَيْدٌ عَلَى السَّطْحِ) or figurative (عَلَيْهِ دَيْنٌ).^[Naw p.321.]
 
 **The كَاف.** It is for comparison (زَيْدٌ كَعَمْرٍو), and it is sometimes redundant, as in the verse «there is nothing like Him». Sometimes it is a noun, as in the line «يَضْحَكْنَ عَنْ كَالبَرَدِ».
 
@@ -45,7 +45,7 @@
 
 **خَلَا وَعَدَا وَحَاشَا.** These are for exception (جَاءَنِي القَوْمُ خَلَا زَيْدٍ، وَحَاشَا عَمْرٍو، وَعَدَا بَكْرٍ).
 
-**Summing up.** The khulāṣah repeats each of these in turn: the wāw of رُبَّ for the opening of speech, the three oath particles with what each may enter, عَنْ and عَلَى for passing beyond and rising on, with their noun senses after مِنْ, the كَاف for comparison and as a redundant, مُذْ and مُنْذُ for the start of time in the past, and the three words of exception.
+**Summing up.** The khulāṣah repeats each of these in turn: the wāw of رُبَّ for the opening of speech, the three oath particles with what each may come before, عَنْ and عَلَى for passing beyond and rising on, with their noun senses after مِنْ, the كَاف for comparison and as a redundant particle, مُذْ and مُنْذُ for the start of time in the past, and the three words of exception.
 
 ## Worked examples
 - وَاللهِ لَأَضْرِبَنَّ: the wāw is the oath-wāw and اللهِ is in jarr after it; the answer begins with the lām. ^[Bu p.172; iʿrāb not given in the book.]
@@ -57,15 +57,15 @@
 - (أ) ﴿وَالشَّمْسِ وَضُحَاهَا﴾ and (ب) ﴿وَالتِّينِ وَالزَّيْتُونِ﴾: the oath-wāw. (ج) تَاللهِ لَأَنْصُرَنَّكَ: the oath-tāʾ with the name of God. (د) بِاللهِ عَلَيْكَ لَا تَقُلْ هَذَا: the oath-bāʾ. (ه) بِأَبِيكَ هَلْ هَذَا صَحِيحٌ؟ and (و) بِأَخِيكَ لَسْتُ بِنَادِمٍ: the oath-bāʾ with an overt noun. (ز) أَبْعَدْتُ الشَّرَّ عَنِ الرَّجُلِ: عَنْ for passing beyond. (ح) الكِتَابُ عَلَى المِنْضَدَةِ: عَلَى for rising on. (ط) وَقَفْتُ مِنْ عَنْ يَسَارِهِ: عَنْ as a noun. (ي) أَبْعَثُ إِلَيْكَ سَلَامِي مِنْ عَلَى هَضَبَاتِ تُرْكِيَا: عَلَى as a noun. (ك) سَعِيدٌ كَالأَسَدِ: comparison. (ن) جَاءَ الأَوْلَادُ حَاشَا خَالِدٍ and (س) رَأَيْتُ الطُّلَّابَ عَدَا سَعِيدٍ: exception. ^[Bu p.175-176, exercise 1; iʿrāb not given in the book. The exercise is lettered (أ) to (ي) on printed p.175 and (ك) to (س) on p.176. The words after the exception words in (ن) and (س) show no vowel in print, so whether they are in jarr or naṣb is left open.]
 
 ## Common confusions
-- **The three oath particles differ in what they may enter.** The wāw takes the overt noun only, the tāʾ takes the name of God only, the bāʾ takes the overt noun and the pronoun.
-- **عَنْ and عَلَى are particles unless مِنْ enters them.** After مِنْ they are nouns («side» and «above»).
+- **The three oath particles differ in what they may come before.** The wāw takes the overt noun only, the tāʾ takes the name of God only, the bāʾ takes the overt noun and the pronoun.
+- **عَنْ and عَلَى are particles unless مِنْ comes before them.** After مِنْ they are nouns («side» and «above»).
 - **Positive and negative answers differ.** The positive answer needs the lām (and إِنَّ in a nominal sentence); the negative needs مَا or لَا.
 - **The wāw of رُبَّ is not a conjunction.** It begins a speech and has the sense of رُبَّ.
 - **مُذْ and مُنْذُ have two uses.** The start in the past, and being in the time in the present.
 
 ## From the ḥāshiyah
-- **Why the wāw is confined to the overt noun.** «وَكَ لَأَفْعَلَنَّ كَذَا» is not said because it puts the wāw below its usual standing; the author chose the overt noun because it is the original form. ^[Ḥ p.130, note 5.]
-- **«وَحْدَهُ» in the oath-tāʾ.** It means the divine name exclusively. The note answers the objection of al-Akhfash that «تَرَبِّ الكَعْبَةِ» shows the restriction is not absolute: the form is odd and others are not measured on it. ^[Ḥ p.131, note 1.]
+- **Why the wāw is confined to the overt noun.** «وَكَ لَأَفْعَلَنَّ كَذَا» is not said because the wāw would then be used below its usual rank; the author chose the overt noun because it is the original form. ^[Ḥ p.130, note 5.]
+- **«وَحْدَهُ» in the oath-tāʾ.** It means the divine name exclusively. The note answers the objection of al-Akhfash that «تَرَبِّ الكَعْبَةِ» shows the restriction is not absolute: the form is irregular and nothing else is modelled on it. ^[Ḥ p.131, note 1.]
 - **The parts of a comparison.** In «زَيْدٌ كَعَمْرٍو» the note finds four parts: the compared (زَيْدٌ), the one compared to (عَمْرٌو), the likeness that joins them, and the particle of comparison, the كَاف. ^[Ḥ p.132, note 3; the digest marks the count as unconfirmed.]
 - **The words of exception and their governing.** They carry the sense of exception when they put the following noun in jarr, and then they are particles of jarr; when they put it in naṣb they are verbs. ^[Ḥ p.133, note 7; the digest marks the note's remark on other particles as partly read and does not summarize it.]
 
@@ -74,7 +74,7 @@
 
 ## Check yourself
 :::question
-What does each oath particle enter? Give an example of each. ^[Bu p.174, questions 2, 3 and 4]
+What may each oath particle come before? Give an example of each. ^[Bu p.174, questions 2, 3 and 4]
 
 The wāw is used only with the overt noun (وَاللهِ). The tāʾ is used only with the name of God (تَاللهِ). The bāʾ is used with the overt noun and the pronoun (بِاللهِ، بِكَ).
 :::

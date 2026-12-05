@@ -39,10 +39,10 @@
   },
   {
    "type": "mcq",
-   "q": "For what meaning is رُبَّ used?",
+   "q": "What meaning does رُبَّ express?",
    "choices": [
     "Plenty",
-    "Fewness",
+    "A small number",
     "The end point",
     "Containment"
    ],
@@ -72,7 +72,7 @@
   },
   {
    "type": "short",
-   "q": "When does رُبَّ enter a sentence, and what must the sentence have?",
+   "q": "When does رُبَّ come before a sentence, and what must the sentence have?",
    "model_answer": "When the restraining مَا joins it (رُبَّمَا قَامَ زَيْدٌ، رُبَّمَا زَيْدٌ قَائِمٌ). It needs a past verb, which is often deleted (رُبَّ رَجُلٍ أَكْرَمَنِي, with لَقِيتُهُ understood).",
    "explanation": "The matn: «وَلَا بُدَّ لَهَا مِنْ فِعْلٍ مَاضٍ ... وَيُحْذَفُ ذَلِكَ الفِعْلُ غَالِبًا».",
    "ref": "HN p.107; Bu p.169; Bu p.170 (question 7)"
@@ -83,7 +83,7 @@
    "choices": [
     "Specification and the reason",
     "Adhesion and exchange",
-    "Fewness and the oath-wāw",
+    "A small number and the oath-wāw",
     "Tool and accompaniment"
    ],
    "answer": 0,
@@ -113,8 +113,8 @@
   {
    "type": "short",
    "q": "Why must the verb of رُبَّ be past, and how is «رُبَّمَا يَوَدُّ الَّذِينَ كَفَرُوا» explained?",
-   "model_answer": "رُبَّ states certain fewness, which can only be pictured in the past. يَوَدُّ is used as if it were وَدَّ, because a true promise is treated as already fulfilled.",
-   "explanation": "The matn says رُبَّ needs a past verb because it is for certain fewness; Nawādir raises the verse as the problem and gives this answer.",
+   "model_answer": "رُبَّ states a definite small number, which can only be pictured in the past. يَوَدُّ is used as if it were وَدَّ, because a true promise is treated as already fulfilled.",
+   "explanation": "The matn says رُبَّ needs a past verb because it is for a definite small number; Nawādir raises the verse as the problem and gives this answer.",
    "ref": "Naw p.316"
   },
   {

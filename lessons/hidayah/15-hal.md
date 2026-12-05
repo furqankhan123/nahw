@@ -11,7 +11,7 @@
 | مَعْنَى الفِعْل | maʿnā al-fiʿl | the sense of a verb in a word that is not a verb (such as the demonstrative in هَذَا زَيْدٌ قَائِمًا) |
 | الفَاعِل المَعْنَوِيّ | al-fāʿil al-maʿnawī | the agent in meaning: a noun whose agent is understood from an implied verb (زَيْدٌ فِي الدَّارِ قَائِمًا) |
 | النَّكِرَة | an-nakirah | the indefinite |
-| المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
+| المَعْرِفَة | al-maʿrifah | the definite: a noun that refers to one particular thing; the proper name is one kind |
 | الصِّفَة | aṣ-ṣifah | the adjective (the word that describes a noun) |
 | الجُمْلَة | al-jumlah | clause/sentence |
 | المَفْعُول بِهِ | al-mafʿūl bihi | the direct object |
@@ -50,15 +50,15 @@
 
 ## Common confusions
 - **The ḥāl is not the khabar.** It is a noun in naṣb that shows a state, not a predicate in rafʿ.
-- **An indefinite noun that the ḥāl describes changes the order.** Otherwise رَاكِبًا may be read as an adjective of رَجُلًا.
+- **When the noun the ḥāl describes is indefinite, the order changes.** Otherwise رَاكِبًا may be read as an adjective of رَجُلًا.
 - **The governing word is not always a verb.** It may be the sense of a verb, as in هَذَا زَيْدٌ قَائِمًا.
 - **"Always indefinite" is a rule of meaning.** The ḥāshiyah says it holds in meaning, and that كُلًّا in أَخَذْتُ المَالَ كُلًّا is a ḥāl although it looks definite. ^[Ḥ p.54, note 4; the digest marks the reasoning as compressed.]
 
 ## From the ḥāshiyah
-- **Why the ḥāl comes here.** It is treated after the five basic naṣb nouns and before the تَمْيِيز because it requires naṣb and is closer to the verb. ^[Ḥ p.53, note 6.]
-- **What may be the abstract governing factor.** Participles, the adjective resembling the participle, the comparative, the maṣdar, the adverbial, the jarr phrase, verb-like nouns, and whatever carries a verb's sense: the alert particle, the demonstrative, the particle of calling, wish, hope and comparison. ^[Ḥ p.54, note 3.]
-- **Why the noun the ḥāl describes is placed after an indefinite ḥāl.** If the حَال is placed first, it is known to be a حَال, since an adjective cannot come before what it describes. ^[Ḥ p.54, note 6.]
-- **Why the matn says «العَامِل», not «الفِعْل».** Because «الفِعْل» would suggest a verb; the intended point is that the governing word, whatever it is, may be dropped with a clue. ^[Ḥ p.55, note 2.]
+- **Why the ḥāl comes here.** It comes after the five basic naṣb nouns and before the تَمْيِيز because it requires naṣb and is closer to the verb. ^[Ḥ p.53, note 6.]
+- **What may govern the ḥāl.** Participles, the adjective resembling the participle, the comparative, the maṣdar, the adverbial, the jarr phrase, verb-like nouns, and whatever carries a verb's sense: the alert particle, the demonstrative, the particle of calling, wish, hope and comparison. ^[Ḥ p.54, note 3.]
+- **Why the ḥāl comes first when the noun it describes is indefinite.** If the حَال is placed first, it is known to be a حَال, since an adjective cannot come before what it describes. ^[Ḥ p.54, note 6.]
+- **Why the matn says «العَامِل», not «الفِعْل».** Because «الفِعْل» would limit it to a verb; the intended point is that the governing word, whatever it is, may be dropped with a clue. ^[Ḥ p.55, note 2.]
 
 ## Khulāṣah
 الحَالُ: وَصْفٌ يُبَيِّنُ هَيْئَةَ الفَاعِلِ، أَوِ المَفْعُولِ، أَوْ كِلَيْهِمَا. عَامِلُ الحَالِ: لَا بُدَّ لِلحَالِ مِنْ عَامِلٍ، وَهُوَ إِمَّا فِعْلٌ لَفْظًا، أَوْ مَعْنًى. وَقَدْ يُحْذَفُ العَامِلُ لِوُجُودِ قَرِينَةٍ. وَالحَالُ نَكِرَةٌ دَائِمًا، وَذُو الحَالِ مَعْرِفَةٌ غَالِبًا. ^[Bu p.57.]

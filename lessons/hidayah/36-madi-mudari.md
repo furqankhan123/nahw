@@ -67,11 +67,11 @@
 - **The prefix vowel.** The letter of the present has ḍammah in the four-letter verb (يُخْرِجُ) and fatḥah in the others (يَضْرِبُ).
 - **The addressed feminine is not class 1.** تَفْعَلِينَ belongs with the dual and the masculine plural, in class 2.
 - **Implied against pronounced.** In class 3 the naṣb fatḥah is pronounced (لَنْ يَرْمِيَ), in class 4 it is implied (لَنْ يَسْعَى).
-- **السِّين and سَوْف against the open lām.** The first two make the present verb special to the future, the lām to the present.
+- **السِّين and سَوْف against the open lām.** The first two limit the present verb to the future, the lām to the present.
 
 ## From the ḥāshiyah
-- **Why the verb has three kinds.** After the noun is finished, the note argues that a verb is either informative or constructive. If informative, a letter from أَتَيْنَ makes it present and without one it is past; if constructive, it is the command. ^[Ḥ p.108, note 1.]
-- **The two sides of the resemblance.** The note says the resemblance to the noun is in form and in meaning, and that «لَفْظًا» in the matn names the side of agreement of vowels and vowelless letters. ^[Ḥ p.108, note 2; the digest marks its wording on the meaning side as compressed.]
+- **Why the verb has three kinds.** Having finished with the noun, the note argues that a verb is either informative or constructive. If informative, a letter from أَتَيْنَ makes it present and without one it is past; if constructive, it is the command. ^[Ḥ p.108, note 1.]
+- **The two sides of the resemblance.** The note says the resemblance to the noun is in form and in meaning, and that «لَفْظًا» in the matn refers to the match of vowels and vowelless letters. ^[Ḥ p.108, note 2; the digest marks its wording on the meaning side as compressed.]
 - **Why two examples are given.** The note says the first (ضَارِبٌ) has three vowels and one sukūn, while the second (مُسْتَخْرِجٌ) has four vowels and two sukūn, so the two cover both shapes of the resemblance. ^[Ḥ p.108, note 4; the digest marks the note's place as uncertain.]
 - **The original of the verb.** The note says the original of the verb is indeclinability, because the verb does not take the features that call for iʿrāb (being an agent, an object, an annexed noun); it is declinable only through resembling the noun. ^[Ḥ p.109, note 2.]
 

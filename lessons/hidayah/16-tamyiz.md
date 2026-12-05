@@ -35,7 +35,7 @@
 
 **After a non-measure.** It may also come where no measure is involved: هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا. The book adds that the jarr form is more common here: خَاتَمُ حَدِيدٍ. Naw explains the ambiguity (is the ring of gold, silver or iron?) and the reason for the jarr: the word specified is annexed here, and the تَمْيِيز is its muḍāf ilayhi.^[Naw p.134.]
 
-**After a clause.** The تَمْيِيز may also follow a whole sentence, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا. The sentence says that Zayd is good; the word after it says in what respect: in his self, in his knowledge, or in his father.^[Naw p.134.]
+**After a clause.** The تَمْيِيز may also follow a whole sentence, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا. The sentence says that Zayd is good; the word after it says in what respect: in himself, in his knowledge, or in his father.^[Naw p.134.]
 
 **Where the ambiguity lies.** According to the ḥāshiyah, the ambiguity is in the counted or weighed item, not in the unit itself (see below).
 

@@ -54,13 +54,13 @@
    "type": "mcq",
    "q": "In which of these is the marfūʿ pronoun implicit?",
    "choices": [
-    "ضَرَبَ (the third-person man)",
+    "ضَرَبَ (masculine third person)",
     "ضَرَبْتُ",
     "ضَرَبْتَ",
     "ضَرَبْنَ"
    ],
    "answer": 0,
-   "explanation": "In the past it is implicit only for the third-person man and woman; in the others it shows (تُ، تَ، نَ).",
+   "explanation": "In the past it is implicit only for the masculine and feminine third person; in the others it shows (تُ، تَ، نَ).",
    "ref": "Bu p.89; Bu p.90-91 (khulāṣah); Bu p.91 (question 6)"
   },
   {
@@ -109,13 +109,13 @@
      "category": 2
     }
    ],
-   "explanation": "The matn gives the first two for the matter and the story, and the last two for separation.",
+   "explanation": "The matn gives the first two for the fact and the story, and the last two for separation.",
    "ref": "Bu p.89; Bu p.91 (questions 8-10)"
   },
   {
    "type": "short",
    "q": "What is ضَمِير الفَصْل and when is it used?",
-   "model_answer": "An independent marfūʿ pronoun matching the mubtadaʾ that enters between the mubtadaʾ and the khabar, when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا, to show that what follows is a khabar, not an adjective: زَيْدٌ هُوَ القَائِمُ.",
+   "model_answer": "An independent marfūʿ pronoun matching the mubtadaʾ that is put between the mubtadaʾ and the khabar, when the khabar is definite or of the pattern أَفْعَلُ مِنْ كَذَا, to show that what follows is a khabar, not an adjective: زَيْدٌ هُوَ القَائِمُ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.89; Bu p.91 (khulāṣah, question 10)"
   },

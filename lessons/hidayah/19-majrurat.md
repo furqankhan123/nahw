@@ -26,7 +26,7 @@
 | الأَسْمَاء السِّتَّة | al-asmāʾ as-sittah | the six nouns (أَخُوكَ، أَبُوكَ ...) that take letters as case endings |
 | الجَرّ | al-jarr | the genitive case (kasrah ending) |
 | النَّكِرَة | an-nakirah | the indefinite |
-| المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
+| المَعْرِفَة | al-maʿrifah | the definite: a noun that refers to one particular thing; the proper name is one kind |
 
 ## Matn
 **المَقْصِدُ الثَّالِثُ: فِي المَجْرُورَاتِ:** الأَسْمَاءُ المَجْرُورَةُ هِيَ: المُضَافُ إِلَيْهِ فَقَطْ، وَهُوَ كُلُّ اسْمٍ نُسِبَ إِلَيْهِ شَيْءٌ بِوَاسِطَةِ حَرْفِ الجَرِّ لَفْظًا، نَحْوُ: «مَرَرْتُ بِزَيْدٍ» وَيُعَبَّرُ عَنْ هَذَا التَّرْكِيبِ فِي الاصْطِلَاحِ بِأَنَّهُ جَارٌّ وَمَجْرُورٌ. أَوْ تَقْدِيرًا، نَحْوُ: «غُلَامُ زَيْدٍ» تَقْدِيرُهُ: غُلَامٌ لِزَيْدٍ، وَيُعَبَّرُ عَنْهُ فِي الاصْطِلَاحِ بِأَنَّهُ مُضَافٌ وَمُضَافٌ إِلَيْهِ.
@@ -44,9 +44,9 @@
 ## Explanation
 **The only noun in jarr.** The only nouns in jarr are those that are the مُضَاف إِلَيْهِ: every noun to which something is ascribed by means of a preposition. If the preposition is pronounced, as in مَرَرْتُ بِزَيْدٍ, the pair is called جَارّ وَمَجْرُور. If it is only understood, as in غُلَامُ زَيْدٍ (meaning غُلَامٌ لِزَيْدٍ), the pair is called مُضَاف وَمُضَاف إِلَيْهِ. The khulāṣah sums it up: the noun in jarr is of two kinds, in jarr by a preposition or in jarr by annexation.
 
-**What the annexed noun must lose.** The مُضَاف must be free of tanwīn, or of what replaces it, the nūn of the dual and the plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ. The definite article cannot enter it either, for the same reason, since it too marks the completeness of the word: الغُلَامُ annexed to زَيْدٍ becomes غُلَامُ زَيْدٍ.^[Naw p.151.]
+**What the annexed noun must lose.** The مُضَاف must be free of tanwīn, or of what replaces it, the nūn of the dual and the plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ. The definite article cannot be added to it either, for the same reason, since it too marks the completeness of the word: الغُلَامُ annexed to زَيْدٍ becomes غُلَامُ زَيْدٍ.^[Naw p.151.]
 
-**Two kinds of annexation.** The annexation is مَعْنَوِيَّة when the first noun is not an adjective annexed to what it governs. It carries the sense of لِ (غُلَامُ زَيْدٍ), of مِنْ (خَاتَمُ فِضَّةٍ) or of فِي (صَلَاةُ اللَّيْلِ). Its benefit is to make the first noun definite when it is annexed to a definite noun, or to specify it when it is annexed to an indefinite (غُلَامُ رَجُلٍ). It is لَفْظِيَّة when the first noun is an adjective annexed to what it governs, as in ضَارِبُ زَيْدٍ and حَسَنُ الوَجْهِ. This kind counts as separate, and its only benefit is lighter pronunciation. The separation is in meaning: in ضَارِبُ زَيْدٍ the word زَيْدٍ is in sense the object of the striking.^[Naw p.153.] The lightness takes three forms: in the first noun only (the tanwīn or the nūn of the dual and plural drops: ضَارِبُ زَيْدٍ), in the second only (a pronoun drops and the adjective carries it implicit: القَائِمُ الغُلَامِ from القَائِمُ غُلَامُهُ), or in both (حَسَنُ الوَجْهِ from حَسَنٌ وَجْهُهُ).^[Naw p.154.]
+**Two kinds of annexation.** The annexation is مَعْنَوِيَّة when the first noun is not an adjective annexed to what it governs. It carries the sense of لِ (غُلَامُ زَيْدٍ), of مِنْ (خَاتَمُ فِضَّةٍ) or of فِي (صَلَاةُ اللَّيْلِ). Its benefit is to make the first noun definite when it is annexed to a definite noun, or to specify it when it is annexed to an indefinite (غُلَامُ رَجُلٍ). It is لَفْظِيَّة when the first noun is an adjective annexed to what it governs, as in ضَارِبُ زَيْدٍ and حَسَنُ الوَجْهِ. This kind is treated as if the two words were separate, and its only benefit is lighter pronunciation. They are separate in sense: in ضَارِبُ زَيْدٍ the word زَيْدٍ is in sense the object of the striking.^[Naw p.153.] The lightness takes three forms: in the first noun only (the tanwīn or the nūn of the dual and plural drops: ضَارِبُ زَيْدٍ), in the second only (a pronoun drops and the adjective carries it implicit: القَائِمُ الغُلَامِ from القَائِمُ غُلَامُهُ), or in both (حَسَنُ الوَجْهِ from حَسَنٌ وَجْهُهُ).^[Naw p.154.]
 
 **Three names for genuine annexation.** Naw divides it by the understood preposition: with لِ when the first noun is not of the same class as the second nor contained in it (غُلَامُ زَيْدٍ); of explanation, with مِنْ understood, when the first noun is of the same class as the second (خَاتَمُ فِضَّةٍ); and of container, with فِي understood, when the second noun is the time or place of the first (صَلَاةُ اللَّيْلِ).^[Naw p.152.]
 
@@ -93,7 +93,7 @@ In meaning (مَعْنَوِيَّة): it gives definiteness or specification to
 :::question
 What must be true of the annexed noun, and what is the example? ^[Bu p.71, question 3]
 
-It must be stripped of tanwīn or of the nūn of the dual and plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ.
+It must have no tanwīn and no nūn of the dual or plural: جَاءَنِي غُلَامُ زَيْدٍ وَغُلَامَا زَيْدٍ وَمُسْلِمُو مِصْرَ.
 :::
 
 ## Sources

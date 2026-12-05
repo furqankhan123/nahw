@@ -12,7 +12,7 @@
 | الابْتِدَاء | al-ibtidāʾ | the abstract governing factor that raises mubtadaʾ and khabar: their being free of verbal governing words |
 | العَوَامِل اللَّفْظِيَّة | al-ʿawāmil al-lafẓiyyah | the verbal governing words (heard words that govern, such as verbs and particles) |
 | العَامِل | al-ʿāmil | the governing word: what produces rafʿ, naṣb or jarr |
-| المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
+| المَعْرِفَة | al-maʿrifah | the definite: a noun that refers to one particular thing; the proper name is one kind |
 | النَّكِرَة | an-nakirah | the indefinite |
 | الجُمْلَة | al-jumlah | clause/sentence |
 | جُمْلَة اسْمِيَّة | jumlah ismiyyah | nominal sentence (noun + noun) |
@@ -36,13 +36,13 @@
 
 **Definite and indefinite.** Normally the مُبْتَدَأ is definite and the خَبَر indefinite. An indefinite noun may still be a مُبْتَدَأ once it has been described (وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ) or specified in some other way (فِي الدَّارِ رَجُلٌ). Naw counts six such ways: a description; following the question particle that goes with أَمْ (أَرَجُلٌ فِي الدَّارِ أَمِ امْرَأَةٌ؟); following a negative (وَمَا أَحَدٌ خَيْرٌ مِنْكَ); an understood description (شَرٌّ أَهَرَّ ذَا نَابٍ, «a great evil»); the خَبَر placed first; and سَلَامٌ عَلَيْكَ.^[Naw p.89-90.] If one of the two nouns is definite and the other indefinite, the definite one is always the مُبْتَدَأ. If both are definite, you may take either as the مُبْتَدَأ (اللهُ إِلَهُنَا).
 
-**Kinds of khabar.** The خَبَر may be a single word or a clause: nominal (زَيْدٌ أَبُوهُ قَائِمٌ), verbal (زَيْدٌ قَامَ أَبُوهُ), conditional (زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ) or adverbial (زَيْدٌ خَلْفَكَ). The book adds that most grammarians take the adverbial to be attached to a clause such as «اسْتَقَرَّ», so that زَيْدٌ فِي الدَّارِ means زَيْدٌ اسْتَقَرَّ فِي الدَّارِ. The Basrans say a verb because the verb is the original worker; the Kufans say a noun because a single word is the original form of a khabar.^[Naw p.92.]
+**Kinds of khabar.** The خَبَر may be a single word or a clause: nominal (زَيْدٌ أَبُوهُ قَائِمٌ), verbal (زَيْدٌ قَامَ أَبُوهُ), conditional (زَيْدٌ إِنْ جَاءَنِي فَأَكْرَمْتُهُ) or adverbial (زَيْدٌ خَلْفَكَ). The book adds that most grammarians take the adverbial to be attached to a clause such as «اسْتَقَرَّ», so that زَيْدٌ فِي الدَّارِ means زَيْدٌ اسْتَقَرَّ فِي الدَّارِ. The Basrans say a verb because the verb is the primary governing word; the Kufans say a noun because a single word is the original form of a khabar.^[Naw p.92.]
 
 **The returning pronoun.** A clause that serves as خَبَر must contain a pronoun that returns to the مُبْتَدَأ, like the هُ in أَبُوهُ. Naw lists six possible links: a pronoun; الـ (نِعْمَ الرَّجُلُ زَيْدٌ); an overt noun repeating the subject (الحَاقَّةُ مَا الحَاقَّةُ); a خَبَر that explains the subject (قُلْ هُوَ اللهُ أَحَدٌ); a demonstrative (ذَلِكَ خَيْرٌ); and a خَبَر that is the same thing as the subject. The pronoun is the commonest, so the book names only it.^[Naw p.92-93.] The pronoun may be dropped when a clue shows what it is, as in السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, where «مِنْهُ» is understood.
 
 **Order and number.** The خَبَر may come before the مُبْتَدَأ (فِي الدَّارِ زَيْدٌ), and one مُبْتَدَأ may have several خَبَر (زَيْدٌ عَالِمٌ فَاضِلٌ عَاقِلٌ).
 
-**The second kind of mubtadaʾ.** There is another kind of مُبْتَدَأ that nothing is attributed to: a descriptive word that follows a negative or interrogative particle, as long as it raises an overt noun. So مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ qualify, but مَا قَائِمَانِ الزَّيْدَانِ does not. The two conditions are that the descriptive word comes after a negative or question particle, and that it raises an overt noun; the first is required because such a word cannot govern without something to lean on.^[Naw p.96.]
+**The second kind of mubtadaʾ.** There is another kind of مُبْتَدَأ, one that has nothing attributed to it: a descriptive word that follows a negative or interrogative particle, as long as it raises an overt noun. So مَا قَائِمٌ الزَّيْدَانِ and أَقَائِمٌ الزَّيْدَانِ qualify, but مَا قَائِمَانِ الزَّيْدَانِ does not. The two conditions are that the descriptive word comes after a negative or question particle, and that it raises an overt noun; the first is required because such a word cannot govern without something to lean on.^[Naw p.96.]
 
 ## Worked examples
 - زَيْدٌ قَائِمٌ: زَيْدٌ is the مُبْتَدَأ in rafʿ, قَائِمٌ its خَبَر in rafʿ, the governing word being الابْتِدَاء. ^[Bu p.37.]
@@ -57,7 +57,7 @@
 
 ## Common confusions
 - **The governing word is not a word.** The ibtidāʾ is abstract, so nothing in the sentence is the governing word.
-- **An indefinite mubtadaʾ is not free.** It needs a description or another specification.
+- **An indefinite mubtadaʾ is not allowed freely.** It needs a description or another specification.
 - **The adverbial khabar is not a plain word.** It is attached to a clause, usually «اسْتَقَرَّ».
 - **A clause khabar needs the returning pronoun.** Without it the clause is not tied to the mubtadaʾ; it may be dropped only with a clue.
 - **The second kind of mubtadaʾ has no musnad ilayh.** It is a description that raises an overt noun, so مَا قَائِمَانِ الزَّيْدَانِ is excluded.

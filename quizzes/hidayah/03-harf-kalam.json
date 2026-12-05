@@ -17,9 +17,9 @@
   },
   {
    "type": "truefalse",
-   "q": "A particle can be predicated about but not with.",
+   "q": "A particle can be spoken about but not used to say something.",
    "answer": false,
-   "explanation": "It cannot be predicated about or with.",
+   "explanation": "It can be neither spoken about nor used to say something.",
    "ref": "HN p.10; Bu p.10"
   },
   {
@@ -32,7 +32,7 @@
     "mark"
    ],
    "answer": 1,
-   "explanation": "Because it is not an aim in itself in speech.",
+   "explanation": "Because it is not used for its own sake in a sentence.",
    "ref": "HN p.11; Bu p.10; Ḥ p.12"
   },
   {

@@ -60,7 +60,7 @@
 - **Why the cut-off adverbs are indeclinable.** Because they include the meaning of the annexation to the dropped noun, and the vowel is chosen to make up for the missing part ^[Ḥ p.86, note 1; the digest marks it as compressed.]
 - **Why the name ghāyāt.** Once the annexation is dropped with no compensation, they are endpoints in speech; where something compensates, as with كُلّ and بَعْض, they are not ghāyāt ^[Ḥ p.86, note 3.]
 - **Why حَيْثُ is indeclinable.** The note gives reasons, including its use with the three vowels and with wāw, and the view of the Kāfiyah that it is a place-word within a sentence ^[Ḥ p.86, note 4; the digest marks the reasons as partly compressed.]
-- **The surprise إِذَا.** The note separates it from the conditional one, and says the mubtadaʾ after it is preferred, not required ^[Ḥ p.87, note 3.]
+- **The surprise إِذَا.** The note distinguishes it from the conditional one, and says the mubtadaʾ after it is preferred, not required ^[Ḥ p.87, note 3.]
 
 ## Khulāṣah
 الظَّرْفُ: اسْمٌ يَدُلُّ عَلَى زَمَانٍ أَوْ مَكَانٍ، وَهُوَ مُعْرَبٌ وَمَبْنِيٌّ. الظُّرُوفُ المَبْنِيَّةُ هِيَ: ١- الظُّرُوفُ المَقْطُوعَةُ عَنِ الإِضَافَةِ نَحْوُ: قَبْلُ وَبَعْدُ وَفَوْقُ وَتَحْتُ. ٢- حَيْثُ ٣- إِذَا ٤- إِذْ. ^[Bu p.106.]

@@ -24,7 +24,7 @@
 وَاسْمُ المَفْعُولِ: اسْمٌ مُشْتَقٌّ مِنْ فِعْلٍ مُتَعَدٍّ؛ لِيَدُلَّ عَلَى مَنْ وَقَعَ عَلَيْهِ الفِعْلُ. وَصِيغَتُهُ مِنَ الثُّلَاثِيِّ المُجَرَّدِ عَلَى وَزْنِ «مَفْعُولٍ» لَفْظًا، كَـ«مَضْرُوبٍ» أَوْ تَقْدِيرًا، كَـ«مَقُولٍ» وَ«مَرْمِيٍّ». وَمِنْ غَيْرِهِ كَاسْمِ الفَاعِلِ مِنْهُ بِفَتْحِ مَا قَبْلَ الآخِرِ، كَـ«مُدْخَلٍ» وَ«مُسْتَخْرَجٍ». وَيَعْمَلُ عَمَلَ فِعْلِهِ المَجْهُولِ بِالشَّرَائِطِ المَذْكُورَةِ فِي اسْمِ الفَاعِلِ، نَحْوُ: «زَيْدٌ المَضْرُوبُ غُلَامُهُ الآنَ أَوْ غَدًا أَوْ أَمْسِ». ^[Bu p.126-127. In exercise 1 the run-together «ماذاهب» is read «مَا ذَاهِبٌ» (a negative), and a stray «المتأدب» in the digest of (أ) belongs to (ب).]
 
 ## Explanation
-**The verbal noun.** The المَصْدَر (verbal noun) is a noun that points to the event alone, and the verbs are derived from it, as in الضَّرْب and النَّصْر. From the bare three-letter verb its patterns are not fixed and are learned by hearing them. From verbs with more letters they follow regular patterns: الإِفْعَال، الانْفِعَال، الاسْتِفْعَال، الفَعْلَلَة، التَّفَعْلُل.
+**The verbal noun.** The المَصْدَر (verbal noun) is a noun that points to the event alone, and the verbs are derived from it, as in الضَّرْب and النَّصْر. From the bare three-letter verb its patterns are not fixed and are known only from usage. From verbs with more letters they follow regular patterns: الإِفْعَال، الانْفِعَال، الاسْتِفْعَال، الفَعْلَلَة، التَّفَعْلُل.
 
 **How the verbal noun governs.** Unless it is an absolute object, it governs like its own verb. If the verb is intransitive, the verbal noun takes an agent in rafʿ (أَعْجَبَنِي قِيَامُ زَيْدٍ). If the verb is transitive, it also takes a direct object in naṣb (أَعْجَبَنِي ضَرْبُ زَيْدٍ عَمْرًا). What it governs may not be put before it, so one cannot say أَعْجَبَنِي زَيْدٌ ضَرْبٌ عَمْرًا. It may be annexed either to its agent (كَرِهْتُ ضَرْبَ زَيْدٍ عَمْرًا) or to its direct object (كَرِهْتُ ضَرْبَ عَمْرٍو زَيْدٌ). When it is an absolute object, the governing belongs to the verb before it: in ضَرَبْتُ ضَرْبًا عَمْرًا the word عَمْرًا is put in naṣb by ضَرَبْتُ, not by ضَرْبًا.
 
@@ -70,7 +70,7 @@ It governs like its verb when it is not an absolute object: it puts the agent in
 :::question
 How is the active participle formed from a verb of more than three letters, and how does the passive participle differ? ^[Bu p.128, questions 6 and 10]
 
-On the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last (مُسْتَخْرِج). The passive is the same with a fatḥah on the letter before the last (مُسْتَخْرَج).
+It follows the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last (مُسْتَخْرِج). The passive is the same with a fatḥah on the letter before the last (مُسْتَخْرَج).
 :::
 
 ## Sources

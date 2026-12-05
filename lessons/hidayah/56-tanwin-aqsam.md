@@ -16,7 +16,7 @@
 | الاسْم المُتَمَكِّن | al-ism al-mutamakkin | the fully declinable noun (another name for the declinable noun) |
 | نُون جَمْع السَّلَامَة | nūn jamʿ as-salāmah | the nūn of the sound plural |
 | اسْم الفِعْل | ism al-fiʿl | the verb-like noun: a noun with the meaning of a command or a past verb |
-| العَلَم | al-ʿalam | the proper name: what is set for one particular thing and does not apply to others by a single imposition |
+| العَلَم | al-ʿalam | the proper name: what refers to one particular thing and does not apply to others by a single imposition |
 
 ## Matn
 **التَّنْوِينُ وَأَقْسَامُهُ:** التَّنْوِينُ: نُونٌ سَاكِنَةٌ تَتْبَعُ حَرَكَةَ آخِرِ الكَلِمَةِ، لَا لِتَأْكِيدِ الفِعْلِ، وَهِيَ خَمْسَةُ أَقْسَامٍ: الأَوَّلُ لِلتَّمَكُّنِ، وَهُوَ: مَا يَدُلُّ عَلَى أَنَّ الاسْمَ مُتَمَكِّنٌ فِي مُقْتَضَى الاسْمِيَّةِ، أَيْ: أَنَّهُ مُنْصَرِفٌ (قَابِلٌ لِلْحَرَكَاتِ الإِعْرَابِيَّةِ)، نَحْوُ: «زَيْدٌ». وَالثَّانِي لِلتَّنْكِيرِ، وَهُوَ: مَا يَدُلُّ عَلَى أَنَّ الاسْمَ نَكِرَةٌ، نَحْوُ: «صَهٍ» أَيْ: اسْكُتْ سُكُوتًا مَا فِي وَقْتٍ مَا. وَأَمَّا «صَهْ» بِالسُّكُونِ، فَمَعْنَاهُ: اسْكُتِ السُّكُوتَ الآنَ. وَالثَّالِثُ لِلْعِوَضِ، وَهُوَ: مَا يَكُونُ عِوَضًا عَنِ المُضَافِ إِلَيْهِ، نَحْوُ: «حِينَئِذٍ وَسَاعَتَئِذٍ وَيَوْمَئِذٍ»^[«سَاعَتَئِذٍ» is printed with a fatḥah on the tā' and a kasrah on the hamzah.] أَيْ: حِينَ إِذْ كَانَ كَذَا. وَالرَّابِعُ لِلْمُقَابَلَةِ، وَهُوَ: التَّنْوِينُ الَّذِي فِي جَمْعِ المُؤَنَّثِ السَّالِمِ، نَحْوُ: «مُسْلِمَاتٌ»^[The image shows «مسلمات» without a vowel mark; the tanwin is written by grammar.] (لِيُقَابِلَ نُونَ جَمْعِ المُذَكَّرِ السَّالِمِ، كَـ«مُسْلِمِينَ») وَهَذِهِ الأَرْبَعَةُ تَخْتَصُّ بِالِاسْمِ. وَالخَامِسُ لِلتَّرَنُّمِ، هُوَ: الَّذِي يَلْحَقُ آخِرَ الأَبْيَاتِ وَالمَصَارِيعِ، كَقَوْلِ الشَّاعِرِ: [١٥]
@@ -28,7 +28,7 @@
 ## Explanation
 **The definition.** The matn defines the tanwin as a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. The book then says there are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five.
 
-**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ، رِجَالٌ. Naw says it shows the noun is strong in its nominal character, and that it is also called تَنْوِين الصَّرْف because it tells the declinable noun from the one that is not. ^[Naw p.356.]
+**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ، رِجَالٌ. Naw says it shows the noun is fully noun-like, and that it is also called تَنْوِين الصَّرْف because it tells the declinable noun from the one that is not. ^[Naw p.356.]
 
 **The tanwin of indefiniteness.** It shows that the noun is indefinite. The matn's example is صَهٍ, which means «be silent at some time or other». With a sukūn, صَهْ means «be silent now». So the tanwin changes what the word means.
 
@@ -38,7 +38,7 @@
 
 **The tanwin of rhyme.** It comes at the end of lines and half-lines of verse. The matn's example is «أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ / وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ».
 
-**Noun only, and the fifth.** The matn says that the first four belong to the noun only, and does not say so of the fifth. The khulāṣah says that the tanwin of rhyme joins the noun and the verb in the needs of poetry, and the second line of the verse above ends with أَصَابَنْ, a verb.
+**Noun only, and the fifth.** The matn says that the first four belong to the noun only, and does not say so of the fifth. The khulāṣah says that the tanwin of rhyme may be added to both nouns and verbs, as poetry requires, and the second line of the verse above ends with أَصَابَنْ, a verb.
 
 **Dropping the tanwin.** The matn says the tanwin may be dropped from a proper name described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name: جَاءَنِي زَيْدُ بْنُ عَمْرٍو، هِنْدُ ابْنَةُ بَكْرٍ.
 
@@ -68,7 +68,7 @@
 - **What «triptote» means here.** The note says منصرف means a noun that takes the case-signs, and that this tanwin is called the tanwin of ṣarf, because it occurs only on a triptote, just as the tanwin of indefiniteness occurs only on an indefinite noun. ^[Ḥ p.152, note 3.]
 - **The definition.** The note says the tanwin is a vowelless nūn that is fixed in its original form, so its vowel is not required by the meeting of two vowelless letters; it follows the vowel of the last word, which sets aside the nūn of words like مِنْ and the nūn of emphasis. ^[Ḥ p.152, note 1.]
 - **Noun and verb.** The note says the four kinds belong to the noun and that the fifth, the tanwin of rhyme, is not so but is shared with the verb. ^[Ḥ p.153, note 1.]
-- **Why it is dropped.** The note says dropping the tanwin in this case is to make the word light, since a proper name is heavy and used often. ^[Ḥ p.153, note 5; the digest says the count is from the image.]
+- **Why it is dropped.** The note says dropping the tanwin in this case is to make the word lighter, since a proper name is heavy and used often. ^[Ḥ p.153, note 5; the digest says the count is from the image.]
 
 ## Khulāṣah
 التَّنْوِينُ: نُونٌ سَاكِنَةٌ تَلْحَقُ آخِرَ الاسْمِ، وَهِيَ خَمْسَةُ أَقْسَامٍ: ١- تَنْوِينُ التَّمَكُّنِ. ٢- تَنْوِينُ التَّنْكِيرِ. ٣- تَنْوِينُ العِوَضِ. ٤- تَنْوِينُ المُقَابَلَةِ. وَهُنَاكَ تَنْوِينٌ خَامِسٌ، يُسَمَّى تَنْوِينَ التَّرَنُّمِ، وَهُوَ يَلْحَقُ الاسْمَ وَالفِعْلَ فِي الضَّرُورَاتِ الشِّعْرِيَّةِ. ^[Bu p.213. The matn says only that the tanwin of rhyme comes at the end of lines and half-lines; the mention of noun and verb is in the khulāṣah.]
@@ -77,7 +77,7 @@
 :::question
 How many kinds of tanwin does the book give, and which of them is not for the noun alone? ^[Bu p.213-214, questions 3 and 8]
 
-Five: full declension, indefiniteness, exchange, counterpart and singing. The first four are for the noun only; the tanwin of rhyme is the one that is not.
+Five: full declension, indefiniteness, compensation, correspondence and rhyme. The first four are for the noun only; the tanwin of rhyme is the one that is not.
 :::
 
 :::question

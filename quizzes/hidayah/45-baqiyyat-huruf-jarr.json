@@ -47,19 +47,19 @@
     "A noun of time"
    ],
    "answer": 1,
-   "explanation": "«وَتَاءُ القَسَمِ، وَهِيَ تَخْتَصُّ بِاللهِ وَحْدَهُ، فَلَا يُقَالُ: تَالرَّحْمَنِ»; «تَرَبِّ الكَعْبَةِ» is odd.",
+   "explanation": "«وَتَاءُ القَسَمِ، وَهِيَ تَخْتَصُّ بِاللهِ وَحْدَهُ، فَلَا يُقَالُ: تَالرَّحْمَنِ»; «تَرَبِّ الكَعْبَةِ» is irregular.",
    "ref": "HN p.108; Bu p.172; Bu p.174 (الخلاصة, question 3); Ḥ p.131 (note 1)"
   },
   {
    "type": "truefalse",
-   "q": "The oath-wāw may enter a pronoun, so one may say «وَكَ».",
+   "q": "The oath-wāw may come before a pronoun, so one may say «وَكَ».",
    "answer": false,
    "explanation": "The wāw is confined to the overt noun, so «وَكَ» is not said; the oath-bāʾ is the one used with the pronoun (بِكَ).",
    "ref": "HN p.108; Bu p.172; Bu p.174 (الخلاصة, question 2)"
   },
   {
    "type": "mcq",
-   "q": "What must enter a negative answer to the oath?",
+   "q": "What must be used in a negative answer to the oath?",
    "choices": [
     "The lām",
     "مَا or لَا",
@@ -73,13 +73,13 @@
   {
    "type": "short",
    "q": "When are عَنْ and عَلَى nouns? Give the matn's meanings and examples.",
-   "model_answer": "When مِنْ enters them. Then عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ).",
+   "model_answer": "When مِنْ comes before them. Then عَنْ means «side» (جَلَسْتُ مِنْ عَنْ يَمِينِهِ) and عَلَى means «above» (نَزَلْتُ مِنْ عَلَى الفَرَسِ).",
    "explanation": "The matn: «وَقَدْ يَكُونُ عَنْ وَعَلَى اسْمَيْنِ إِذَا دَخَلَ عَلَيْهِمَا مِنْ»; the khulāṣah repeats it.",
    "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة); Bu p.175 (question 11)"
   },
   {
    "type": "mcq",
-   "q": "For what are مُذْ and مُنْذُ used, according to the khulāṣah?",
+   "q": "What are مُذْ and مُنْذُ used for, according to the khulāṣah?",
    "choices": [
     "The start of time in the past",
     "Exception",

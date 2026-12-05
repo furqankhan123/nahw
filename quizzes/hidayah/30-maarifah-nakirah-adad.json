@@ -18,7 +18,7 @@
   {
    "type": "short",
    "q": "Define المَعْرِفَة and name its six kinds.",
-   "model_answer": "A noun set for one particular thing. Its kinds: the pronouns, the proper names, the ambiguous nouns (demonstratives and relatives), the noun with الـ, the noun annexed to one of these in meaning, and the called noun.",
+   "model_answer": "A noun that refers to one particular thing. Its kinds: the pronouns, the proper names, the ambiguous nouns (demonstratives and relatives), the noun with الـ, the noun annexed to one of these in meaning, and the called noun.",
    "explanation": "The matn: المَعْرِفَةُ: اسْمٌ وُضِعَ لِشَيْءٍ مُعَيَّنٍ، وَهِيَ سِتَّةُ أَقْسَامٍ.",
    "ref": "HN p.69; Bu p.112; Bu p.114 (question 2)"
   },
@@ -55,7 +55,7 @@
      "category": 1
     }
    ],
-   "explanation": "The pronouns and the noun with الـ are definite; a noun set for a thing that is not particular is indefinite.",
+   "explanation": "The pronouns and the noun with الـ are definite; a noun that refers to a thing that is not particular is indefinite.",
    "ref": "Bu p.115 (التمارين 1); HN p.69; Bu p.112"
   },
   {
@@ -81,12 +81,12 @@
     "اثْنَا عَشَرَ"
    ],
    "answer": 1,
-   "explanation": "For one and two the number goes by the rule: feminine with tāʾ (اثْنَتَانِ, also ثِنْتَانِ).",
+   "explanation": "For one and two the number is regular: feminine with tāʾ (اثْنَتَانِ, also ثِنْتَانِ).",
    "ref": "HN p.70; Bu p.113; Bu p.114 (question 5)"
   },
   {
    "type": "truefalse",
-   "q": "«ثَلَاثُ نِسْوَةٍ» is correct, because from three to ten the number goes against the rule: without tāʾ for the feminine.",
+   "q": "«ثَلَاثُ نِسْوَةٍ» is correct, because from three to ten the number is irregular: without tāʾ for the feminine.",
    "answer": true,
    "explanation": "With the masculine the number takes the tāʾ (ثَلَاثَةُ رِجَالٍ); with the feminine it does not.",
    "ref": "HN p.70; Bu p.113; Bu p.114 (question 6)"
@@ -113,7 +113,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 24): the numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the indeclinable nouns, because they include a meaning of the particle.",
+   "q": "Review (lesson 24): the numbers from أَحَدَ عَشَرَ to تِسْعَةَ عَشَرَ are among the indeclinable nouns, because they include the meaning of a particle.",
    "answer": true,
    "explanation": "Lesson 24 lists أَحَدَ عَشَرَ إِلَى تِسْعَةَ عَشَرَ as indeclinable because they contain the meaning of a particle.",
    "ref": "HN p.58; Bu p.90-91 (lesson 24)"
@@ -172,7 +172,7 @@
      "category": 1
     }
    ],
-   "explanation": "المُدَرِّسُ carries الـ; مُحَمَّدٌ is a proper name; نَحْنُ is a pronoun; وَالِدِي is annexed to a pronoun. The others are set for no particular thing.",
+   "explanation": "المُدَرِّسُ carries الـ; مُحَمَّدٌ is a proper name; نَحْنُ is a pronoun; وَالِدِي is annexed to a pronoun. The others do not refer to a particular thing.",
    "ref": "Naw p.262 (التمارين 1)"
   },
   {

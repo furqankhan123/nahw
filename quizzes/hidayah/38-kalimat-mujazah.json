@@ -20,7 +20,7 @@
    "q": "What is the rule of jazm in each sentence?",
    "categories": [
     "jazm is required in both",
-    "no visible effect on the wording",
+    "no visible effect on either verb",
     "jazm is required in the condition only",
     "jazm or rafʿ in the result"
    ],
@@ -80,7 +80,7 @@
   },
   {
    "type": "mcq",
-   "q": "When may the fā' not enter the result?",
+   "q": "When may the fā' not be added to the result?",
    "choices": [
     "When it is a nominal sentence",
     "When it is a past verb without قَدْ",

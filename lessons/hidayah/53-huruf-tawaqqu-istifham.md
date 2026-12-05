@@ -1,6 +1,6 @@
 # 53. حُرُوف التَّوَقُّع وَحَرْفَا الاسْتِفْهَام: the particle of expectation and the two question particles
 
-**Objective:** Learn the meanings of قَدْ with the past and the present verb, the oath that may stand between قَدْ and its verb, the dropping of the verb after it, and the two question particles الهَمْزَة and هَلْ with the places where only the hamzah may enter.
+**Objective:** Learn the meanings of قَدْ with the past and the present verb, the oath that may stand between قَدْ and its verb, the dropping of the verb after it, and the two question particles الهَمْزَة and هَلْ with the places where only the hamzah may be used.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -8,10 +8,10 @@
 | حَرْف التَّوَقُّع | ḥarf at-tawaqquʿ | the particle of expectation: قَدْ |
 | حَرْف التَّقْرِيب | ḥarf at-taqrīb | the particle of bringing near: the other name of قَدْ with the past verb |
 | تَقْرِيب المَاضِي إِلَى الحَال | taqrīb al-māḍī ilā al-ḥāl | bringing the past near the present: «قَدْ رَكِبَ الأَمِيرُ» means «a little before now» |
-| التَّحْقِيق | at-taḥqīq | certainty: قَدْ giving a sure sense (﴿قَدْ يَعْلَمُ اللَّهُ﴾) |
+| التَّحْقِيق | at-taḥqīq | certainty: قَدْ expressing certainty (﴿قَدْ يَعْلَمُ اللَّهُ﴾) |
 | حَرْفَا الاسْتِفْهَام | ḥarfā al-istifhām | the two question particles: الهَمْزَة and هَلْ |
 | الاسْتِفْهَام | al-istifhām | the question |
-| صَدْر الكَلَام | ṣadr al-kalām | the head of the speech: the first place in a sentence, which some particles (the urging and the question particles) must take |
+| صَدْر الكَلَام | ṣadr al-kalām | the start of the sentence: the first place in a sentence, where some particles (the urging and the question particles) must come |
 | الماضِي | al-māḍī | the past |
 | المُضَارِع | al-muḍāriʿ | the present/future imperfect verb |
 | الحَال | al-ḥāl | the circumstantial adverb: a word that shows the state of the agent, of the direct object, or of both |
@@ -28,26 +28,26 @@
 ## Explanation
 **The particle of expectation.** With a past verb, قَدْ first of all brings the past near the present. In «قَدْ رَكِبَ الأَمِيرُ» the sense is «a little before now». For this reason it is also called the particle of bringing near, and the matn adds that قَدْ stays with the past verb so that the verb can fall as a حَال.
 
-**The other meanings.** The matn then lists the other uses in turn. It may serve as emphasis, when it answers someone who asks «هَلْ قَامَ زَيْدٌ؟»: you say «قَدْ قَامَ زَيْدٌ». With a present verb it expresses a small number (rarity), as in «إِنَّ الكَذُوبَ قَدْ يَصْدُقُ» and «إِنَّ الجَوَادَ قَدْ يَبْخَلُ». It may also be for certainty, as in ﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾. The khulāṣah sums it up: قَدْ enters the past and brings it near the present, comes before the present and expresses rarity, and may also come for certainty.
+**The other meanings.** The matn then lists the other uses in turn. It may serve as emphasis, when it answers someone who asks «هَلْ قَامَ زَيْدٌ؟»: you say «قَدْ قَامَ زَيْدٌ». With a present verb it expresses a small number (rarity), as in «إِنَّ الكَذُوبَ قَدْ يَصْدُقُ» and «إِنَّ الجَوَادَ قَدْ يَبْخَلُ». It may also be for certainty, as in ﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾. The khulāṣah sums it up: قَدْ comes before the past and brings it near the present, comes before the present and expresses rarity, and may also come for certainty.
 
 **Two further points.** An oath may stand between قَدْ and the verb: «قَدْ وَاللهِ أَحْسَنْتَ». And the verb after قَدْ may be dropped when a clue shows it. The matn gives a verse ending «وَكَأَنْ قَدِ» and glosses it «وَكَأَنْ قَدْ زَالَتْ»: the verb زَالَتْ is understood after قَدْ.
 
 **What Naw adds on قَدْ.** Naw says that قَدْ can come before a past verb only if that verb can be brought near the present; that is why «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» are not said, since a time long past cannot be brought near the present. ^[Naw p.344.]
 
-**The two question particles.** There are two: الهَمْزَة and هَلْ. Both take the head of the speech, so a question is known from its first word. Both enter a nominal sentence or a verbal one, but the matn says they enter the verbal one more often, because a question is better asked with the verb.
+**The two question particles.** There are two: الهَمْزَة and هَلْ. Both must come first in their sentence, so a question is known from its first word. Both may come before a nominal sentence or a verbal one, but the matn says they are used with the verbal one more often, because a question is better asked with the verb.
 
-**Where only the hamzah enters.** The matn lists places where الهَمْزَة may enter and هَلْ may not: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Naw adds two places where هَلْ is used and the hamzah is not: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.347.] It ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; the ḥāshiyah lists the positions (see below).
+**Where only the hamzah is used.** The matn lists places where الهَمْزَة may be used and هَلْ may not: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Naw adds two places where هَلْ is used and the hamzah is not: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.347.] The matn ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; the ḥāshiyah lists the positions (see below).
 
 ## Worked examples
 - قَدْ رَكِبَ الأَمِيرُ: قَدْ is the particle of expectation; رَكِبَ is a past verb; الأَمِيرُ is the agent in rafʿ. ^[Bu p.201; iʿrāb not given in the book.]
 - قَدْ وَاللهِ أَحْسَنْتَ: the oath وَاللهِ (the oath-wāw and the noun in jarr) stands between قَدْ and the verb; أَحْسَنْتَ is a past verb whose agent is the تَاء. ^[Bu p.201; iʿrāb not given in the book.]
-- هَلْ قَامَ زَيْدٌ؟: هَلْ is a question particle at the head of the speech; قَامَ is a past verb; زَيْدٌ is the agent. A verbal sentence. ^[Bu p.201; iʿrāb not given in the book; the book prints no vowels on this example, which are written by grammar.]
+- هَلْ قَامَ زَيْدٌ؟: هَلْ is a question particle at the start of the sentence; قَامَ is a past verb; زَيْدٌ is the agent. A verbal sentence. ^[Bu p.201; iʿrāb not given in the book; the book prints no vowels on this example, which are written by grammar.]
 - أَزَيْدٌ قَائِمٌ؟: the hamzah is the question particle; زَيْدٌ is a مُبْتَدَأ and قَائِمٌ its خَبَر: a nominal sentence. ^[Bu p.201; iʿrāb not given in the book.]
 - قَدْ ذَهَبَ أَبُوكَ: a past verb, bringing near. ^[Bu p.203, exercise 1 (أ); the book asks and prints no answer.]
 - قَدْ وَاللهِ أَجَدْتَ: bringing near, with the oath between. ^[Bu p.203, exercise 1 (ب); the book asks and prints no answer.]
-- قَدْ يَنْقَطِعُ التَّيَّارُ الكَهْرَبَائِيُّ: a present verb, fewness. ^[Bu p.203, exercise 1 (ج); the book asks and prints no answer.]
+- قَدْ يَنْقَطِعُ التَّيَّارُ الكَهْرَبَائِيُّ: a present verb, so rarity. ^[Bu p.203, exercise 1 (ج); the book asks and prints no answer.]
 - قَدْ جَاءَ المُسَافِرُ: a past verb, bringing near. ^[Bu p.203, exercise 1 (د); the book asks and prints no answer.]
-- جَاءَ سَعِيدٌ وَقَدْ يَجِيءُ حَسَنٌ: a present verb, fewness. ^[Bu p.203, exercise 1 (هـ); the book asks and prints no answer.]
+- جَاءَ سَعِيدٌ وَقَدْ يَجِيءُ حَسَنٌ: a present verb, so rarity. ^[Bu p.203, exercise 1 (هـ); the book asks and prints no answer.]
 - أَكْتُبُ الدَّرْسَ؟: the hamzah, with a verbal sentence. ^[Bu p.203, exercise 2 (أ); the book prints no vowels and no answer; both are written here by grammar.]
 - هَلْ سَعِيدٌ فِي الدَّارِ؟: هَلْ, with a nominal sentence. ^[Bu p.203, exercise 2 (ب); vowels and sorting not given in the book.]
 - أَمُحَمَّدٌ جَاءَ؟: the hamzah, with a noun before the verb (one of the places where هَلْ is not used). ^[Bu p.203, exercise 2 (ج); vowels and sorting not given in the book.]
@@ -65,7 +65,7 @@
 ## From the ḥāshiyah
 - **Bringing near and the past verb.** The note says that قَدْ brings the past near the present, which is why it is called the particle of bringing near and why it must come with the past; it adds that the past verb must be an inflecting one, since a non-inflecting past cannot be brought near the present. ^[Ḥ p.145, note 4; the digest marks the middle clause as partly read.]
 - **Why the حَال.** A past verb in the place of a حَال comes before the time of the verb that governs it; قَدْ brings the two times together, so it can be used only where the past verb can be a حَال. The note gives «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» as cases where قَدْ is not used. ^[Ḥ p.146, note 1.]
-- **The head of the speech.** Both particles must come first because they signal a question, so the hearer knows from the start that the sentence is a question. The note adds that when a verb follows the hamzah, the noun after the hamzah is better taken as an agent of an implied verb than as a مُبْتَدَأ, as in «أَزَيْدٌ قَائِمٌ». ^[Ḥ p.146, note 3.]
+- **The start of the sentence.** Both particles must come first because they signal a question, so the hearer knows from the start that the sentence is a question. The note adds that when a verb follows the hamzah, the noun after the hamzah is better taken as an agent of an implied verb than as a مُبْتَدَأ, as in «أَزَيْدٌ قَائِمٌ». ^[Ḥ p.146, note 3.]
 - **The places of the hamzah.** The note lists: a noun after the hamzah with a stated verb (أَزَيْدًا ضَرَبْتَ)؛ denial or objection (أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ)؛ the form with أَمْ (أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو)؛ and the forms with a joining letter (أَوَمَنْ كَانَ، أَفَمَنْ كَانَ، أَثُمَّ إِذَا مَا وَقَعَ), and says that هَلْ is not used in these. ^[Ḥ p.147, note 2; the digest marks the last group as partly read.]
 
 ## Khulāṣah
@@ -79,9 +79,9 @@ Rarity: قَدْ comes before a present verb, and the matn says that with the pr
 :::
 
 :::question
-Which question particle can enter «أَزَيْدًا ضَرَبْتَ؟», and what does the matn say of the other? ^[Bu p.202-203, question 8]
+Which question particle can be used in «أَزَيْدًا ضَرَبْتَ؟», and what does the matn say of the other? ^[Bu p.202-203, question 8]
 
-Only the hamzah. The matn lists it among the places where the hamzah may enter and هَلْ may not be used.
+Only the hamzah. The matn lists it among the places where the hamzah may be used and هَلْ may not.
 :::
 
 ## Sources

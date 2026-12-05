@@ -7,7 +7,7 @@
    "q": "What is the sense of the particle in each?",
    "categories": [
     "comparison",
-    "correcting",
+    "correction",
     "wish",
     "softened إِنْ with the lām"
    ],
@@ -29,7 +29,7 @@
      "category": 3
     }
    ],
-   "explanation": "كَأَنَّ is for comparison, لَكِنَّ for correcting, لَيْتَ for the wish; the softened إِنْ takes the lām in its predicate.",
+   "explanation": "كَأَنَّ is for comparison, لَكِنَّ for correction, لَيْتَ for the wish; the softened إِنْ takes the lām in its predicate.",
    "ref": "HN p.111-112; Bu p.180-181; Bu p.182-183 (التمارين 1)"
   },
   {
@@ -89,7 +89,7 @@
    "type": "truefalse",
    "q": "The matn gives لَعَلَّ the sense of the wish and لَيْتَ the sense of hope.",
    "answer": false,
-   "explanation": "لَيْتَ is for the wish (التَّمَنِّي) and لَعَلَّ is for hope (التَّرَجِّي); the jarr after لَعَلَّ is odd.",
+   "explanation": "لَيْتَ is for the wish (التَّمَنِّي) and لَعَلَّ is for hope (التَّرَجِّي); the jarr after لَعَلَّ is irregular.",
    "ref": "HN p.112; Bu p.181; Bu p.181-182 (الخلاصة); Bu p.182 (question 7)"
   },
   {
@@ -112,7 +112,7 @@
     "So that it is not mistaken for the verbal-noun أَنْ",
     "So that the verb takes naṣb",
     "So that it governs two nouns",
-    "So that the lām can enter"
+    "So that the lām can be added"
    ],
    "answer": 0,
    "explanation": "Nawādir: the verbal-noun أَنْ never takes these markers, so their presence tells the softened أَنْ apart from it (عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى).",

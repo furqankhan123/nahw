@@ -8,7 +8,7 @@
 | النَّحْو | an-naḥw | the science of the rules by which the final states of words are known |
 | الإِعْرَاب | al-iʿrāb | inflection (case endings) |
 | البِنَاء | al-bināʾ | indeclinability (fixed endings) |
-| الكَلِمَة | al-kalimah | the word: an utterance set for one single meaning |
+| الكَلِمَة | al-kalimah | the word: an utterance that stands for one single meaning |
 | الكَلَام | al-kalām | the sentence: a complete utterance |
 | اسْم | ism | noun: a word with an independent meaning, not tied to a tense |
 | فِعْل | fiʿl | verb: a word with an independent meaning, tied to a tense |
@@ -32,19 +32,19 @@ The book opens with an introduction (مُقَدِّمَة) of three sections (ف
 
 **Its subject matter.** The subject (مَوْضُوع) of a science is what it investigates. For naḥw it is الكَلِمَة and الكَلَام, since the states of endings and of combination belong to words and sentences.
 
-**The word.** الكَلِمَة is an utterance (لَفْظ) set for a single meaning (مَعْنًى مُفْرَد). The book then shows that there are exactly three kinds by dividing all words in two steps:
+**The word.** الكَلِمَة is an utterance (لَفْظ) that stands for a single meaning (مَعْنًى مُفْرَد). The book then shows that there are exactly three kinds by dividing all words in two steps:
 
 1. Does the word have a meaning in itself? If **not**, it is a حَرْف.
 2. If **yes**, is that meaning tied to one of the three times (past, present, future)? If **yes**, it is a فِعْل; if **not**, it is an اسْم.
 
 So the division is exhaustive: every word falls into exactly one of the three kinds.^[Naw p.21.]
 
-**How the definition is put together.** A definition names a general class and then the features that narrow it. Here the class is "utterance" (لَفْظ), which covers meaningless sounds and meaningful words, single words and compounds alike. "Set for a meaning" is the first narrowing and excludes meaningless sounds; "single" is the second and excludes compounds.^[Naw p.18.]
+**How the definition is put together.** A definition names a general class and then the features that narrow it. Here the class is "utterance" (لَفْظ), which covers meaningless sounds and meaningful words, single words and compounds alike. "Standing for a meaning" is the first narrowing and excludes meaningless sounds; "single" is the second and excludes compounds.^[Naw p.18.]
 
-**Three points on the wording.** First, the الـ at the start of الكَلِمَة is either the generic الـ or the one pointing to something already known, here the grammatical word.^[Naw p.20.] Second, a puzzle: الكَلِمَة is feminine and its predicate لَفْظ is masculine. The answer is that the two must agree in gender only when the predicate is derived from a verb, and لَفْظ is not.^[Naw p.20.] Third, the تاء in الكَلِمَة suggests "one", while الـ suggests the whole genus. They do not clash, because only oneness of an individual opposes the genus, and here the oneness is of a kind.^[Naw p.20.] Finally, مُفْرَد can be read in three ways: مُفْرَدٌ, a second adjective of لَفْظ; مُفْرَدٍ, an adjective of مَعْنًى, which is in the genitive; or مُفْرَدًا, a حَال meaning "set for a meaning while it is single".^[Naw p.21.]
+**Three points on the wording.** First, the الـ at the start of الكَلِمَة is either the generic الـ or the one pointing to something already known, here the grammatical word.^[Naw p.20.] Second, a puzzle: الكَلِمَة is feminine and its predicate لَفْظ is masculine. The answer is that the two must agree in gender only when the predicate is derived from a verb, and لَفْظ is not.^[Naw p.20.] Third, the تاء in الكَلِمَة suggests "one", while الـ suggests the whole genus. They do not clash, because only oneness of an individual opposes the genus, and here the oneness is of a kind.^[Naw p.20.] Finally, مُفْرَد can be read in three ways: مُفْرَدٌ, a second adjective of لَفْظ; مُفْرَدٍ, an adjective of مَعْنًى, which is in the genitive; or مُفْرَدًا, a حَال meaning "standing for a meaning while it is single".^[Naw p.21.]
 
 ## Worked examples
-The book gives no example sentences in these two sections. It does give examples in the next two lessons: رَجُل and عَلَم are اسْم; ضَرَبَ، يَضْرِبُ، اِضْرِبْ are فِعْل; مِنْ is حَرْف. Test each with the two questions above. مِنْ has no independent meaning, so it is a حَرْف at once. رَجُل has an independent meaning and no tense, so it is an اسْم. ضَرَبَ has an independent meaning (striking) tied to the past, so it is a فِعْل. ^[Examples from HN pp.8-10 and Bu pp.8-10 (lessons 2-3); the two-step test applied to them is not spelled out in the book.]
+The book gives no example sentences in these two sections. It does give examples in the next two lessons: رَجُل and عَلَم are اسْم; ضَرَبَ، يَضْرِبُ، اِضْرِبْ are فِعْل; مِنْ is حَرْف. Test each with the two questions above. مِنْ has no independent meaning, so it is a حَرْف immediately. رَجُل has an independent meaning and no tense, so it is an اسْم. ضَرَبَ has an independent meaning (striking) tied to the past, so it is a فِعْل. ^[Examples from HN pp.8-10 and Bu pp.8-10 (lessons 2-3); the two-step test applied to them is not spelled out in the book.]
 ## Common confusions
 - **الكَلِمَة is not the sentence.** In naḥw a كَلِمَة is a single word of one meaning; a combination giving a complete meaning is الكَلَام (lesson 03).
 - **"Independent meaning" is not "any meaning".** A حَرْف has a meaning, but only in another word, not by itself (lesson 03).

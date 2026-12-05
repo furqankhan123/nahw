@@ -36,13 +36,13 @@
 ## Explanation
 **The twelve.** The second part of the syntax deals with the nouns in naṣb, and the book counts twelve: the absolute object, the direct object, and the objects "in it", "for it" and "with it", then the حَال, the تَمْيِيز, the مُسْتَثْنَى, the خَبَر of كَانَ, the اسْم of إِنَّ, the noun put in naṣb by لَا that denies the class, and the خَبَر of مَا and لَا when they resemble لَيْسَ. This lesson takes the first two; the following lessons take the rest.
 
-**The absolute object.** The المَفْعُول المُطْلَق is a maṣdar with the sense of a verb mentioned before it. It is mentioned for one of three purposes: to emphasise, as in ضَرَبْتُ ضَرْبًا; to show the kind of the act, as in جَلَسْتُ جِلْسَةَ القَارِي; or to show the number of times, as in جَلَسْتُ جَلْسَةً أَوْ جَلْسَتَيْنِ أَوْ جَلَسَاتٍ. It may also be a word other than the verb's own, as in قَعَدْتُ جُلُوسًا. Naw adds that the name المُطْلَق (unrestricted) is because this object carries no restriction, while the others (بِهِ، فِيهِ، لَهُ، مَعَهُ) are each tied to a specific one; this is also why it is listed first.^[Naw p.108.] The verb it confirms need not be spoken: it may be implied, as in فَضَرْبَ الرِّقَابِ (originally فَاضْرِبُوا ضَرْبَ الرِّقَابِ), or an اسْم الفَاعِل with the sense of a verb may stand before it, as in زَيْدٌ ضَارِبٌ ضَرْبًا.^[Naw p.108.] The difference from the verb is of two kinds: in the letters (قَعَدْتُ جُلُوسًا) or in the verb's pattern, as in أَنْبَتَ نَبَاتًا, where the verb is of the form أَفْعَلَ and the maṣdar belongs to the pattern of نَصَرَ يَنْصُرُ.^[Naw p.110.]
+**The absolute object.** The المَفْعُول المُطْلَق is a maṣdar with the sense of a verb mentioned before it. It is mentioned for one of three purposes: to emphasise, as in ضَرَبْتُ ضَرْبًا; to show the kind of the act, as in جَلَسْتُ جِلْسَةَ القَارِي; or to show the number of times, as in جَلَسْتُ جَلْسَةً أَوْ جَلْسَتَيْنِ أَوْ جَلَسَاتٍ. It may also be a word other than the verb's own, as in قَعَدْتُ جُلُوسًا. Naw adds that it is called المُطْلَق (unrestricted) because it carries no restriction, while the others (بِهِ، فِيهِ، لَهُ، مَعَهُ) are each tied to a particular preposition; this is also why it is listed first.^[Naw p.108.] The verb it confirms need not be spoken: it may be implied, as in فَضَرْبَ الرِّقَابِ (originally فَاضْرِبُوا ضَرْبَ الرِّقَابِ), or an اسْم الفَاعِل with the sense of a verb may stand before it, as in زَيْدٌ ضَارِبٌ ضَرْبًا.^[Naw p.108.] The maṣdar may differ from the verb in two ways: in its letters (قَعَدْتُ جُلُوسًا) or in its pattern, as in أَنْبَتَ نَبَاتًا, where the verb is of the form أَفْعَلَ and the maṣdar belongs to the pattern of نَصَرَ يَنْصُرُ.^[Naw p.110.]
 
 **Dropping its verb.** The verb may be dropped, optionally, when a clue shows it: to someone arriving you say خَيْرَ مَقْدَمٍ, meaning "you have come, an arrival better than any arrival". Naw divides the clue (القَرِينَة) in two: the situation, as with the traveller who has just returned, or the spoken words, as when someone asks «كَيْفَ ضَرَبْتَ؟» and you answer «ضَرْبًا شَدِيدًا», where the question shows the dropped verb.^[Naw p.110.] In some expressions heard from the Arabs the verb must be dropped: سَقْيًا، شُكْرًا، حَمْدًا، رَعْيًا.
 
 **The direct object.** The المَفْعُول بِهِ is the noun that the agent's act falls on: ضَرَبَ زَيْدٌ عَمْرًا. It may come before the fāʿil (agent): ضَرَبَ عَمْرًا زَيْدٌ. Its verb, too, may be dropped when a clue shows it, as when you answer «مَنْ أَضْرِبُ؟» with «زَيْدًا».
 
-**Where dropping the verb is obligatory.** The book gives four places where the verb of the direct object must be dropped. The first is by hearing (سَمَاعِيّ), as in امْرَأً وَنَفْسَهُ، انْتَهُوا خَيْرًا لَكُمْ، أَهْلًا وَسَهْلًا; the rest follow a rule (قِيَاسِيَّة). The second is warning (التَّحْذِير), where the noun depends on an understood «اتَّقِ», as in إِيَّاكَ وَالأَسَدَ, or where the thing warned against is repeated, as in الطَّرِيقَ الطَّرِيقَ. The third is a noun whose governing word is implied because the verb after it explains it: in زَيْدًا ضَرَبْتُهُ, the verb that is shown is busy with the pronoun, and زَيْدًا is in naṣb by an implied «ضَرَبْتُ» that the shown verb explains. The fourth place is the vocative, which opens the next lesson.
+**Where dropping the verb is obligatory.** The book gives four places where the verb of the direct object must be dropped. The first is known only from usage (سَمَاعِيّ), as in امْرَأً وَنَفْسَهُ، انْتَهُوا خَيْرًا لَكُمْ، أَهْلًا وَسَهْلًا; the rest follow a rule (قِيَاسِيَّة). The second is warning (التَّحْذِير), where the noun depends on an understood «اتَّقِ», as in إِيَّاكَ وَالأَسَدَ, or where the thing warned against is repeated, as in الطَّرِيقَ الطَّرِيقَ. The third is a noun whose governing word is implied because the verb after it explains it: in زَيْدًا ضَرَبْتُهُ, the verb that is shown already governs a pronoun referring to زَيْدًا, and زَيْدًا is in naṣb by an implied «ضَرَبْتُ» that the shown verb explains. The fourth place is the vocative, which opens the next lesson.
 
 ## Worked examples
 - ضَرَبْتُ ضَرْبًا: ضَرْبًا is the absolute object in naṣb, for emphasis. ^[Bu p.44.]
@@ -60,14 +60,14 @@
 - **Emphasis, kind and number are three different purposes.** The same maṣdar may serve any one of them; ask what it adds.
 - **The absolute object need not repeat the verb's letters.** قَعَدْتُ جُلُوسًا is also an absolute object.
 - **Optional dropping is not obligatory dropping.** The verb is dropped optionally when a clue shows it, and necessarily in the four places.
-- **In زَيْدًا ضَرَبْتُهُ the shown verb does not govern زَيْدًا.** It is busy with the pronoun; an implied verb does the governing.
+- **In زَيْدًا ضَرَبْتُهُ the shown verb does not govern زَيْدًا.** It already governs a pronoun referring to زَيْدًا; an implied verb does the governing.
 - **This lesson gives only three of the four obligatory places.** The fourth is in the next lesson.
 
 ## From the ḥāshiyah
 - **Why it is called "absolute".** It is free of any restriction by بِـ، لِـ، فِي or مَعَ, whereas the other objects need one of these particles; the others are modelled on it. ^[Ḥ p.46, note 2; the digest marks the end of the note as compressed in the image.]
-- **What the direct object is.** It is the thing the verb is attached to, so that the verb cannot be thought without it, whether the verb is affirmed or negated; hence only a transitive verb has one. ^[Ḥ p.47, note 4.]
+- **What the direct object is.** It is the thing the verb is attached to, so that the verb cannot be conceived without it, whether the verb is affirmed or negated; hence only a transitive verb has one. ^[Ḥ p.47, note 4.]
 - **Why the first place is "heard".** سَمَاعِيّ means limited to what has been heard, because it is rarer than the rule-based cases. ^[Ḥ p.48, note 1.]
-- **Why the explained verb is dropped.** The explained and the explainer must not be combined. ^[Ḥ p.48, note 5; the digest marks parts as compressed.]
+- **Why the explained verb is dropped.** The verb being explained and the verb explaining it must not both appear. ^[Ḥ p.48, note 5; the digest marks parts as compressed.]
 
 ## Khulāṣah
 المَفْعُولُ المُطْلَقُ: مَصْدَرٌ يُذْكَرُ بَعْدَ فِعْلٍ مِنْ لَفْظِهِ أَوْ مِنْ غَيْرِ لَفْظِهِ تَأْكِيدًا لِمَعْنَاهُ أَوْ بَيَانًا لِنَوْعِهِ أَوْ بَيَانًا لِعَدَدِهِ. المَفْعُولُ بِهِ: اسْمٌ وَقَعَ عَلَيْهِ فِعْلُ الفَاعِلِ، إِثْبَاتًا أَوْ نَفْيًا. حَذْفُ الفِعْلِ: يَجُوزُ حَذْفُ الفِعْلِ لِقِيَامِ قَرِينَةٍ: جَوَازًا، وَوُجُوبًا فِي أَرْبَعَةِ مَوَاضِعَ: أَوَّلُهَا سَمَاعِيَّةٌ وَالبَوَاقِي قِيَاسِيَّةٌ. ^[Bu p.46; wording from the image.]
@@ -82,7 +82,7 @@ Emphasis (ضَرَبْتُ ضَرْبًا), the kind (جَلَسْتُ جِلْ�
 :::question
 Why is زَيْدًا in naṣb in زَيْدًا ضَرَبْتُهُ? ^[Bu p.46, question 8]
 
-An implied verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْتُهُ» is busy with the pronoun and explains the implied one.
+An implied verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْتُهُ» already governs a pronoun referring to it and explains the implied one.
 :::
 
 ## Sources

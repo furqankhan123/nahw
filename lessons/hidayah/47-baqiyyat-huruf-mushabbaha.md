@@ -11,7 +11,7 @@
 | ضَمِير الشَّأْن | ḍamīr ash-shaʾn | the pronoun of the fact: a masculine third-person pronoun that comes before a sentence which explains it |
 | لَام الخَبَر | lām al-khabar | the lām put on the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ) |
 | كَأَنَّ | kaʾanna | the particle of comparison, made of the kāf of comparison and إِنَّ |
-| الاسْتِدْرَاك | al-istidrāk | the correcting: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ |
+| الاسْتِدْرَاك | al-istidrāk | correction: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ |
 | التَّمَنِّي | at-tamannī | the wish (لَيْتَ ...) |
 | التَّرَجِّي | at-tarajjī | the hope: the sense of لَعَلَّ |
 
@@ -28,22 +28,22 @@
 
 وَ«لَعَلَّ» لِلتَّرَجِّي، كَقَوْلِ الشَّاعِرِ:
 أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا ^[The marker ١١ is printed above the verse; the second half is stretched in print, and «يَرْزُقُنِي» is written as the HN digest has it.]
-وَشَذَّ الجَرُّ بِهَا، نَحْوُ: «لَعَلَّ زَيْدٍ قَائِمٌ». وَفِي «لَعَلَّ» لُغَاتٌ: «عَلَّ» وَ«عَنَّ» وَ«أَنَّ» وَ«لَأَنَّ» وَ«لَعَنَّ». وَعِنْدَ المُبَرِّدِ أَصْلُهُ «عَلَّ» زِيدَ فِيهِ اللَّامُ، وَالبَوَاقِي فُرُوعٌ. ^[Bu p.180-181. This dars gives meanings for كَأَنَّ (comparison), لَكِنَّ (correcting), لَيْتَ (wish) and لَعَلَّ (hope); the meanings of إِنَّ and أَنَّ are in dars 46.]
+وَشَذَّ الجَرُّ بِهَا، نَحْوُ: «لَعَلَّ زَيْدٍ قَائِمٌ». وَفِي «لَعَلَّ» لُغَاتٌ: «عَلَّ» وَ«عَنَّ» وَ«أَنَّ» وَ«لَأَنَّ» وَ«لَعَنَّ». وَعِنْدَ المُبَرِّدِ أَصْلُهُ «عَلَّ» زِيدَ فِيهِ اللَّامُ، وَالبَوَاقِي فُرُوعٌ. ^[Bu p.180-181. This dars gives meanings for كَأَنَّ (comparison), لَكِنَّ (correction), لَيْتَ (wish) and لَعَلَّ (hope); the meanings of إِنَّ and أَنَّ are in dars 46.]
 
 ## Explanation
-**The lām and the softened إِنْ.** The lām may enter the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ). When the particle is softened, the lām becomes necessary, and the khulāṣah gives the reason: to tell it apart from the negative إِنْ. The matn gives the example وَإِنْ كُلًّا لَمَّا لَيُوَفِّيَنَّهُمْ. In this state the particle may be cancelled, that is, left governing nothing, as in وَإِنْ كُلٌّ لَمَّا جَمِيعٌ لَدَيْنَا مُحْضَرُونَ, where كُلٌّ is in rafʿ. It may also enter verbs, as in وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ. Nawādir adds why. The particle is softened because it is used so often, and the softened إِنْ then looks like the negative إِنْ, so the lām must enter the predicate whether the particle still governs or not. Cancelling is preferable, since the full likeness to the verb is gone. It comes before the verbs that govern a nominal sentence: the incomplete verbs (كُنْتَ) and the verbs of the heart (نَظُنُّكَ).^[Naw p.326.]
+**The lām and the softened إِنْ.** The lām may be added to the predicate of the kasrah إِنَّ (إِنَّ زَيْدًا لَقَائِمٌ). When the particle is softened, the lām becomes necessary, and the khulāṣah gives the reason: to tell it apart from the negative إِنْ. The matn gives the example وَإِنْ كُلًّا لَمَّا لَيُوَفِّيَنَّهُمْ. In this state the particle may be cancelled, that is, left governing nothing, as in وَإِنْ كُلٌّ لَمَّا جَمِيعٌ لَدَيْنَا مُحْضَرُونَ, where كُلٌّ is in rafʿ. It may also come before verbs, as in وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ. Nawādir adds why. The particle is softened because it is used so often, and the softened إِنْ then looks like the negative إِنْ, so the lām must be added to the predicate whether the particle still governs or not. Cancelling is preferable, since the full likeness to the verb is gone. It comes before the verbs that govern a nominal sentence: the incomplete verbs (كُنْتَ) and the verbs of the heart (نَظُنُّكَ).^[Naw p.326.]
 
 **The softened أَنْ.** The verbal-noun أَنْ can be softened too, and then it must govern an implicit pronoun of the fact, which is its noun. The sentence that follows explains that pronoun and serves as its predicate. The markers before the verb exist so that the softened أَنْ is not mistaken for the verbal-noun أَنْ, which never takes them.^[Naw p.326.] The sentence may be a nominal sentence (بَلَغَنِي أَنْ زَيْدٌ قَائِمٌ) or a verbal sentence (بَلَغَنِي أَنْ قَدْ قَامَ زَيْدٌ). When it is a verbal sentence, the verb must be preceded by the سِين, سَوْفَ, قَدْ or a negation, as in the verse عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى.
 
 **كَأَنَّ.** It is for comparison (كَأَنَّ زَيْدًا الأَسَدُ). It is made up of the kāf of comparison and the kasrah إِنَّ, and it takes fatḥah only because the kāf comes before it; the meaning is therefore «إِنَّ زَيْدًا كَالأَسَدِ». When it is softened it is cancelled, as in كَأَنْ زَيْدٌ أَسَدٌ, because the likeness to the verb in form is no longer there.^[Naw p.327.]
 
-**لَكِنَّ.** It is for correcting what was said, and it stands between two sentences that differ in meaning (مَا جَاءَ زَيْدٌ لَكِنَّ عَمْرًا جَاءَ، غَابَ زَيْدٌ لَكِنَّ بَكْرًا حَاضِرٌ). The wāw may come with it (قَامَ زَيْدٌ وَلَكِنَّ عَمْرًا قَاعِدٌ). Its purpose is to remove a false impression left by the first sentence, and when one of the two sentences is negative the other is positive.^[Naw p.327-328.] When it is softened it is cancelled and acts as a conjunction: ذَهَبَ زَيْدٌ لَكِنْ عَمْرٌو عِنْدَنَا.^[Naw p.328.]
+**لَكِنَّ.** It is for correction of what was said, and it stands between two sentences that differ in meaning (مَا جَاءَ زَيْدٌ لَكِنَّ عَمْرًا جَاءَ، غَابَ زَيْدٌ لَكِنَّ بَكْرًا حَاضِرٌ). The wāw may come with it (قَامَ زَيْدٌ وَلَكِنَّ عَمْرًا قَاعِدٌ). Its purpose is to remove a false impression left by the first sentence, and when one of the two sentences is negative the other is positive.^[Naw p.327-328.] When it is softened it is cancelled and acts as a conjunction: ذَهَبَ زَيْدٌ لَكِنْ عَمْرٌو عِنْدَنَا.^[Naw p.328.]
 
 **لَيْتَ.** It is for the wish (لَيْتَ زَيْدًا قَائِمٌ). Al-Farrāʾ also allowed لَيْتَ زَيْدًا قَائِمًا, meaning «I wish»: he treats لَيْتَ as a verb meaning أَتَمَنَّى, so that both words are its objects. The wish is for something one loves.^[Naw p.328.]
 
-**لَعَلَّ.** It is for hope, as in the verse أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا. Governing in jarr with it is odd (لَعَلَّ زَيْدٍ قَائِمٌ). The matn lists several forms of the word: عَلَّ، عَنَّ، أَنَّ، لَأَنَّ، لَعَنَّ. According to al-Mubarrad the origin is عَلَّ with a lām added, and the rest are branches of it.
+**لَعَلَّ.** It is for hope, as in the verse أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا. Governing in jarr with it is irregular (لَعَلَّ زَيْدٍ قَائِمٌ). The matn lists several forms of the word: عَلَّ، عَنَّ، أَنَّ، لَأَنَّ، لَعَنَّ. According to al-Mubarrad the origin is عَلَّ with a lām added, and the rest are branches of it.
 
-**Summing up.** The khulāṣah restates all of this in order: the lām in the predicate of the softened إِنْ, which may then be cancelled or enter verbs; the softened أَنْ governing an implicit pronoun of the fact, with the markers before a verb; كَأَنَّ for comparison, لَكِنَّ for correcting between two differing sentences, لَيْتَ for the wish and لَعَلَّ for hope, with the softened كَأَنْ and لَكِنْ cancelled and the jarr after لَعَلَّ odd.
+**Summing up.** The khulāṣah restates all of this in order: the lām in the predicate of the softened إِنْ, which may then be cancelled or come before verbs; the softened أَنْ governing an implicit pronoun of the fact, with the markers before a verb; كَأَنَّ for comparison, لَكِنَّ for correction between two differing sentences, لَيْتَ for the wish and لَعَلَّ for hope, with the softened كَأَنْ and لَكِنْ cancelled and the jarr after لَعَلَّ irregular.
 
 ## Worked examples
 - وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ: the softened إِنْ comes before a verb, كُنْتَ, and the lām is in the predicate. ^[Bu p.180; iʿrāb not given in the book.]
@@ -53,13 +53,13 @@
 - ذَهَبَ زَيْدٌ لَكِنْ عَمْرٌو عِنْدَنَا: the softened لَكِنْ is cancelled; عَمْرٌو is a mubtadaʾ and عِنْدَنَا is its predicate. ^[Bu p.181; iʿrāb not given in the book.]
 - لَيْتَ زَيْدًا قَائِمٌ: لَيْتَ is the wish; زَيْدًا is its noun and قَائِمٌ its predicate. ^[Bu p.181; iʿrāb not given in the book.]
 - أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا: أُحِبُّ is a present verb and its agent is the implicit pronoun «I»; الصَّالِحِينَ is its object in naṣb; the clause وَلَسْتُ مِنْهُمْ is a circumstantial clause (لَسْتُ is an incomplete verb with the pronoun as its noun, and مِنْهُمْ is connected with its predicate). In the second half لَعَلَّ is a verb-like particle; اللهَ is its noun; يَرْزُقُنِي is a present verb with an implicit agent «He», the yāʾ is the first object and صَلَاحَا the second; the clause يَرْزُقُنِي صَلَاحَا is the predicate of لَعَلَّ. The meaning: «I love the righteous though I am not one, but I hope God grants me righteousness». ^[Naw p.329. Nawādir prints the noun of لَعَلَّ with the word «marfūʿ», which does not fit the verse (the noun of a verb-like particle is in naṣb, and the verse reads اللهَ); the rest of its parsing is followed.]
-- (أ) وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ: the softened إِنْ, with the lām. (ب) إِنَّ سَعِيدًا قَائِمٌ: إِنَّ confirms. (ج) الرَّجُلُ فَقِيرٌ لَكِنَّهُ قَانِعٌ: لَكِنَّ for correcting, with the hāʾ as its noun. (د) كَأَنَّ زَيْدًا أَسَدٌ: comparison. (هـ) ﴿قَالَ يَا لَيْتَ قَوْمِي يَعْلَمُونَ﴾: لَيْتَ for the wish. (و) سَلْمَانُ يَدْرُسُ وَلَكِنْ سَعِيدٌ يَلْعَبُ: the softened لَكِنْ, cancelled, with the wāw. ^[Bu p.182-183, exercise 1; iʿrāb not given in the book. Exercise 1 begins on printed p.182 with (أ) and continues on p.183 with (ب) to (و); exercise 2 is headed «٢-» with sub-items (أ) to (د); exercise 3 is on p.183.]
+- (أ) وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الغَافِلِينَ: the softened إِنْ, with the lām. (ب) إِنَّ سَعِيدًا قَائِمٌ: إِنَّ confirms. (ج) الرَّجُلُ فَقِيرٌ لَكِنَّهُ قَانِعٌ: لَكِنَّ for correction, with the hāʾ as its noun. (د) كَأَنَّ زَيْدًا أَسَدٌ: comparison. (هـ) ﴿قَالَ يَا لَيْتَ قَوْمِي يَعْلَمُونَ﴾: لَيْتَ for the wish. (و) سَلْمَانُ يَدْرُسُ وَلَكِنْ سَعِيدٌ يَلْعَبُ: the softened لَكِنْ, cancelled, with the wāw. ^[Bu p.182-183, exercise 1; iʿrāb not given in the book. Exercise 1 begins on printed p.182 with (أ) and continues on p.183 with (ب) to (و); exercise 2 is headed «٢-» with sub-items (أ) to (د); exercise 3 is on p.183.]
 
 ## Common confusions
 - **Softened does not mean gone.** The softened إِنْ takes the lām in its predicate; the softened أَنْ governs an implicit pronoun of the fact.
 - **The softened أَنْ before a verb needs a marker.** The سِينُ, سَوْفَ, قَدْ or a negation must come before the verb.
 - **كَأَنَّ has fatḥah though it is made of the kasrah إِنَّ.** The kāf before it is the reason.
-- **لَكِنَّ is not a conjunction here.** It stands between two sentences that differ, as a correcting, even when the wāw comes with it.
+- **لَكِنَّ is not a conjunction here.** It stands between two sentences that differ, to correct the first, even when the wāw comes with it.
 - **لَيْتَ is for what is wished, لَعَلَّ for what is hoped.** The book gives no further difference.
 
 ## From the ḥāshiyah
@@ -75,13 +75,13 @@
 :::question
 What is required of the softened إِنْ, and what of the softened أَنْ? ^[Bu p.182, questions 1 and 4]
 
-The softened إِنْ requires the lām in its predicate, to tell it from the negative إِنْ; it may be cancelled and may enter verbs. The softened أَنْ must govern an implicit pronoun of the fact, and may come before a nominal sentence or a verbal sentence.
+The softened إِنْ requires the lām in its predicate, to tell it from the negative إِنْ; it may be cancelled and may come before verbs. The softened أَنْ must govern an implicit pronoun of the fact, and may come before a nominal sentence or a verbal sentence.
 :::
 
 :::question
 Give the meaning of كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ with an example of each from the matn. ^[Bu p.182, question 7]
 
-كَأَنَّ for comparison (كَأَنَّ زَيْدًا الأَسَدُ); لَكِنَّ for correcting (مَا جَاءَ زَيْدٌ لَكِنَّ عَمْرًا جَاءَ); لَيْتَ for the wish (لَيْتَ زَيْدًا قَائِمٌ); لَعَلَّ for hope (the verse «لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا»).
+كَأَنَّ for comparison (كَأَنَّ زَيْدًا الأَسَدُ); لَكِنَّ for correction (مَا جَاءَ زَيْدٌ لَكِنَّ عَمْرًا جَاءَ); لَيْتَ for the wish (لَيْتَ زَيْدًا قَائِمٌ); لَعَلَّ for hope (the verse «لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا»).
 :::
 
 ## Sources

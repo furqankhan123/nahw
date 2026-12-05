@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "For what are the prepositions set?",
+   "q": "What are the prepositions used for?",
    "choices": [
     "To make the noun after them take rafʿ",
     "To carry the verb, or what resembles it, across to the noun after them",
@@ -71,9 +71,9 @@
   },
   {
    "type": "short",
-   "q": "Does حَتَّى enter pronouns? Give the matn's example of what one does not say.",
+   "q": "Is حَتَّى used with pronouns? Give the matn's example of what one does not say.",
    "model_answer": "No. It is used only with an overt noun, so one does not say حَتَّاهُ (al-Mubarrad differs).",
-   "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الظَّاهِرِ، فَلَا يُقَالُ: حَتَّاهُ، خِلَافًا لِلمُبَرِّدِ»; the verse with حَتَّاكَ is called odd.",
+   "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الظَّاهِرِ، فَلَا يُقَالُ: حَتَّاهُ، خِلَافًا لِلمُبَرِّدِ»; the verse with حَتَّاكَ is called irregular.",
    "ref": "HN p.104-105; Bu p.165; Bu p.166 (الخلاصة, question 6)"
   },
   {

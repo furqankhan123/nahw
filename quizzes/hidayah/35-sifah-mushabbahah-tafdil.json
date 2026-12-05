@@ -31,7 +31,7 @@
      "category": 0
     }
    ],
-   "explanation": "The adjective-like noun is known by hearing (شُجَاع، شَرِيف are in the book's list); the comparative is on أَفْعَل. The book does not give this classification.",
+   "explanation": "The adjective-like noun is known only from usage (شُجَاع، شَرِيف are in the book's list); the comparative is on أَفْعَل. The book does not give this classification.",
    "ref": "HN p.80-82; Bu p.130-131; Bu p.133 (التمارين 1)"
   },
   {
@@ -49,9 +49,9 @@
   },
   {
    "type": "truefalse",
-   "q": "When the governed word of the adjective-like noun is in rafʿ, the adjective holds a pronoun for the described.",
+   "q": "When the governed word of the adjective-like noun is in rafʿ, the adjective contains a pronoun referring to the described.",
    "answer": false,
-   "explanation": "The rule: when you put its governed word in rafʿ, there is no pronoun in it; when you put it in naṣb or jarr, it holds the pronoun of the described.",
+   "explanation": "The rule: when you put its governed word in rafʿ, the adjective contains no pronoun; when you put it in naṣb or jarr, it contains the pronoun of the described.",
    "ref": "HN p.82; Bu p.131"
   },
   {
@@ -98,10 +98,10 @@
    "type": "mcq",
    "q": "What does the comparative govern, according to the matn?",
    "choices": [
-    "On the implicit pronoun only, and never on an explicit noun (except in the saying of الكُحْل)",
-    "On an explicit noun always",
-    "On both equally",
-    "On nothing"
+    "Only the implicit pronoun, never an explicit noun (except in the الكُحْل example)",
+    "An explicit noun always",
+    "Both equally",
+    "Nothing"
    ],
    "answer": 0,
    "explanation": "The agent is an implicit pronoun in it, and it governs this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
@@ -124,7 +124,7 @@
    "type": "truefalse",
    "q": "Review (lesson 34): the adjective-like noun has the pattern فَاعِل like the active participle.",
    "answer": false,
-   "explanation": "Its pattern is different from the active and passive participles and is known by hearing (حَسَن، صَعْب، شُجَاع).",
+   "explanation": "Its pattern is different from the active and passive participles and is known only from usage (حَسَن، صَعْب، شُجَاع).",
    "ref": "HN p.80; Bu p.130; Bu p.127 (lesson 34)"
   },
   {

@@ -35,7 +35,7 @@
 
 **Fixing on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be fixed on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The matn says «may», so fixing the ending is allowed rather than required. Naw's example is ﴿هَذَا يَوْمُ يَنْفَعُ الصَّادِقِينَ صِدْقُهُمْ﴾, where يَوْمُ may be fixed on fatḥ because it is annexed to a sentence. In يَوْمَئِذٍ and حِينَئِذٍ the second term is إِذْ, annexed to a sentence that has been dropped and replaced by tanwīn; the full forms were يَوْمَ إِذْ كَانَ كَذَا and حِينَ إِذْ كَانَ كَذَا.^[Naw p.217-218.]
 
-**أَمْسِ.** In the Ḥijāzī speech أَمْسِ is indeclinable on kasrah and definite, meaning "the day before"; some others treat it as declinable. By agreement it is declinable when it is annexed (مَضَى أَمْسُنَا), when الـ enters it (مَضَى الأَمْسُ المُبَارَكُ), or when it becomes indefinite (كُلُّ غَدٍ صَارَ أَمْسًا).^[Naw p.217-218.]
+**أَمْسِ.** In the Ḥijāzī speech أَمْسِ is indeclinable on kasrah and definite, meaning "the day before"; some others treat it as declinable. By agreement it is declinable when it is annexed (مَضَى أَمْسُنَا), when الـ is added to it (مَضَى الأَمْسُ المُبَارَكُ), or when it becomes indefinite (كُلُّ غَدٍ صَارَ أَمْسًا).^[Naw p.217-218.]
 
 **The khulāṣah.** The book's khulāṣah here is only a list, numbered 5 to 12 to continue the four of the last lesson: أَيْنَ وَأَنَّى، مَتَى، كَيْفَ، أَيَّانَ، مُذْ وَمُنْذُ، لَدَى وَلَدُنْ، قَطُّ، عَوْضُ. It gives no definition.^[Bu p.109.]
 ## Worked examples

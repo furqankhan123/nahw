@@ -9,7 +9,7 @@
 | المَبْنِيّ | al-mabnī | the indeclinable word (its ending does not vary) |
 | مَبْنِيّ الأَصْل | mabnī al-aṣl | words indeclinable by origin: the particle, the imperative addressed to a present person, the past verb |
 | القَرِينَة | al-qarīnah | the contextual clue that removes doubt |
-| المُضْمَر | al-muḍmar | the pronoun: a noun put to point to a speaker, an addressee or a third person |
+| المُضْمَر | al-muḍmar | the pronoun: a noun that refers to a speaker, an addressee or a third person |
 | الضَّمِير | aḍ-ḍamīr | the pronoun (the khulāṣah's name for al-muḍmar) |
 | الضَّمِير المُتَّصِل | aḍ-ḍamīr al-muttaṣil | the attached pronoun: one that is not used alone |
 | الضَّمِير المُنْفَصِل | aḍ-ḍamīr al-munfaṣil | the independent pronoun (أَنَا، أَنْتَ) |
@@ -37,9 +37,9 @@
 
 **Its rule and kinds.** The ending of an indeclinable noun does not change with the governing words. Its vowels are called ضَمًّا وَفَتْحًا وَكَسْرًا, and its sukūn is called وَقْفًا. There are eight kinds: the pronouns, the demonstratives, the relatives, the verb-like nouns, the onomatopoeic words, the compounds, the kināyāt, and some adverbs.^[Bu p.88.]
 
-**The pronoun.** The pronoun is a noun made to point to a speaker, an addressee or a third person already mentioned in form, in meaning or in judgment. It has two kinds. The attached pronoun is not used alone, and it is in rafʿ (ضَرَبْتُ to ضَرَبْنَ), in naṣb (ضَرَبَنِي، إِنَّنِي) or in jarr (غُلَامِي، لِي). The independent pronoun is used alone, and it is in rafʿ (أَنَا to هُنَّ) or in naṣb (إِيَّايَ to إِيَّاهُنَّ). Together they make sixty.
+**The pronoun.** The pronoun is a noun that refers to a speaker, an addressee or a third person already mentioned in form, in meaning or by implication. It has two kinds. The attached pronoun is not used alone, and it is in rafʿ (ضَرَبْتُ to ضَرَبْنَ), in naṣb (ضَرَبَنِي، إِنَّنِي) or in jarr (غُلَامِي، لِي). The independent pronoun is used alone, and it is in rafʿ (أَنَا to هُنَّ) or in naṣb (إِيَّايَ to إِيَّاهُنَّ). Together they make sixty.
 
-**The implicit pronoun.** Only the attached pronoun in rafʿ may be implicit. It is implicit in the past tense for the third-person man and woman (ضَرَبَ is هُوَ, ضَرَبَتْ is هِيَ); in the present tense for the speaker in every case (أَضْرِبُ is أَنَا, نَضْرِبُ is نَحْنُ); for the addressee (تَضْرِبُ is أَنْتَ); for the third person (يَضْرِبُ is هُوَ, تَضْرِبُ is هِيَ); and in the adjective, meaning the active and passive participle and the like, provided the adjective is not attributed to an overt noun: in ضَارِبٌ the implicit pronoun is هُوَ, in ضَارِبَانِ it is هُمَا, in ضَارِبُونَ it is هُمْ and in ضَارِبَةٌ it is هِيَ.^[Naw p.191-192.]
+**The implicit pronoun.** Only the attached pronoun in rafʿ may be implicit. It is implicit in the past tense for the masculine and feminine third person (ضَرَبَ is هُوَ, ضَرَبَتْ is هِيَ); in the present tense for the speaker in every case (أَضْرِبُ is أَنَا, نَضْرِبُ is نَحْنُ); for the addressee (تَضْرِبُ is أَنْتَ); for the third person (يَضْرِبُ is هُوَ, تَضْرِبُ is هِيَ); and in the adjective, meaning the active and passive participle and the like, provided the adjective is not attributed to an overt noun: in ضَارِبٌ the implicit pronoun is هُوَ, in ضَارِبَانِ it is هُمَا, in ضَارِبُونَ it is هُمْ and in ضَارِبَةٌ it is هِيَ.^[Naw p.191-192.]
 
 **When the independent form is used.** The independent pronoun is used only when the attached one is impossible: ﴿إِيَّاكَ نَعْبُدُ﴾، مَا ضَرَبَكَ إِلَّا أَنَا، أَنَا زَيْدٌ.
 
@@ -47,7 +47,7 @@
 
 ## Worked examples
 - ضَرَبْتُ: the تُ is an attached pronoun in rafʿ; ضَرَبَ has an implicit هُوَ, and ضَرَبَتْ an implicit هِيَ.^[Bu p.89.]
-- تَضْرِبُ: the implicit pronoun is أَنْتَ for the addressee, or هِيَ for the third-person woman; the sentence alone does not decide.^[Bu p.89.]
+- تَضْرِبُ: the implicit pronoun is أَنْتَ for the addressee, or هِيَ for the feminine third person; the sentence alone does not decide.^[Bu p.89.]
 - ﴿إِيَّاكَ نَعْبُدُ﴾: the independent pronoun in naṣb, put before its verb, so the attached form is impossible.^[Bu p.89; Ḥ p.78.]
 - ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾: هُوَ is the ضَمِير الشَّأْن, explained by the sentence after it.^[Bu p.89; also exercise 4(هـ), Bu p.92.]
 - زَيْدٌ هُوَ القَائِمُ: هُوَ is the ضَمِير الفَصْل between the mubtadaʾ and the definite khabar.^[Bu p.89.]
@@ -64,7 +64,7 @@
 
 ## From the ḥāshiyah
 - **The names ضَمّ، فَتْح، كَسْر، وَقْف.** They are explained by the motion of the lips and the stopping of the breath; the note says this is the Basran usage, while the Kufans reverse it and apply the names of iʿrāb to these endings.^[Ḥ p.76, note 1.]
-- **«تَقَدَّمَ ذِكْرُهُ».** It excludes the overt nouns; the mention may be in form, in meaning or in judgment, as in ﴿اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَى﴾.^[Ḥ p.76, notes 5-6; the digest marks the first gloss as compressed.]
+- **«تَقَدَّمَ ذِكْرُهُ».** It excludes the overt nouns; the mention may be in form, in meaning or by implication, as in ﴿اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَى﴾.^[Ḥ p.76, notes 5-6; the digest marks the first gloss as compressed.]
 - **The count of sixty.** Twelve attached in rafʿ, twelve attached in naṣb, twelve attached in jarr, twelve independent in rafʿ and twelve independent in naṣb; the independent pronoun in jarr does not occur in speech.^[Ḥ p.77, note 1.]
 - **Why the sentence after the pronoun of the fact is a statement.** The sentence is a statement (خَبَرِيَّة), as in قُلْ هُوَ اللَّهُ أَحَدٌ and إِنَّهَا زَيْنَبُ قَائِمَةٌ.^[Ḥ p.78, note 4.]
 
@@ -75,7 +75,7 @@
 :::question
 In which verbs is the attached marfūʿ pronoun implicit? ^[Bu p.91, question 6]
 
-In the past for the third-person man and woman (ضَرَبَ، ضَرَبَتْ); in the present for the speaker, the addressee and the third person (أَضْرِبُ، نَضْرِبُ، تَضْرِبُ، يَضْرِبُ); and in the active and passive participle.
+In the past for the masculine and feminine third person (ضَرَبَ، ضَرَبَتْ); in the present for the speaker, the addressee and the third person (أَضْرِبُ، نَضْرِبُ، تَضْرِبُ، يَضْرِبُ); and in the active and passive participle.
 :::
 
 :::question

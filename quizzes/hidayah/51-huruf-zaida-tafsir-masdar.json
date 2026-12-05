@@ -60,7 +60,7 @@
   },
   {
    "type": "short",
-   "q": "When is أَنْ made redundant? Give the matn's examples.",
+   "q": "Where is أَنْ redundant? Give the matn's examples.",
    "model_answer": "After لَمَّا (﴿فَلَمَّا أَنْ جَاءَ البَشِيرُ﴾) and between لَوْ and an oath that came before it (وَاللهِ أَنْ لَوْ قُمْتَ قُمْتُ).",
    "explanation": "The matn: «وَأَنْ تُزَادُ مَعَ لَمَّا ... وَبَيْنَ لَوْ وَالقَسَمِ المُتَقَدِّمِ عَلَيْهَا».",
    "ref": "HN p.118-119; Bu p.194; Bu p.196 (question 2)"
@@ -87,7 +87,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which sentence type do مَا and أَنْ of the verbal noun enter?",
+   "q": "Which sentence type do مَا and أَنْ of the verbal noun come before?",
    "choices": [
     "The nominal sentence only",
     "The verbal sentence",

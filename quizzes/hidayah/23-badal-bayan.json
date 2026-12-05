@@ -5,7 +5,7 @@
   {
    "type": "short",
    "q": "Define البَدَل and give an example.",
-   "model_answer": "An appositive to which is ascribed what was ascribed to the word it follows, and it alone is meant by the ascription: جَاءَنِي زَيْدٌ أَخُوكَ.",
+   "model_answer": "An appositive that takes what is said of the word it follows, and it alone is meant: جَاءَنِي زَيْدٌ أَخُوكَ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.85; Bu p.86 (question 1)"
   },
@@ -76,7 +76,7 @@
    "type": "mcq",
    "q": "In مَا أَعْظَمَ خِلَافَةَ أَبِي حَفْصٍ عُمَرَ, what is عُمَرَ?",
    "choices": [
-    "Explicative apposition on أَبِي حَفْصٍ",
+    "Explicative apposition of أَبِي حَفْصٍ",
     "Substitute of error",
     "Adjective",
     "Predicate"

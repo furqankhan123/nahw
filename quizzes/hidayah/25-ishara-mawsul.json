@@ -5,7 +5,7 @@
   {
    "type": "short",
    "q": "What is اسْم الإِشَارَة? Give an example.",
-   "model_answer": "A noun put to point to what is pointed at (مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ), for example ذَا or هَؤُلَاءِ.",
+   "model_answer": "A noun that points to what is pointed at (مَا وُضِعَ لِيَدُلَّ عَلَى مُشَارٍ إِلَيْهِ), for example ذَا or هَؤُلَاءِ.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.93; Bu p.95 (khulāṣah); Bu p.96 (question 1)"
   },

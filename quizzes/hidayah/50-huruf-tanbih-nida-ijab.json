@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "For what are the particles of alert set?",
+   "q": "What are the particles of alert used for?",
    "choices": [
     "To alert the addressee so that nothing of the speech escapes him",
     "To call a far person",
@@ -17,7 +17,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which two particles of alert enter only a sentence?",
+   "q": "Which two particles of alert come only before a sentence?",
    "choices": [
     "أَلَا وَأَمَا",
     "أَمَا وَهَا",
@@ -25,19 +25,19 @@
     "هَا وَيَا"
    ],
    "answer": 0,
-   "explanation": "The matn: «فَأَلَا وَأَمَا لَا تَدْخُلَانِ إِلَّا عَلَى الجُمْلَةِ»; هَا also enters a single word (هَذَا).",
+   "explanation": "The matn: «فَأَلَا وَأَمَا لَا تَدْخُلَانِ إِلَّا عَلَى الجُمْلَةِ»; هَا also comes before a single word (هَذَا).",
    "ref": "HN p.117; Bu p.191; Bu p.192 (question 2); Ḥ p.140 (note 4)"
   },
   {
    "type": "truefalse",
    "q": "هَا comes only before a sentence, never before a single word.",
    "answer": false,
-   "explanation": "The matn: هَا enters the nominal sentence (هَا زَيْدٌ قَائِمٌ) and the single word (هَذَا وَهَؤُلَاءِ).",
+   "explanation": "The matn: هَا comes before the nominal sentence (هَا زَيْدٌ قَائِمٌ) and the single word (هَذَا وَهَؤُلَاءِ).",
    "ref": "HN p.117; Bu p.191; Bu p.192 (question 3)"
   },
   {
    "type": "mcq",
-   "q": "Which are the particles of calling for the near one?",
+   "q": "Which particles of calling are used for someone near?",
    "choices": [
     "أَيَا وَهَيَا",
     "أَيْ وَالهَمْزَة",
@@ -50,12 +50,12 @@
   },
   {
    "type": "classify",
-   "q": "Which particle of affirmation, and for what?",
+   "q": "Which particle of affirmation is it, and what is it used for?",
    "categories": [
     "confirming a statement (نَعَمْ)",
     "affirming what was negated (بَلَى)",
     "affirming with an oath after a question (إِيْ)",
-    "crediting a statement (أَجَلْ، جَيْرِ، إِنَّ)"
+    "accepting a statement as true (أَجَلْ، جَيْرِ، إِنَّ)"
    ],
    "items": [
     {
@@ -80,7 +80,7 @@
   },
   {
    "type": "short",
-   "q": "To what is بَلَى confined? Give an example.",
+   "q": "What is بَلَى restricted to? Give an example.",
    "model_answer": "Affirming what was negated, in a question or a statement: ﴿أَلَسْتُ بِرَبِّكُمْ﴾ — بَلَى; or «لَمْ يَقُمْ زَيْدٌ» — بَلَى, meaning «he did stand».",
    "explanation": "The matn: «بَلَى تَخْتَصُّ بِإِيجَابِ مَا نُفِيَ اسْتِفْهَامًا ... أَوْ خَبَرًا».",
    "ref": "HN p.118; Bu p.192; Bu p.193 (question 9)"
@@ -140,7 +140,7 @@
   },
   {
    "type": "mcq",
-   "q": "Besides the near, the far and the middle one, for what else does Naw say يَا is used?",
+   "q": "Besides the near, the far and the middle one, what else does Naw say يَا is used for?",
    "choices": [
     "Calling for help and lament",
     "Affirming a negation",

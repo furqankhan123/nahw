@@ -46,9 +46,9 @@ In the present, the letter of the present takes ḍammah and the letter before t
 - «اِغْزُ، اِرْمِ، اِسْعَ»: fixed on the dropping of the last letter. ^[Bu p.149.]
 - «ضُرِبَ، دُحْرِجَ، أُكْرِمَ» and «تُفُضِّلَ، تُضُورِبَ» and «اُسْتُخْرِجَ، اُقْتُدِرَ»: the three shapes of the past passive. ^[Bu p.149.]
 - اِعْمَلْ (from يَعْمَلُ, fatḥah, so kasrah); اُكْتُبْ (from يَكْتُبُ, ḍammah, so ḍammah) and اِقْرَأْ; أَحْسِنْ (from the pattern الإِفْعَال) and تَوَاضَعْ (the letter after the prefix moves, so no hamzah); أَيِّدْ; اُنْصُرْ. ^[Bu p.152, exercise 1 (أ-هـ); the analysis is not given in the book.]
-- نَهَضَ gives اِنْهَضْ, غَزَا gives اُغْزُ, صَافَحَ gives صَافِحْ. ^[Bu p.152, exercise 2, by the rule; the answers are not given in the book.]
+- نَهَضَ gives اِنْهَضْ, غَزَا gives اُغْزُ, صَافَحَ gives صَافِحْ. ^[Bu p.152, exercise 2, regular forms; the answers are not given in the book.]
 - اُسْتُجِيبَتْ دَعْوَتُهُ is a past passive of a verb that begins with a hamzat al-waṣl; «دَعْوَتُهُ» is the subject of the passive verb (nāʾib al-fāʿil) in rafʿ. يُنْظَرُ غَدًا فِي الأَمْرِ is a present passive, with fatḥah before the last letter. ﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ﴾ has «أُمِرُوا», a past passive. ^[Bu p.152, exercise 3 (هـ، و، ز); iʿrāb not given in the book.]
-- دَعَا gives دُعِيَ, قَبِلَ gives قُبِلَ, بَاعَ gives بِيعَ (or بُيعَ، بُوعَ). ^[Bu p.152, exercise 4, by the rule; the answers are not given in the book.]
+- دَعَا gives دُعِيَ, قَبِلَ gives قُبِلَ, بَاعَ gives بِيعَ (or بُيعَ، بُوعَ). ^[Bu p.152, exercise 4, regular forms; the answers are not given in the book.]
 
 ## Common confusions
 - **Ḍammah or kasrah on the hamzah.** It depends on the third letter (the middle letter of the present): ḍammah only if it has ḍammah (اُنْصُرْ), otherwise kasrah.

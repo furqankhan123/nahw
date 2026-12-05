@@ -38,7 +38,7 @@
 وَاعْلَمْ: أَنَّ لَفْظَةَ «غَيْرِ» مَوْضُوعَةٌ لِلصِّفَةِ، وَقَدْ تُسْتَعْمَلُ لِلِاسْتِثْنَاءِ، كَمَا أَنَّ لَفْظَةَ «إِلَّا» مَوْضُوعَةٌ لِلِاسْتِثْنَاءِ، وَقَدْ تُسْتَعْمَلُ لِلصِّفَةِ، كَمَا فِي قَوْلِهِ تَعَالَى: ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾ (الأنبياء: ٢٢) أَيْ غَيْرُ اللَّهِ، وَكَذَلِكَ قَوْلُكَ: «لَا إِلَهَ إِلَّا اللَّهُ».^[Bu p.61-62.]
 
 ## Explanation
-**What it is.** The مُسْتَثْنَى is a word mentioned after إِلَّا or one of its sisters, to show that what was said of the earlier words does not apply to it. In جَاءَنِي القَوْمُ إِلَّا زَيْدًا the coming is said of the people and taken away from Zayd. The khulāṣah calls this the اسْتِثْنَاء: taking what follows إِلَّا (or a sister) out of the ruling that governs what precedes. The one taken out is the مُسْتَثْنَى, and the one it is taken from is the مُسْتَثْنَى مِنْهُ.^[Matn, Bu p.61; khulāṣah, Bu p.62-63.]
+**What it is.** The مُسْتَثْنَى is a word mentioned after إِلَّا or one of its sisters, to show that what was said of the earlier words does not apply to it. In جَاءَنِي القَوْمُ إِلَّا زَيْدًا the coming is stated of the people, and Zayd is taken out of it. The khulāṣah calls this the اسْتِثْنَاء: taking what follows إِلَّا (or a sister) out of the ruling that governs what precedes. The one taken out is the مُسْتَثْنَى, and the one it is taken from is the مُسْتَثْنَى مِنْهُ.^[Matn, Bu p.61; khulāṣah, Bu p.62-63.]
 
 **Two kinds.** The exception is مُتَّصِل when the word is taken out of a group (Zayd out of the people), and مُنْقَطِع when what follows إِلَّا was never inside the group, as in إِلَّا حِمَارًا.^[Bu p.61.]
 
@@ -52,7 +52,7 @@
 
 **غَيْر.** The book says that غَيْر takes the iʿrāb that the noun after إِلَّا would take: naṣb in جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ, rafʿ in مَا جَاءَنِي غَيْرُ زَيْدٍ, and jarr after a preposition in مَا مَرَرْتُ بِغَيْرِ زَيْدٍ. The noun that follows غَيْر is itself always in jarr, as in case 4.^[Bu p.62.]
 
-**Adjective or exception.** غَيْر is set for the adjective but can be used for the exception, while إِلَّا is set for the exception but can be used for the adjective. So in لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ the إِلَّا means «other than Allah», and likewise in لَا إِلَهَ إِلَّا اللَّهُ.^[Bu p.62.] Naw gives the reasons: آلِهَة is an indefinite plural and exception from an indefinite plural is not allowed; and as an exception the sentence would say that Allah was among the gods and was then taken out (which breaks tawḥīd), or, if the exception is of a different kind, that false gods are affirmed (which breaks it too). Hence the meaning is «لَا إِلَهَ غَيْرُ اللَّهِ».^[Naw p.140.]
+**Adjective or exception.** غَيْر is meant for the adjective but can be used for the exception, while إِلَّا is meant for the exception but can be used for the adjective. So in لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ the إِلَّا means «other than Allah», and likewise in لَا إِلَهَ إِلَّا اللَّهُ.^[Bu p.62.] Naw gives the reasons: آلِهَة is an indefinite plural and exception from an indefinite plural is not allowed; and as an exception the sentence would say that Allah was among the gods and was then taken out (which contradicts tawḥīd), or, if the exception is of a different kind, that false gods are affirmed (which contradicts it too). Hence the meaning is «لَا إِلَهَ غَيْرُ اللَّهِ».^[Naw p.140.]
 
 ## Worked examples
 - جَاءَنِي القَوْمُ إِلَّا زَيْدًا: زَيْدًا is the genuine exception in naṣb; القَوْمُ is the noun excepted from.^[Bu p.61.]

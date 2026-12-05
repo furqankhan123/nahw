@@ -32,7 +32,7 @@
 
 **Kind 6: the sound masculine plural.** The rafʿ is shown by a wāw with a ḍammah before it, and the naṣb and jarr by a yāʾ with a kasrah before it. This belongs to the sound masculine plural (مُسْلِمُونَ، مُسْلِمِينَ), to أُولِي, and to عِشْرِينَ and its sisters.
 
-**The two nūns.** The nūn of the dual is always kasrah, and the nūn of the sound plural is always fatḥah. Both drop when the word is annexed.
+**The two nūns.** The nūn of the dual always has a kasrah, and the nūn of the sound plural always has a fatḥah. Both drop when the word is annexed.
 
 **Three kinds of dual and plural.** The words that take these endings are not all true duals or plurals.^[Naw p.40-41.]
 
@@ -68,14 +68,14 @@
 - سَأَلَ القَاضِي الجَانِيَ عَنْ جُرْمِهِ: القَاضِي is the agent, with an implied ḍammah; الجَانِيَ is the object, with a pronounced fatḥah; both are manqūṣ (kind 8). ^[Bu p.19, exercise; iʿrāb not given in the book.]
 
 ## Common confusions
-- **The manqūṣ is the odd one.** Of its three states, only the naṣb is pronounced (القَاضِيَ); the rafʿ and jarr are implied.
+- **The manqūṣ is the irregular one.** Of its three states, only the naṣb is pronounced (القَاضِيَ); the rafʿ and jarr are implied.
 - **A dual and a sound masculine plural look alike in naṣb and jarr.** Both end in a yāʾ; what separates them is the vowel before it (a fatḥah for the dual, a kasrah for the sound plural) and the nūn (kasrah for the dual, fatḥah for the plural).
 - **Kind 9 is not kind 6.** The sound masculine plural shows its wāw openly in rafʿ, but once annexed to the speaker's yāʾ the rafʿ is only implied.
 - **The nūn drops with annexation, not with the next word.** Annexation (الإِضَافَة) removes it from both the dual and the sound plural.
 
 ## From the ḥāshiyah
 - **Why the six nouns take letters.** The Arabs gave the dual and the sound masculine plural letter-endings, then extended the same to some singulars so that these singulars stand apart from ordinary ones. ^[Ḥ p.18, note 6, on kind 4 (previous lesson).]
-- **Why the plural nūn is fatḥah.** Two reasons: the fatḥah is lighter, since the plural is heavy in meaning; and a ḍammah would give four ḍammahs in a row in rafʿ (as in مُسْلِمُونَ), while a kasrah would move from a real ḍammah to a real kasrah. ^[Ḥ p.20, note 4.]
+- **Why the plural nūn takes a fatḥah.** Two reasons: the fatḥah is lighter, since the plural is heavy in meaning; and a ḍammah would give four ḍammahs in a row in rafʿ (as in مُسْلِمُونَ), while a kasrah would move from a real ḍammah to a real kasrah. ^[Ḥ p.20, note 4.]
 - **Why the manqūṣ is implied in rafʿ and jarr only.** The ḍammah and kasrah are heavy on the yāʾ, so they are implied; the fatḥah is light on it, so naṣb stays pronounced. ^[Ḥ p.21, entry on المَنْقُوص.]
 - **Why the rafʿ of kind 9 stays implied.** In annexation the nūn drops, the wāw and yāʾ meet, the wāw becomes a yāʾ and merges, and the ḍammah turns to a kasrah to suit the yāʾ; the wāw remains the implied sign of rafʿ. ^[Ḥ p.22, note 1.]
 
@@ -92,7 +92,7 @@ Kind 8: the مَنْقُوص (a noun ending in a yāʾ preceded by a kasrah), e.
 :::question
 What is the vowel of the nūn of the dual and of the sound masculine plural, and when does it drop? ^[Bu p.19, questions 3-4]
 
-The nūn of the dual is always kasrah, the nūn of the sound plural always fatḥah; both drop with annexation (الإِضَافَة).
+The nūn of the dual always has a kasrah, the nūn of the sound plural always has a fatḥah; both drop with annexation (الإِضَافَة).
 :::
 
 ## Sources

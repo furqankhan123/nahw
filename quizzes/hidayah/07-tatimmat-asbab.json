@@ -85,7 +85,7 @@
   },
   {
    "type": "truefalse",
-   "q": "A name that was blocked because of proper-nameness takes ṣarf when it is made indefinite.",
+   "q": "A name that was a diptote because it is a proper name becomes fully declinable when it is made indefinite.",
    "answer": true,
    "explanation": "E.g. جَاءَنِي طَلْحَةُ وَطَلْحَةٌ آخَرُ.",
    "ref": "Bu p.26, questions 8-9; HN p.22"
@@ -118,22 +118,22 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 06): the adjective can combine with proper-nameness to block ṣarf.",
+   "q": "Review (lesson 06): the adjective can combine with being a proper name to make a word a diptote.",
    "answer": false,
-   "explanation": "It never combines with proper-nameness.",
+   "explanation": "It never combines with being a proper name.",
    "ref": "HN p.18; Bu p.21"
   },
   {
    "type": "mcq",
    "q": "Why does a diptote take the kasrah when it is annexed or takes الـ (مَرَرْتُ بِأَحْمَدِكُمْ، بِالأَحْمَدِ)?",
    "choices": [
-    "Annexation and الـ belong to the noun, so they weaken its likeness to the verb and strengthen its likeness to the noun",
+    "Annexation and الـ are features of the noun, so they weaken its likeness to the verb and strengthen its likeness to the noun",
     "Annexation and الـ add a second cause that cancels the first",
     "The kasrah is always allowed on any noun after a preposition",
     "Because the word becomes indeclinable"
    ],
    "answer": 0,
-   "explanation": "Adapted from Naw question 16 (p.63). The kasrah is missing because of the likeness to the verb; annexation and الـ are properties of the noun, so the word takes the kasrah and becomes a triptote (Naw p.62).",
+   "explanation": "Adapted from Naw question 16 (p.63). The kasrah is missing because of the likeness to the verb; annexation and الـ are features of the noun, so the word takes the kasrah and becomes a triptote (Naw p.62).",
    "ref": "Naw p.63; Naw p.62"
   }
  ]

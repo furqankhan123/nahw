@@ -40,7 +40,7 @@
      "category": 0
     }
    ],
-   "explanation": "زَيْد has no cause; أَحْمَد has proper-nameness and the verbal pattern; حَمْرَاء has the long feminine alif; أَرْبَع is not an original adjective.",
+   "explanation": "زَيْد has no cause; أَحْمَد is a proper name and has the verbal pattern; حَمْرَاء has the long feminine alif; أَرْبَع is not an original adjective.",
    "ref": "HN p.17-19; Bu p.20-21"
   },
   {
@@ -68,12 +68,12 @@
    "q": "With which causes can deviation (العَدْل) combine?",
    "choices": [
     "The verbal pattern",
-    "Proper-nameness and the adjective",
+    "Being a proper name and the adjective",
     "Only the feminine",
     "Nothing at all"
    ],
    "answer": 1,
-   "explanation": "It never combines with the verbal pattern; it combines with proper-nameness (عُمَر) and the adjective (ثُلَاث).",
+   "explanation": "It never combines with the verbal pattern; it combines with being a proper name (عُمَر) and the adjective (ثُلَاث).",
    "ref": "Bu p.22, question 5; HN p.18"
   },
   {
@@ -88,8 +88,8 @@
    "q": "A feminine proper name that is a triliteral with a vowelless middle letter and not foreign (هِنْد) is treated as follows:",
    "choices": [
     "Must be blocked",
-    "May be given ṣarf or not",
-    "Must be given ṣarf",
+    "May be fully declined or not",
+    "Must be fully declined",
     "Is never a name"
    ],
    "answer": 1,
@@ -98,7 +98,7 @@
   },
   {
    "type": "short",
-   "q": "Why is ṣarf blocked for the feminine with the alif maqṣūra and mamdūda?",
+   "q": "Why is the feminine with the alif maqṣūra and mamdūda always a diptote?",
    "model_answer": "Because the alif stands in for the two causes: femininity and its permanence.",
    "explanation": "From the matn.",
    "ref": "Bu p.22, question 10; HN p.19"
@@ -140,8 +140,8 @@
   },
   {
    "type": "short",
-   "q": "Why can deviation (العَدْل) never combine with the verbal pattern, yet it does combine with proper-nameness and with the adjective?",
-   "model_answer": "Because the six patterns of deviation do not match the verbal pattern. It does combine with proper-nameness, as in عُمَر and زُفَر, and with the adjective, as in ثُلَاث and مَثْلَث.",
+   "q": "Why can deviation (العَدْل) never combine with the verbal pattern, yet it does combine with being a proper name and with the adjective?",
+   "model_answer": "Because the six patterns of deviation do not match the verbal pattern. It does combine with being a proper name, as in عُمَر and زُفَر, and with the adjective, as in ثُلَاث and مَثْلَث.",
    "explanation": "Adapted from Naw question 5 (p.63). The answer is on Naw p.46: the six patterns of deviation do not match the verbal pattern, and the book's examples show the other two combinations.",
    "ref": "Naw p.63; Naw p.46"
   }

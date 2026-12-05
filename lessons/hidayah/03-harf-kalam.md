@@ -32,11 +32,11 @@
 ## Explanation
 **الحَرْف.** A particle is a word that has no meaning in itself, only in another word. The book's example is مِنْ: it means "beginning", but it shows that meaning only once the starting point has been named, as in سِرْتُ مِنَ البَصْرَةِ إِلَى الكُوفَةِ. Its mark is negative: it can be neither spoken about nor used to say something, and it takes none of the marks of the noun or of the verb.
 
-Particles have many uses. The book mentions linking (الرَّبْط): two nouns (زَيْدٌ فِي الدَّارِ), two verbs (أُرِيدُ أَنْ تَضْرِبَ), a noun and a verb (ضَرَبْتُ بِالخَشَبَةِ), or two sentences (إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ). The other uses are left to the third part of the book. The name حَرْف means "edge" (طَرَف): the particle is not an aim in itself in speech, unlike the predicate and the subject.
+Particles have many uses. The book mentions linking (الرَّبْط): two nouns (زَيْدٌ فِي الدَّارِ), two verbs (أُرِيدُ أَنْ تَضْرِبَ), a noun and a verb (ضَرَبْتُ بِالخَشَبَةِ), or two sentences (إِنْ جَاءَنِي زَيْدٌ أَكْرَمْتُهُ). The other uses are left to the third part of the book. The name حَرْف means "edge" (طَرَف): the particle is not used for its own sake in a sentence, unlike the predicate and the subject.
 
 **Why mention the uses at all?** The definition raises a doubt: a particle can be neither the thing said nor the thing spoken about, and it takes none of the marks of the noun or the verb, so what does it contribute to speech? The author answers by listing its uses.^[Naw p.27.] The picture behind the name is that the noun and the verb sit at one side of the speech, as its core, and the particle at the other side.^[Naw p.27.] The example مِنْ also shows the definition in use: the particle means "beginning" only once the starting point (البَصْرَة) is named.^[Naw p.26.]
 
-**الكَلَام.** It is an utterance made of two words joined by الإِسْنَاد (attributing one word to the other), so that the listener gets a complete meaning and the speaker can stop there (السُّكُوت). Examples: زَيْدٌ قَائِمٌ and قَامَ زَيْدٌ. It is also called جُمْلَة. The attribution goes like this: in زَيْدٌ قَائِمٌ the word قَائِم is attributed to زَيْد, and in قَامَ زَيْدٌ the word قَامَ is attributed to زَيْد, and in both the listener gains a benefit.^[Naw p.30.] A sentence has at least two words, and it arises from two or more. It can therefore be made only from:
+**الكَلَام.** It is an utterance made of two words joined by الإِسْنَاد (attributing one word to the other), so that the listener gets a complete meaning and the speaker can stop there (السُّكُوت). Examples: زَيْدٌ قَائِمٌ and قَامَ زَيْدٌ. It is also called جُمْلَة. The attribution goes like this: in زَيْدٌ قَائِمٌ the word قَائِم is attributed to زَيْد, and in قَامَ زَيْدٌ the word قَامَ is attributed to زَيْد, and in both the listener gains something useful.^[Naw p.30.] A sentence has at least two words. It can therefore be made only from:
 
 - **two nouns**: a جُمْلَة اسْمِيَّة, such as زَيْدٌ قَائِمٌ;
 - **a verb and a noun**: a جُمْلَة فِعْلِيَّة, such as قَامَ زَيْدٌ.
@@ -48,10 +48,10 @@ The reason given is that the musnad and the musnad ilayhi are found together onl
 - **Not every sentence shows both musnad and musnad ilayhi openly**: يَا زَيْدُ hides the verb inside the vocative particle.
 
 ## From the ḥāshiyah
-- **The objection to "سِرْتُ مِنَ البَصْرَةِ".** The sentence implies that a particle shows meaning only after naming the thing it relates to. It is objected that the nouns of annexation also need their complements. Answer: the particle's maker made it a condition to name what it relates to when it was placed; the nouns do not carry that condition at placement. ^[Ḥ p.11.]
-- **"عَنْهُ وَلَا بِهِ" because both marks belong to the noun and the verb.** A thing being predicated about and with are marks of the noun and the verb, so lacking both marks the particle. ^[Ḥ p.11.]
+- **The objection to "سِرْتُ مِنَ البَصْرَةِ".** The sentence implies that a particle shows meaning only after naming the thing it relates to. It is objected that the nouns of annexation also need their complements. Answer: whoever coined the particle made naming what it relates to a condition when it was placed; the nouns do not carry that condition at placement. ^[Ḥ p.11.]
+- **"عَنْهُ وَلَا بِهِ" and why both marks are denied.** Being spoken about and being used to say something are marks of the noun and the verb, so lacking both marks the particle. ^[Ḥ p.11.]
 - **"أَيْ طَرَفًا".** The name حَرْف is explained as edge: in language, "جَلَسْتُ حَرْفَ الوَادِي" means at its edge. The particle only occurs at the edge of speech. ^[Ḥ p.12.]
-- **"إِذْ لَيْسَ مَقْصُودًا بِالذَّاتِ".** It is the answer to a question: is not the particle in the middle of speech, as فِي in زَيْدٌ فِي الدَّارِ? The author says "edge" means not being an aim in itself, like the predicate and the subject. ^[Ḥ p.12.]
+- **"إِذْ لَيْسَ مَقْصُودًا بِالذَّاتِ".** It is the answer to a question: is not the particle in the middle of speech, as فِي in زَيْدٌ فِي الدَّارِ? The author says "edge" means not being the main point of the sentence, like the predicate and the subject. ^[Ḥ p.12.]
 
 ## Khulāṣah
 وَحَرْفٌ: وَهُوَ مَا لَا يَدُلُّ عَلَى مَعْنًى فِي نَفْسِهِ إِلَّا إِذَا رُكِّبَ مَعَ غَيْرِهِ، وَمِنْ فَوَائِدِهِ الرَّبْطُ بَيْنَ الكَلِمَاتِ. الكَلَامُ: هُوَ اللَّفْظُ المُفِيدُ فَائِدَةً يَصِحُّ السُّكُوتُ عَلَيْهَا، وَلَا يَحْصُلُ إِلَّا مِنِ اسْمَيْنِ، أَوِ اسْمٍ وَفِعْلٍ. ^[Bu p.11.]

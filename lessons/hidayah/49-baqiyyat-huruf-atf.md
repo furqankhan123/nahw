@@ -9,7 +9,7 @@
 | أَمْ المُنْقَطِعَة | am al-munqaṭiʿah | the disjunctive أَمْ: the one with the sense of بَلْ together with the hamzah |
 | التَّعْيِين | at-taʿyīn | specifying: naming which of the two is meant |
 | الإِضْرَاب | al-iḍrāb | turning away from the first and affirming the second: the use of بَلْ |
-| الاسْتِدْرَاك | al-istidrāk | the correcting: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ |
+| الاسْتِدْرَاك | al-istidrāk | correction: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ |
 | الاسْتِئْنَاف | al-istiʾnāf | starting afresh with another question, after turning away from the first |
 | مُعَيَّنًا | muʿayyanan | specified: the ruling is for one particular noun of the two |
 | الاسْتِفْهَام | al-istifhām | the question |
@@ -26,16 +26,16 @@
 
 **The disjunctive أَمْ.** The matn gives a picture. You see a shape far off and say with certainty, «they are camels». Then doubt arises that it may be a sheep, and you say «أَمْ هِيَ شَاةٌ». You meant to turn away from the first statement and start afresh with another question, so the sense is «بَلْ أَهِيَ شَاةٌ» (no, is it a sheep?). Nawādir stresses that this أَمْ turns away from the earlier statement, giving up the first opinion that it is a camel, and puts a fresh question.^[Naw p.334.] This أَمْ is used only in a statement or in a question. For the question, the matn's example is عِنْدَكَ زَيْدٌ أَمْ عَمْرٌو عِنْدَكَ: you first ask about زَيْدٌ being there, then turn away from that question and ask about عَمْرٌو.
 
-**لَا، بَلْ، لَكِنْ.** All three establish the ruling for one of two things, specified. لَا denies for the second what was due to the first: جَاءَنِي زَيْدٌ لَا عَمْرٌو. بَلْ turns away from the first and affirms the second: جَاءَنِي زَيْدٌ بَلْ عَمْرٌو means «بَلْ جَاءَنِي عَمْرٌو», and with a negative, مَا جَاءَنِي بَكْرٌ بَلْ خَالِدٌ means «بَلْ مَا جَاءَنِي خَالِدٌ». لَكِنْ is for correcting, and a negation must go with it, either before it (مَا جَاءَنِي زَيْدٌ لَكِنْ عَمْرٌو جَاءَ) or after it (قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ).
+**لَا، بَلْ، لَكِنْ.** All three establish the ruling for one of two things, specified. لَا denies of the second what was established for the first: جَاءَنِي زَيْدٌ لَا عَمْرٌو. بَلْ turns away from the first and affirms the second: جَاءَنِي زَيْدٌ بَلْ عَمْرٌو means «بَلْ جَاءَنِي عَمْرٌو», and with a negative, مَا جَاءَنِي بَكْرٌ بَلْ خَالِدٌ means «بَلْ مَا جَاءَنِي خَالِدٌ». لَكِنْ is for correction, and a negation must go with it, either before it (مَا جَاءَنِي زَيْدٌ لَكِنْ عَمْرٌو جَاءَ) or after it (قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ).
 
 ## Worked examples
 - أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو: the hamzah is the particle of asking; زَيْدٌ is a مُبْتَدَأ and عِنْدَكَ is its خَبَر; أَمْ joins عَمْرٌو to زَيْدٌ, so عَمْرٌو is in rafʿ. The answer names one of the two. ^[Bu p.187; iʿrāb not given in the book.]
-- جَاءَنِي زَيْدٌ لَا عَمْرٌو: زَيْدٌ is the fāʿil (agent); لَا joins عَمْرٌو and denies the coming for it, and عَمْرٌو takes the rafʿ of زَيْدٌ. ^[Bu p.188; iʿrāb not given in the book.]
-- قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ: لَكِنْ is for correcting; the negation comes after it, in لَمْ يَقُمْ; خَالِدٌ is a مُبْتَدَأ and the sentence لَمْ يَقُمْ is its خَبَر. ^[Bu p.188; iʿrāb not given in the book.]
+- جَاءَنِي زَيْدٌ لَا عَمْرٌو: زَيْدٌ is the fāʿil (agent); لَا joins عَمْرٌو and denies the coming of him, and عَمْرٌو takes the rafʿ of زَيْدٌ. ^[Bu p.188; iʿrāb not given in the book.]
+- قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ: لَكِنْ is for correction; the negation comes after it, in لَمْ يَقُمْ; خَالِدٌ is a مُبْتَدَأ and the sentence لَمْ يَقُمْ is its خَبَر. ^[Bu p.188; iʿrāb not given in the book.]
 - ﴿أَأَنْتُمْ أَشَدُّ خَلْقًا أَمِ السَّمَاءُ بَنَاهَا﴾: the first hamzah is the question; أَنْتُمْ is a مُبْتَدَأ, أَشَدُّ its خَبَر and خَلْقًا a تَمْيِيز in naṣb; أَمْ joins the second sentence, whose first word السَّمَاءُ is a noun like أَنْتُمْ; بَنَاهَا is its خَبَر. ^[Bu p.190, exercise 3 (أ); iʿrāb not given in the book.]
 - ﴿أَأَنْتُمْ تَخْلُقُونَهُ أَمْ نَحْنُ الخَالِقُونَ﴾: the same pattern, with a noun after the hamzah (أَنْتُمْ) and a noun after أَمْ (نَحْنُ). ^[Bu p.190, exercise 3 (هـ); iʿrāb not given in the book.]
 - ﴿أَمْ يَقُولُونَ بِهِ جِنَّةٌ بَلْ جَاءَهُمْ بِالحَقِّ﴾: the opening أَمْ has no hamzah before it, so it has the sense of «بَلْ and the hamzah»; then بَلْ turns away to the second statement. ^[Bu p.190, exercise 3 (ب); iʿrāb not given in the book.]
-- المُجْتَهِدُونَ فَائِزُونَ لَا الكَسَالَى: لَا denies for الكَسَالَى what was said of المُجْتَهِدُونَ. ^[Bu p.190, exercise 3 (ج); iʿrāb not given in the book.]
+- المُجْتَهِدُونَ فَائِزُونَ لَا الكَسَالَى: لَا denies of الكَسَالَى what was said of المُجْتَهِدُونَ. ^[Bu p.190, exercise 3 (ج); iʿrāb not given in the book.]
 - قَرَأَ سَعِيدٌ لَكِنْ خَالِدٌ لَمْ يَقْرَأْ: لَكِنْ with the negation after it, as in قَامَ بَكْرٌ لَكِنْ خَالِدٌ لَمْ يَقُمْ. ^[Bu p.190, exercise 3 (د); iʿrāb not given in the book.]
 - سَافَرَ سَلْمَانُ لَا حُذَيْفَةُ: لَا. ^[Bu p.189, exercise 1 (ج); iʿrāb not given in the book.]
 - ﴿وَمَا ظَلَمُونَا وَلَكِنْ كَانُوا أَنْفُسَهُمْ يَظْلِمُونَ﴾: لَكِنْ with the negation before it. ^[Bu p.189, exercise 1 (د); iʿrāb not given in the book.]

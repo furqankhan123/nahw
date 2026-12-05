@@ -36,13 +36,13 @@
 
 **The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in form (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given in lesson 8.
 
-**The dual.** The dual is a noun with an alif or a yāʾ (with fatḥah before it) and a kasrah nūn added to its end, showing that it has with it another like it, equal in unity and in kind: رَجُلَانِ, رَجُلَيْنِ. This is for the sound noun.
+**The dual.** The dual is a noun with an alif or a yāʾ (with fatḥah before it) and a kasrah nūn added to its end, showing that it has with it another like it, alike in oneness and in kind: رَجُلَانِ, رَجُلَيْنِ. This is for the sound noun.
 
 **Dual of the maqṣūr.** If the alif comes from a wāw and the noun has three radicals, it returns to its origin: عَصًا becomes عَصَوَانِ. If the alif comes from a yāʾ, or from a wāw in a noun of more than three, or comes from nothing, it turns to yāʾ: رَحًى becomes رَحَيَانِ, مُلْهًى becomes مُلْهَيَانِ, حُبَارَى becomes حُبَارَيَانِ, حُبْلَى becomes حُبْلَيَانِ.
 
 **Dual of the mamdūd.** The hamzah stays if it is original (قُرَّاءَانِ), turns to wāw if it is the feminine sign (حَمْرَاوَانِ), and allows both if it is a substitute for a wāw or a yāʾ (كِسَاوَانِ and كِسَاءَانِ).
 
-**Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The reason is that the nūn of the dual is like tanwīn; tanwīn counts among the marks of separation, while annexation requires connection, so the nūn goes (غُلَامَا زَيْدٍ was originally غُلَامَانِ).^[Naw p.234.] The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Naw adds that this goes against the regular way, which would keep the tāʾ as in شَجَرَةٌ, شَجَرَتَانِ. But each of the two is bound to the other and cannot be separated, so the dual is treated like a single word, and keeping the tāʾ would leave it in the middle of a word, whereas the tāʾ of the feminine stands only at the end.^[Naw p.234-235.] Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in form and meaning. The link is in form because of the annexation itself, and in meaning because the first noun is a part of the second: the hearts and the hands belong to the two people addressed.^[Naw p.235.]
+**Annexation.** The dual nūn must be dropped in annexation: غُلَامَا زَيْدٍ. The reason is that the nūn of the dual is like tanwīn; tanwīn counts among the marks of separation, while annexation requires connection, so the nūn goes (غُلَامَا زَيْدٍ was originally غُلَامَانِ).^[Naw p.234.] The tāʾ is dropped in the dual only of الخُصْيَة and الأَلْيَة (خُصْيَانِ، أَلْيَانِ), because they always go together and are as if one thing. Naw adds that this goes against the regular rule, which would keep the tāʾ as in شَجَرَةٌ, شَجَرَتَانِ. But each of the two is bound to the other and cannot be separated, so the dual is treated like a single word, and keeping the tāʾ would leave it in the middle of a word, whereas the tāʾ of the feminine stands only at the end.^[Naw p.234-235.] Lastly, when one dual is annexed to another, the first is put in the plural, as in ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, to avoid two duals together where the link between them is strong in form and meaning. The link is in form because of the annexation itself, and in meaning because the first noun is a part of the second: the hearts and the hands belong to the two people addressed.^[Naw p.235.]
 
 ## Worked examples
 - «طَلْحَة» (tāʾ), «حُبْلَى» (short alif), «حَمْرَاء» (long alif): the three signs. ^[Bu p.119.]
@@ -59,7 +59,7 @@
 ## Common confusions
 - **Not every feminine has a visible sign.** أَرْض and دَار have an understood tāʾ; the diminutive shows it.
 - **The hamzah of the mamdūd has three fates.** Original: stays; feminine: becomes wāw; substitute: either.
-- **The wāw-alif of three radicals only returns.** عَصًا becomes عَصَوَانِ, but a maqṣūr of more than three letters, like مُصْطَفَى, takes yāʾ.
+- **An alif from wāw goes back to wāw only in three-radical nouns.** عَصًا becomes عَصَوَانِ, but a maqṣūr of more than three letters, like مُصْطَفَى, takes yāʾ.
 - **The dual nūn and the plural nūn.** In annexation the dual nūn is dropped, so say غُلَامَا زَيْدٍ, not غُلَامَانِ زَيْدٍ.
 - **Two duals annexed.** The first becomes plural (أَيْدِيَهُمَا), not dual.
 

@@ -41,7 +41,7 @@ The previous lesson divided words by two questions. This lesson defines the two 
 7. التَّصْغِير (the diminutive): رُجَيْلٌ.
 8. النِّدَاء (the vocative): يَا زَيْدُ.
 
-To be spoken about means to be the one the statement is made on, whether as a فَاعِل, a مَفْعُول مَا لَمْ يُسَمَّ فَاعِلُهُ or a مُبْتَدَأ. The name اسْم comes from سُمُوّ (loftiness): the noun is above its two partners, the verb and the particle. It does not come from وَسْم, a mark on the meaning.
+To be spoken about means to be what the statement is about, whether as a فَاعِل, a مَفْعُول مَا لَمْ يُسَمَّ فَاعِلُهُ or a مُبْتَدَأ. The name اسْم comes from سُمُوّ (loftiness): the noun is above its two partners, the verb and the particle. It does not come from وَسْم, a mark on the meaning.
 
 **The two schools on the name.** The Basrans derive اسْم from سُمُوّ (loftiness): the noun rises above the verb and particle because it can be both the thing spoken about and the thing said. On their account the wāw was dropped, the sīn was made vowelless, and a connecting hamzah was added at the front. The Kufans derive it from وَسْم (a mark): the noun is a sign on its meaning, and on their account a wāw with a kasrah was replaced by a hamzah. The author prefers the Basran view and mentions it first.^[Naw p.23.] Every mark listed above belongs to the noun alone, and every mark listed for the verb belongs to the verb alone.^[Naw p.23, p.25.]
 
@@ -68,9 +68,9 @@ To be used to say something means to be the statement itself, like a predicate. 
 - **Time is part of the verb's meaning**, not just a sign: رَجُل and ضَرَبَ both have independent meaning, but only ضَرَبَ is tied to a time.
 
 ## From the ḥāshiyah
-- **"غَيْرِ مُقْتَرِنٍ" and verb-like nouns.** The non-attachment of time is by the first placing (الوَضْع الأَوَّل); so verb-like nouns (أَسْمَاءُ الأَفْعَالِ) enter the noun definition. And كَادَ وَعَسَى وَنِعْمَ وَبِئْسَ, though their time is lost by the second placing, are verbs by the first. ^[Ḥ p.9.]
-- **Why الـ cannot enter a verb.** لَام التَّعْرِيف gives definiteness, and its object must be indefinite and able to benefit the listener; the jarr and tanwīn belong to the noun because jarr is the effect of a particle of jarr, and tanwīn cuts off what follows it, so the verb cannot take them. ^[Ḥ p.9.]
-- **Why dual, plural, diminutive are marks of the noun.** They belong to meanings, and the verb denotes a bare quiddity free of fewness or abundance; so the verb is not dualled or pluralised, just as the verbal noun is neither. ^[Ḥ p.9.]
+- **"غَيْرِ مُقْتَرِنٍ" and verb-like nouns.** A noun's lack of a time is judged at the first placing (الوَضْع الأَوَّل); so verb-like nouns (أَسْمَاءُ الأَفْعَالِ) fall under the noun definition. And كَادَ وَعَسَى وَنِعْمَ وَبِئْسَ, though they lose their time at the second placing, are verbs at the first. ^[Ḥ p.9.]
+- **Why الـ cannot be added to a verb.** لَام التَّعْرِيف gives definiteness, and its object must be indefinite and able to benefit the listener; the jarr and tanwīn belong to the noun because jarr is the effect of a particle of jarr, and tanwīn cuts off what follows it, so the verb cannot take them. ^[Ḥ p.9.]
+- **Why dual, plural, diminutive are marks of the noun.** They belong to meanings, and the verb denotes a bare quiddity free of any sense of small or large number; so the verb is not dualled or pluralised, just as the verbal noun is neither. ^[Ḥ p.9.]
 - **Why قَدْ and the jazm mark the verb.** قَدْ is used for the verb's occurrence with nearness, expectation, or lessening; the jazm is the negation or command effect that can only come with a verb (e.g. لَمْ، لَمَّا، لَامُ الأَمْرِ، لَا النَّاهِيَة، the conditional particles). ^[Ḥ p.10.]
 
 ## Khulāṣah
@@ -80,7 +80,7 @@ To be used to say something means to be the statement itself, like a predicate. 
 :::question
 Which marks show that يَنْصُرُ in «لَمْ يَنْصُرْ» is a verb?
 
-The jazm (لَمْ) enters it; it is the present form (تصريف to المضارع); it can be predicated with, not about.
+The jazm (لَمْ) precedes it; it is conjugated in the present (المضارع); it can be used to say something, but not be spoken about.
 :::
 
 :::question

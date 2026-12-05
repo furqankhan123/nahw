@@ -33,7 +33,7 @@
 
 **The onomatopoeic word.** This is any word with which a sound is imitated, such as غَاقَ for the crow, or with which animals are called or driven, such as نَخّ to make a camel kneel.
 
-Onomatopoeic words are indeclinable because they do not enter a compound with other words; if one appears in a sentence, the sentence does not act on it, and it is only quoted as a sound.^[Naw p.204.]
+Onomatopoeic words are indeclinable because they do not form part of a compound with other words; if one appears in a sentence, the sentence does not act on it, and it is only quoted as a sound.^[Naw p.204.]
 
 **The compound.** A compound is a noun made of two words with no relation between them, neither that of annexation nor that of predication.^[Naw p.204.] Two cases follow.
 1. If the second word includes the meaning of a particle, both words are fixed on the fatḥah: أَحَدَ عَشَرَ up to تِسْعَةَ عَشَرَ. The first word is fixed because it stands in the middle of what is treated as one word, and the middle of a word is no place for iʿrāb, which belongs to the last letter; the second is fixed because a word that includes a particle is indeclinable.^[Naw p.204.] The exception is اثْنَا عَشَرَ, which is declinable like the dual.
@@ -50,7 +50,7 @@ Onomatopoeic words are indeclinable because they do not enter a compound with ot
 - آمِينَ رَبَّ العَالَمِينَ: آمِينَ is a verb-like noun with the sense «answer». ^[Bu p.101, exercise 2(أ); iʿrāb not given in the book.]
 
 ## Common confusions
-- **Three of the فَعَالِ words are not verb-like nouns.** قَطَامِ، غَلَابِ، حَضَارِ are joined to them only for the likeness.
+- **Three of the فَعَالِ words are not verb-like nouns.** قَطَامِ، غَلَابِ، حَضَارِ are grouped with them only because they look alike.
 - **A verb-like noun is not a verb.** It has the meaning of a command or a past verb but is a noun and is indeclinable.
 - **The onomatopoeic word is not a verb-like noun.** It imitates a sound; it does not stand for a verb.
 - **اثْنَا عَشَرَ is the exception.** The compound numerals 11 to 19 are fixed on fatḥ except this one, which is declinable.
@@ -58,7 +58,7 @@ Onomatopoeic words are indeclinable because they do not enter a compound with ot
 
 ## From the ḥāshiyah
 - **The three names are not verb-like nouns.** The note quotes the Ṣiḥāḥ on غَلَابِ as a woman's name, and says the three are included here because they have the pattern فَعَالِ of the command, and so are indeclinable like it. ^[Ḥ p.82, note 3.]
-- **The onomatopoeic word is not limited to animals.** It is any word imitating a sound; the note divides the sound of the crow from the call used to make a camel kneel, and says one may say قَالَ زَيْدٌ نَخّ and قَالَ زَيْدٌ غَاقَ. ^[Ḥ p.83, note 1; the digest marks it as partly compressed.]
+- **The onomatopoeic word is not limited to animals.** It is any word imitating a sound; the note distinguishes the sound of the crow from the call used to make a camel kneel, and says one may say قَالَ زَيْدٌ نَخّ and قَالَ زَيْدٌ غَاقَ. ^[Ḥ p.83, note 1; the digest marks it as partly compressed.]
 - **«Two words».** They need not both be nouns; the second may be a verb, as in تَأَبَّطَ شَرًّا, and the relation excluded is annexation and predication. ^[Ḥ p.83, note 5.]
 - **The three dialects.** The note lists them: both parts declined, the first annexed to the second with the second taking tanwīn, and the one in the matn; the best is the matn's. ^[Ḥ p.83, note 8; the digest marks the middle dialect as compressed.]
 

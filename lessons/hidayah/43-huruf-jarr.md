@@ -1,6 +1,6 @@
 # 43. حُرُوف الجَرّ: the prepositions (مِنْ، إِلَى، حَتَّى، فِي)
 
-**Objective:** Learn what the prepositions are set to do, then the uses of مِنْ (four, each with a sign), of إِلَى and حَتَّى (the end point), and of فِي (containment), with the book's examples.
+**Objective:** Learn what the prepositions are used for, then the uses of مِنْ (four, each with a sign), of إِلَى and حَتَّى (the end point), and of فِي (containment), with the book's examples.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -14,7 +14,7 @@
 | انْتِهَاء الغَايَة | intihāʾ al-ghāyah | the end point: the use of إِلَى, and of حَتَّى when it is like إِلَى |
 | التَّبْيِين | at-tabyīn | the explaining use: the use of مِنْ whose sign is that الَّذِي can replace it |
 | التَّبْعِيض | at-tabʿīḍ | the partitive use: the use of مِنْ whose sign is that the word بَعْض can replace it |
-| زَائِدَة | zāʾidah | redundant: a particle whose dropping does not spoil the meaning |
+| زَائِدَة | zāʾidah | redundant: a particle that can be dropped without changing the meaning |
 | الظَّرْفِيَّة | aẓ-ẓarfiyyah | containment: the use of فِي, for a thing being in what holds it |
 | الكَلَام المُوجَب | al-kalām al-mūjab | the positive sentence: a sentence with no negation, prohibition or question at its start |
 
@@ -32,7 +32,7 @@
 وَ«فِي» وَهِيَ لِلظَّرْفِيَّةِ، نَحْوُ: «زَيْدٌ فِي الدَّارِ» وَ«المَاءُ فِي الكُوزِ». وَبِمَعْنَى «عَلَى» قَلِيلًا، نَحْوُ قَوْلِهِ تَعَالَى: ﴿وَلَأُصَلِّبَنَّكُمْ فِي جُذُوعِ النَّخْلِ﴾ (طه: ٧١).
 
 ## Explanation
-**What a preposition does.** A preposition is a particle set down to carry a verb, a word that resembles a verb, or the meaning of a verb across to the noun that follows it. In مَرَرْتُ بِزَيْدٍ the verb reaches زَيْدٍ by means of بِ. In أَنَا مَارٌّ بِزَيْدٍ the same is done by a verb-like word, the active participle. In هَذَا فِي الدَّارِ أَبُوكَ there is no verb at all, only the meaning of one: the matn glosses it as «he who is pointed to is in it». The noun after the preposition is put in jarr, which is why the pair is called جَارّ وَمَجْرُور. The khulāṣah says the same thing more briefly: particles set down to bring the verb, and what resembles it, to the noun.
+**What a preposition does.** A preposition is a particle used to carry a verb, a word that resembles a verb, or the meaning of a verb across to the noun that follows it. In مَرَرْتُ بِزَيْدٍ the verb reaches زَيْدٍ by means of بِ. In أَنَا مَارٌّ بِزَيْدٍ the same is done by a verb-like word, the active participle. In هَذَا فِي الدَّارِ أَبُوكَ there is no verb at all, only the meaning of one: the matn glosses it as «he who is pointed to is in it». The noun after the preposition is put in jarr, which is why the pair is called جَارّ وَمَجْرُور. The khulāṣah says the same thing more briefly: particles used to bring the verb, and what resembles it, to the noun.
 
 **Where this lesson stands.** Here the book begins its third part, the particles. It recalls that the particle is a word that has a meaning only together with another word, and then lists the kinds of particle, the prepositions being the first. The matn counts nineteen prepositions, but this lesson takes only the first four: مِنْ، إِلَى، حَتَّى، فِي.
 
@@ -40,7 +40,7 @@
 
 **إِلَى.** It is for the end point, as already seen under مِنْ. Rarely it has the sense of «with», as in the verse about washing the hands «up to the elbows».
 
-**حَتَّى.** It is like إِلَى in giving the end point (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), but it very often has the sense of «with» (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ). It is used only with an overt noun, never with a pronoun, so one does not say حَتَّاهُ, though al-Mubarrad differs. The verse with حَتَّاكَ is called odd. Nawādir sets out the difference between the two: إِلَى is used with both an overt noun and a pronoun (إِلَى زَيْدٍ، إِلَيْهِ), but حَتَّى only with an overt noun. Al-Mubarrad cites the verse as proof; the author and most grammarians call it odd and not a pattern to copy. The verse means «by God no one will remain, not even you, son of Abū Ziyād».^[Naw p.309.]
+**حَتَّى.** It is like إِلَى in giving the end point (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), but it very often has the sense of «with» (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ). It is used only with an overt noun, never with a pronoun, so one does not say حَتَّاهُ, though al-Mubarrad differs. The verse with حَتَّاكَ is called irregular. Nawādir sets out the difference between the two: إِلَى is used with both an overt noun and a pronoun (إِلَى زَيْدٍ، إِلَيْهِ), but حَتَّى only with an overt noun. Al-Mubarrad cites the verse as proof; the author and most grammarians call it irregular and not a pattern to copy. The verse means «by God no one will remain, not even you, son of Abū Ziyād».^[Naw p.309.]
 
 **فِي.** It is for containment (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ) and, rarely, has the sense of «on», as in the verse about crucifying «in the trunks of the palm trees».
 
@@ -54,15 +54,15 @@
 
 ## Common confusions
 - **حَتَّى and إِلَى are not the same in every respect.** Both give the end point, but حَتَّى takes «with» often and إِلَى rarely, and حَتَّى never takes a pronoun.
-- **Redundant does not mean useless in form.** The redundant مِنْ still puts the noun after it in jarr, but it adds nothing to the meaning; and it is not made redundant in a positive sentence (the Basran view the matn follows).
+- **Redundant does not mean it has no effect on the form.** The redundant مِنْ still puts the noun after it in jarr, but it adds nothing to the meaning; and it is not made redundant in a positive sentence (the Basran view the matn follows).
 - **The four uses of مِنْ are told apart by the sign, not by the sound.** Each sign is a substitution test.
 - **The preposition does not need a verb.** The matn's third example has no verb: the meaning of a verb is enough.
 
 ## From the ḥāshiyah
-- **Why the prepositions come first.** Logically the verb-like particles would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because they are original in governing (the others are derived) or because they are so frequent in speech. ^[Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read.]
+- **Why the prepositions come first.** Logically the verb-like particles would come first, since the nouns in rafʿ and naṣb come before the noun in jarr. The author put the prepositions first either because governing is their basic function (the others are derived) or because they are so frequent in speech. ^[Ḥ p.126, note 2; the digest marks the count and a list inside the note as partly read.]
 - **The redundant مِنْ and the positive sentence.** The Basran rule the book follows is that مِنْ is redundant only in a non-positive sentence, one with no negation and no question. The Kufans allow it in the positive and cite «يَغْفِرْ لَكُمْ مِنْ ذُنُوبِكُمْ» (الأحقاف: ٣١) and «إِنَّ اللهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا» (الزمر: ٥٣). The answer recorded is that the first verse is addressed to the people of Nūḥ, so «all» their sins cannot be meant for Muḥammad's nation, and مِنْ there is partitive. ^[Ḥ p.127, note 3.]
 - **The time example.** For the pair of starting and end point the note gives a time example, «صُمْتُ مِنْ يَوْمِ الجُمُعَةِ إِلَى يَوْمِ الخَمِيسِ». ^[Ḥ p.127, note 1.]
-- **Two kinds of containment.** The note divides it into real, where the thing before فِي is a container (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ), and by consideration (نَظَرْتُ فِي الكِتَابِ، النَّجَاةُ فِي الصِّدْقِ). ^[Ḥ p.128, note 1; the digest marks the closing wording as partly unread.]
+- **Two kinds of containment.** The note divides it into real, where the thing before فِي is a container (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ), and notional (نَظَرْتُ فِي الكِتَابِ، النَّجَاةُ فِي الصِّدْقِ). ^[Ḥ p.128, note 1; the digest marks the closing wording as partly unread.]
 
 ## Khulāṣah
 الحَرْفُ: كَلِمَةٌ لَا تَدُلُّ عَلَى مَعْنًى إِلَّا مَعَ غَيْرِهَا. حُرُوفُ الجَرِّ: حُرُوفٌ وُضِعَتْ لِإِيصَالِ الفِعْلِ وَشِبْهِهِ إِلَى الاسْمِ. وَتُسْتَعْمَلُ مِنْ: ١- لِابْتِدَاءِ الغَايَةِ ٢- لِلتَّبْيِينِ ٣- لِلتَّبْعِيضِ ٤- زَائِدَةً. وَتُسْتَعْمَلُ إِلَى لِانْتِهَاءِ الغَايَةِ، وَبِمَعْنَى مَعَ قَلِيلًا، وَتُسْتَعْمَلُ حَتَّى بِمَعْنَى إِلَى وَبِمَعْنَى مَعَ كَثِيرًا، وَلَا تَدْخُلُ عَلَى الضَّمِيرِ. وَتُسْتَعْمَلُ فِي لِلظَّرْفِيَّةِ، وَبِمَعْنَى عَلَى قَلِيلًا. ^[Bu p.165-166. The heading is faint in print, but its first line «الحرف: كلمة لا تدلّ على معنى إلّا مع غيرها» is clear at the foot of printed p.165 and the rest runs on p.166.]
@@ -75,7 +75,7 @@ The starting point (the end point fits against it), explaining (الَّذِي c
 :::
 
 :::question
-Does حَتَّى enter a pronoun? What are its two senses? ^[Bu p.166, questions 5 and 6]
+Can حَتَّى be used with a pronoun? What are its two senses? ^[Bu p.166, questions 5 and 6]
 
 No: it is used only with an overt noun, so one does not say حَتَّاهُ. Its senses are the end point, like إِلَى (نِمْتُ البَارِحَةَ حَتَّى الصَّبَاحِ), and «with», which is common (قَدِمَ الحَاجُّ حَتَّى المُشَاةِ).
 :::

@@ -1,6 +1,6 @@
 # 11. بَقِيَّة المَرْفُوعَات: the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا, the khabar of لَا
 
-**Objective:** Learn the four remaining marfūʿ nouns: what enters the mubtadaʾ and khabar and flips one of them to naṣb, and which of the two stays in rafʿ.
+**Objective:** Learn the four remaining marfūʿ nouns: what comes before the mubtadaʾ and khabar and puts one of them in naṣb, and which of the two stays in rafʿ.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -16,7 +16,7 @@
 | الظَّرْف | aẓ-ẓarf | the adverbial: a word of place or time (خَلْفَكَ, فِي الدَّارِ) |
 | المُسْنَد إِلَيْهِ | al-musnad ilayh | the subject (what it is attributed to) |
 | المُسْنَد | al-musnad | the predicate (what is attributed) |
-| المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
+| المَعْرِفَة | al-maʿrifah | the definite: a noun that refers to one particular thing; the proper name is one kind |
 | النَّكِرَة | an-nakirah | the indefinite |
 | الرَّفْع | ar-rafʿ | the nominative case (ḍammah ending) |
 | النَّصْب | an-naṣb | the accusative case (fatḥah ending) |
@@ -33,11 +33,11 @@
 ## Explanation
 **What these four have in common.** The مُبْتَدَأ and خَبَر of lesson 10 are free of any verbal governing word. In this lesson a word comes before them, and one of the two nouns changes its case. With the particles of the first kind the subject goes to naṣb and the predicate stays in rafʿ; with the verbs of the second kind the subject stays in rafʿ and the predicate goes to naṣb.
 
-**The khabar of إِنَّ and its sisters.** إِنَّ and its sisters, أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ, come before a مُبْتَدَأ and a خَبَر. They put the مُبْتَدَأ in naṣb, and it is now called اسْم إِنَّ, and they raise the خَبَر, now called خَبَر إِنَّ: إِنَّ زَيْدًا قَائِمٌ. They are called the letters that resemble the verb because they do so in form (إِنَّ، أَنَّ، لَيْتَ have three letters and كَأَنَّ، لَكِنَّ، لَعَلَّ four, as verbs do) and in meaning (إِنَّ and أَنَّ are like «it is certain», كَأَنَّ like «it resembles», لَكِنَّ like «it corrects», لَيْتَ like «it wishes», لَعَلَّ like «it hopes»).^[Naw p.97-98.] This خَبَر is treated like the خَبَر of a مُبْتَدَأ: it may be a single word or a clause, definite or indefinite. It may not be put before the اسْم, unless it is an adverbial, because adverbials are given room: إِنَّ فِي الدَّارِ زَيْدًا. These letters are weak in governing and govern only when the order is right, so إِنَّ قَائِمٌ زَيْدًا is wrong; an adverbial is allowed room. If the اسْم is indefinite, the adverbial must come first: إِنَّ مِنَ البَيَانِ لَسِحْرًا.^[Naw p.99.]
+**The khabar of إِنَّ and its sisters.** إِنَّ and its sisters, أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ, come before a مُبْتَدَأ and a خَبَر. They put the مُبْتَدَأ in naṣb, and it is now called اسْم إِنَّ, and they raise the خَبَر, now called خَبَر إِنَّ: إِنَّ زَيْدًا قَائِمٌ. They are called the letters that resemble the verb because they do so in form (إِنَّ، أَنَّ، لَيْتَ have three letters and كَأَنَّ، لَكِنَّ، لَعَلَّ four, as verbs do) and in meaning (إِنَّ and أَنَّ are like «it is certain», كَأَنَّ like «it resembles», لَكِنَّ like «it corrects», لَيْتَ like «it wishes», لَعَلَّ like «it hopes»).^[Naw p.97-98.] This خَبَر is treated like the خَبَر of a مُبْتَدَأ: it may be a single word or a clause, definite or indefinite. It may not be put before the اسْم, unless it is an adverbial, because adverbials are treated leniently: إِنَّ فِي الدَّارِ زَيْدًا. These letters are weak governing words and govern only when the order is normal, so إِنَّ قَائِمٌ زَيْدًا is wrong; only an adverbial gets this freedom. If the اسْم is indefinite, the adverbial must come first: إِنَّ مِنَ البَيَانِ لَسِحْرًا.^[Naw p.99.]
 
-**The ism of كَانَ and its sisters.** These incomplete verbs also come before a مُبْتَدَأ and a خَبَر, but the other way round: they raise the مُبْتَدَأ, now called اسْم كَانَ, and put the خَبَر in naṣb, now called خَبَر كَانَ: كَانَ زَيْدٌ قَائِمًا. The book lists sixteen of them, from صَارَ to لَيْسَ. Their خَبَر may be put before their اسْم (كَانَ قَائِمًا زَيْدٌ), and for the first nine, as the book says, even before the verb itself (قَائِمًا كَانَ زَيْدٌ). This is not allowed for those that begin with مَا, so one does not say قَائِمًا مَا زَالَ زَيْدٌ, and there is a dispute about لَيْسَ. Naw counts differently: it says the rule covers eleven verbs, all those that do not begin with مَا (كَانَ to غَدَا), and calls «nine» a copyist's error;^[Naw p.101, which also lists seventeen verbs counting كَانَ.] the dividing rule is the same either way. The reason for the ban is that this مَا must come first in its sentence. For لَيْسَ, Sībawayh treats it like these verbs, but most Basrans allow it, because it governs as a verb, not because it negates.^[Naw p.101.]
+**The ism of كَانَ and its sisters.** These incomplete verbs also come before a مُبْتَدَأ and a خَبَر, but the other way round: they raise the مُبْتَدَأ, now called اسْم كَانَ, and put the خَبَر in naṣb, now called خَبَر كَانَ: كَانَ زَيْدٌ قَائِمًا. The book lists sixteen of them, from صَارَ to لَيْسَ. Their خَبَر may be put before their اسْم (كَانَ قَائِمًا زَيْدٌ), and for the first nine, as the book says, even before the verb itself (قَائِمًا كَانَ زَيْدٌ). This is not allowed for those that begin with مَا, so one does not say قَائِمًا مَا زَالَ زَيْدٌ, and there is a dispute about لَيْسَ. Naw counts differently: it says the rule covers eleven verbs, all those that do not begin with مَا (كَانَ to غَدَا), and calls «nine» a copyist's error;^[Naw p.101, which also lists seventeen verbs counting كَانَ.] the dividing rule is the same either way. The reason for the ban is that this مَا must stand at the start of its sentence. For لَيْسَ, Sībawayh treats it like these verbs, but most Basrans allow it, because it governs as a verb, not because it negates.^[Naw p.101.]
 
-**The ism of مَا and لَا.** The اسْم of مَا and لَا, when they resemble لَيْسَ, is the subject after them: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ أَفْضَلَ مِنْكَ. مَا may come before a definite or an indefinite noun, while لَا is restricted to indefinite nouns. A third difference: the preposition بِ may enter the خَبَر of مَا but not that of لَا.^[Naw p.102-103.]
+**The ism of مَا and لَا.** The اسْم of مَا and لَا, when they resemble لَيْسَ, is the subject after them: مَا زَيْدٌ قَائِمًا، وَلَا رَجُلٌ أَفْضَلَ مِنْكَ. مَا may come before a definite or an indefinite noun, while لَا is restricted to indefinite nouns. A third difference: the preposition بِ may be added to the خَبَر of مَا but not that of لَا.^[Naw p.102-103.]
 
 **The khabar of لَا that denies the class.** This is the predicate after لَا that denies the whole class: لَا رَجُلَ قَائِمٌ. The book gives only this definition and example here. Naw adds that لَا رَجُلٌ أَفْضَلَ مِنْكَ does not deny the whole class; there لَا denies a quality of it.^[Naw p.103.]
 
@@ -60,7 +60,7 @@
 
 ## From the ḥāshiyah
 - **The sisters of إِنَّ and the rule for its khabar.** The sisters are five, and their خَبَر follows the same rules as the خَبَر of the مُبْتَدَأ: a single word or a clause, definite or indefinite, with a returning pronoun if it is a clause. ^[Ḥ p.44, notes 1-2.]
-- **Fronting is banned for إِنَّ except for the adverbial.** The note says the ban holds at all times; the adverbial is allowed because adverbials have latitude. ^[Ḥ p.44, notes 3-4.]
+- **Fronting is banned for إِنَّ except for the adverbial.** The note says the ban holds at all times; the adverbial is allowed because adverbials are treated leniently. ^[Ḥ p.44, notes 3-4.]
 - **Fronting for كَانَ and its sisters.** The خَبَر may be put before the اسْم for all of them, and before the verbs themselves for the first nine, but not for those beginning with مَا; the note records that لَيْسَ is disputed. ^[Ḥ p.45, notes 3-4.]
 - **Why لَا is restricted to the indefinite.** لَا is less like لَيْسَ, and it denies the whole class, so its effect is limited to indefinites; مَا is a plain negative like لَيْسَ and covers both. ^[Ḥ p.45, note 5.]
 

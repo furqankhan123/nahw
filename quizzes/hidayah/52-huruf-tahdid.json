@@ -7,7 +7,7 @@
    "q": "Where do the urging particles stand in the sentence?",
    "choices": [
     "At the end",
-    "At the head of the speech",
+    "At the start of the sentence",
     "After the verb",
     "Between two sentences"
    ],
@@ -17,7 +17,7 @@
   },
   {
    "type": "mcq",
-   "q": "What do the urging particles give when they enter a past verb?",
+   "q": "What do the urging particles give when they come before a past verb?",
    "choices": [
     "Urging",
     "Reproach and blame",
@@ -79,7 +79,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The urging particles may enter a noun directly.",
+   "q": "The urging particles may come directly before a noun.",
    "answer": false,
    "explanation": "The matn: «وَلَا تَدْخُلُ إِلَّا عَلَى الفِعْلِ»; if a noun follows, a verb is understood (هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا).",
    "ref": "HN p.120; Bu p.198; Bu p.199 (question 5); Ḥ p.144 (note 5)"
@@ -106,7 +106,7 @@
   },
   {
    "type": "mcq",
-   "q": "Review (lesson 51): which are the two particles of explaining?",
+   "q": "Review (lesson 51): which are the two explanatory particles?",
    "choices": [
     "أَيْ وَأَنْ",
     "مَا وَأَنْ",

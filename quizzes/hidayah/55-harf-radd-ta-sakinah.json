@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "What is كَلَّا set for, according to the matn?",
+   "q": "What is كَلَّا used for, according to the matn?",
    "choices": [
     "To rebuke the speaker and turn him back from what he said",
     "To ask a question",
@@ -78,7 +78,7 @@
   },
   {
    "type": "short",
-   "q": "What happens to the vowelless tā' when a vowelless letter meets it after it? Give the matn's example and reason.",
+   "q": "What happens to the vowelless tā' when a vowelless letter follows it? Give the matn's example and reason.",
    "model_answer": "It must take kasrah, because a vowelless letter that is given a vowel takes kasrah: «قَدْ قَامَتِ الصَّلَاةُ».",
    "explanation": "The matn: «وَإِذَا لَقِيَهَا سَاكِنٌ بَعْدَهَا، وَجَبَ تَحْرِيكُهَا بِالكَسْرِ؛ لِأَنَّ السَّاكِنَ إِذَا حُرِّكَ، حُرِّكَ بِالكَسْرِ».",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 6)"

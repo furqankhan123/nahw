@@ -40,14 +40,14 @@
      "category": 1
     }
    ],
-   "explanation": "إِنَّ and its sisters enter the nominal sentence and put the subject in naṣb; كَانَ and its sisters keep the subject in rafʿ and put the khabar in naṣb.",
+   "explanation": "إِنَّ and its sisters come before the nominal sentence and put the subject in naṣb; كَانَ and its sisters keep the subject in rafʿ and put the khabar in naṣb.",
    "ref": "Bu p.41; Bu p.43 (question 1)"
   },
   {
    "type": "truefalse",
    "q": "The khabar of إِنَّ may come before its ism only when it is an adverbial.",
    "answer": true,
-   "explanation": "إِنَّ فِي الدَّارِ زَيْدًا is allowed because adverbials have latitude; otherwise the fronting is barred.",
+   "explanation": "إِنَّ فِي الدَّارِ زَيْدًا is allowed because adverbials are treated leniently; otherwise the fronting is barred.",
    "ref": "Bu p.41; Bu p.43 (question 3); Ḥ p.44"
   },
   {
@@ -119,7 +119,7 @@
   {
    "type": "short",
    "q": "Why may the book's «first nine» verbs of كَانَ put their خَبَر before the verb, but not مَا زَالَ? (give the reason Naw gives)",
-   "model_answer": "The verbs beginning with مَا (مَا زَالَ، مَا بَرِحَ، مَا فَتِئَ، مَا انْفَكَّ، مَا دَامَ) cannot have the خَبَر placed before them, because this مَا, whether negating or meaning «as long as», must come first in its sentence; so قَائِمًا مَا زَالَ زَيْدٌ is not said, while قَائِمًا كَانَ زَيْدٌ is.",
+   "model_answer": "The verbs beginning with مَا (مَا زَالَ، مَا بَرِحَ، مَا فَتِئَ، مَا انْفَكَّ، مَا دَامَ) cannot have the خَبَر placed before them, because this مَا, whether negating or meaning «as long as», must stand at the start of its sentence; so قَائِمًا مَا زَالَ زَيْدٌ is not said, while قَائِمًا كَانَ زَيْدٌ is.",
    "explanation": "Naw counts eleven verbs that allow it (all those not beginning with مَا) and calls the book's «nine» a copyist's error; the rule is the same.",
    "ref": "Naw p.101 (matn: Naw p.100)"
   },
@@ -127,7 +127,7 @@
    "type": "truefalse",
    "q": "Review (lesson 10): the mubtadaʾ and khabar are in rafʿ because of an abstract governing factor, the ibtidāʾ.",
    "answer": true,
-   "explanation": "Before إِنَّ or كَانَ enter, the governing factor is the abstract ibtidāʾ.",
+   "explanation": "Before إِنَّ or كَانَ is added, the governing factor is the abstract ibtidāʾ.",
    "ref": "Bu p.37; Ḥ p.40"
   },
   {

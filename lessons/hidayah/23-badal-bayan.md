@@ -30,7 +30,7 @@
 أَنَا ابْنُ التَّارِكِ البَكْرِيِّ بِشْرٍ ... عَلَيْهِ الطَّيْرُ تَرْقُبُهُ وُقُوعًا^[Bu p.85-86. The verse (top of Bu p.86) agrees with the digest; the image shows it vowelled and that is followed.]
 
 ## Explanation
-**The substitute.** The fourth appositive is the البَدَل. The matn defines it as an appositive to which is ascribed what was ascribed to the word before it, and it alone, not the word it follows, is the one meant by the ascription. The khulāṣah calls it an appositive that makes the word it follows clear and to which is ascribed what was ascribed to it.^[Matn, Bu p.85; khulāṣah, Bu p.86.]
+**The substitute.** The fourth appositive is the البَدَل. The matn defines it as an appositive that takes what is said of the word before it, and it alone, not the word it follows, is the one meant. The khulāṣah calls it an appositive that makes the word it follows clear and takes what is said of it.^[Matn, Bu p.85; khulāṣah, Bu p.86.]
 
 **Four kinds.**
 1. *The whole for the whole.* Its meaning is the meaning of the first word: جَاءَنِي زَيْدٌ أَخُوكَ.
@@ -51,9 +51,9 @@
 - ضَرَبْتُ زَيْدًا رَأْسَهُ: رَأْسَهُ is a substitute of a part for the whole, in naṣb, with the pronoun هُ in jarr by annexation.^[Bu p.85.]
 - أَعْجَبَنِي عَمْرٌو عِلْمُهُ: عِلْمُهُ is a substitute of inclusion, in rafʿ.^[Bu p.85.]
 - رَأَيْتُ رَجُلًا حِمَارًا: حِمَارًا is a substitute of error, in naṣb.^[Bu p.85.]
-- قَامَ أَبُو حَفْصٍ عُمَرُ: عُمَرُ is an explicative apposition on أَبُو حَفْصٍ, in rafʿ.^[Bu p.85.]
+- قَامَ أَبُو حَفْصٍ عُمَرُ: عُمَرُ is an explicative apposition of أَبُو حَفْصٍ, in rafʿ.^[Bu p.85.]
 - جَاءَنِي رَجُلٌ أَخُوكَ: رَجُلٌ is the agent in rafʿ and indefinite; أَخُوكَ is a substitute in rafʿ and definite, so no description is needed.^[Naw p.179.]
-- أَكَلْتُ الرَّغِيفَ ثُلُثَهُ: ثُلُثَهُ is a substitute of a part for the whole, in naṣb, with the pronoun هُ.^[Naw p.183, exercise 4; the book gives no iʿrāb, derived by the rules above.]
+- أَكَلْتُ الرَّغِيفَ ثُلُثَهُ: ثُلُثَهُ is a substitute of a part for the whole, in naṣb, with the pronoun هُ.^[Naw p.183, exercise 4; the book gives no iʿrāb, derived from the rules above.]
 - سَافَرَ خَالِدٌ أَخُوكَ: أَخُوكَ is a substitute (of the whole) in rafʿ, or an explicative apposition; the sentence alone does not decide.^[Bu p.87, exercise 1(د); iʿrāb not given in the book.]
 - أَعْجَبَنِي أَبُوكَ عِلْمُهُ: عِلْمُهُ is a substitute of inclusion, in rafʿ.^[Bu p.87, exercise 1(هـ); iʿrāb not given in the book.]
 - كَسَرْتُ القِنِّينَةَ رَأْسَهَا: رَأْسَهَا is a substitute of a part for the whole, in naṣb.^[Bu p.87, exercise 1(أ); iʿrāb not given in the book.]
@@ -66,8 +66,8 @@
 
 ## From the ḥāshiyah
 - **How can the whole be the same?** The note asks how أَخُوكَ can have the same meaning as زَيْدٌ, since زَيْدٌ does not signify the addressee's brotherhood. The answer is that they are the same in what they refer to, not in what they signify; the same meaning would be a confirmation.^[Ḥ p.73, note 8.]
-- **Why the indefinite is described.** In بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ the description كَاذِبَةٍ cures the deficiency of the indefinite substitute.^[Ḥ p.74, note 1.]
-- **The definition of the explicative apposition.** تَابِع is the genus; «غَيْر صِفَة» leaves out the naʿt; «يُوضِّحُ مَتْبُوعَهُ» leaves out the other appositives. The example عُمَرُ is an explicative apposition on أَبُو حَفْصٍ, the nickname of the Commander of the Faithful ʿUmar ibn al-Khaṭṭāb.^[Ḥ p.74, notes 2-4.]
+- **Why the indefinite is described.** In بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ the description كَاذِبَةٍ makes up for what the indefinite substitute lacks.^[Ḥ p.74, note 1.]
+- **The definition of the explicative apposition.** تَابِع is the genus; «غَيْر صِفَة» leaves out the naʿt; «يُوضِّحُ مَتْبُوعَهُ» leaves out the other appositives. The example عُمَرُ is an explicative apposition of أَبُو حَفْصٍ, the nickname of the Commander of the Faithful ʿUmar ibn al-Khaṭṭāb.^[Ḥ p.74, notes 2-4.]
 - **Substitute against explicative apposition.** In the substitute, the substitute is intended in the ruling, and the first is mentioned as a lead-in; in the explicative apposition only the word it follows is intended.^[Ḥ p.74, note 5.]
 
 ## Khulāṣah

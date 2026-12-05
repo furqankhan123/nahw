@@ -20,7 +20,7 @@
  "الكَلِمَة": {
   "arabic": "الكَلِمَة",
   "translit": "al-kalimah",
-  "meaning": "the word: an utterance set for one single meaning",
+  "meaning": "the word: an utterance that stands for one single meaning",
   "lesson": "01-kalimah"
  },
  "الكَلَام": {
@@ -368,7 +368,7 @@
  "المَعْرِفَة": {
   "arabic": "المَعْرِفَة",
   "translit": "al-maʿrifah",
-  "meaning": "the definite: a noun set for one particular thing; the proper name is one kind",
+  "meaning": "the definite: a noun that refers to one particular thing; the proper name is one kind",
   "lesson": "06-munsarif"
  },
  "العَلَمِيَّة": {
@@ -956,7 +956,7 @@
  "المَنْصُوب بِلَا": {
   "arabic": "المَنْصُوب بِلَا",
   "translit": "al-manṣūb bi-lā",
-  "meaning": "the noun after the lā that denies the class: it is what is attributed to, after lā has entered",
+  "meaning": "the noun after the lā that denies the class: it is what is attributed to, after lā has been added",
   "lesson": "18-baqiyyat-mansubat"
  },
  "خَبَر مَا وَلَا المُشَبَّهَتَيْنِ بِلَيْسَ": {
@@ -1070,7 +1070,7 @@
  "العَطْف بِالحَرْف": {
   "arabic": "العَطْف بِالحَرْف",
   "translit": "al-ʿaṭf bil-ḥarf",
-  "meaning": "the coordination with a conjunction: an appositive to which is ascribed what was ascribed to the word it follows, both being intended by that ascription; it is also called عَطْف النَّسَق",
+  "meaning": "the coordination with a conjunction: an appositive that takes what is said of the word it follows, both being meant by that statement; it is also called عَطْف النَّسَق",
   "lesson": "21-atf-harf"
  },
  "عَطْف النَّسَق": {
@@ -1190,7 +1190,7 @@
  "المُضْمَر": {
   "arabic": "المُضْمَر",
   "translit": "al-muḍmar",
-  "meaning": "the pronoun: a noun put to point to a speaker, an addressee or a third person",
+  "meaning": "the pronoun: a noun that refers to a speaker, an addressee or a third person",
   "lesson": "24-mudmarat"
  },
  "الضَّمِير": {
@@ -1226,7 +1226,7 @@
  "اسْم الإِشَارَة": {
   "arabic": "اسْم الإِشَارَة",
   "translit": "ism al-ishārah",
-  "meaning": "the demonstrative: a noun put to point to what is pointed at",
+  "meaning": "the demonstrative: a noun that points to what is pointed at",
   "lesson": "25-ishara-mawsul"
  },
  "المُشَار إِلَيْهِ": {
@@ -1255,7 +1255,7 @@
  },
  "الصِّلَة": {
   "arabic": "الصِّلَة",
-  "translit": "aṣ-صِلَة",
+  "translit": "aṣ-ṣilah",
   "meaning": "the clause that completes the relative: it must be a statement",
   "lesson": "25-ishara-mawsul"
  },
@@ -1430,7 +1430,7 @@
  "العَلَم": {
   "arabic": "العَلَم",
   "translit": "al-ʿalam",
-  "meaning": "the proper name: what is set for one particular thing and does not apply to others by a single imposition",
+  "meaning": "the proper name: what refers to one particular thing and does not apply to others by a single imposition",
   "lesson": "30-maarifah-nakirah-adad"
  },
  "المُبْهَمَات": {
@@ -1454,7 +1454,7 @@
  "اسْم العَدَد": {
   "arabic": "اسْم العَدَد",
   "translit": "ism al-ʿadad",
-  "meaning": "the number word: a noun set to show the quantity of the units of things",
+  "meaning": "the number word: a noun that shows the quantity of the units of things",
   "lesson": "30-maarifah-nakirah-adad"
  },
  "أُصُول العَدَد": {
@@ -1550,7 +1550,7 @@
  "جَمْع القِلَّة": {
   "arabic": "جَمْع القِلَّة",
   "translit": "jamʿ al-qillah",
-  "meaning": "the plural of fewness: the plural used for ten or less",
+  "meaning": "the plural of a small number: the plural used for ten or less",
   "lesson": "33-majmu"
  },
  "جَمْع الكَثْرَة": {
@@ -1892,7 +1892,7 @@
  "أَفْعَال المُقَارَبَة": {
   "arabic": "أَفْعَال المُقَارَبَة",
   "translit": "afʿāl al-muqārabah",
-  "meaning": "the verbs of imminence: verbs set to show that the khabar is near to its agent",
+  "meaning": "the verbs of imminence: verbs that show that the khabar is near to its agent",
   "lesson": "41-afal-naqisa"
  },
  "الرَّجَاء": {
@@ -1922,7 +1922,7 @@
  "فِعْل التَّعَجُّب": {
   "arabic": "فِعْل التَّعَجُّب",
   "translit": "fiʿl at-taʿajjub",
-  "meaning": "the verb of wonder: a verb set to bring about wonder",
+  "meaning": "the verb of wonder: a verb used to express wonder",
   "lesson": "42-taajjub-madh-dhamm"
  },
  "مَا أَفْعَلَهُ": {
@@ -1940,7 +1940,7 @@
  "فِعْل المَدْح وَالذَّمّ": {
   "arabic": "فِعْل المَدْح وَالذَّمّ",
   "translit": "fiʿl al-madḥ wa-adh-dhamm",
-  "meaning": "the verb of praise and blame: a verb set to bring about praise or blame",
+  "meaning": "the verb of praise and blame: a verb used to express praise or blame",
   "lesson": "42-taajjub-madh-dhamm"
  },
  "نِعْمَ": {
@@ -2006,7 +2006,7 @@
  "زَائِدَة": {
   "arabic": "زَائِدَة",
   "translit": "zāʾidah",
-  "meaning": "redundant: a particle whose dropping does not spoil the meaning",
+  "meaning": "redundant: a particle that can be dropped without changing the meaning",
   "lesson": "43-huruf-jarr"
  },
  "الظَّرْفِيَّة": {
@@ -2072,7 +2072,7 @@
  "مَا الكَافَّة": {
   "arabic": "مَا الكَافَّة",
   "translit": "mā al-kāffah",
-  "meaning": "the restraining mā: a mā joined to a particle that stops it from governing, so that it can enter a sentence",
+  "meaning": "the restraining mā: a mā joined to a particle that stops it from governing, so that it can come before a sentence",
   "lesson": "44-tatimmat-huruf-jarr"
  },
  "وَاو رُبَّ": {
@@ -2174,7 +2174,7 @@
  "الاسْتِدْرَاك": {
   "arabic": "الاسْتِدْرَاك",
   "translit": "al-istidrāk",
-  "meaning": "the correcting: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ",
+  "meaning": "correction: the sense of لَكِنَّ, which stands between two sentences that differ in meaning; so does the conjunction لَكِنْ",
   "lesson": "47-baqiyyat-huruf-mushabbaha"
  },
  "التَّرَجِّي": {
@@ -2258,7 +2258,7 @@
  "حُرُوف التَّنْبِيه": {
   "arabic": "حُرُوف التَّنْبِيه",
   "translit": "ḥurūf at-tanbīh",
-  "meaning": "the particles of alert: particles set to alert the addressee so that nothing of the speech escapes him (أَلَا، أَمَا، هَا)",
+  "meaning": "the particles of alert: particles meant to alert the addressee so that nothing of the speech escapes him (أَلَا، أَمَا، هَا)",
   "lesson": "50-huruf-tanbih-nida-ijab"
  },
  "القَرِيب وَالبَعِيد وَالمُتَوَسِّط": {
@@ -2282,7 +2282,7 @@
  "التَّصْدِيق": {
   "arabic": "التَّصْدِيق",
   "translit": "at-taṣdīq",
-  "meaning": "crediting a statement: the use of أَجَلْ، جَيْرِ، إِنَّ",
+  "meaning": "accepting a statement as true: the use of أَجَلْ، جَيْرِ، إِنَّ",
   "lesson": "50-huruf-tanbih-nida-ijab"
  },
  "حُرُوف الزِّيَادَة": {
@@ -2294,7 +2294,7 @@
  "حَرْفَا التَّفْسِير": {
   "arabic": "حَرْفَا التَّفْسِير",
   "translit": "ḥarfā at-tafsīr",
-  "meaning": "the two particles of explaining: أَيْ and أَنْ",
+  "meaning": "the two explanatory particles: أَيْ and أَنْ",
   "lesson": "51-huruf-zaida-tafsir-masdar"
  },
  "التَّفْسِير لِمَعْنَى القَوْل": {
@@ -2324,7 +2324,7 @@
  "الحَضّ": {
   "arabic": "الحَضّ",
   "translit": "al-ḥaḍḍ",
-  "meaning": "urging: pressing for the doing of the act (with a present verb)",
+  "meaning": "urging: urging that the act be done (with a present verb)",
   "lesson": "52-huruf-tahdid"
  },
  "اللَّوْم وَالتَّعْيِير": {
@@ -2336,7 +2336,7 @@
  "صَدْر الكَلَام": {
   "arabic": "صَدْر الكَلَام",
   "translit": "ṣadr al-kalām",
-  "meaning": "the head of the speech: the first place in a sentence, which some particles (the urging and the question particles) must take",
+  "meaning": "the start of the sentence: the first place in a sentence, where some particles (the urging and the question particles) must come",
   "lesson": "52-huruf-tahdid"
  },
  "إِضْمَار فِعْل": {
@@ -2378,7 +2378,7 @@
  "التَّحْقِيق": {
   "arabic": "التَّحْقِيق",
   "translit": "at-taḥqīq",
-  "meaning": "certainty: قَدْ giving a sure sense (﴿قَدْ يَعْلَمُ اللَّهُ﴾)",
+  "meaning": "certainty: قَدْ expressing certainty (﴿قَدْ يَعْلَمُ اللَّهُ﴾)",
   "lesson": "53-huruf-tawaqqu-istifham"
  },
  "حَرْفَا الاسْتِفْهَام": {
@@ -2480,7 +2480,7 @@
  "نُون التَّأْكِيد": {
   "arabic": "نُون التَّأْكِيد",
   "translit": "nūn at-taʾkīd",
-  "meaning": "the emphatic nūn: a nūn set to emphasize the command and the present verb that has a request in it",
+  "meaning": "the emphatic nūn: a nūn used to emphasize the command and the present verb that has a request in it",
   "lesson": "57-nun-taakid"
  },
  "النُّون الخَفِيفَة": {

@@ -8,7 +8,7 @@
 | الحُرُوف المُشَبَّهَة بِالفِعْل | al-ḥurūf al-mushabbahah bil-fiʿl | the verb-like particles (إِنَّ and its sisters) |
 | اسْم إِنَّ | ism inna | the subject after إِنَّ, now in naṣb |
 | خَبَر إِنَّ | khabar inna | the predicate left in rafʿ after إِنَّ or one of its sisters |
-| مَا الكَافَّة | mā al-kāffah | the restraining mā: a mā joined to a particle that stops it from governing, so that it can enter a sentence |
+| مَا الكَافَّة | mā al-kāffah | the restraining mā: a mā joined to a particle that stops it from governing, so that it can come before a sentence |
 | إِنَّ المَكْسُورَة | inna al-maksūrah | the kasrah إِنَّ: it does not change the meaning of the sentence but confirms it |
 | أَنَّ المَفْتُوحَة | anna al-maftūḥah | the fatḥah أَنَّ: with its noun and predicate it is equivalent to a single noun |
 | الاسْم المَوْصُول | al-ism al-mawṣūl | the relative: a noun that is not a complete part of a sentence unless a clause follows it |
@@ -24,7 +24,7 @@
 ## Explanation
 **The six and what they govern.** There are six particles that resemble verbs: إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They come before a nominal sentence, put its first noun in naṣb and keep its second in rafʿ, which is the reverse of كَانَ and its sisters: إِنَّ زَيْدًا قَائِمٌ. In this lesson the matn gives no meaning for any of the six, except to say that the kasrah إِنَّ confirms the sentence; the meanings of the others come in the next lesson. Nawādir explains the name «resembling the verb»: they resemble it in form, since إِنَّ and أَنَّ are of three letters and لَكِنَّ and لَعَلَّ of four, as verbs are; and in meaning, since إِنَّ and أَنَّ affirm, كَأَنَّ gives likeness, لَكِنَّ correction of what was understood, لَيْتَ wishing and لَعَلَّ hoping.^[Naw p.323-324.]
 
-**The restraining مَا.** مَا may attach to them, and then it holds them back from governing, so that they can enter verbs: إِنَّمَا قَامَ زَيْدٌ. The sense that results is limiting and emphasis.^[Naw p.324.]
+**The restraining مَا.** مَا may attach to them, and then it holds them back from governing, so that they can come before verbs: إِنَّمَا قَامَ زَيْدٌ. The resulting sense is restriction and emphasis.^[Naw p.324.]
 
 **The kasrah and the fatḥah.** The matn first makes a distinction. The kasrah إِنَّ does not change the meaning of the sentence; it only confirms it. The fatḥah أَنَّ, together with the noun and predicate that follow it, counts as a single noun. This is the reason the hamzah must take one vowel in some places and the other in others.
 
@@ -34,7 +34,7 @@ Nawādir adds that the kasrah has eight places in all, of which the matn gives f
 
 It takes **fatḥah in seven places**: when it stands as the fāʿil (agent) (بَلَغَنِي أَنَّ زَيْدًا قَائِمٌ); as the object (كَرِهْتُ أَنَّكَ قَائِمٌ); as the mubtadaʾ (عِنْدِي أَنَّكَ قَائِمٌ); as the annexed noun (عَجِبْتُ مِنْ طُولِ أَنَّ بَكْرًا قَائِمٌ); as a noun in jarr (عَجِبْتُ مِنْ أَنَّ بَكْرًا قَائِمٌ); after لَوْ (لَوْ أَنَّكَ عِنْدَنَا لَأَكْرَمْتُكَ); and after لَوْلَا (لَوْلَا أَنَّهُ حَاضِرٌ لَغَابَ زَيْدٌ).
 
-**Joining to the noun of إِنَّ.** A noun may be joined to the noun of the kasrah إِنَّ in rafʿ or in naṣb, the first following its place and the second its form: إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو وَعَمْرًا. The matn excludes the fatḥah أَنَّ from this. Nawādir gives the reason for the two readings: رَفْعٌ follows the place of زَيْدًا, which was originally a mubtadaʾ; نَصْبٌ follows its form, since it is the noun of إِنَّ. The lām of confirmation may also enter the predicate of the kasrah إِنَّ, because the lām and إِنَّ agree in meaning, both confirming.^[Naw p.325.]
+**Joining to the noun of إِنَّ.** A noun may be joined to the noun of the kasrah إِنَّ in rafʿ or in naṣb, the first following its place and the second its form: إِنَّ زَيْدًا قَائِمٌ وَعَمْرٌو وَعَمْرًا. The matn excludes the fatḥah أَنَّ from this. Nawādir gives the reason for the two readings: رَفْعٌ follows the place of زَيْدًا, which was originally a mubtadaʾ; نَصْبٌ follows its form, since it is the noun of إِنَّ. The lām of confirmation may also be added to the predicate of the kasrah إِنَّ, because the lām and إِنَّ agree in meaning, both confirming.^[Naw p.325.]
 
 **Summing up.** The khulāṣah gives the list of the six, says that they come before the nominal sentence and put the noun in naṣb and the predicate in rafʿ, and that the restraining مَا holds them back from governing. It then lists the four cases where the hamzah takes kasrah and the seven where it takes fatḥah, and ends with the permission to join in rafʿ or naṣb to the noun of إِنَّ, following its place or its form. It gives no meanings for the particles.
 
@@ -50,7 +50,7 @@ It takes **fatḥah in seven places**: when it stands as the fāʿil (agent) (ب
 ## Common confusions
 - **The kasrah إِنَّ and the fatḥah أَنَّ are not the same particle in use.** The first confirms a sentence; the second, with what follows, stands for one noun.
 - **Four and seven.** Four places for the kasrah and seven for the fatḥah, as the khulāṣah counts.
-- **The restraining مَا stops the particle from governing.** After إِنَّمَا the next word is a verb or any noun, with no noun in naṣb of the particle.
+- **The restraining مَا stops the particle from governing.** After إِنَّمَا the next word may be a verb or any noun; the particle no longer puts a noun in naṣb.
 - **Joining by place is only for the kasrah إِنَّ.** The fatḥah أَنَّ does not allow it.
 - **This dars gives no meanings.** Meanings are in the next dars.
 

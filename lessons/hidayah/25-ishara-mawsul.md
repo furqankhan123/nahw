@@ -5,12 +5,12 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| اسْم الإِشَارَة | ism al-ishārah | the demonstrative: a noun put to point to what is pointed at |
+| اسْم الإِشَارَة | ism al-ishārah | the demonstrative: a noun that points to what is pointed at |
 | المُشَار إِلَيْهِ | al-mushār ilayhi | what is pointed at |
 | هَاء التَّنْبِيه | hāʾ at-tanbīh | the hā of alert that may be put before a demonstrative (هَذَا) |
 | حَرْف الخِطَاب | ḥarf al-khiṭāb | the particle of address: the kāf joined to the end of a demonstrative (ذَاكَ) |
 | الاسْم المَوْصُول | al-ism al-mawṣūl | the relative: a noun that is not a complete part of a sentence unless a clause follows it |
-| الصِّلَة | aṣ-صِلَة | the clause that completes the relative: it must be a statement |
+| الصِّلَة | aṣ-ṣilah | the clause that completes the relative: it must be a statement |
 | جُمْلَة خَبَرِيَّة | jumlah khabariyyah | a statement sentence (not a command, a question or a wish) |
 | العَائِد | al-ʿāʾid | the word in the clause that returns to the relative (usually a pronoun) |
 | المَبْنِيّ | al-mabnī | the indeclinable word (its ending does not vary) |
@@ -27,7 +27,7 @@
 
 
 ## Explanation
-**The demonstrative.** The author defines the demonstrative as a noun put to point to something. It has five forms covering six meanings: singular, dual and plural, each masculine or feminine, with a single plural form shared by both genders. The masculine is ذَا, with the dual ذَانِ and ذَيْنِ. The feminine has seven forms (تَا، تِي، ذِي، تِهْ، ذِهْ، تِهِي، ذِهِي) and the dual تَانِ and تَيْنِ. أُولَاءِ, with a long or short ending, serves for both plurals. A هَاء التَّنْبِيه may be added at the front (هَذَا، هَذَانِ، هَؤُلَاءِ), and a حَرْف الخِطَاب attached at the end (ذَاكَ up to ذَاكُنَّ). Five forms multiplied by five particles give twenty-five. As for distance, ذَا is for what is near, ذَلِكَ for what is far, and ذَاكَ for what is in between.^[HN matn; Bu p.93, p.95.]
+**The demonstrative.** The author defines the demonstrative as a noun that points to something. It has five forms covering six meanings: singular, dual and plural, each masculine or feminine, with a single plural form shared by both genders. The masculine is ذَا, with the dual ذَانِ and ذَيْنِ. The feminine has seven forms (تَا، تِي، ذِي، تِهْ، ذِهْ، تِهِي، ذِهِي) and the dual تَانِ and تَيْنِ. أُولَاءِ, with a long or short ending, serves for both plurals. A هَاء التَّنْبِيه may be added at the front (هَذَا، هَذَانِ، هَؤُلَاءِ), and a حَرْف الخِطَاب attached at the end (ذَاكَ up to ذَاكُنَّ). Five forms multiplied by five particles give twenty-five. As for distance, ذَا is for what is near, ذَلِكَ for what is far, and ذَاكَ for what is in between.^[HN matn; Bu p.93, p.95.]
 
 **The relative.** A relative is a noun that cannot be a complete part of a sentence unless a clause follows it. That clause, the صِلَة, must be a statement, and it must contain a word returning to the relative, the عَائِد. In the book's example, جَاءَ الَّذِي أَبُوهُ قَائِمٌ, the هُ of أَبُوهُ returns to الَّذِي.^[Bu p.93.] The relatives are:
 1. For the masculine: الَّذِي, with the dual اللَّذَانِ and اللَّذَيْنِ and the plural الَّذِينَ and الأُلَى.

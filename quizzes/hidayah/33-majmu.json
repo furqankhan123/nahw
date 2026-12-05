@@ -73,7 +73,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which of these is one of the patterns of the plural of fewness given in the matn?",
+   "q": "Which of these is one of the patterns of the plural of a small number given in the matn?",
    "choices": [
     "فُلُوس (فُعُول)",
     "أَفْرَاس (أَفْعَال)",
@@ -81,13 +81,13 @@
     "دَنَانِير (فَعَالِيل)"
    ],
    "answer": 1,
-   "explanation": "The patterns of fewness are أَفْعُل، أَفْعَال، أَفْعِلَة، فِعْلَة, and the two sound plurals. The others are patterns of abundance (the rest).",
+   "explanation": "The patterns of a small number are أَفْعُل، أَفْعَال، أَفْعِلَة، فِعْلَة, and the two sound plurals. The others are patterns of abundance (the rest).",
    "ref": "HN p.77-78; Bu p.123"
   },
   {
    "type": "short",
-   "q": "When is a plural of fewness used in the place of abundance? Give the example of the matn.",
-   "model_answer": "When a clue is present; each may stand for the other by borrowing, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾ although the plural of fewness أَقْرَاء exists.",
+   "q": "When is a plural of a small number used in the place of abundance? Give the example of the matn.",
+   "model_answer": "When a clue is present; each may stand for the other figuratively, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾ although the plural of a small number أَقْرَاء exists.",
    "explanation": "The Khulāṣah says it is when a clue exists (قَرِينَة); the matn gives the verse of Baqarah 228.",
    "ref": "HN p.77-78; Bu p.123; Bu p.124; Bu p.125 (question 6)"
   },
@@ -169,7 +169,7 @@
    "type": "truefalse",
    "q": "When المُسْلِمُونَ and المُسْلِمَاتُ are made definite with الـ, they are counted as plurals of abundance.",
    "answer": true,
-   "explanation": "Without الـ the two sound plurals belong to the plural of fewness (ten or less); with الـ they are counted as plurals of abundance.",
+   "explanation": "Without الـ the two sound plurals belong to the plural of a small number (ten or less); with الـ they are counted as plurals of abundance.",
    "ref": "Naw p.241"
   }
  ]

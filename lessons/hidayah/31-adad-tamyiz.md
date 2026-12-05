@@ -27,7 +27,7 @@
 ## Explanation
 **The pattern inside a compound.** Naw states the rule for each ten from twenty to ninety in one line: the first part of the number (the unit) is the one that agrees with the counted noun, and the second part (the ten) always stays masculine. For one and two the unit agrees with the noun (وَاحِدٌ وَعِشْرُونَ رَجُلًا، اثْنَتَانِ وَعِشْرُونَ امْرَأَةً). For three to nine it takes the opposite gender (ثَلَاثَةٌ وَعِشْرُونَ رَجُلًا، ثَلَاثٌ وَعِشْرُونَ امْرَأَةً). Likewise for thirteen to nineteen the first part is opposite and the second part agrees.^[Naw p.224, 226.]
 
-**Hundred and thousand.** مِائَة and أَلْف make no distinction between masculine and feminine: مِائَةُ رَجُلٍ and مِائَةُ امْرَأَةٍ, أَلْفُ رَجُلٍ and أَلْفُ امْرَأَةٍ. Their duals (مِائَتَا، أَلْفَا) are the same for both. Beyond a hundred or a thousand, the number is used by the regular way already learned.^[Bu p.116.]
+**Hundred and thousand.** مِائَة and أَلْف make no distinction between masculine and feminine: مِائَةُ رَجُلٍ and مِائَةُ امْرَأَةٍ, أَلْفُ رَجُلٍ and أَلْفُ امْرَأَةٍ. Their duals (مِائَتَا، أَلْفَا) are the same for both. Beyond a hundred or a thousand, the number follows the regular pattern already learned.^[Bu p.116.]
 
 **The order.** The larger part comes first: thousands, then hundreds, then units, then tens. Naw states it as a general principle: when several numbers meet, they are said from the largest to the smallest.^[Naw p.226.] The book's examples are أَلْفٌ وَمِائَةٌ وَأَحَدٌ وَعِشْرُونَ رَجُلًا and أَرْبَعَةُ آلَافٍ وَتِسْعُ مِائَةٍ وَخَمْسٌ وَأَرْبَعُونَ امْرَأَةً.
 
@@ -42,7 +42,7 @@
 | 11 to 99 | in naṣb, singular (أَحَدَ عَشَرَ رَجُلًا، تِسْعٌ وَتِسْعُونَ امْرَأَةً) |
 | مِائَة، أَلْف, their duals and the plural of أَلْف | in jarr, singular (مِائَةُ رَجُلٍ، أَلْفَا رَجُلٍ، ثَلَاثَةُ آلَافِ رَجُلٍ) |
 
-The author notes that the regular form for three hundred would be a plural of مِائَة (مِآت or مِئِين), but what is said is the singular.^[Bu p.116-117; Naw p.228.] The same holds for مِائَة and أَلْف, their duals and the plural آلَاف: the tamyīz is singular and in jarr, and other examples can be modelled on these.^[Naw p.228.]
+The author notes that the regular form for three hundred would be a plural of مِائَة (مِآت or مِئِين), but the singular is what is actually used.^[Bu p.116-117; Naw p.228.] The same holds for مِائَة and أَلْف, their duals and the plural آلَاف: the tamyīz is singular and in jarr, and other examples can be modelled on these.^[Naw p.228.]
 
 **Beyond a hundred.** After مِائَة or أَلْف the smaller number follows with its own rule, and its tamyīz follows that rule too. In Naw's table the same masculine and feminine pairs run on after a hundred: مِائَةٌ وَثَلَاثَةُ رِجَالٍ beside مِائَةٌ وَثَلَاثُ نِسَاءٍ (a plural genitive, as for three), and مِائَةٌ وَتِسْعَةٌ وَتِسْعُونَ رَجُلًا (a singular accusative, as for ninety-nine).^[Naw p.229-230.] The table closes with two large numbers: أَلْفٌ وَمِائَةٌ وَوَاحِدٌ وَعِشْرُونَ رَجُلًا and أَلْفَانِ وَمِائَتَانِ وَاثْنَانِ وَعِشْرُونَ رَجُلًا.^[Naw p.230.]
 

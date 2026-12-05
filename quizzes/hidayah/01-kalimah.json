@@ -40,7 +40,7 @@
    "q": "Define الكَلِمَة.",
    "choices": [
     "A complete sentence",
-    "An utterance set for a single meaning",
+    "An utterance that stands for a single meaning",
     "A letter of the alphabet",
     "Any sound"
    ],
@@ -118,7 +118,7 @@
   {
    "type": "short",
    "q": "Define الكَلِمَة and state its kinds.",
-   "model_answer": "An utterance set for one meaning; it has three kinds: اسْم، فِعْل، حَرْف.",
+   "model_answer": "An utterance that stands for one meaning; it has three kinds: اسْم، فِعْل، حَرْف.",
    "explanation": "Combine the definition with the division.",
    "ref": "Bu p.7 question 4"
   },

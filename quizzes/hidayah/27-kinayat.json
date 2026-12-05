@@ -62,7 +62,7 @@
    "q": "When is كَمْ in jarr?",
    "choices": [
     "When a preposition or an annexed noun is before it",
-    "When a verb not busy with its pronoun follows it",
+    "When a verb that does not already govern a pronoun referring to it follows it",
     "When it is a mubtadaʾ",
     "When مِنْ is dropped"
    ],
@@ -153,7 +153,7 @@
     "Because مَالُكَ is the خَبَر"
    ],
    "answer": 0,
-   "explanation": "Naw gives this as the clue: كَمْ does not enter a definite noun, and مَالُكَ is annexed to a pronoun and so is definite; hence a تَمْيِيز such as دِينَارًا is understood.",
+   "explanation": "Naw gives this as the clue: كَمْ does not come before a definite noun, and مَالُكَ is annexed to a pronoun and so is definite; hence a تَمْيِيز such as دِينَارًا is understood.",
    "ref": "Naw p.219 (question 11); Naw p.206"
   }
  ]

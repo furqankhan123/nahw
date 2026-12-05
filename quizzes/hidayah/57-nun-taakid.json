@@ -17,14 +17,14 @@
   },
   {
    "type": "truefalse",
-   "q": "The emphatic nūn is set to emphasize the past verb.",
+   "q": "The emphatic nūn is used to emphasize the past verb.",
    "answer": false,
-   "explanation": "The matn: it is set to emphasize the command and the present verb that has a request in it, opposite قَدْ, which emphasizes the past.",
+   "explanation": "The matn: it is used to emphasize the command and the present verb that has a request in it, paired with قَدْ, which emphasizes the past.",
    "ref": "HN p.129-132; Bu p.215; Bu p.217 (question 2); Ḥ p.153 (note 7)"
   },
   {
    "type": "mcq",
-   "q": "In which sentence does the matn say the emphatic nūn enters by necessity?",
+   "q": "In which sentence does the matn say the emphatic nūn is required?",
    "choices": [
     "The oath",
     "The command",
@@ -67,7 +67,7 @@
   },
   {
    "type": "mcq",
-   "q": "Why does the light nūn not enter the dual and the feminine plural?",
+   "q": "Why is the light nūn not used with the dual and the feminine plural?",
    "choices": [
     "Giving it a vowel would make it heavy, and leaving it vowelless would bring two vowelless letters together",
     "Because they are always past",
@@ -75,7 +75,7 @@
     "Because the oath forbids it"
    ],
    "answer": 0,
-   "explanation": "The matn: if the nūn took a vowel it would not stay light; if it were left vowelless, two vowelless letters would meet in a way that is not good. The ḥāshiyah repeats this.",
+   "explanation": "The matn: if the nūn took a vowel it would not stay light; if it were left vowelless, two vowelless letters would meet in poor style. The ḥāshiyah repeats this.",
    "ref": "HN p.129-132; Bu p.216; Bu p.217 (question 8); Ḥ p.156 (note 2)"
   },
   {
@@ -104,7 +104,7 @@
    "choices": [
     "Because it is a part of the heavy nūn",
     "Because it is more common",
-    "Because it enters the dual",
+    "Because it is used with the dual",
     "Because it is a pronoun"
    ],
    "answer": 0,
@@ -113,7 +113,7 @@
   },
   {
    "type": "truefalse",
-   "q": "Review (lesson 38): the five sentences in which the emphatic nūn may enter (command, prohibition, question, wish, offer) are the same five in which an understood إِنْ may stand.",
+   "q": "Review (lesson 38): the five sentences in which the emphatic nūn may be used (command, prohibition, question, wish, offer) are the same five in which an understood إِنْ may stand.",
    "answer": true,
    "explanation": "Lesson 38 lists the five after which إِنْ is understood: the command, the prohibition, the question, the wish and the offer. This lesson's five are the same list. The book does not draw this comparison.",
    "ref": "Review: lesson 38; Bu p.144-146; Bu p.215"
@@ -136,7 +136,7 @@
    "q": "Naw likens the emphatic nūn to قَدْ. What is the likeness?",
    "choices": [
     "قَدْ emphasizes the past verb, the nūn emphasizes the present verb that carries a request",
-    "Both enter only the past verb",
+    "Both come only before the past verb",
     "Both are particles of the verbal noun",
     "Both stand only after an oath"
    ],

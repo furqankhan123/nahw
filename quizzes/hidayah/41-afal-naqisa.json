@@ -74,12 +74,12 @@
    "type": "truefalse",
    "q": "The khabar of كَادَ is a present verb that normally has no أَنْ.",
    "answer": true,
-   "explanation": "The matn: «كَادَ زَيْدٌ يَقُومُ», and أَنْ may enter («كَادَ زَيْدٌ أَنْ يَقُومَ»).",
+   "explanation": "The matn: «كَادَ زَيْدٌ يَقُومُ», and أَنْ may be added («كَادَ زَيْدٌ أَنْ يَقُومَ»).",
    "ref": "HN p.100; Bu p.158; Bu p.159 (question 6)"
   },
   {
    "type": "mcq",
-   "q": "Which verb of nearness is for hope?",
+   "q": "Which verb of imminence is for hope?",
    "choices": [
     "كَادَ",
     "عَسَى",
@@ -120,7 +120,7 @@
   {
    "type": "short",
    "q": "Define the incomplete verbs and give the reason for their name (Naw p.302, question 12).",
-   "model_answer": "They are verbs set down to fix the agent in a state other than the one named by their own verbal noun; they enter a nominal sentence, raise the first part as their ism and put the second in naṣb as their khabar. They are called incomplete because the agent alone does not complete their meaning: they need a khabar too.",
+   "model_answer": "They are verbs used to fix the agent in a state other than the one named by their own verbal noun; they come before a nominal sentence, raise the first part as their ism and put the second in naṣb as their khabar. They are called incomplete because the agent alone does not complete their meaning: they need a khabar too.",
    "explanation": "The phrase «other than the one named by their own verbal noun» separates them from verbs like ضَرَبَ; in كَانَ زَيْدٌ قَائِمًا the standing is not the verbal noun of كَانَ.",
    "ref": "Naw p.302; Naw p.290-291"
   },

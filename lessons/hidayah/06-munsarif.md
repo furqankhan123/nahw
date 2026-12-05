@@ -11,7 +11,7 @@
 | العَدْل | al-ʿadl | deviation: change of a word from its original form to another |
 | الوَصْف | al-waṣf | the adjective (attribute) |
 | التَّأْنِيث | at-taʾnīth | the feminine |
-| المَعْرِفَة | al-maʿrifah | the definite: a noun set for one particular thing; the proper name is one kind |
+| المَعْرِفَة | al-maʿrifah | the definite: a noun that refers to one particular thing; the proper name is one kind |
 | العَلَمِيَّة | al-ʿalamiyyah | being a proper name |
 | الأَلِف المَقْصُورَة | al-alif al-maqṣūrah | the short feminine alif (ـى) |
 | الأَلِف المَمْدُودَة | al-alif al-mamdūdah | the long feminine alif (ـاء) |
@@ -37,28 +37,28 @@
 
 **The nine causes.** They are العَدْل، الوَصْف، التَّأْنِيث، المَعْرِفَة، العُجْمَة، الجَمْع، التَّرْكِيب، الأَلِف وَالنُّون الزَّائِدَتَان and وَزْن الفِعْل. This lesson covers the first four; the rest follow in the next lesson.
 
-**العَدْل.** This is a change of the word from its original form to another form, whether the change is actual (تَحْقِيق) or only understood (تَقْدِير). It never combines with the verbal pattern. It does combine with proper-nameness (عُمَر، زُفَر) and with the adjective (ثُلَاث، مَثْلَث، أُخَر، جُمَع).
+**العَدْل.** This is a change of the word from its original form to another form, whether the change is actual (تَحْقِيق) or only understood (تَقْدِير). It never combines with the verbal pattern. It does combine with being a proper name (عُمَر، زُفَر) and with the adjective (ثُلَاث، مَثْلَث، أُخَر، جُمَع).
 
-The deviation is of two kinds. In the **actual** kind there is evidence that the word was changed: ثُلَاث and مَثْلَث each mean "three by three", and since repeating the meaning points to repeating the word, the original must have been ثَلَاثَة ثَلَاثَة. In the **understood** kind there is no such evidence, and the deviation is assumed from the rule that a noun is not a diptote for one cause alone. عُمَر and زُفَر are diptotes in Arabic with no cause but proper-nameness, so a second cause is supposed: they are taken as changed from عَامِر and زَافِر.^[Naw p.45-46.] It cannot combine with the verbal pattern because the six patterns of deviation do not match that pattern.^[Naw p.46.]
+The deviation is of two kinds. In the **actual** kind there is evidence that the word was changed: ثُلَاث and مَثْلَث each mean "three by three", and since repeating the meaning points to repeating the word, the original must have been ثَلَاثَة ثَلَاثَة. In the **understood** kind there is no such evidence, and the deviation is assumed from the rule that a noun is not a diptote for one cause alone. عُمَر and زُفَر are diptotes in Arabic with no cause but being proper names, so a second cause is supposed: they are taken as changed from عَامِر and زَافِر.^[Naw p.45-46.] It cannot combine with the verbal pattern because the six patterns of deviation do not match that pattern.^[Naw p.46.]
 
-**الوَصْف.** Literally the word means "making clear"; technically it is a noun that points to a vague entity while taking some of its attributes into account, as أَحْمَر points to something that has redness.^[Naw p.48.] It never combines with proper-nameness, whether the adjective is original or accidental, because a proper name fixes one particular thing while an adjective leaves it vague, and the two cannot go together.^[Naw p.48.] The condition is that the word be an adjective from the start, in its original placing. So أَسْوَد and أَرْقَم stay diptote even when they become names for a snake, because the adjective is original in them. By contrast, أَرْبَع in "مَرَرْتُ بِنِسْوَةٍ أَرْبَعٍ" is a triptote, although it is an adjective and has the verbal pattern, because the adjective is not original in it.
+**الوَصْف.** Literally the word means "making clear"; technically it is a noun that points to a vague entity while taking some of its attributes into account, as أَحْمَر points to something that has redness.^[Naw p.48.] It never combines with being a proper name, whether the adjective is original or accidental, because a proper name fixes one particular thing while an adjective leaves it vague, and the two cannot go together.^[Naw p.48.] The condition is that the word be an adjective from the start, in its original placing. So أَسْوَد and أَرْقَم stay diptote even when they become names for a snake, because the adjective is original in them. By contrast, أَرْبَع in "مَرَرْتُ بِنِسْوَةٍ أَرْبَعٍ" is a triptote, although it is an adjective and has the verbal pattern, because the adjective is not original in it.
 
-**التَّأْنِيث.** The tā of femininity is liable to fall away, since it is used to tell masculine from feminine; proper-nameness is demanded for it because a name is protected from change and so makes the femininity strong.^[Naw p.50.] There are three forms. The feminine with the tā (طَلْحَة) blocks ṣarf only if the word is a proper name, and so does the understood feminine (زَيْنَب). An understood feminine that is triliteral, with a vowelless middle letter and not foreign (هِنْد), may be given ṣarf or not, for lightness and because the two causes are present. Otherwise it must be blocked (زَيْنَب، سَقَر، مَاه، جُور). With the short alif (حُبْلَى) or the long alif (حَمْرَاء), ṣarf is always blocked, because that alif stands in for two causes: femininity and its permanence.
+**التَّأْنِيث.** The tā of femininity is liable to fall away, since it is used to tell masculine from feminine; being a proper name is demanded for it because a name is protected from change and so makes the femininity strong.^[Naw p.50.] There are three forms. The feminine with the tā (طَلْحَة) is a diptote only if the word is a proper name, and so does the understood feminine (زَيْنَب). An understood feminine that is triliteral, with a vowelless middle letter and not foreign (هِنْد), may be fully declined or not, for lightness and because the two causes are present. Otherwise it must be a diptote (زَيْنَب، سَقَر، مَاه، جُور). With the short alif (حُبْلَى) or the long alif (حَمْرَاء), the word is always a diptote, because that alif stands in for two causes: femininity and its permanence.
 
-**المَعْرِفَة.** For blocking ṣarf, only proper-nameness counts here, and it can combine with any cause other than the adjective.
+**المَعْرِفَة.** For making a word a diptote, only being a proper name counts here, and it can combine with any cause other than the adjective.
 
 ## Worked examples
 - زَيْدٌ: a triptote, with no cause. ^[HN p.17.]
 - أَحْمَدُ: a diptote; no tanwīn, and the jarr shows the fatḥah. ^[Bu p.20.]
-- عُمَرُ: proper-nameness plus understood deviation; ثُلَاثُ: deviation plus the adjective. ^[HN p.18.]
+- عُمَرُ: being a proper name plus understood deviation; ثُلَاثُ: deviation plus the adjective. ^[HN p.18.]
 - أَسْوَدُ: an adjective from the start, so it is blocked even as a name for the snake. ^[HN p.18.]
-- طَلْحَةُ: feminine by the tā and a proper name. زَيْنَبُ: understood feminine and a proper name, and it must be blocked. هِنْدٌ: may be given ṣarf or not. ^[HN p.18-19.]
+- طَلْحَةُ: feminine by the tā and a proper name. زَيْنَبُ: understood feminine and a proper name, and it must be a diptote. هِنْدٌ: may be fully declined or not. ^[HN p.18-19.]
 - البَيْدَاءُ خَضْرَاءُ وَحَمْرَاءُ: the three end in the long alif, so all three are diptote. ^[Bu p.22, exercise 1(أ); iʿrāb not given in the book.]
 - فَرِحَتْ بُشْرَى بِنَجَاحِهَا: بُشْرَى ends in the short alif, so ṣarf is always blocked. ^[Bu p.22, exercise 1(هـ); iʿrāb not given in the book.]
 - خَرَجَتْ هِنْدٌ مِنَ المَزْرَعَةِ: هِنْد is a triliteral feminine proper name with a vowelless middle letter, so ṣarf is allowed or not. ^[Bu p.22, exercise 1(و); iʿrāb not given in the book.]
 ## Common confusions
 - **"Two causes" is not "any two".** The book states conditions for each cause (a proper name, being original, etc.), and one cause alone, the feminine alif, stands for two.
-- **Adjective and proper-nameness never meet.** المَعْرِفَة combines with causes other than the adjective, and the adjective never with proper-nameness; so أَسْوَد, though used as a name, stays blocked because the adjective is original in it.
+- **Adjective and being a proper name never meet.** المَعْرِفَة combines with causes other than the adjective, and the adjective never with being a proper name; so أَسْوَد, though used as a name, stays blocked because the adjective is original in it.
 - **The same word can change status.** أَرْبَع is a triptote in "نِسْوَةٍ أَرْبَعٍ" because the adjective is not original in it.
 - **The diptote's jarr.** It ends with the fatḥah, not the kasrah.
 

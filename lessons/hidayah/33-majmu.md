@@ -1,6 +1,6 @@
 # 33. المَجْمُوع: the plural
 
-**Objective:** Learn the definition of the plural, its division into sound and broken, the two sound plurals with their conditions, and the plural of fewness against the plural of abundance.
+**Objective:** Learn the definition of the plural, its division into sound and broken, the two sound plurals with their conditions, and the plural of a small number against the plural of abundance.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -13,7 +13,7 @@
 | نُون جَمْع السَّلَامَة | nūn jamʿ as-salāmah | the nūn of the sound plural |
 | المَنْقُوص | al-manqūṣ | the noun ending in a yāʾ preceded by a kasrah (القَاضِي) |
 | المَقْصُور | al-maqṣūr | the noun ending in a fixed alif (عَصًا) |
-| جَمْع القِلَّة | jamʿ al-qillah | the plural of fewness: the plural used for ten or less |
+| جَمْع القِلَّة | jamʿ al-qillah | the plural of a small number: the plural used for ten or less |
 | جَمْع الكَثْرَة | jamʿ al-kathrah | the plural of abundance: the plural used for more than ten |
 | أُولُو العِلْم | ulū al-ʿilm | rational beings: the sound masculine plural is only for them |
 
@@ -41,13 +41,13 @@
 
 Naw explains the conditions by first asking what kind of noun is being pluralised: a noun of a thing (اِسْم ذَات) such as زَيْد, or an adjective (صِفَة) such as ضَارِب or قَائِم. A noun of a thing takes the wāw and nūn only if it is masculine with no tāʾ, written or understood (so طَلْحَة and عَيْن are out), is a proper name (so رَجُل is out), and is the name of a rational being (so أَعْوَج, the name of a horse, is out). An adjective must be masculine and rational, and masculine in form (so عَلَّامَة is out).^[Naw p.239.] The reason given is that the sound plural is among the noblest plurals and a masculine name of a rational being is among the noblest names, so the noblest plural is kept for the noblest noun: the sound plural of زَيْد is الزَّيْدُونَ.^[Naw p.239.]
 
-The book also sets further conditions on the singular for the adjective. It must not be an أَفْعَل whose feminine is فَعْلَاء (أَحْمَر، حَمْرَاء), nor a فَعْلَان whose feminine is فُعْلَى (سَكْرَان، سُكْرَى), nor a فَعِيل meaning مَفْعُول (جَرِيح for مَجْرُوح), nor a فَعُول meaning فَاعِل (صَبُور for صَابِر). Its nūn must be dropped in annexation (مُسْلِمُو مِصْرَ).
+The book also sets further conditions on the singular of the adjective. It must not be an أَفْعَل whose feminine is فَعْلَاء (أَحْمَر، حَمْرَاء), nor a فَعْلَان whose feminine is فُعْلَى (سَكْرَان، سُكْرَى), nor a فَعِيل meaning مَفْعُول (جَرِيح for مَجْرُوح), nor a فَعُول meaning فَاعِل (صَبُور for صَابِر). Its nūn must be dropped in annexation (مُسْلِمُو مِصْرَ).
 
 **The sound feminine plural.** It is made by adding an alif and a tāʾ (مُسْلِمَات). If the word is an adjective with a masculine form, that masculine must itself be pluralised with the wāw and nūn (مُسْلِمُونَ). If it has no masculine form, it must not be a feminine without the tāʾ (الحَائِض، الحَامِل). A noun that is not an adjective takes this plural without any condition (هِنْدَات).
 
-**The broken plural.** For the bare trilateral its patterns are many and are known by hearing (رِجَال، أَفْرَاس، فُلُوس). For other nouns the regular patterns are فَعَالِل (جَعَافِر، جَدَاوِل) and فَعَالِيل (دَنَانِير).
+**The broken plural.** For the bare trilateral its patterns are many and are known only from usage (رِجَال، أَفْرَاس، فُلُوس). For other nouns the regular patterns are فَعَالِل (جَعَافِر، جَدَاوِل) and فَعَالِيل (دَنَانِير).
 
-**Fewness and abundance.** The plural of fewness is used for ten or less. Its patterns are أَفْعُل، أَفْعَال، أَفْعِلَة، فِعْلَة, together with the two sound plurals without the article (زَيْدُونَ، مُسْلِمَات). The plural of abundance is used for more than ten, and its patterns are all the others. The two sound plurals, when made definite with الـ, are counted as plurals of abundance.^[Naw p.241.] Each may be used in the place of the other by borrowing, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾, although أَقْرَاء exists.
+**Small number and abundance.** The plural of a small number is used for ten or less. Its patterns are أَفْعُل، أَفْعَال، أَفْعِلَة، فِعْلَة, together with the two sound plurals without the article (زَيْدُونَ، مُسْلِمَات). The plural of abundance is used for more than ten, and its patterns are all the others. The two sound plurals, when made definite with الـ, are counted as plurals of abundance.^[Naw p.241.] Each may be used in the place of the other figuratively, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾, although أَقْرَاء exists.
 
 ## Worked examples
 - «رِجَال» from «رَجُل»: the broken plural, change in form; «فُلْك»: an assumed change. ^[Bu p.122.]
@@ -57,19 +57,19 @@ The book also sets further conditions on the singular for the adjective. It must
 - مُوَظَّفُو الجَمَارِكِ يُفَتِّشُونَ أَمْتِعَةَ المُسَافِرِينَ: «مُوَظَّفُو» is the subject (مُبْتَدَأ) in rafʿ with the wāw, a sound masculine plural whose nūn dropped for annexation; «الجَمَارِكِ» is the second noun of the annexation (مُضَاف إِلَيْهِ) in jarr; «يُفَتِّشُونَ» is a present verb in rafʿ with the nūn kept, the wāw its agent; «أَمْتِعَةَ» is a direct object in naṣb, annexed; «المُسَافِرِينَ» is in jarr with the yāʾ, a sound masculine plural. ^[Bu p.125, exercise 4(د); iʿrāb not given in the book.]
 - جَاءَتْ بَائِعَاتُ اللَّبَنِ: «بَائِعَاتُ» is the agent in rafʿ with the ḍammah (the sound feminine plural takes ḍammah in rafʿ), annexed; «اللَّبَنِ» is in jarr as the second noun of the annexation. ^[Bu p.125, exercise 4(هـ); iʿrāb not given in the book.]
 - «أَعْوَجُ»: the name of a horse, so not of a rational being, and it cannot take the sound plural with wāw and nūn. ^[Naw p.239.]
-- «أَفْلُس» from «فَلْس», «غِلْمَة» from «غُلَام», «أَرْغِفَة» from «رَغِيف»: broken plurals of fewness, on the patterns أَفْعُل، فِعْلَة، أَفْعِلَة. ^[Naw p.241.]
+- «أَفْلُس» from «فَلْس», «غِلْمَة» from «غُلَام», «أَرْغِفَة» from «رَغِيف»: broken plurals of a small number, on the patterns أَفْعُل، فِعْلَة، أَفْعِلَة. ^[Naw p.241.]
 
 ## Common confusions
 - **A group word is not a plural.** قَوْمٌ and رَهْطٌ, like بَقَرٌ and إِبِلٌ, point to units but have no singular, so the book does not count them as plurals.
 - **Not every adjective takes the sound masculine plural.** أَحْمَر does not take the wāw and nūn, because its feminine is حَمْرَاء.
-- **The feminine plural has its own condition.** A feminine adjective with a masculine is made with the alif and tāʾ only if the masculine takes the wāw and nūn; هِنْدَات has no condition because هِنْد is a noun, not an adjective.
-- **Fewness and abundance depend on the pattern.** The two sound plurals are plurals of fewness by pattern, yet they may stand for abundance by borrowing when a clue is present. ^[Bu p.124, khulāṣah.]
+- **The feminine plural has its own condition.** A feminine adjective that has a masculine form takes the alif and tāʾ only if the masculine takes the wāw and nūn; هِنْدَات has no condition because هِنْد is a noun, not an adjective.
+- **Small number and abundance depend on the pattern.** The two sound plurals are plurals of a small number by pattern, yet they may stand for abundance figuratively when a clue is present. ^[Bu p.124, khulāṣah.]
 - **The nūn of the sound plural drops in annexation,** as the dual nūn does: مُسْلِمُو مِصْرَ.
 
 ## From the ḥāshiyah
 - **What «بِتَغَيُّرٍ مَا» covers.** The note says it is any change in the shape of the word, by addition or by subtraction, or in the vowels or sukūn, actual or assumed ^[Ḥ p.98, note 4; it cites Sharḥ Jāmī.]
 - **Why a word with no singular is not a plural.** The units must be meant by the letters of the plural itself, and a word without a singular has no such letters ^[Ḥ p.98, note 5; the end of the note is compressed in the image.]
-- **What the pronoun in «بِآخِرِهِ» returns to.** It returns to ما, that is, to the singular, and the vowel before the wāw in rafʿ is ḍammah to suit the wāw. ^[Ḥ p.98, note 7.]
+- **What the pronoun in «بِآخِرِهِ» refers to.** It refers to ما, that is, to the singular, and the vowel before the wāw in rafʿ is ḍammah to suit the wāw. ^[Ḥ p.98, note 7.]
 - **The author should have said «from its kind».** The note says «أَكْثَرَ مِنْهُ» ought to be «مِنْ جِنْسِهِ» to exclude the shared-name noun, which cannot take the plural; it answers that the author defined the plural in itself. ^[Ḥ p.99, note 1; partly compressed in the image.]
 
 ## Khulāṣah
@@ -83,9 +83,9 @@ The sound plural is the one whose singular keeps its form. It is the sound mascu
 :::
 
 :::question
-What happens to the nūn of the sound masculine plural in annexation, and may a plural of fewness stand for abundance? ^[Bu p.123-124]
+What happens to the nūn of the sound masculine plural in annexation, and may a plural of a small number stand for abundance? ^[Bu p.123-124]
 
-The nūn must be dropped (مُسْلِمُو مِصْرَ). Either plural may stand in for the other by borrowing when a clue is present, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾.
+The nūn must be dropped (مُسْلِمُو مِصْرَ). Either plural may stand in for the other figuratively when a clue is present, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾.
 :::
 
 ## Sources
