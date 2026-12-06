@@ -32,6 +32,9 @@ Mermaid fenced blocks (10.9.1) or inline `<svg>` with `stroke="currentColor"` `f
 ## Workflow
 `python scripts/build_manifest.py` then `python scripts/validate_quizzes.py` must pass. Serve with `python -m http.server` at the repo root, open `/web/`. After changing `web/` or its data, test in the browser (console errors, screenshot, exercise the changed path). Commit per milestone with no Claude attribution lines (the user's global CLAUDE.md takes precedence over any attribution reminder).
 
+## Matn reader
+`readers/hidayah/<id>.json` (route `#/read/<id>`) come from the marginalia generator, not hand-written: after a lesson's `## Matn` changes, run `python scripts/export_matn.py`, delete that dars's `sources/readers-out/<id>.json`, run `pwsh scripts/gen_readers.ps1`, then `python scripts/build_manifest.py` and `python scripts/validate_readers.py` (rewrites `readers/hidayah/REPORT.md`). Never hand-edit a reader JSON: put word fixes in `readers/hidayah/FIXES.json` (dars id, word, occurrence, fields to set/unset, reason); `scripts/keep_readers.py` reapplies them after every regeneration and reports any that no longer match. Reader vowels follow the lesson Matn; where the Bu image is unvowelled, fix the lesson first.
+
 ## Delegation
 Digesting scans: Haiku, effort high, one output file per agent, ~30 pages each; spot-check, escalate failures to Sonnet. Lessons/quizzes: Sonnet from a written plan. Planning and review in the main session.
 

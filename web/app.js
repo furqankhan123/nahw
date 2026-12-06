@@ -26,6 +26,25 @@ async function drawAll(root, dark) {
     catch (e) { d.textContent = "Diagram error: " + e.message; console.error("mermaid", e); }
   }
 }
+// Matn reader: markers (flag/alt/note), bidi isolation for Arabic inside English notes.
+const ARR = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]+(?:[ ][؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]+)*/g;
+const bidiWrap = t => t ? String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(ARR, m => `<bdi dir="rtl" translate="no" class="notranslate">${m}</bdi>`) : "";
+const MARKS = [
+  { key: "flag", sym: "⚑", cls: "mk-flag", title: "Uncertain reading", body: w => bidiWrap(w.flag) + '<div class="mbox-foot">Verify against the printed edition.</div>' },
+  { key: "alt", sym: "◇", cls: "mk-alt", title: "Also possible", body: w => bidiWrap(w.alt) },
+  { key: "note", sym: "✎", cls: "mk-note", title: "Text note", body: w => (w.note || []).map(n => "<div>" + bidiWrap(n.msg) + "</div>").join("") },
+];
+const hasMark = (w, m) => m.key === "note" ? Array.isArray(w.note) && w.note.length > 0 : !!w[m.key];
+const marks = w => MARKS.filter(m => hasMark(w, m));
+const markerBoxes = w => marks(w).map(m => `<div class="mbox ${m.cls}"><div class="mbox-title">${m.sym} ${m.title}</div><div class="mbox-body">${m.body(w)}</div></div>`).join("");
+const arCell = w => w.ar + marks(w).map(m => '<sup class="mk ' + m.cls + '">' + m.sym + '</sup>').join('');
+const noteHtml = t => bidiWrap(t).replace(/&lt;i&gt;/g, "<i>").replace(/&lt;\/i&gt;/g, "</i>");
+// punctuation tokens attach to the previous word
+function tokens(words) {
+  const t = []; let lead = "";
+  for (const w of words) { if (w.punct) { t.length ? t[t.length - 1].p += w.ar : lead += w.ar; } else { t.push({ w, p: "", lead }); lead = ""; } }
+  return t;
+}
 let glossary = {}, glossByPlain = {};
 
 // :::note / :::rule / :::question / :::summary callouts -> alert-style boxes
@@ -122,7 +141,7 @@ createApp({
   setup() {
     const manifest = ref([]), route = ref(location.hash), drawer = ref(null);
     const progress = ref(load("nahw.progress", {})), missed = ref(load("nahw.missed", {}));
-    const lessonHtml = ref(""), quiz = ref(null), title = ref("Nahw Made Easy");
+    const rd = ref(null), rdFull = ref(false), sel = ref(null), lessonHtml = ref(""), quiz = ref(null), title = ref("Nahw Made Easy");
     const ans = reactive({}), checked = ref(false), shortSelf = reactive({}), tip = reactive({ show: false, x: 0, y: 0, g: null });
     const dark = ref(load("nahw.dark", matchMedia("(prefers-color-scheme: dark)").matches));
     const parts = computed(() => route.value.split("/")), kind = computed(() => parts.value[1] || "home"), id = computed(() => parts.value[2]);
@@ -145,11 +164,16 @@ createApp({
     const getQuiz = async l => quizCache[l.id] ??= await (await fetch("../" + l.quiz, NC)).json();
     function reset() { Object.keys(ans).forEach(k => delete ans[k]); Object.keys(shortSelf).forEach(k => delete shortSelf[k]); checked.value = false; }
     async function go() {
-      reset(); quiz.value = null; lessonHtml.value = "";
+      reset(); quiz.value = null; rd.value = null; lessonHtml.value = "";
       if (!manifest.value.length) return;
       if (kind.value === "lesson" && cur.value) {
         title.value = cur.value.title;
         lessonHtml.value = renderLesson((await (await fetch("../" + cur.value.lesson, NC)).text()).replace(/\r\n/g, "\n"));
+      } else if (kind.value === "read" && cur.value && cur.value.reader) {
+        title.value = "Matn: " + cur.value.title; sel.value = null; rdFull.value = false;
+        const d = await (await fetch("../" + cur.value.reader, NC)).json();
+        d.sections.forEach(sc => sc.toks = tokens(sc.words));
+        rd.value = d;
       } else if (kind.value === "quiz" && cur.value) {
         title.value = "Quiz: " + cur.value.title;
         quiz.value = (await getQuiz(cur.value)).items.map((it, i) => ({ ...it, _id: cur.value.id, _i: i }));
@@ -161,8 +185,14 @@ createApp({
         }
         quiz.value = items;
       } else title.value = "Nahw Made Easy";
-      await nextTick(); const el = document.querySelector(".lesson"); if (el) { await renderDiagrams(el, dark.value); styleArabic(el); } scrollTo(0, 0);
+      await nextTick(); const el = document.querySelector(".lesson"); if (el) { await renderDiagrams(el, dark.value); styleArabic(el); } await styleRd(); scrollTo(0, 0);
     }
+    async function styleRd() { await nextTick(); document.querySelectorAll(".rd-style").forEach(styleArabic); }
+    watch([rdFull, sel], styleRd, { flush: "post" });
+    const readers = computed(() => manifest.value.filter(l => l.reader));
+    const rdNav = computed(() => { const i = readers.value.findIndex(l => l.id === id.value); return { prev: readers.value[i - 1], next: readers.value[i + 1] }; });
+    const rdFlags = computed(() => rd.value ? rd.value.sections.reduce((n, s) => n + s.words.filter(w => w.flag).length, 0) : 0);
+    const rdOpen = computed({ get: () => !!sel.value, set: v => { if (!v) sel.value = null; } });
     addEventListener("hashchange", () => { route.value = location.hash; });
     watch(route, go);
     onMounted(async () => {
@@ -188,7 +218,7 @@ createApp({
       const t = e.target.closest?.(".gl"); if (!t) { tip.show = false; return; }
       const r = t.getBoundingClientRect(); tip.g = glossary[t.dataset.g]; tip.x = Math.min(r.left, innerWidth - 280); tip.y = r.bottom + 6; tip.show = !!tip.g;
     }
-    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick };
+    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, rd, rdFull, sel, rdOpen, rdNav, rdFlags, marks, arCell, markerBoxes, bidiWrap, noteHtml, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick };
   },
   template: `
 <v-app :theme="dark ? 'dark' : 'light'">
@@ -210,6 +240,16 @@ createApp({
       </template>
     </v-list>
   </v-navigation-drawer>
+  <v-navigation-drawer v-if="kind === 'read'" v-model="rdOpen" location="end" width="360" :temporary="$vuetify.display.smAndDown">
+    <div v-if="sel" class="rd-drawer rd-style pa-4">
+      <v-btn icon="mdi-close" variant="text" size="small" class="float-right" @click="sel = null"></v-btn>
+      <div class="rd-big notranslate" translate="no" v-html="sel.ar"></div>
+      <div class="rd-gloss" v-html="bidiWrap(sel.gloss || '—')"></div>
+      <div v-html="markerBoxes(sel)"></div>
+      <div class="text-overline mt-3">Iʿrāb</div>
+      <div v-html="bidiWrap(sel.irab || 'No analysis available.')"></div>
+    </div>
+  </v-navigation-drawer>
   <v-main @mouseover="hover" @click="hover" @mouseleave="tip.show=false">
     <v-container>
       <div v-if="kind === 'home' || !manifest.length" class="lesson">
@@ -225,13 +265,53 @@ createApp({
               <v-card-title class="text-wrap">{{ l.title }}</v-card-title>
               <v-card-subtitle>{{ progress[l.id] ? 'best ' + progress[l.id].best + '% · ' + progress[l.id].attempts + ' attempt(s)' : 'not attempted' }}</v-card-subtitle>
             </v-card-item>
-            <v-card-actions><v-btn :href="'#/lesson/' + l.id" color="primary" variant="tonal">Lesson</v-btn><v-btn :href="'#/quiz/' + l.id" variant="text">Quiz</v-btn></v-card-actions>
+            <v-card-actions><v-btn :href="'#/lesson/' + l.id" color="primary" variant="tonal">Lesson</v-btn><v-btn :href="'#/quiz/' + l.id" variant="text">Quiz</v-btn><v-btn v-if="l.reader" :href="'#/read/' + l.id" variant="text" prepend-icon="mdi-book-open-page-variant">Matn</v-btn></v-card-actions>
           </v-card>
         </section>
       </div>
       <div v-else-if="kind === 'lesson'" class="lesson">
         <div v-html="lessonHtml" @click="fnClick"></div>
         <v-btn v-if="cur" :href="'#/quiz/' + cur.id" color="primary" size="large" class="mt-6" prepend-icon="mdi-pencil">Test yourself</v-btn>
+        <v-btn v-if="cur && cur.reader" :href="'#/read/' + cur.id" size="large" variant="tonal" class="mt-6 ml-2" prepend-icon="mdi-book-open-page-variant">Read the matn</v-btn>
+      </div>
+      <div v-else-if="kind === 'read'" class="lesson reader">
+        <template v-if="rd">
+          <h1>{{ rd.title }}</h1>
+          <div v-if="rd.eyebrow || rd.subtitle" class="text-medium-emphasis">{{ rd.eyebrow }} {{ rd.subtitle }}</div>
+          <div class="d-flex align-center flex-wrap ga-3 my-3">
+            <span class="text-subtitle-1">Matn reader</span>
+            <v-chip v-if="rdFlags" size="small" color="warning" variant="tonal">⚑ {{ rdFlags }} uncertain</v-chip>
+            <v-btn-toggle v-model="rdFull" mandatory density="compact" color="primary" variant="outlined" divided>
+              <v-btn :value="false">Manuscript</v-btn><v-btn :value="true">Full iʿrāb</v-btn>
+            </v-btn-toggle>
+            <v-btn :href="'#/lesson/' + id" variant="text" size="small" prepend-icon="mdi-arrow-left">Lesson</v-btn>
+          </div>
+          <div v-if="!rdFull" class="rd-ms">
+            <p class="text-medium-emphasis text-body-2">Tap a word for its meaning and iʿrāb.</p>
+            <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
+              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j"><span class="rd-w" :class="{ active: sel === t.w }" @click="sel = t.w">{{ t.lead + t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup>{{ t.p }}</span>{{ ' ' }}</template></div>
+              <div class="rd-tr text-medium-emphasis">{{ sc.translation }}</div>
+            </div>
+          </div>
+          <div v-else class="rd-full rd-style">
+            <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
+              <div class="rd-tr text-medium-emphasis mb-2">{{ sc.translation }}</div>
+              <table><thead><tr><th>Word</th><th>Gloss</th><th>Iʿrāb</th></tr></thead><tbody>
+                <tr v-for="(w, j) in sc.words.filter(x => !x.punct)" :key="j">
+                  <td class="rd-ar-cell notranslate" translate="no"><span class="ar-raw" v-html="arCell(w)"></span></td>
+                  <td v-html="bidiWrap(w.gloss || '—')"></td>
+                  <td v-html="bidiWrap(w.irab || '') + markerBoxes(w)"></td>
+                </tr></tbody></table>
+            </div>
+          </div>
+          <div v-if="rd.vocab && rd.vocab.length" class="rd-style mt-6"><h2>Vocabulary</h2>
+            <div v-for="(v, i) in rd.vocab" :key="i" class="d-flex ga-3 mb-1"><span v-html="v.ar" style="min-width:90px"></span><span v-html="noteHtml(v.note)"></span></div></div>
+          <div class="d-flex justify-space-between mt-8">
+            <v-btn v-if="rdNav.prev" :href="'#/read/' + rdNav.prev.id" variant="tonal" prepend-icon="mdi-chevron-left">{{ rdNav.prev.title }}</v-btn><span v-else></span>
+            <v-btn v-if="rdNav.next" :href="'#/read/' + rdNav.next.id" variant="tonal" append-icon="mdi-chevron-right">{{ rdNav.next.title }}</v-btn>
+          </div>
+        </template>
+        <p v-else-if="cur && !cur.reader">No reader for this lesson.</p>
       </div>
       <div v-else class="lesson quiz">
         <h1>{{ title }}</h1>

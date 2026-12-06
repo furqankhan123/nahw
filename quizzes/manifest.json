@@ -5,399 +5,456 @@
    "book": "hidayah",
    "title": "01. الكَلِمَة وَأَقْسَامُهَا: the word and its three kinds",
    "lesson": "lessons/hidayah/01-kalimah.md",
-   "quiz": "quizzes/hidayah/01-kalimah.json"
+   "quiz": "quizzes/hidayah/01-kalimah.json",
+   "reader": "readers/hidayah/01-kalimah.json"
   },
   {
    "id": "02-ism-fil",
    "book": "hidayah",
    "title": "02. حَدُّ الاسْمِ وَالفِعْل: the definition and marks of the noun and the verb",
    "lesson": "lessons/hidayah/02-ism-fil.md",
-   "quiz": "quizzes/hidayah/02-ism-fil.json"
+   "quiz": "quizzes/hidayah/02-ism-fil.json",
+   "reader": "readers/hidayah/02-ism-fil.json"
   },
   {
    "id": "03-harf-kalam",
    "book": "hidayah",
    "title": "03. الحَرْف وَالكَلَام: the particle and the sentence",
    "lesson": "lessons/hidayah/03-harf-kalam.md",
-   "quiz": "quizzes/hidayah/03-harf-kalam.json"
+   "quiz": "quizzes/hidayah/03-harf-kalam.json",
+   "reader": "readers/hidayah/03-harf-kalam.json"
   },
   {
    "id": "04-ism-murab",
    "book": "hidayah",
    "title": "04. الاسْم المُعْرَب: the declinable noun, its rule and the first types of إِعْرَاب",
    "lesson": "lessons/hidayah/04-ism-murab.md",
-   "quiz": "quizzes/hidayah/04-ism-murab.json"
+   "quiz": "quizzes/hidayah/04-ism-murab.json",
+   "reader": "readers/hidayah/04-ism-murab.json"
   },
   {
    "id": "05-iarab-baqiyyah",
    "book": "hidayah",
    "title": "05. بَقِيَّة أَصْنَاف إِعْرَاب الاسْم: the dual, the sound masculine plural and the implied endings",
    "lesson": "lessons/hidayah/05-iarab-baqiyyah.md",
-   "quiz": "quizzes/hidayah/05-iarab-baqiyyah.json"
+   "quiz": "quizzes/hidayah/05-iarab-baqiyyah.json",
+   "reader": "readers/hidayah/05-iarab-baqiyyah.json"
   },
   {
    "id": "06-munsarif",
    "book": "hidayah",
    "title": "06. المُنْصَرِف وَغَيْر المُنْصَرِف: the triptote, the diptote and the first causes",
    "lesson": "lessons/hidayah/06-munsarif.md",
-   "quiz": "quizzes/hidayah/06-munsarif.json"
+   "quiz": "quizzes/hidayah/06-munsarif.json",
+   "reader": "readers/hidayah/06-munsarif.json"
   },
   {
    "id": "07-tatimmat-asbab",
    "book": "hidayah",
    "title": "07. تَتِمَّة أَسْبَاب مَنْع الصَّرْف: the remaining causes of the diptote",
    "lesson": "lessons/hidayah/07-tatimmat-asbab.md",
-   "quiz": "quizzes/hidayah/07-tatimmat-asbab.json"
+   "quiz": "quizzes/hidayah/07-tatimmat-asbab.json",
+   "reader": "readers/hidayah/07-tatimmat-asbab.json"
   },
   {
    "id": "08-fail-naib",
    "book": "hidayah",
    "title": "08. الفَاعِل وَنَائِب الفَاعِل: the fāʿil (agent), its verb, and the noun that stands in for it",
    "lesson": "lessons/hidayah/08-fail-naib.md",
-   "quiz": "quizzes/hidayah/08-fail-naib.json"
+   "quiz": "quizzes/hidayah/08-fail-naib.json",
+   "reader": "readers/hidayah/08-fail-naib.json"
   },
   {
    "id": "09-tanazu",
    "book": "hidayah",
    "title": "09. تَنَازُع الفِعْلَيْنِ: two verbs competing for one noun",
    "lesson": "lessons/hidayah/09-tanazu.md",
-   "quiz": "quizzes/hidayah/09-tanazu.json"
+   "quiz": "quizzes/hidayah/09-tanazu.json",
+   "reader": "readers/hidayah/09-tanazu.json"
   },
   {
    "id": "10-mubtada-khabar",
    "book": "hidayah",
    "title": "10. المُبْتَدَأ وَالخَبَر: the subject and the predicate of the nominal sentence",
    "lesson": "lessons/hidayah/10-mubtada-khabar.md",
-   "quiz": "quizzes/hidayah/10-mubtada-khabar.json"
+   "quiz": "quizzes/hidayah/10-mubtada-khabar.json",
+   "reader": "readers/hidayah/10-mubtada-khabar.json"
   },
   {
    "id": "11-baqiyyat-marfuat",
    "book": "hidayah",
    "title": "11. بَقِيَّة المَرْفُوعَات: the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا, the khabar of لَا",
    "lesson": "lessons/hidayah/11-baqiyyat-marfuat.md",
-   "quiz": "quizzes/hidayah/11-baqiyyat-marfuat.json"
+   "quiz": "quizzes/hidayah/11-baqiyyat-marfuat.json",
+   "reader": "readers/hidayah/11-baqiyyat-marfuat.json"
   },
   {
    "id": "12-maful-mutlaq-bih",
    "book": "hidayah",
    "title": "12. المَفْعُول المُطْلَق وَالمَفْعُول بِهِ: the absolute object and the direct object",
    "lesson": "lessons/hidayah/12-maful-mutlaq-bih.md",
-   "quiz": "quizzes/hidayah/12-maful-mutlaq-bih.json"
+   "quiz": "quizzes/hidayah/12-maful-mutlaq-bih.json",
+   "reader": "readers/hidayah/12-maful-mutlaq-bih.json"
   },
   {
    "id": "13-munada",
    "book": "hidayah",
    "title": "13. المُنَادَى: the vocative",
    "lesson": "lessons/hidayah/13-munada.md",
-   "quiz": "quizzes/hidayah/13-munada.json"
+   "quiz": "quizzes/hidayah/13-munada.json",
+   "reader": "readers/hidayah/13-munada.json"
   },
   {
    "id": "14-maful-fih-lahu-maahu",
    "book": "hidayah",
    "title": "14. المَفْعُول فِيهِ وَلَهُ وَمَعَهُ: the objects \"in it\", \"for it\" and \"with it\"",
    "lesson": "lessons/hidayah/14-maful-fih-lahu-maahu.md",
-   "quiz": "quizzes/hidayah/14-maful-fih-lahu-maahu.json"
+   "quiz": "quizzes/hidayah/14-maful-fih-lahu-maahu.json",
+   "reader": "readers/hidayah/14-maful-fih-lahu-maahu.json"
   },
   {
    "id": "15-hal",
    "book": "hidayah",
    "title": "15. الحَال: the circumstantial adverb",
    "lesson": "lessons/hidayah/15-hal.md",
-   "quiz": "quizzes/hidayah/15-hal.json"
+   "quiz": "quizzes/hidayah/15-hal.json",
+   "reader": "readers/hidayah/15-hal.json"
   },
   {
    "id": "16-tamyiz",
    "book": "hidayah",
    "title": "16. التَّمْيِيز: the specifying accusative",
    "lesson": "lessons/hidayah/16-tamyiz.md",
-   "quiz": "quizzes/hidayah/16-tamyiz.json"
+   "quiz": "quizzes/hidayah/16-tamyiz.json",
+   "reader": "readers/hidayah/16-tamyiz.json"
   },
   {
    "id": "17-mustathna",
    "book": "hidayah",
    "title": "17. المُسْتَثْنَى: the excepted noun",
    "lesson": "lessons/hidayah/17-mustathna.md",
-   "quiz": "quizzes/hidayah/17-mustathna.json"
+   "quiz": "quizzes/hidayah/17-mustathna.json",
+   "reader": "readers/hidayah/17-mustathna.json"
   },
   {
    "id": "18-baqiyyat-mansubat",
    "book": "hidayah",
    "title": "18. بَقِيَّة المَنْصُوبَات: the khabar of كَانَ, the ism of إِنَّ, the noun after لَا, the khabar of مَا and لَا",
    "lesson": "lessons/hidayah/18-baqiyyat-mansubat.md",
-   "quiz": "quizzes/hidayah/18-baqiyyat-mansubat.json"
+   "quiz": "quizzes/hidayah/18-baqiyyat-mansubat.json",
+   "reader": "readers/hidayah/18-baqiyyat-mansubat.json"
   },
   {
    "id": "19-majrurat",
    "book": "hidayah",
    "title": "19. المَجْرُورَات: the nouns in jarr and the annexation",
    "lesson": "lessons/hidayah/19-majrurat.md",
-   "quiz": "quizzes/hidayah/19-majrurat.json"
+   "quiz": "quizzes/hidayah/19-majrurat.json",
+   "reader": "readers/hidayah/19-majrurat.json"
   },
   {
    "id": "20-nat",
    "book": "hidayah",
    "title": "20. التَّوَابِع وَالنَّعْت: the appositives and the adjective",
    "lesson": "lessons/hidayah/20-nat.md",
-   "quiz": "quizzes/hidayah/20-nat.json"
+   "quiz": "quizzes/hidayah/20-nat.json",
+   "reader": "readers/hidayah/20-nat.json"
   },
   {
    "id": "21-atf-harf",
    "book": "hidayah",
    "title": "21. العَطْف بِالحَرْف: the coordination with a conjunction",
    "lesson": "lessons/hidayah/21-atf-harf.md",
-   "quiz": "quizzes/hidayah/21-atf-harf.json"
+   "quiz": "quizzes/hidayah/21-atf-harf.json",
+   "reader": "readers/hidayah/21-atf-harf.json"
   },
   {
    "id": "22-tawkid",
    "book": "hidayah",
    "title": "22. التَّأْكِيد: confirmation",
    "lesson": "lessons/hidayah/22-tawkid.md",
-   "quiz": "quizzes/hidayah/22-tawkid.json"
+   "quiz": "quizzes/hidayah/22-tawkid.json",
+   "reader": "readers/hidayah/22-tawkid.json"
   },
   {
    "id": "23-badal-bayan",
    "book": "hidayah",
    "title": "23. البَدَل وَعَطْف البَيَان: the substitute and the explicative apposition",
    "lesson": "lessons/hidayah/23-badal-bayan.md",
-   "quiz": "quizzes/hidayah/23-badal-bayan.json"
+   "quiz": "quizzes/hidayah/23-badal-bayan.json",
+   "reader": "readers/hidayah/23-badal-bayan.json"
   },
   {
    "id": "24-mudmarat",
    "book": "hidayah",
    "title": "24. المُضْمَرَات: the indeclinable noun and the pronouns",
    "lesson": "lessons/hidayah/24-mudmarat.md",
-   "quiz": "quizzes/hidayah/24-mudmarat.json"
+   "quiz": "quizzes/hidayah/24-mudmarat.json",
+   "reader": "readers/hidayah/24-mudmarat.json"
   },
   {
    "id": "25-ishara-mawsul",
    "book": "hidayah",
    "title": "25. أَسْمَاء الإِشَارَة وَالاسْم المَوْصُول: the demonstratives and the relatives",
    "lesson": "lessons/hidayah/25-ishara-mawsul.md",
-   "quiz": "quizzes/hidayah/25-ishara-mawsul.json"
+   "quiz": "quizzes/hidayah/25-ishara-mawsul.json",
+   "reader": "readers/hidayah/25-ishara-mawsul.json"
   },
   {
    "id": "26-asma-afal-aswat-murakkabat",
    "book": "hidayah",
    "title": "26. أَسْمَاء الأَفْعَال وَالأَصْوَات وَالمُرَكَّبَات: verb-like nouns, onomatopoeic words and compounds",
    "lesson": "lessons/hidayah/26-asma-afal-aswat-murakkabat.md",
-   "quiz": "quizzes/hidayah/26-asma-afal-aswat-murakkabat.json"
+   "quiz": "quizzes/hidayah/26-asma-afal-aswat-murakkabat.json",
+   "reader": "readers/hidayah/26-asma-afal-aswat-murakkabat.json"
   },
   {
    "id": "27-kinayat",
    "book": "hidayah",
    "title": "27. الكِنَايَات: كَمْ، كَذَا، كَيْتَ، ذَيْتَ",
    "lesson": "lessons/hidayah/27-kinayat.md",
-   "quiz": "quizzes/hidayah/27-kinayat.json"
+   "quiz": "quizzes/hidayah/27-kinayat.json",
+   "reader": "readers/hidayah/27-kinayat.json"
   },
   {
    "id": "28-zuruf-mabniyyah-1",
    "book": "hidayah",
    "title": "28. الظُّرُوف المَبْنِيَّة (1): قَبْلُ وَبَعْدُ، حَيْثُ، إِذَا، إِذْ",
    "lesson": "lessons/hidayah/28-zuruf-mabniyyah-1.md",
-   "quiz": "quizzes/hidayah/28-zuruf-mabniyyah-1.json"
+   "quiz": "quizzes/hidayah/28-zuruf-mabniyyah-1.json",
+   "reader": "readers/hidayah/28-zuruf-mabniyyah-1.json"
   },
   {
    "id": "29-zuruf-mabniyyah-2",
    "book": "hidayah",
    "title": "29. الظُّرُوف المَبْنِيَّة (2): أَيْنَ، مَتَى، كَيْفَ، مُذْ، لَدَى، قَطُّ وَغَيْرُهَا",
    "lesson": "lessons/hidayah/29-zuruf-mabniyyah-2.md",
-   "quiz": "quizzes/hidayah/29-zuruf-mabniyyah-2.json"
+   "quiz": "quizzes/hidayah/29-zuruf-mabniyyah-2.json",
+   "reader": "readers/hidayah/29-zuruf-mabniyyah-2.json"
   },
   {
    "id": "30-maarifah-nakirah-adad",
    "book": "hidayah",
    "title": "30. المَعْرِفَة وَالنَّكِرَة وَأَسْمَاء العَدَد: definite and indefinite; number words I",
    "lesson": "lessons/hidayah/30-maarifah-nakirah-adad.md",
-   "quiz": "quizzes/hidayah/30-maarifah-nakirah-adad.json"
+   "quiz": "quizzes/hidayah/30-maarifah-nakirah-adad.json",
+   "reader": "readers/hidayah/30-maarifah-nakirah-adad.json"
   },
   {
    "id": "31-adad-tamyiz",
    "book": "hidayah",
    "title": "31. بَقِيَّة أَسْمَاء العَدَد وَتَمْيِيز العَدَد: number words II and the tamyīz of numbers",
    "lesson": "lessons/hidayah/31-adad-tamyiz.md",
-   "quiz": "quizzes/hidayah/31-adad-tamyiz.json"
+   "quiz": "quizzes/hidayah/31-adad-tamyiz.json",
+   "reader": "readers/hidayah/31-adad-tamyiz.json"
   },
   {
    "id": "32-mudhakkar-muannath-muthanna",
    "book": "hidayah",
    "title": "32. المُذَكَّر وَالمُؤَنَّث وَالمُثَنَّى: gender; dual",
    "lesson": "lessons/hidayah/32-mudhakkar-muannath-muthanna.md",
-   "quiz": "quizzes/hidayah/32-mudhakkar-muannath-muthanna.json"
+   "quiz": "quizzes/hidayah/32-mudhakkar-muannath-muthanna.json",
+   "reader": "readers/hidayah/32-mudhakkar-muannath-muthanna.json"
   },
   {
    "id": "33-majmu",
    "book": "hidayah",
    "title": "33. المَجْمُوع: the plural",
    "lesson": "lessons/hidayah/33-majmu.md",
-   "quiz": "quizzes/hidayah/33-majmu.json"
+   "quiz": "quizzes/hidayah/33-majmu.json",
+   "reader": "readers/hidayah/33-majmu.json"
   },
   {
    "id": "34-masdar-ism-fail-maful",
    "book": "hidayah",
    "title": "34. المَصْدَر وَاسْم الفَاعِل وَاسْم المَفْعُول: the verbal noun; the active and passive participles",
    "lesson": "lessons/hidayah/34-masdar-ism-fail-maful.md",
-   "quiz": "quizzes/hidayah/34-masdar-ism-fail-maful.json"
+   "quiz": "quizzes/hidayah/34-masdar-ism-fail-maful.json",
+   "reader": "readers/hidayah/34-masdar-ism-fail-maful.json"
   },
   {
    "id": "35-sifah-mushabbahah-tafdil",
    "book": "hidayah",
    "title": "35. الصِّفَة المُشَبَّهَة وَاسْم التَّفْضِيل: the adjective-like noun; the comparative",
    "lesson": "lessons/hidayah/35-sifah-mushabbahah-tafdil.md",
-   "quiz": "quizzes/hidayah/35-sifah-mushabbahah-tafdil.json"
+   "quiz": "quizzes/hidayah/35-sifah-mushabbahah-tafdil.json",
+   "reader": "readers/hidayah/35-sifah-mushabbahah-tafdil.json"
   },
   {
    "id": "36-madi-mudari",
    "book": "hidayah",
    "title": "36. المَاضِي وَالمُضَارِع: the past verb and the present verb",
    "lesson": "lessons/hidayah/36-madi-mudari.md",
-   "quiz": "quizzes/hidayah/36-madi-mudari.json"
+   "quiz": "quizzes/hidayah/36-madi-mudari.json",
+   "reader": "readers/hidayah/36-madi-mudari.json"
   },
   {
    "id": "37-mudari-marfu-mansub",
    "book": "hidayah",
    "title": "37. المُضَارِع المَرْفُوع وَالمَنْصُوب: the present verb in rafʿ and in naṣb",
    "lesson": "lessons/hidayah/37-mudari-marfu-mansub.md",
-   "quiz": "quizzes/hidayah/37-mudari-marfu-mansub.json"
+   "quiz": "quizzes/hidayah/37-mudari-marfu-mansub.json",
+   "reader": "readers/hidayah/37-mudari-marfu-mansub.json"
   },
   {
    "id": "38-kalimat-mujazah",
    "book": "hidayah",
    "title": "38. كَلِمَة المُجَازَاة: the conditional word, the condition and its result",
    "lesson": "lessons/hidayah/38-kalimat-mujazah.md",
-   "quiz": "quizzes/hidayah/38-kalimat-mujazah.json"
+   "quiz": "quizzes/hidayah/38-kalimat-mujazah.json",
+   "reader": "readers/hidayah/38-kalimat-mujazah.json"
   },
   {
    "id": "39-amr-majhul",
    "book": "hidayah",
    "title": "39. الأَمْر وَالفِعْل المَجْهُول: the command and the passive verb",
    "lesson": "lessons/hidayah/39-amr-majhul.md",
-   "quiz": "quizzes/hidayah/39-amr-majhul.json"
+   "quiz": "quizzes/hidayah/39-amr-majhul.json",
+   "reader": "readers/hidayah/39-amr-majhul.json"
   },
   {
    "id": "40-lazim-mutaaddi-qulub",
    "book": "hidayah",
    "title": "40. اللَّازِم وَالمُتَعَدِّي وَأَفْعَال القُلُوب: the intransitive and the transitive verb, and the verbs of the heart",
    "lesson": "lessons/hidayah/40-lazim-mutaaddi-qulub.md",
-   "quiz": "quizzes/hidayah/40-lazim-mutaaddi-qulub.json"
+   "quiz": "quizzes/hidayah/40-lazim-mutaaddi-qulub.json",
+   "reader": "readers/hidayah/40-lazim-mutaaddi-qulub.json"
   },
   {
    "id": "41-afal-naqisa",
    "book": "hidayah",
    "title": "41. الأَفْعَال النَّاقِصَة: the incomplete verbs and the verbs of imminence",
    "lesson": "lessons/hidayah/41-afal-naqisa.md",
-   "quiz": "quizzes/hidayah/41-afal-naqisa.json"
+   "quiz": "quizzes/hidayah/41-afal-naqisa.json",
+   "reader": "readers/hidayah/41-afal-naqisa.json"
   },
   {
    "id": "42-taajjub-madh-dhamm",
    "book": "hidayah",
    "title": "42. فِعْل التَّعَجُّب وَالمَدْح وَالذَّمّ: the verbs of wonder, praise and blame",
    "lesson": "lessons/hidayah/42-taajjub-madh-dhamm.md",
-   "quiz": "quizzes/hidayah/42-taajjub-madh-dhamm.json"
+   "quiz": "quizzes/hidayah/42-taajjub-madh-dhamm.json",
+   "reader": "readers/hidayah/42-taajjub-madh-dhamm.json"
   },
   {
    "id": "43-huruf-jarr",
    "book": "hidayah",
    "title": "43. حُرُوف الجَرّ: the prepositions (مِنْ، إِلَى، حَتَّى، فِي)",
    "lesson": "lessons/hidayah/43-huruf-jarr.md",
-   "quiz": "quizzes/hidayah/43-huruf-jarr.json"
+   "quiz": "quizzes/hidayah/43-huruf-jarr.json",
+   "reader": "readers/hidayah/43-huruf-jarr.json"
   },
   {
    "id": "44-tatimmat-huruf-jarr",
    "book": "hidayah",
    "title": "44. تَتِمَّة حُرُوف الجَرّ: the prepositions (II): بِ، لِ، رُبَّ",
    "lesson": "lessons/hidayah/44-tatimmat-huruf-jarr.md",
-   "quiz": "quizzes/hidayah/44-tatimmat-huruf-jarr.json"
+   "quiz": "quizzes/hidayah/44-tatimmat-huruf-jarr.json",
+   "reader": "readers/hidayah/44-tatimmat-huruf-jarr.json"
   },
   {
    "id": "45-baqiyyat-huruf-jarr",
    "book": "hidayah",
    "title": "45. بَقِيَّة حُرُوف الجَرّ: the prepositions (III): the wāw of رُبَّ, the oath, عَنْ، عَلَى، الكَاف، مُذْ، مُنْذُ، خَلَا، عَدَا، حَاشَا",
    "lesson": "lessons/hidayah/45-baqiyyat-huruf-jarr.md",
-   "quiz": "quizzes/hidayah/45-baqiyyat-huruf-jarr.json"
+   "quiz": "quizzes/hidayah/45-baqiyyat-huruf-jarr.json",
+   "reader": "readers/hidayah/45-baqiyyat-huruf-jarr.json"
   },
   {
    "id": "46-huruf-mushabbaha-bil-fil",
    "book": "hidayah",
    "title": "46. الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (I): what they govern, the restraining مَا, the kasrah and the fatḥah of إِنَّ",
    "lesson": "lessons/hidayah/46-huruf-mushabbaha-bil-fil.md",
-   "quiz": "quizzes/hidayah/46-huruf-mushabbaha-bil-fil.json"
+   "quiz": "quizzes/hidayah/46-huruf-mushabbaha-bil-fil.json",
+   "reader": "readers/hidayah/46-huruf-mushabbaha-bil-fil.json"
   },
   {
    "id": "47-baqiyyat-huruf-mushabbaha",
    "book": "hidayah",
    "title": "47. بَقِيَّة الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (II): the softened إِنْ and أَنْ, كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ",
    "lesson": "lessons/hidayah/47-baqiyyat-huruf-mushabbaha.md",
-   "quiz": "quizzes/hidayah/47-baqiyyat-huruf-mushabbaha.json"
+   "quiz": "quizzes/hidayah/47-baqiyyat-huruf-mushabbaha.json",
+   "reader": "readers/hidayah/47-baqiyyat-huruf-mushabbaha.json"
   },
   {
    "id": "48-huruf-atf",
    "book": "hidayah",
    "title": "48. حُرُوف العَطْف: the conjunctions (الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا)",
    "lesson": "lessons/hidayah/48-huruf-atf.md",
-   "quiz": "quizzes/hidayah/48-huruf-atf.json"
+   "quiz": "quizzes/hidayah/48-huruf-atf.json",
+   "reader": "readers/hidayah/48-huruf-atf.json"
   },
   {
    "id": "49-baqiyyat-huruf-atf",
    "book": "hidayah",
    "title": "49. بَقِيَّة حُرُوف العَطْف: the rest of the conjunctions (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)",
    "lesson": "lessons/hidayah/49-baqiyyat-huruf-atf.md",
-   "quiz": "quizzes/hidayah/49-baqiyyat-huruf-atf.json"
+   "quiz": "quizzes/hidayah/49-baqiyyat-huruf-atf.json",
+   "reader": "readers/hidayah/49-baqiyyat-huruf-atf.json"
   },
   {
    "id": "50-huruf-tanbih-nida-ijab",
    "book": "hidayah",
    "title": "50. حُرُوف التَّنْبِيه وَالنِّدَاء وَالإِيجَاب: the particles of alert, calling and affirmation",
    "lesson": "lessons/hidayah/50-huruf-tanbih-nida-ijab.md",
-   "quiz": "quizzes/hidayah/50-huruf-tanbih-nida-ijab.json"
+   "quiz": "quizzes/hidayah/50-huruf-tanbih-nida-ijab.json",
+   "reader": "readers/hidayah/50-huruf-tanbih-nida-ijab.json"
   },
   {
    "id": "51-huruf-zaida-tafsir-masdar",
    "book": "hidayah",
    "title": "51. الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر: the redundant particles, the two explanatory particles and the particles of the verbal noun",
    "lesson": "lessons/hidayah/51-huruf-zaida-tafsir-masdar.md",
-   "quiz": "quizzes/hidayah/51-huruf-zaida-tafsir-masdar.json"
+   "quiz": "quizzes/hidayah/51-huruf-zaida-tafsir-masdar.json",
+   "reader": "readers/hidayah/51-huruf-zaida-tafsir-masdar.json"
   },
   {
    "id": "52-huruf-tahdid",
    "book": "hidayah",
    "title": "52. حُرُوف التَّحْضِيض: the urging particles (هَلَّا، أَلَّا، لَوْلَا، لَوْمَا)",
    "lesson": "lessons/hidayah/52-huruf-tahdid.md",
-   "quiz": "quizzes/hidayah/52-huruf-tahdid.json"
+   "quiz": "quizzes/hidayah/52-huruf-tahdid.json",
+   "reader": "readers/hidayah/52-huruf-tahdid.json"
   },
   {
    "id": "53-huruf-tawaqqu-istifham",
    "book": "hidayah",
    "title": "53. حُرُوف التَّوَقُّع وَحَرْفَا الاسْتِفْهَام: the particle of expectation and the two question particles",
    "lesson": "lessons/hidayah/53-huruf-tawaqqu-istifham.md",
-   "quiz": "quizzes/hidayah/53-huruf-tawaqqu-istifham.json"
+   "quiz": "quizzes/hidayah/53-huruf-tawaqqu-istifham.json",
+   "reader": "readers/hidayah/53-huruf-tawaqqu-istifham.json"
   },
   {
    "id": "54-huruf-shart",
    "book": "hidayah",
    "title": "54. حُرُوف الشَّرْط: the conditional particles (إِنْ، لَوْ، أَمَّا)",
    "lesson": "lessons/hidayah/54-huruf-shart.md",
-   "quiz": "quizzes/hidayah/54-huruf-shart.json"
+   "quiz": "quizzes/hidayah/54-huruf-shart.json",
+   "reader": "readers/hidayah/54-huruf-shart.json"
   },
   {
    "id": "55-harf-radd-ta-sakinah",
    "book": "hidayah",
    "title": "55. حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة: the particle of deterrence and the vowelless feminine tā",
    "lesson": "lessons/hidayah/55-harf-radd-ta-sakinah.md",
-   "quiz": "quizzes/hidayah/55-harf-radd-ta-sakinah.json"
+   "quiz": "quizzes/hidayah/55-harf-radd-ta-sakinah.json",
+   "reader": "readers/hidayah/55-harf-radd-ta-sakinah.json"
   },
   {
    "id": "56-tanwin-aqsam",
    "book": "hidayah",
    "title": "56. التَّنْوِين وَأَقْسَامُهُ: nunation and its five kinds",
    "lesson": "lessons/hidayah/56-tanwin-aqsam.md",
-   "quiz": "quizzes/hidayah/56-tanwin-aqsam.json"
+   "quiz": "quizzes/hidayah/56-tanwin-aqsam.json",
+   "reader": "readers/hidayah/56-tanwin-aqsam.json"
   },
   {
    "id": "57-nun-taakid",
    "book": "hidayah",
    "title": "57. نُون التَّأْكِيد: the emphatic nūn",
    "lesson": "lessons/hidayah/57-nun-taakid.md",
-   "quiz": "quizzes/hidayah/57-nun-taakid.json"
+   "quiz": "quizzes/hidayah/57-nun-taakid.json",
+   "reader": "readers/hidayah/57-nun-taakid.json"
   }
  ]
 }

@@ -35,3 +35,18 @@ ol.notes li{margin:.2em 0;border-radius:4px;transition:background .3s}
 ol.notes .ar{font-size:1.15em}
 a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
 .fn-hit{background:#ffeb3b55}
+
+.reader{max-width:900px}
+.rd-line{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:1.6rem;line-height:2.2;text-align:right}
+.rd-sec{margin:0 0 22px;padding-bottom:14px;border-bottom:1px solid rgba(128,128,128,.25)}
+.rd-tr{margin-top:6px;font-size:.95rem}
+.rd-w{cursor:pointer;border-radius:4px;padding:0 2px}
+.rd-w:hover{background:rgba(var(--v-theme-primary),.12)}
+.rd-w.active{background:rgba(var(--v-theme-primary),.28)}
+.mk{font-size:.55em;margin:0 1px;font-family:system-ui,sans-serif;vertical-align:super;line-height:0}
+.mk-flag{color:rgb(var(--v-theme-error))}.mk-alt{color:rgb(var(--v-theme-info))}.mk-note{color:rgb(var(--v-theme-warning))}
+.rd-big{font-size:2.4rem;line-height:1.8;text-align:center;font-family:"Amiri","Noto Naskh Arabic",serif}
+.rd-gloss{font-weight:600;margin:6px 0}
+.mbox{border-left:4px solid currentColor;background:rgba(128,128,128,.12);border-radius:6px;padding:6px 10px;margin:8px 0;font-size:.9rem}
+.mbox-title{font-weight:700}.mbox-body,.mbox-foot{color:rgb(var(--v-theme-on-surface))}.mbox-foot{opacity:.7;font-size:.8rem}
+.rd-full td.rd-ar-cell{text-align:right;white-space:nowrap;font-family:"Amiri",serif;font-size:1.4rem}

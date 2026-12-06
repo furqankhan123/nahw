@@ -1,0 +1,1681 @@
+{
+ "title": "دَرْسٌ: أَسْمَاءُ الْأَفْعَالِ",
+ "eyebrow": "",
+ "subtitle": "",
+ "sections": [
+  {
+   "translation": "The fourth type: verb-nouns. A verb-noun is every noun that has the meaning of the imperative or the past tense, such as \"Ruwayda Zayd\" (\"Ruwayda Zaydan\"), i.e. \"give him respite\", and \"Hayhāta Zayd\", i.e. \"he is far away\"; or that is on the pattern \"faʿāl\" with the meaning of the imperative, and this is regular from the triliteral verb, such as \"nazāli\", meaning \"come down\", and \"tarāki\", meaning \"leave\".",
+   "words": [
+    {
+     "ar": "النَّوْعُ",
+     "gloss": "the type",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma; muḍāf is not involved, it is the head of the naʿt.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الرَّابِعُ",
+     "gloss": "the fourth",
+     "irab": "naʿt of النَّوْعُ, marfūʿ by ḍamma; the khabar is suppressed, taqdīruhu أَسْمَاءُ الْأَفْعَالِ, or this is its khabar-like sentence.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَسْمَاءُ",
+     "gloss": "verb-nouns",
+     "irab": "khabar of the mubtadaʾ النَّوْعُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "الْأَفْعَالِ",
+     "gloss": "of verbs",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "اسْمُ",
+     "gloss": "a noun",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْفِعْلِ",
+     "gloss": "of the verb",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كُلُّ",
+     "gloss": "every",
+     "irab": "khabar of اسْمُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "اسْمٍ",
+     "gloss": "noun",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "with the meaning of",
+     "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- مَوْجُودٍ, naʿt of اسْمٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأَمْرِ",
+     "gloss": "the imperative",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "وَالْمَاضِي",
+     "gloss": "and the past",
+     "irab": "wāw is ḥarf ʿaṭf; الْمَاضِي is maʿṭūf on الْأَمْرِ, majrūr by kasra muqaddara.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "such as",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- khabar of a suppressed mubtadaʾ, taqdīruhu وَذَلِكَ كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "رُوَيْدَ",
+     "gloss": "Ruwayda",
+     "irab": "ism fiʿl amr, mabnī ʿalā al-fatḥa in the position of rafʿ as the fiʿl; the fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ; the word is majrūr by the kāf as a quoted example.",
+     "punct": false,
+     "sentenceRole": "اسم فعل"
+    },
+    {
+     "ar": "زَيْدًا",
+     "gloss": "Zayd",
+     "irab": "mafʿūl bihi of رُوَيْدَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَيْ",
+     "gloss": "that is",
+     "irab": "ḥarf tafsīr, mabnī ʿalā al-sukūn, no role in iʿrāb.",
+     "punct": false
+    },
+    {
+     "ar": "أَمْهِلْهُ",
+     "gloss": "give him respite",
+     "irab": "fiʿl amr, mabnī ʿalā al-sukūn, the fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ; the hāʾ is mafʿūl bihi, mabnī in the position of naṣb; the clause is explanatory with no iʿrāb position.",
+     "punct": false
+    },
+    {
+     "ar": "وَ",
+     "gloss": "and",
+     "irab": "ḥarf ʿaṭf, joining the example to the preceding example.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "هَيْهَاتَ",
+     "gloss": "how far",
+     "irab": "ism fiʿl māḍī, mabnī ʿalā al-fatḥa, in the position of rafʿ as the fiʿl.",
+     "punct": false,
+     "sentenceRole": "اسم فعل"
+    },
+    {
+     "ar": "زَيْدٌ",
+     "gloss": "Zayd",
+     "irab": "fāʿil of هَيْهَاتَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَيْ",
+     "gloss": "that is",
+     "irab": "ḥarf tafsīr, mabnī ʿalā al-sukūn, no role in iʿrāb.",
+     "punct": false
+    },
+    {
+     "ar": "بَعُدَ",
+     "gloss": "he is far away",
+     "irab": "fiʿl māḍī, mabnī ʿalā al-fatḥa; the fāʿil is a suppressed pronoun, taqdīruhu هُوَ, referring to زَيْدٌ.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf, the maʿṭūf is the clause كَانَ … on the preceding clause.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "كَانَ",
+     "gloss": "is",
+     "irab": "fiʿl māḍī nāqiṣ; kāna here is nāqiṣa, its ism is a suppressed pronoun, taqdīruhu هُوَ, referring to اسْمٍ, and its khabar is the jār-majrūr عَلَى وَزْنِ.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "on",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- كَائِنًا, khabar of كَانَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "وَزْنِ",
+     "gloss": "pattern",
+     "irab": "majrūr by kasra, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "فَعَالِ",
+     "gloss": "faʿāl",
+     "irab": "muḍāf ilayhi, majrūr by kasra, a quoted word.",
+     "punct": false
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "with the meaning of",
+     "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- مُسْتَعْمَلًا, ḥāl of the suppressed ism of كَانَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْأَمْرِ",
+     "gloss": "the imperative",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَهُوَ",
+     "gloss": "and it",
+     "irab": "wāw is ḥarf istiʾnāf; هُوَ is a pronoun, mubtadaʾ, mabnī ʿalā al-fatḥa in the position of rafʿ, referring to وَزْنُ فَعَالِ.",
+     "punct": false,
+     "sentenceRole": "حرف استئناف"
+    },
+    {
+     "ar": "مِنَ",
+     "gloss": "from",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- قِيَاسٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الثُّلَاثِيِّ",
+     "gloss": "the triliteral",
+     "irab": "majrūr by kasra after مِنَ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "قِيَاسٌ",
+     "gloss": "regular",
+     "irab": "khabar of هُوَ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "such as",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- khabar of a suppressed mubtadaʾ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "نَزَالِ",
+     "gloss": "nazāli",
+     "irab": "ism fiʿl amr, mabnī ʿalā al-kasr, in the position of rafʿ as the fiʿl; the fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ; a quoted word majrūr by the kāf.",
+     "punct": false,
+     "sentenceRole": "اسم فعل"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "with the meaning of",
+     "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- مُسْتَعْمَلٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "انْزِلْ",
+     "gloss": "come down",
+     "irab": "fiʿl amr, mabnī ʿalā al-sukūn; the fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ; muḍāf ilayhi, majrūr as a quoted word.",
+     "punct": false,
+     "sentenceRole": "فعل أمر"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَ",
+     "gloss": "and",
+     "irab": "ḥarf ʿaṭf, joining تَرَاكِ to نَزَالِ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "تَرَاكِ",
+     "gloss": "tarāki",
+     "irab": "maʿṭūf on نَزَالِ, ism fiʿl amr, mabnī ʿalā al-kasr; a quoted word.",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "with the meaning of",
+     "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- مُسْتَعْمَلٍ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "اتْرُكْ",
+     "gloss": "leave",
+     "irab": "fiʿl amr, mabnī ʿalā al-sukūn; the fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ; muḍāf ilayhi, majrūr as a quoted word.",
+     "punct": false,
+     "sentenceRole": "فعل أمر"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "And there is attached to it [the verb-noun] a word on the pattern «فَعَالِ» when it is a definite verbal noun (maṣdar), such as «فَجَارِ» meaning \"immorality\", or an adjective for a feminine, as in \"O wicked woman!\" («يَا فَسَاقِ», meaning «فَاسِقَةٍ») and \"O vile woman!\" («يَا لَكَاعِ», meaning «لَاكِعَةٍ»), or a proper name for feminine individuals, such as «قَطَامِ», «غَلَابِ» and «حَضَارِ».",
+   "words": [
+    {
+     "ar": "وَيَلْحَقُ",
+     "gloss": "and is attached",
+     "irab": "wāw is ḥarf ʿaṭf, maʿṭūf on the whole preceding clause; yalḥaqu is fiʿl muḍāriʿ marfūʿ by ḍamma, and its fāʿil is the word after it.",
+     "punct": false,
+     "alt": "The wāw could be ḥarf istiʾnāf, since the passage begins here.",
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "to it",
+     "irab": "bi- is ḥarf jarr; the hāʾ is a pronoun majrūr in the position of jarr, referring to the preceding verb-noun, mutaʿalliq bi- يَلْحَقُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "فَعَالِ",
+     "gloss": "the pattern faʿāli",
+     "irab": "fāʿil of يَلْحَقُ, marfūʿ by ḍamma muqaddara because it is a quoted word (ḥikāya), mabnī ʿalā al-kasr in its own form.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "مَصْدَرًا",
+     "gloss": "as a verbal noun",
+     "irab": "ḥāl from فَعَالِ (dhū al-ḥāl), manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "حال"
+    },
+    {
+     "ar": "مَعْرِفَةً",
+     "gloss": "definite",
+     "irab": "naʿt of مَصْدَرًا, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "such as",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- a suppressed khabar, taqdīruhu: وَذَلِكَ كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "فَجَارِ",
+     "gloss": "fajāri (immorality)",
+     "irab": "majrūr after the kāf by kasra muqaddara (ḥikāya).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "meaning",
+     "irab": "bi- is ḥarf jarr; maʿnā is majrūr by kasra, muḍāf; the jār-majrūr is mutaʿalliq bi- a suppressed ḥāl, taqdīruhu: مُسْتَعْمَلًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفُجُورِ",
+     "gloss": "immorality",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf, joining صِفَةً to مَصْدَرًا.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "صِفَةً",
+     "gloss": "an adjective",
+     "irab": "maʿṭūf on the word مَصْدَرًا, manṣūb by fatḥa (ḥāl).",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "لِلْمُؤَنَّثِ",
+     "gloss": "for a feminine",
+     "irab": "lām is ḥarf jarr; al-muʾannath is majrūr by kasra, mutaʿalliq bi- صِفَةً.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "نَحْوُ",
+     "gloss": "as in",
+     "irab": "khabar of a suppressed mubtadaʾ (that is like …), marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "يَا",
+     "gloss": "O",
+     "irab": "ḥarf nidāʾ, mabnī ʿalā al-sukūn, no iʿrāb position.",
+     "punct": false,
+     "sentenceRole": "حرف نداء"
+    },
+    {
+     "ar": "فَسَاقِ",
+     "gloss": "wicked woman",
+     "irab": "munādā mufrad, mabnī ʿalā al-kasr in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "منادى"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "meaning",
+     "irab": "bi- is ḥarf jarr; maʿnā is majrūr by kasra muqaddara, muḍāf; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "فَاسِقَةٍ",
+     "gloss": "wicked woman",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَ",
+     "gloss": "and",
+     "irab": "ḥarf ʿaṭf, joining the example that follows to the example before it.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "يَا",
+     "gloss": "O",
+     "irab": "ḥarf nidāʾ, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف نداء"
+    },
+    {
+     "ar": "لَكَاعِ",
+     "gloss": "vile woman",
+     "irab": "munādā mufrad, mabnī ʿalā al-kasr in the position of naṣb.",
+     "punct": false,
+     "sentenceRole": "منادى"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِمَعْنَى",
+     "gloss": "meaning",
+     "irab": "bi- is ḥarf jarr; maʿnā is majrūr by kasra muqaddara, muḍāf; mutaʿalliq bi- a suppressed ḥāl.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "لَاكِعَةٍ",
+     "gloss": "vile woman",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf, joining عَلَمًا to مَصْدَرًا.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "عَلَمًا",
+     "gloss": "a proper name",
+     "irab": "maʿṭūf on the word مَصْدَرًا, manṣūb by fatḥa (ḥāl).",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "لِلْأَعْيَانِ",
+     "gloss": "for individuals",
+     "irab": "lām is ḥarf jarr; al-aʿyān is majrūr by kasra, mutaʿalliq bi- عَلَمًا.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْمُؤَنَّثَةِ",
+     "gloss": "feminine",
+     "irab": "naʿt of الْأَعْيَانِ, majrūr by kasra.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "such as",
+     "irab": "ḥarf jarr; mutaʿalliq bi- a suppressed khabar, taqdīruhu: وَذَلِكَ كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "قَطَامِ",
+     "gloss": "qaṭāmi",
+     "irab": "majrūr after the kāf by kasra muqaddara (ḥikāya).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَ",
+     "gloss": "and",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "غَلَابِ",
+     "gloss": "ghalābi",
+     "irab": "maʿṭūf on قَطَامِ, majrūr by kasra muqaddara (ḥikāya).",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَ",
+     "gloss": "and",
+     "irab": "ḥarf ʿaṭf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "حَضَارِ",
+     "gloss": "ḥaḍāri",
+     "irab": "maʿṭūf on قَطَامِ, majrūr by kasra muqaddara (ḥikāya).",
+     "punct": false,
+     "sentenceRole": "معطوف"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "These three are not among the verb-nouns; they are mentioned here only because of their relatedness to them.",
+   "words": [
+    {
+     "ar": "وَهَذِهِ",
+     "gloss": "and these",
+     "irab": "wāw is ḥarf ʿaṭf, the clause is maʿṭūf on the whole preceding clause; hādhihi is ism ishāra, ism laysa (mubdal minhu), mabnī ʿalā al-kasr in the position of rafʿ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الثَّلَاثَةُ",
+     "gloss": "the three",
+     "irab": "badal of هَذِهِ, marfūʿ by ḍamma.",
+     "punct": false,
+     "alt": "It could be naʿt of هَذِهِ.",
+     "sentenceRole": "بدل"
+    },
+    {
+     "ar": "لَيْسَتْ",
+     "gloss": "are not",
+     "irab": "fiʿl nāqiṣ, mādī, mabnī ʿalā al-fatḥ; the tāʾ is tāʾ al-taʾnīth al-sākina; its ism is هَذِهِ.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "among",
+     "irab": "ḥarf jarr; the jār-majrūr is khabar laysa in the position of naṣb, mutaʿalliq bi- a suppressed kāʾin.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "أَسْمَاءِ",
+     "gloss": "nouns",
+     "irab": "majrūr by kasra after مِنْ, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "الْأَفْعَالِ",
+     "gloss": "of the verbs",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَإِنَّمَا",
+     "gloss": "and only",
+     "irab": "wāw is ḥarf ʿaṭf, the clause is maʿṭūf on the whole preceding clause; innamā is ḥarf ḥaṣr, kāffa and makfūfa, with no ism or khabar.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "ذُكِرَتْ",
+     "gloss": "were mentioned",
+     "irab": "fiʿl majhūl, mādī, mabnī ʿalā al-fatḥ; the tāʾ is tāʾ al-taʾnīth al-sākina; nāʾib al-fāʿil (mafʿūl mā lam yusamma fāʿiluh) is a suppressed pronoun, taqdīruhu هِيَ, referring to الثَّلَاثَةُ.",
+     "punct": false
+    },
+    {
+     "ar": "هُنَا",
+     "gloss": "here",
+     "irab": "ẓarf makān (mafʿūl fīhi), mabnī ʿalā al-sukūn in the position of naṣb, mutaʿalliq bi- ذُكِرَتْ.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "لِلْمُنَاسَبَةِ",
+     "gloss": "for the relatedness",
+     "irab": "lām is ḥarf jarr; al-munāsaba is majrūr by kasra, mutaʿalliq bi- ذُكِرَتْ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The fifth type: sound-words. A sound-word is every expression by which a sound is imitated, such as «غَاقِ» for the cawing of the crow, or by which animals are called, such as «نَخِّ» for making a camel kneel.",
+   "words": [
+    {
+     "ar": "النَّوْعُ",
+     "gloss": "the type",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الْخَامِسُ",
+     "gloss": "fifth",
+     "irab": "naʿt of النَّوْعُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "الْأَسْمَاءُ",
+     "gloss": "the nouns",
+     "irab": "khabar of النَّوْعُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "الْأَصْوَاتُ",
+     "gloss": "sound-words",
+     "irab": "badal of الْأَسْمَاءُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "alt": "It could be naʿt of الْأَسْمَاءُ by taʾwīl.",
+     "sentenceRole": "بدل"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "اسْمُ",
+     "gloss": "a noun",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "الصَّوْتِ",
+     "gloss": "of sound",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كُلُّ",
+     "gloss": "every",
+     "irab": "khabar of اسْمُ, marfūʿ by ḍamma, muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "لَفْظٍ",
+     "gloss": "expression",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "حُكِيَ",
+     "gloss": "is imitated",
+     "irab": "fiʿl majhūl, mādī, mabnī ʿalā al-fatḥ; the clause is naʿt of لَفْظٍ, in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "by it",
+     "irab": "bi- is ḥarf jarr; the hāʾ is a pronoun majrūr in the position of jarr, referring to لَفْظٍ (ʿāʾid), mutaʿalliq bi- حُكِيَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "صَوْتٌ",
+     "gloss": "a sound",
+     "irab": "nāʾib al-fāʿil of حُكِيَ, marfūʿ by ḍamma and tanwīn.",
+     "punct": false,
+     "sentenceRole": "نائب الفاعل"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "such as",
+     "irab": "ḥarf jarr; mutaʿalliq bi- a suppressed khabar, taqdīruhu: وَذَلِكَ كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "غَاقِ",
+     "gloss": "ghāqi (caw)",
+     "irab": "majrūr after the kāf by kasra muqaddara (ḥikāya).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "لِصَوْتِ",
+     "gloss": "for the sound",
+     "irab": "lām is ḥarf jarr; ṣawt is majrūr by kasra, muḍāf, mutaʿalliq bi- a suppressed ḥāl from غَاقِ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْغُرَابِ",
+     "gloss": "of the crow",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَوْ",
+     "gloss": "or",
+     "irab": "ḥarf ʿaṭf, the clause is maʿṭūf on the whole clause حُكِيَ بِهِ صَوْتٌ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "صَوَّتَ",
+     "gloss": "one calls",
+     "irab": "fiʿl mādī, mabnī ʿalā al-fatḥ; the fāʿil is a suppressed pronoun, taqdīruhu هُوَ, referring to the speaker; the clause is naʿt of لَفْظٍ, in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "بِهِ",
+     "gloss": "by it",
+     "irab": "bi- is ḥarf jarr; the hāʾ is a pronoun majrūr in the position of jarr, referring to لَفْظٍ, mutaʿalliq bi- صَوَّتَ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْبَهَائِمَ",
+     "gloss": "the animals",
+     "irab": "mafʿūl bihi of صَوَّتَ, manṣūb by fatḥa.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "such as",
+     "irab": "ḥarf jarr; mutaʿalliq bi- a suppressed khabar, taqdīruhu: وَذَلِكَ كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "نَخِّ",
+     "gloss": "nakh (kneel!)",
+     "irab": "majrūr after the kāf by kasra muqaddara (ḥikāya).",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "لِإِنَاخَةِ",
+     "gloss": "for making kneel",
+     "irab": "lām is ḥarf jarr; the maṣdar is majrūr by kasra, muḍāf, mutaʿalliq bi- a suppressed ḥāl from نَخِّ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْبَعِيرِ",
+     "gloss": "the camel",
+     "irab": "muḍāf ilayhi (the maṣdar's mafʿūl), majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "The sixth type: compounds. A compound is every noun made up of two words between which there is no relation (that is, there is neither the genitive-construct relation nor the predicative relation between them).",
+   "words": [
+    {
+     "ar": "النَّوْعُ",
+     "gloss": "type",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": "السَّادِسُ",
+     "gloss": "sixth",
+     "irab": "naʿt of النَّوْعُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "الْمُرَكَّبَاتُ",
+     "gloss": "compounds",
+     "irab": "khabar of النَّوْعُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "الْمُرَكَّبُ",
+     "gloss": "the compound",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كُلُّ",
+     "gloss": "every",
+     "irab": "khabar of المُرَكَّبُ, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "اسْمٍ",
+     "gloss": "noun",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "رُكِّبَ",
+     "gloss": "is composed",
+     "irab": "fiʿl majhūl, māḍin, mabnī ʿalā al-fatḥ. Its nāʾib al-fāʿil (mafʿūl mā lam yusamma fāʿiluh) is a suppressed pronoun, taqdīruhu هُوَ, referring to اسْمٍ. The clause is naʿt of اسْمٍ, in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "مِنْ",
+     "gloss": "from",
+     "irab": "ḥarf jarr, mabnī ʿalā al-sukūn, no position.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "كَلِمَتَيْنِ",
+     "gloss": "two words",
+     "irab": "majrūr by yāʾ because it is a dual; the jār-majrūr is mutaʿalliq bi- رُكِّبَ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "لَيْسَ",
+     "gloss": "is not",
+     "irab": "fiʿl nāqiṣ, māḍin jāmid, mabnī ʿalā al-fatḥ; its khabar is the fronted بَيْنَهُمَا and its ism is the delayed نِسْبَةٌ. The clause is naʿt of كَلِمَتَيْنِ, in the position of jarr.",
+     "punct": false,
+     "alt": "The clause could be ḥāl from كَلِمَتَيْنِ."
+    },
+    {
+     "ar": "بَيْنَهُمَا",
+     "gloss": "between them",
+     "irab": "ẓarf (mafʿūl fīhi), manṣūb by fatḥa; khabar of لَيْسَ muqaddam, in the position of naṣb; muḍāf. The humā is muḍāf ilayhi, mabnī, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "مفعول فيه"
+    },
+    {
+     "ar": "نِسْبَةٌ",
+     "gloss": "relation",
+     "irab": "ism لَيْسَ muʾakhkhar, marfūʿ by ḍamma (tanwīn).",
+     "punct": false
+    },
+    {
+     "ar": "(",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَيْ",
+     "gloss": "that is",
+     "irab": "ḥarf tafsīr, mabnī ʿalā al-sukūn, no position.",
+     "punct": false
+    },
+    {
+     "ar": "لَيْسَ",
+     "gloss": "is not",
+     "irab": "fiʿl nāqiṣ, māḍin, mabnī ʿalā al-fatḥ; the clause explains the previous one, so it has no position (jumla tafsīriyya).",
+     "punct": false
+    },
+    {
+     "ar": "بَيْنَهُمَا",
+     "gloss": "between them",
+     "irab": "khabar لَيْسَ muqaddam, ẓarf manṣūb by fatḥa; muḍāf. The humā is muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "النِّسْبَةُ",
+     "gloss": "the relation",
+     "irab": "ism لَيْسَ muʾakhkhar, marfūʿ by ḍamma.",
+     "punct": false
+    },
+    {
+     "ar": "الْإِضَافِيَّةُ",
+     "gloss": "genitive-construct",
+     "irab": "naʿt of النِّسْبَةُ, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "صفة"
+    },
+    {
+     "ar": "وَالْإِسْنَادِيَّةُ",
+     "gloss": "and predicative",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الإِضَافِيَّةُ, marfūʿ by ḍamma, and so a naʿt too.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": ")،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If the second part includes a particle, building both parts on the fatḥa is obligatory, as in \"eleven\" up to \"nineteen\", except \"twelve\", which is declined like the dual.",
+   "words": [
+    {
+     "ar": "فَإِنْ",
+     "gloss": "and if",
+     "irab": "fāʾ is ḥarf ʿaṭf, joining the clause to the preceding definition (taking ʿaṭf mid-text); إِنْ is ḥarf sharṭ jāzim, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "تَضَمَّنَ",
+     "gloss": "includes",
+     "irab": "fiʿl al-sharṭ, māḍin, mabnī ʿalā al-fatḥ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "الثَّانِي",
+     "gloss": "the second",
+     "irab": "fāʿil, marfūʿ by ḍamma muqaddara.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "حَرْفًا",
+     "gloss": "a particle",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa (tanwīn).",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "يَجِبُ",
+     "gloss": "is obligatory",
+     "irab": "jawāb al-sharṭ, muḍāriʿ, marfūʿ by ḍamma, in the position of jazm (no fāʾ is needed because the sharṭ verb is past).",
+     "punct": false,
+     "sentenceRole": "جواب الشرط"
+    },
+    {
+     "ar": "بِنَاؤُهُمَا",
+     "gloss": "their building",
+     "irab": "fāʿil, marfūʿ by ḍamma; muḍāf. The humā is muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "on",
+     "irab": "ḥarf jarr, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفَتْحِ",
+     "gloss": "the fatḥa",
+     "irab": "majrūr by kasra; the jār-majrūr is mutaʿalliq bi- بِنَاؤُهُمَا.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "like",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- the suppressed khabar كَائِنٌ (of a suppressed mubtadaʾ, \"that is like\").",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَحَدَ",
+     "gloss": "eleven (first part)",
+     "irab": "first part of the compound; the whole compound is majrūr by كَ, and this part is mabnī ʿalā al-fatḥ, in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "عَشَرَ",
+     "gloss": "-teen",
+     "irab": "no role: second part of the compound أَحَدَ عَشَرَ; mabnī ʿalā al-fatḥ, with the compound in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "إِلَى",
+     "gloss": "up to",
+     "irab": "ḥarf jarr, mabnī ʿalā al-sukūn, for the ghāya (limit); mutaʿalliq bi- the suppressed khabar كَائِنٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "تِسْعَةَ",
+     "gloss": "nineteen (first part)",
+     "irab": "first part of the compound; the whole compound is majrūr by إِلَى, and this part is mabnī ʿalā al-fatḥ, in the position of jarr.",
+     "punct": false
+    },
+    {
+     "ar": "عَشَرَ",
+     "gloss": "-teen",
+     "irab": "no role: second part of the compound تِسْعَةَ عَشَرَ; mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "إِلَّا",
+     "gloss": "except",
+     "irab": "ḥarf istithnāʾ, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف الاستثناء"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "اثْنَيْ",
+     "gloss": "twelve (first part)",
+     "irab": "mustathnā, manṣūb by yāʾ because it is a dual; muḍāf in form to the following part.",
+     "punct": false,
+     "sentenceRole": "مستثنى"
+    },
+    {
+     "ar": "عَشَرَ",
+     "gloss": "-teen",
+     "irab": "no role: second part of the compound اثْنَيْ عَشَرَ; mabnī ʿalā al-fatḥ.",
+     "punct": false
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "فَإِنَّهَا",
+     "gloss": "for it",
+     "irab": "fāʾ is fāʾ al-taʿlīl; إِنَّ is ḥarf naṣb; the hā is ism إِنَّ, mabnī ʿalā al-sukūn, in the position of naṣb, referring to اثْنَيْ عَشَرَ.",
+     "punct": false,
+     "sentenceRole": "فاء التعليل"
+    },
+    {
+     "ar": "مُعْرَبَةٌ",
+     "gloss": "declined",
+     "irab": "khabar إِنَّ, marfūʿ by ḍamma (tanwīn).",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "كَالْمُثَنَّى",
+     "gloss": "like the dual",
+     "irab": "kāf is ḥarf jarr; المُثَنَّى is majrūr by kasra muqaddara; the jār-majrūr is mutaʿalliq bi- مُعْرَبَةٌ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  },
+  {
+   "translation": "If it does not include that, there are three dialects for it. The most eloquent is to build the first part on the fatḥa and to decline the second as one declines a diptote, like \"Baalbek\", for example: \"Baalbek came to me, I saw Baalbek, and I passed by Baalbek.\"",
+   "words": [
+    {
+     "ar": "وَإِنْ",
+     "gloss": "and if",
+     "irab": "wāw is ḥarf ʿaṭf, the clause being maʿṭūf on the whole preceding conditional sentence; إِنْ is ḥarf sharṭ jāzim, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "لَمْ",
+     "gloss": "not",
+     "irab": "ḥarf nafy wa jazm wa qalb, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "حرف نفي"
+    },
+    {
+     "ar": "يَتَضَمَّنْ",
+     "gloss": "includes",
+     "irab": "fiʿl al-sharṭ, muḍāriʿ majzūm by لَمْ, with the sign of jazm a sukūn. The fāʿil is a suppressed pronoun, taqdīruhu هُوَ, referring to الثَّانِي.",
+     "punct": false,
+     "sentenceRole": "فعل الشرط"
+    },
+    {
+     "ar": "ذَلِكَ",
+     "gloss": "that",
+     "irab": "mafʿūl bihi, ism ishāra, mabnī ʿalā al-fatḥ, in the position of naṣb; the lām is for distance and the kāf is ḥarf khiṭāb.",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "فَفِيهَا",
+     "gloss": "then in it",
+     "irab": "fāʾ is ḥarf jazāʾ (rābiṭa) for the jawāb al-sharṭ; fī is ḥarf jarr; the hā is majrūr, in the position of jarr. The jār-majrūr is mutaʿalliq bi- the suppressed khabar muqaddam كَائِنٌ, and the whole sentence is jawāb al-sharṭ, in the position of jazm.",
+     "punct": false,
+     "sentenceRole": "حرف جزاء"
+    },
+    {
+     "ar": "(",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "ثَلَاثُ",
+     "gloss": "three",
+     "irab": "mubtadaʾ muʾakhkhar, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مبتدأ مؤخر"
+    },
+    {
+     "ar": ")",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "لُغَاتٍ",
+     "gloss": "dialects",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "أَفْصَحُهَا",
+     "gloss": "the most eloquent of them",
+     "irab": "mubtadaʾ, marfūʿ by ḍamma; muḍāf. The hā is muḍāf ilayhi, in the position of jarr.",
+     "punct": false,
+     "sentenceRole": "مبتدأ"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بِنَاءُ",
+     "gloss": "building",
+     "irab": "khabar of أَفْصَحُهَا, marfūʿ by ḍamma; muḍāf.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": "الْأَوَّلِ",
+     "gloss": "the first",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "عَلَى",
+     "gloss": "on",
+     "irab": "ḥarf jarr, mabnī ʿalā al-sukūn.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "الْفَتْحِ",
+     "gloss": "the fatḥa",
+     "irab": "majrūr by kasra; the jār-majrūr is mutaʿalliq bi- بِنَاءُ.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "وَإِعْرَابُ",
+     "gloss": "and declining",
+     "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word بِنَاءُ, so it is marfūʿ by ḍamma and a khabar too; muḍāf.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "الثَّانِي",
+     "gloss": "the second",
+     "irab": "muḍāf ilayhi, majrūr by kasra muqaddara.",
+     "punct": false
+    },
+    {
+     "ar": "إِعْرَابَ",
+     "gloss": "the declension of",
+     "irab": "mafʿūl muṭlaq (tashbīhī) of a suppressed verb, taqdīruhu يُعْرَبُ, manṣūb by fatḥa; muḍāf.",
+     "punct": false,
+     "sentenceRole": "مفعول مطلق"
+    },
+    {
+     "ar": "غَيْرِ",
+     "gloss": "non-",
+     "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf.",
+     "punct": false
+    },
+    {
+     "ar": "الْمُنْصَرِفِ",
+     "gloss": "the declinable",
+     "irab": "muḍāf ilayhi, majrūr by kasra.",
+     "punct": false
+    },
+    {
+     "ar": "،",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "كَ",
+     "gloss": "like",
+     "irab": "ḥarf jarr; the jār-majrūr is mutaʿalliq bi- the suppressed khabar كَائِنٌ (\"that is like\").",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "بَعْلَبَكَّ",
+     "gloss": "Baalbek",
+     "irab": "majrūr by fatḥa as a substitute for the kasra, because it is mamnūʿ min al-ṣarf.",
+     "punct": false,
+     "sentenceRole": "مجرور"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "نَحْوُ",
+     "gloss": "for example",
+     "irab": "khabar of a suppressed mubtadaʾ (taqdīruhu هَذَا), marfūʿ by ḍamma; muḍāf, with the quoted examples as muḍāf ilayhi.",
+     "punct": false,
+     "sentenceRole": "خبر"
+    },
+    {
+     "ar": ":",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "«",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": "جَاءَنِي",
+     "gloss": "came to me",
+     "irab": "fiʿl māḍin, mabnī ʿalā al-fatḥ, in the quoted example; the nūn is nūn al-wiqāya and the yāʾ is mafʿūl bihi, in the position of naṣb.",
+     "punct": false
+    },
+    {
+     "ar": "بَعْلَبَكُّ",
+     "gloss": "Baalbek",
+     "irab": "fāʿil, marfūʿ by ḍamma.",
+     "punct": false,
+     "sentenceRole": "فاعل"
+    },
+    {
+     "ar": "وَرَأَيْتُ",
+     "gloss": "and I saw",
+     "irab": "wāw is ḥarf ʿaṭf; the verb is fiʿl māḍin, mabnī ʿalā al-sukūn; the tāʾ is fāʿil, mabnī ʿalā al-ḍamm, in the position of rafʿ. The clause is maʿṭūf on the whole clause جَاءَنِي بَعْلَبَكُّ.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بَعْلَبَكَّ",
+     "gloss": "Baalbek",
+     "irab": "mafʿūl bihi, manṣūb by fatḥa (mamnūʿ min al-ṣarf).",
+     "punct": false,
+     "sentenceRole": "مفعول به"
+    },
+    {
+     "ar": "وَمَرَرْتُ",
+     "gloss": "and I passed",
+     "irab": "wāw is ḥarf ʿaṭf; the verb is fiʿl māḍin, mabnī ʿalā al-sukūn; the tāʾ is fāʿil, in the position of rafʿ. The clause is maʿṭūf on the whole preceding clause.",
+     "punct": false,
+     "sentenceRole": "حرف العطف"
+    },
+    {
+     "ar": "بِبَعْلَبَكَّ",
+     "gloss": "by Baalbek",
+     "irab": "bāʾ is ḥarf jarr; the noun is majrūr by fatḥa as a substitute for the kasra (mamnūʿ min al-ṣarf); the jār-majrūr is mutaʿalliq bi- مَرَرْتُ.",
+     "punct": false,
+     "sentenceRole": "جار"
+    },
+    {
+     "ar": "»",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    },
+    {
+     "ar": ".",
+     "gloss": "",
+     "irab": "",
+     "punct": true
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

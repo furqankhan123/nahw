@@ -10,5 +10,8 @@ for lf in sorted((root / "lessons").glob("*/*.md")):
     book = lf.parent.name
     out.append({"id": lf.stem, "book": book, "title": title,
                 "lesson": lf.relative_to(root).as_posix(), "quiz": qf.relative_to(root).as_posix()})
+    rf = root / "readers" / book / (lf.stem + ".json")
+    if rf.exists():
+        out[-1]["reader"] = rf.relative_to(root).as_posix()
 (root / "quizzes" / "manifest.json").write_text(json.dumps({"lessons": out}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(out), "lessons in manifest")
