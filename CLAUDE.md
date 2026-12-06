@@ -1,6 +1,6 @@
 # Nahw study project: conventions
 
-Objective: synthesize Hidāyat al-Naḥw into bite-sized lessons and quizzes that build and test understanding. **HidaayatunNahw-clean.pdf (HN) is the main text.** Order and page refs: `syllabus.md`. Digests: `sources/digests/` (`matn/`, `structure/`, `bushra/dars-NN.md`, `hashiya/dars-NN.md`). Page images (gitignored): `sources/pages/{hn,bu,hash}/pNNN.png`, regenerate with `scripts/render_pages.py`. Page refs: **HN p** (printed = scan + 1, to check), **Bu p** (printed = pdf - 1), **Ḥ p** (printed = pdf - 1), **Naw p** (Nawādir al-Naḥw, printed = pdf - 1; images `sources/pages/naw/`, digests `sources/digests/nawadir/`).
+Objective: synthesize Hidāyat al-Naḥw into bite-sized lessons and quizzes that build and test understanding. **HidaayatunNahw-clean.pdf (HN) is the main text.** Order and page refs: `syllabus.md`. Digests: `sources/digests/` (`matn/`, `structure/`, `bushra/dars-NN.md`, `hashiya/dars-NN.md`). Page images (gitignored): `sources/pages/{hn,bu,hash}/pNNN.png`, regenerate with `scripts/render_pages.py`. Page refs: **HN p** (printed = scan + 1, to check), **Bu p** (printed = pdf - 1), **Ḥ p** (printed = pdf - 1), **Naw p** (Nawādir al-Naḥw, printed = pdf - 1; images `sources/pages/naw/`, digests `sources/digests/nawadir/`), **Rec NN** (Shariah Program HN class recording, file number NN as in `NN_hidayah_nahw_page_X.mp3`; audio and transcripts live outside the repo in `C:\dapps\nahw-rec\`, digests in `sources/digests/teacher/`; members-only material, so paraphrase, never quote at length, never commit transcripts).
 
 ## Terms
 The Key terms table gives Arabic script, transliteration, meaning (ṣ ḍ ṭ ẓ ḥ ʿ ʾ, macrons ā ī ū). Elsewhere write terms in vowelled Arabic with the English gloss, e.g. اِسْم (noun); no transliteration outside the table. One gloss per term across lessons (`glossary.json`; check with `python scripts/build_glossary.py --conflicts`).
@@ -16,9 +16,10 @@ The Key terms table gives Arabic script, transliteration, meaning (ṣ ḍ ṭ �
 ## Worked examples (with iʿrāb of the book's examples)
 ## Common confusions
 ## From the ḥāshiyah   (2-4 items, each cited Ḥ p.N)
+## From the teacher    (2-5 paraphrased points from the Shariah Program recordings, each cited in a footnote ^[Rec NN, hh:mm:ss])
 ## Khulāṣah        (from Bu)
 ## Check yourself  (2 blocks, each `:::question` + question, blank line, answer + `:::`)
-## Sources         (HN / Bu / Ḥ page refs)
+## Sources         (HN / Bu / Ḥ / Naw page refs, Rec numbers)
 ```
 Never invent definitions: take them from the digests; if they conflict or are marked ⚑/[GAP], check the page image or say so.
 

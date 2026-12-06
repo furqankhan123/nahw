@@ -41,3 +41,16 @@ Enrich each lesson's Explanation from Nawādir al-Naḥw (Naw; see `sources/dige
 - [x] 2026-12-05: "work" calque for عَمَل replaced with "govern / governing effect" in lessons, quizzes and glossary; `scripts/term_map.json` now bans `work(s|ed|ing)` (allow: "## Worked examples"). Commit 9ebdecd, pushed.
 - [x] 2026-12-05: second fluency pass: ~330 literal renderings (both ways, a must, in wording, owner of the ḥāl, noun-sentence, apparent noun, enters, in thought, stands in the place of, moving pronoun, etc.) rewritten; 28 new bans in `scripts/term_map.json`.
 - [x] 2026-12-05: full read-through of all 57 lessons and quizzes (~210 one-off fixes) plus ~350 recurring calques (enter, set for, proper-nameness, odd, fewness, busy with, against the rule, head of the speech, etc.); 19 more bans in `scripts/term_map.json`; glossary meanings aligned.
+
+## Teacher pass
+
+Shariah Program HN class recordings (6 zips, files Rec 01-NN, HN p.6-132), transcribed locally with faster-whisper `small` into `C:\dapps\nahw-rec\transcripts\` (not in git). Digests `sources/digests/teacher/dars-NN.md`; lessons get `## From the teacher` and 1-2 quiz items.
+
+| Chunk | Zip | HN p | Durus | transcribed | digest | lessons | validated | committed |
+|---|---|---|---|---|---|---|---|---|
+| T01 | 01 | 6-20 | 01-07 | [ ] | [ ] | [ ] | [ ] | [ ] |
+| T02 | 02 | 20-40 | 07-14 | [ ] | [ ] | [ ] | [ ] | [ ] |
+| T03 | 03 | 41-60 | 14-25 | [ ] | [ ] | [ ] | [ ] | [ ] |
+| T04 | 04 | 61-80 | 25-35 | [ ] | [ ] | [ ] | [ ] | [ ] |
+| T05 | 05 | 80-100 | 35-41 | [ ] | [ ] | [ ] | [ ] | [ ] |
+| T06 | 06 | 100-132 | 41-57 | [ ] | [ ] | [ ] | [ ] | [ ] |
