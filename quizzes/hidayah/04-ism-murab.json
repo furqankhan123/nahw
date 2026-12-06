@@ -144,6 +144,13 @@
    "answer": 0,
    "explanation": "The noun treated as sound ends in a wāw or yāʾ with a vowelless letter before it, such as دَلْو and ظَبْي. مُسْلِمَات is a sound feminine plural, عُمَر is a diptote, and مُوسَى ends in an alif.",
    "ref": "Naw p.38"
+  },
+  {
+   "type": "short",
+   "q": "Why does the noun need only three endings although it has 22 roles?",
+   "model_answer": "Only roles that can occur together need different endings; an agent and an object cannot share one, while a subject and an agent can, so three is the minimum.",
+   "explanation": "The teacher's reasoning: the endings only have to prevent confusion between roles that can combine.",
+   "ref": "Rec 10 00:11:27"
   }
  ]
 }

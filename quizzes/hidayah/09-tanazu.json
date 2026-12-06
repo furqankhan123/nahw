@@ -125,6 +125,13 @@
    "answer": 1,
    "explanation": "With an overt agent the verb stays singular always.",
    "ref": "Bu p.27 (lesson 8); Ḥ p.31"
+  },
+  {
+   "type": "truefalse",
+   "q": "The teacher says the Basran and Kufan disagreement on which verb governs is about which is preferred, not about which is valid.",
+   "answer": true,
+   "explanation": "The teacher compares it to differences in how the prayer is performed: most are matters of choice, and only a few weigh more.",
+   "ref": "Rec 18 00:07:17"
   }
  ]
 }

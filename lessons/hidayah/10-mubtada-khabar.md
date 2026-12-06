@@ -68,6 +68,12 @@
 - **Why the mubtadaʾ is presumed definite.** It is the thing judged, and judging a thing follows knowing it; the author follows the majority of the grammarians here. ^[Ḥ p.41, note 1.]
 - **How the pronoun is elided.** In السَّمْنُ مَنَوَانِ بِدِرْهَمٍ, مَنَوَانِ is a second مُبْتَدَأ and بِدِرْهَمٍ its خَبَر; the whole clause is the خَبَر of the first, and the pronoun «مِنْهُ» is dropped because a clue shows it. ^[Ḥ p.42, notes 7-8.]
 
+## From the teacher
+- **Why an indefinite opening is weak.** The more specific the subject, the more useful the sentence; a vague opening gives the listener little, like a vague headline in marketing copy that nobody reads. ^[Rec 20, 00:07:22.]
+- **Order changes the message when both parts are definite.** زَيْدٌ أَخُوكَ is said to someone who knows Zayd and needs reminding that he is their brother (be careful with him); أَخُوكَ زَيْدٌ informs someone who did not know they had a brother, such as one separated at birth. ^[Rec 20, 00:23:06.]
+- **Fronted predicate: required or optional.** With an indefinite subject, as in فِي الدَّارِ رَجُلٌ, putting the predicate first is required; with a definite subject, as in فِي الدَّارِ زَيْدٌ, it is optional and the choice is deliberate. ^[Rec 20, 00:29:31.]
+- **Why the second kind of mubtadaʾ exists.** People were heard using an attribute-first structure that the usual rules would read as an incomplete phrase, yet speaker and listener took it as a full sentence, so the grammarians could not call it an error. They then limited it to negative and question contexts, the only places it was heard. ^[Rec 21, 00:02:21; Rec 21, 00:04:41.]
+
 ## Khulāṣah
 المُبْتَدَأُ وَالخَبَرُ: اسْمَانِ تَأَلَّفَ مِنْهُمَا جُمْلَةٌ مُفِيدَةٌ، وَلَا تَدْخُلُ عَلَيْهِمَا العَوَامِلُ اللَّفْظِيَّةُ. وَلَا يُبْتَدَأُ بِالنَّكِرَةِ إِلَّا إِذَا تَخَصَّصَتْ بِوَصْفٍ أَوْ نَحْوِهِ. الخَبَرُ: مُفْرَدٌ وَجُمْلَةٌ اسْمِيَّةٌ، فِعْلِيَّةٌ، ظَرْفِيَّةٌ، شَرْطِيَّةٌ، وَلَا بُدَّ فِي الخَبَرِ الجُمْلَةِ مِنْ ضَمِيرٍ يَعُودُ عَلَى المُبْتَدَأِ. وَقَدْ يَتَعَدَّدُ الخَبَرُ لِمُبْتَدَأٍ وَاحِدٍ. وَقَدْ يَكُونُ المُبْتَدَأُ صِفَةً وَاقِعَةً بَعْدَ النَّفْيِ وَالاسْتِفْهَامِ، رَافِعًا اسْمًا ظَاهِرًا بَعْدَهُ. ^[Bu p.38.]
 
@@ -89,3 +95,4 @@ A single word (زَيْدٌ قَائِمٌ); a nominal clause (زَيْدٌ أَ
 - Bu p.37-40 (dars 10: matn p.37-38, الخلاصة p.38, الأسئلة p.39, التمارين p.39-40)
 - Ḥ p.40-43
 - Naw p.87-97
+- Rec 20-21 (Shariah Program class recordings)

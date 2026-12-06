@@ -137,6 +137,19 @@
    "answer": 1,
    "explanation": "Kind 5: the dual takes the alif in rafʿ.",
    "ref": "HN p.14 (lesson 5); Bu p.17"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, which sentence informs someone who did not know they had a brother?",
+   "choices": [
+    "أَخُوكَ زَيْدٌ",
+    "زَيْدٌ أَخُوكَ",
+    "Both equally",
+    "Neither"
+   ],
+   "answer": 0,
+   "explanation": "زَيْدٌ أَخُوكَ is said to someone who knows Zayd and needs reminding that he is their brother; أَخُوكَ زَيْدٌ gives new information, such as to a brother separated at birth.",
+   "ref": "Rec 20 00:23:06"
   }
  ]
 }

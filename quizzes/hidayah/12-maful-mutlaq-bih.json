@@ -128,16 +128,16 @@
   },
   {
    "type": "mcq",
-   "q": "Naw: someone asks «كَيْفَ ضَرَبْتَ؟» and you answer «ضَرْبًا شَدِيدًا». What allows the verb to be dropped here?",
+   "q": "According to the teacher, why does the maṣdar appear next to the verb in ضَرَبْتُ ضَرْبًا شَدِيدًا?",
    "choices": [
-    "A spoken clue: the question itself",
-    "A situational clue: the speaker's state",
-    "It is a necessary deletion heard from the Arabs",
-    "The noun is the direct object"
+    "A noun can be described but a verb cannot, so the maṣdar is brought out to carry the adjective",
+    "Because the verb is passive",
+    "Because the maṣdar is the agent",
+    "Because every verb needs two objects"
    ],
    "answer": 0,
-   "explanation": "Naw calls this the مَقَالِيَّة clue (the words of the question); the situational clue is the case of the arriving traveller in خَيْرَ مَقْدَمٍ.",
-   "ref": "Naw p.110"
+   "explanation": "To describe an action you bring out its maṣdar as a separate noun and attach an adjective to it, which is why the maṣdar appears alongside the verb.",
+   "ref": "Rec 23 00:05:21"
   },
   {
    "type": "mcq",

@@ -150,6 +150,13 @@
    "answer": 0,
    "explanation": "The Kufans say وَسْم, because the noun is a sign on its meaning; the Basrans say سُمُوّ; the author prefers the Basran view and mentions it first.",
    "ref": "Naw p.28 (question 7); Naw p.23"
+  },
+  {
+   "type": "short",
+   "q": "In \"he came quickly\", what does \"quickly\" really describe, and why can a verb itself not be described?",
+   "model_answer": "It describes the action drawn out of the verb (the verbal noun), not the verb. Only the noun can be described, which is the idea behind its marks.",
+   "explanation": "The teacher groups the noun's marks under one idea: the noun is describable. A verb is action plus time plus voice, and what is described is the bare action.",
+   "ref": "Rec 05 00:22:50"
   }
  ]
 }

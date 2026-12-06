@@ -79,6 +79,12 @@
 - **Why the manqūṣ is implied in rafʿ and jarr only.** The ḍammah and kasrah are heavy on the yāʾ, so they are implied; the fatḥah is light on it, so naṣb stays pronounced. ^[Ḥ p.21, entry on المَنْقُوص.]
 - **Why the rafʿ of kind 9 stays implied.** In annexation the nūn drops, the wāw and yāʾ meet, the wāw becomes a yāʾ and merges, and the ḍammah turns to a kasrah to suit the yāʾ; the wāw remains the implied sign of rafʿ. ^[Ḥ p.22, note 1.]
 
+## From the teacher
+- **Study with two columns.** Number the categories of noun 1 to 16 in one column and the nine kinds in the other, then distribute the categories over the kinds. ^[Rec 11, 00:25:10.]
+- **The nūn is a little like tanwīn.** Both drop in annexation, though the teacher says it is not exactly tanwīn. ^[Rec 11, 00:30:55.]
+- **Why عَصًا for the مَقْصُور.** The author avoids مُوسَى because it is also a foreign name, so a second cause would govern its endings; عَصًا isolates the rule cleanly. ^[Rec 11, 00:35:29.]
+- **مُسْلِمِيَّ is realistic.** The plural is often a verb-like participle taking the speaker as object, and such structures occur in the Qur'an. ^[Rec 11, 00:41:08.]
+
 ## Khulāṣah
 الاسْمُ المُعْرَبُ: هُوَ الاسْمُ الَّذِي تَخْتَلِفُ حَرَكَةُ آخِرِهِ بِاخْتِلَافِ العَوَامِلِ. الإِعْرَابُ: اخْتِلَافُ آخِرِ الكَلِمَةِ حَسَبَ مَوْقِعِهَا مِنَ الكَلَامِ. عَلَامَةُ إِعْرَابِ الاسْمِ: الضَّمَّةُ، وَالفَتْحَةُ، وَالكَسْرَةُ، وَالأَلِفُ، وَالوَاوُ، وَالياءُ. ^[Bu p.18.]
 
@@ -100,3 +106,4 @@ The nūn of the dual always has a kasrah, the nūn of the sound plural always ha
 - Bu p.17-19 (dars 5: matn p.17-18, الخلاصة p.18, الأسئلة p.18-19, التمارين p.19)
 - Naw p.39-43
 - Ḥ p.18-22
+- Rec 11 (Shariah Program class recordings)

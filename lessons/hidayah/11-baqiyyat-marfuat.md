@@ -64,6 +64,12 @@
 - **Fronting for كَانَ and its sisters.** The خَبَر may be put before the اسْم for all of them, and before the verbs themselves for the first nine, but not for those beginning with مَا; the note records that لَيْسَ is disputed. ^[Ḥ p.45, notes 3-4.]
 - **Why لَا is restricted to the indefinite.** لَا is less like لَيْسَ, and it denies the whole class, so its effect is limited to indefinites; مَا is a plain negative like لَيْسَ and covers both. ^[Ḥ p.45, note 5.]
 
+## From the teacher
+- **Why a verb may front the khabar and a particle may not.** A verb is a stronger governing word than a particle, so it can keep its effect without the normal order. ^[Rec 22, 00:09:27.]
+- **Eleven, not nine.** The teacher says the author slipped: the verbs that allow the khabar before the verb itself number eleven (كَانَ through رَاحَ in the matn's list), all those before the ones beginning with مَا, not nine. This is the teacher's view, matching the Naw note above. ^[Rec 22, 00:10:01.]
+- **The reason for the ban on the مَا verbs.** The teacher explains that the first مَا is a relative word and the clause after it is its relative clause, so the khabar cannot come before the ism. ^[Rec 22, 00:10:39.]
+- **A trap in the khabar of إِنَّ rule.** Students misread the sentence saying its ruling matches the مُبْتَدَأ's (definite or indefinite, single word or clause): the word "is" there is not a predicate of its own. ^[Rec 22, 00:03:13.]
+
 ## Khulāṣah
 (بَقِيَّةُ المَرْفُوعَاتِ) ١- اسْمُ كَانَ وَأَخَوَاتِهَا = (اسْمُ الأَفْعَالِ النَّاقِصَةِ). ٢- خَبَرُ إِنَّ وَأَخَوَاتِهَا = (خَبَرُ الحُرُوفِ المُشَبَّهَةِ بِالفِعْلِ). ٣- اسْمُ «مَا وَلَا» المُشَبَّهَتَيْنِ بِلَيْسَ. ٤- خَبَرُ «لَا» النَّافِيَةِ لِلجِنْسِ. ^[Bu p.42; the book prints a list of headings here, not definitions.]
 
@@ -85,3 +91,4 @@ No, except when it is an adverbial: إِنَّ فِي الدَّارِ زَيْ�
 - Bu p.41-43 (dars 11: matn p.41-42, الخلاصة p.42, الأسئلة والتمارين p.43)
 - Ḥ p.44-45
 - Naw p.97-103
+- Rec 22 (Shariah Program class recordings)

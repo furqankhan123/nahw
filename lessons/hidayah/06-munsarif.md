@@ -68,6 +68,12 @@ The deviation is of two kinds. In the **actual** kind there is evidence that the
 - **"أَمَّا العَدْل".** "أَمَّا" marks the detailing of an earlier general statement; العَدْل comes first because it blocks ṣarf even without the additional condition. ^[Ḥ p.23, note 4.]
 - **"وَإِلَّا يَجِب".** If the understood feminine is not a triliteral with a vowelless middle, it must be blocked; the note gives for each example its two causes, and says the triliteral condition is what lets هِنْد go either way. ^[Ḥ p.25, entry on "وَإِلَّا يَجِب".]
 
+## From the teacher
+- **Why العَدْل happens.** People shorten a word or use it against its standard pattern, so it leaves its original form. ^[Rec 12, 00:13:42.]
+- **A survey, not a proof.** That العَدْل never combines with the verbal pattern is a generalisation from the grammarians' survey of instances, not a logical impossibility. ^[Rec 12, 00:16:40.]
+- **The wisdom behind the causes.** Each involves some awkwardness: foreign patterns, freely chosen names, the added length of feminine and plural forms. The concession is dropping the kasrah and tanwīn. ^[Rec 13, 00:15:57.]
+- **Why the kasrah goes.** Say بَ، بُ، بِ: the jaw shifts most for the kasrah. Tanwīn adds a further tongue action for the nūn. ^[Rec 13, 00:18:02.]
+
 ## Khulāṣah
 الاسْمُ المُعْرَبُ عَلَى نَوْعَيْنِ: ١- مُنْصَرِفٌ: وَهُوَ مَا لَيْسَ فِيهِ سَبَبَانِ مِنْ أَسْبَابِ مَنْعِ الصَّرْفِ التِّسْعَةِ أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَهُمَا، وَتَدْخُلُهُ الحَرَكَاتُ الثَّلَاثُ وَالتَّنْوِينُ. ٢- غَيْرُ مُنْصَرِفٍ: وَهُوَ الَّذِي اجْتَمَعَ فِيهِ سَبَبَانِ مِنَ الأَسْبَابِ التِّسْعَةِ، أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَ السَّبَبَيْنِ، وَلَا تَدْخُلُهُ الكَسْرَةُ وَلَا التَّنْوِينُ. ^[No khulāṣah is printed in this dars; this one is from Bu p.25 (next dars).]
 
@@ -89,3 +95,4 @@ The feminine and its permanence (التَّأْنِيث وَلُزُومُهُ),
 - Bu p.20-22 (dars 6: matn p.20-21, الأسئلة p.21-22, التمارين p.22)
 - Naw p.43-51
 - Ḥ p.22-25
+- Rec 12-13 (Shariah Program class recordings)

@@ -56,6 +56,11 @@ The book gives no example sentences in these two sections. It does give examples
 - **Objection on "how words are combined".** It is objected that no one knows all the states of speech. The answer given: the aim is knowing some of the states, not all, and the earlier grammarian is not thereby excluded; the name applies to whoever knows some of the states. ^[Ḥ p.7.]
 - **Why كَلِمَة and كَلَام are the subject.** The naḥw studies the states of words in iʿrāb and bināʾ; such states are attributes of those two, so they are its subject. The two share one "subject" because they share one concept as a base, like the four sources in uṣūl al-fiqh. ^[Ḥ p.8.]
 
+## From the teacher
+- **Try the sentence yourself first.** The teacher advises making your own attempt at translating before hearing any explanation, aiming to reach roughly 70-80% on your own and noting which parts you know and which are unclear. ^[Rec 01, 00:02:33.]
+- **Do not look up every word.** If you are reasonably sure of a word's sense, move on: stopping for each word becomes a bottleneck, and most of the book's vocabulary is grammar terms you already know. ^[Rec 03, 00:00:51.]
+- **Why grammar matters.** Knowing it lets you see the precise choice of structure in the Qur'an, which the teacher treats as both its message and its miracle. ^[Rec 02, 00:15:15.]
+
 ## Khulāṣah
 النَّحْوُ عِلْمٌ بِقَوَاعِدِ كَلَامِ العَرَبِ مِنْ حَيْثُ الإِعْرَابُ وَالبِنَاءُ. وَفَائِدَتُهُ: صِيَانَةُ الذِّهْنِ عَنِ الخَطَأِ فِي الكَلَامِ. وَمَوْضُوعُهُ: الكَلِمَةُ وَالكَلَامُ. وَالكَلِمَةُ: لَفْظٌ وُضِعَ لِمَعْنًى مُفْرَدٍ. ^[Bu p.6.]
 
@@ -77,3 +82,4 @@ Definition: knowledge of principles by which the states of the endings of words 
 - Bu p.6-7 (dars 1: text, الخلاصة p.6, الأسئلة p.7)
 - Naw p.17-21
 - Ḥ p.7-8
+- Rec 01-03 (Shariah Program class recordings)

@@ -136,6 +136,19 @@
    "answer": 2,
    "explanation": "رَجُلَانِ is a true dual. اثْنَانِ has the dual's shape but no singular. عِشْرُونَ has the plural's shape. كِلَا is dual only in meaning.",
    "ref": "Naw p.40"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does the book use عَصًا rather than مُوسَى as its example of the مَقْصُور?",
+   "choices": [
+    "مُوسَى is a foreign name, so a second cause would also govern its endings",
+    "مُوسَى ends in a yāʾ",
+    "عَصًا is a dual",
+    "مُوسَى is a verb"
+   ],
+   "answer": 0,
+   "explanation": "عَصًا isolates the rule cleanly; مُوسَى would bring in a second cause.",
+   "ref": "Rec 11 00:35:29"
   }
  ]
 }

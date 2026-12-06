@@ -73,6 +73,12 @@ To be used to say something means to be the statement itself, like a predicate. 
 - **Why dual, plural, diminutive are marks of the noun.** They belong to meanings, and the verb denotes a bare quiddity free of any sense of small or large number; so the verb is not dualled or pluralised, just as the verbal noun is neither. ^[Ḥ p.9.]
 - **Why قَدْ and the jazm mark the verb.** قَدْ is used for the verb's occurrence with nearness, expectation, or lessening; the jazm is the negation or command effect that can only come with a verb (e.g. لَمْ، لَمَّا، لَامُ الأَمْرِ، لَا النَّاهِيَة، the conditional particles). ^[Ḥ p.10.]
 
+## From the teacher
+- **One idea behind all the noun's marks.** The teacher groups them under a single idea: a noun can be described. The description can be at sentence level (predicate, subject), at phrase level (adjective, annexation), or inside the word itself (diminutive, dual, plural). ^[Rec 05, 00:22:33.]
+- **A verb is never described.** A phrase like "he came quickly" describes the action drawn out of the verb, not the verb itself. ^[Rec 05, 00:22:50.]
+- **The objection from words like كَاتِب.** Such a word seems tied to a time, but its immediate meaning is the one who does the writing; time attaches only to his doing. The verb's definition says "tied to a time" to block this same objection. ^[Rec 05, 00:20:48.]
+- **A verb is action, time and voice.** The bare action is the verbal noun (المَصْدَر); the verb adds time and voice to it. ^[Rec 06, 00:32:46.]
+
 ## Khulāṣah
 اسْمٌ: وَهُوَ مَا دَلَّ عَلَى مَعْنًى مُسْتَقِلٍّ مِنْ غَيْرِ اقْتِرَانٍ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ. وَفِعْلٌ: وَهُوَ مَا دَلَّ عَلَى مَعْنًى مُسْتَقِلٍّ مَعَ اقْتِرَانِهِ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ. ^[No khulāṣah is printed in this dars; this one is from Bu p.11 (next dars).]
 
@@ -94,3 +100,4 @@ Because of its سُمُوّ (loftiness) over its two partners, the verb and the 
 - Bu p.8-9 (dars 2: text; الأسئلة والتمارين p.9; الخلاصة cited from p.11)
 - Naw p.22-25
 - Ḥ p.9-10
+- Rec 05-06 (Shariah Program class recordings)

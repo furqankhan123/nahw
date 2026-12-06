@@ -135,6 +135,13 @@
    "answer": 0,
    "explanation": "The kasrah is missing because of the likeness to the verb; annexation and الـ are features of the noun, so the word takes the kasrah and becomes a triptote.",
    "ref": "Naw p.63 (question 16); Naw p.62"
+  },
+  {
+   "type": "short",
+   "q": "Why does سَعْدَان, the name of a plant, have zero causes rather than one?",
+   "model_answer": "It is not a name, so it is a triptote, and its alif and nūn are also ineffective; nothing is left to count.",
+   "explanation": "The alif and nūn only count in a noun that is a proper name.",
+   "ref": "Rec 15 00:06:38"
   }
  ]
 }

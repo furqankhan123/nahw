@@ -76,6 +76,12 @@ The other five kinds are in the next lesson.
 - **"الحَاضِر".** The qualifier excludes the third-person imperative, which all agree is declinable. ^[Ḥ p.15, note 1.]
 - **Why the ending change is only about the last letter.** "Change of the ending" means the last letter takes a mark it did not have; it excludes changes in other letters, such as the رَاء of اِمْرُؤٌ and the نُون of ابْنُم, which the note says are not part of the declinable rule. ^[Ḥ p.15, note 4.] The note on the definition of الإِعْرَاب sets it beside a second definition whose wording is not confirmed on the page image. ^[Ḥ p.16, note 1; the wording of the second definition is not confirmed on the page image.]
 
+## From the teacher
+- **The vowel is like a smile.** A ḍammah shows the state as a smile shows happiness; it is a sign of the state, not the state itself. ^[Rec 10, 00:09:14.]
+- **Why only three endings.** The noun has 22 roles, but only roles that can occur together need different endings: an agent and an object cannot share one without confusion, while a subject and an agent can. Three is the minimum needed. ^[Rec 10, 00:11:27.]
+- **مُعْرَب is the wider term.** It covers the present verb too, while مُتَمَكِّن is used only of the noun. ^[Rec 09, 00:19:43.]
+- **Why أَبِي is not one of the six nouns.** With the speaker's yāʾ the kasrah is required, so the ending would be wholly implied; the six nouns must be annexed to something other than the speaker's yāʾ. ^[Rec 11, 00:18:00.]
+
 ## Khulāṣah
 الاسْمُ المُعْرَبُ: هُوَ الاسْمُ الَّذِي تَخْتَلِفُ حَرَكَةُ آخِرِهِ بِاخْتِلَافِ العَوَامِلِ. الإِعْرَابُ: اخْتِلَافُ آخِرِ الكَلِمَةِ حَسَبَ مَوْقِعِهَا مِنَ الكَلَامِ. عَلَامَةُ إِعْرَابِ الاسْمِ: الضَّمَّةُ، وَالفَتْحَةُ، وَالكَسْرَةُ، وَالأَلِفُ، وَالوَاوُ، وَالياءُ. ^[No khulāṣah is printed in this dars; this one is from Bu p.18 (next dars).]
 
@@ -97,3 +103,4 @@ The six nouns are أَخُوكَ، أَبُوكَ، حَمُوكَ، هَنُو�
 - Bu p.13-16 (dars 4: matn p.13-15, الأسئلة p.15-16, التمارين p.16)
 - Naw p.32-39
 - Ḥ p.14-16
+- Rec 09-11 (Shariah Program class recordings)

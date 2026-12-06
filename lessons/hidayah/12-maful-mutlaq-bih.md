@@ -69,6 +69,13 @@
 - **Why the first place is "heard".** سَمَاعِيّ means limited to what has been heard, because it is rarer than the rule-based cases. ^[Ḥ p.48, note 1.]
 - **Why the explained verb is dropped.** The verb being explained and the verb explaining it must not both appear. ^[Ḥ p.48, note 5; the digest marks parts as compressed.]
 
+## From the teacher
+- **Why the maṣdar appears at all.** A noun can be described but a verb cannot. To describe an action you bring out its maṣdar as a separate noun and attach an adjective to it, as in ضَرْبًا شَدِيدًا. ^[Rec 23, 00:05:21.]
+- **The bare word is enough.** Adding the full verb to a set expression such as شُكْرًا, or repeating the whole phrase, would sound clumsy; the teacher says the Arabs always used the single word. ^[Rec 23, 00:10:51.]
+- **أَهْلًا وَسَهْلًا, glossed.** أَهْل is family and سَهْل is soft ground where one walks without fear of tripping; with the understood verb it means "make yourself at home". ^[Rec 24, 00:05:15.]
+- **Why the warning drops its verb.** The full sentence would sound ordinary, and you want something unusual to catch the listener, much as the مُبْتَدَأ must be definite for a similar reason. ^[Rec 24, 00:09:22.]
+- **Assuming a synonym verb.** When the shown verb cannot govern the noun directly, the teacher assumes a synonym: for زَيْدًا مَرَرْتُ بِهِ, the verb جَاوَزْتُ (I crossed); for hitting someone's servant, أَهَنْتُ (I insulted), since زَيْدٌ is only mentioned to identify the servant. ^[Rec 24, 00:23:02.]
+
 ## Khulāṣah
 المَفْعُولُ المُطْلَقُ: مَصْدَرٌ يُذْكَرُ بَعْدَ فِعْلٍ مِنْ لَفْظِهِ أَوْ مِنْ غَيْرِ لَفْظِهِ تَأْكِيدًا لِمَعْنَاهُ أَوْ بَيَانًا لِنَوْعِهِ أَوْ بَيَانًا لِعَدَدِهِ. المَفْعُولُ بِهِ: اسْمٌ وَقَعَ عَلَيْهِ فِعْلُ الفَاعِلِ، إِثْبَاتًا أَوْ نَفْيًا. حَذْفُ الفِعْلِ: يَجُوزُ حَذْفُ الفِعْلِ لِقِيَامِ قَرِينَةٍ: جَوَازًا، وَوُجُوبًا فِي أَرْبَعَةِ مَوَاضِعَ: أَوَّلُهَا سَمَاعِيَّةٌ وَالبَوَاقِي قِيَاسِيَّةٌ. ^[Bu p.46; wording from the image.]
 
@@ -90,3 +97,4 @@ An implied verb «ضَرَبْتُ» governs it; the visible verb «ضَرَبْ
 - HN p.35-37 (matn: المقصد الثاني، المفعول المطلق، المفعول به)
 - Bu p.44-47 (dars 12: matn p.44-45, الخلاصة والأسئلة p.46, التمارين p.47)
 - Ḥ p.46-48
+- Rec 23-24 (Shariah Program class recordings)

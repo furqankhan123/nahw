@@ -53,6 +53,12 @@ The reason given is that the musnad and the musnad ilayhi are found together onl
 - **"أَيْ طَرَفًا".** The name حَرْف is explained as edge: in language, "جَلَسْتُ حَرْفَ الوَادِي" means at its edge. The particle only occurs at the edge of speech. ^[Ḥ p.12.]
 - **"إِذْ لَيْسَ مَقْصُودًا بِالذَّاتِ".** It is the answer to a question: is not the particle in the middle of speech, as فِي in زَيْدٌ فِي الدَّارِ? The author says "edge" means not being the main point of the sentence, like the predicate and the subject. ^[Ḥ p.12.]
 
+## From the teacher
+- **Spot a particle by elimination.** Check the marks of the noun, then the marks of the verb; if the word takes neither, it is probably a حَرْف. ^[Rec 07, 00:01:24.]
+- **A picture: the burger.** The teacher's analogy, credited to the teacher's own teacher: the bun is the particle, which frames the meat without being the focus; the meat is the subject and predicate, the content of the judgment, and the particle is what makes the judgment possible. ^[Rec 07, 00:25:47.]
+- **Why the verbal sentence needs endings.** Word order is free in it, so the endings must show which noun does the action and which receives it. In a nominal sentence both parts take rafʿ, so the difficulty is instead where the subject ends and the predicate begins. ^[Rec 08, 00:08:33; 00:09:24.]
+- **Only two kinds of sentence.** This is a claim from surveying the structures, not a logical proof: anyone who finds a third kind should bring it forward. ^[Rec 08, 00:12:14.]
+
 ## Khulāṣah
 وَحَرْفٌ: وَهُوَ مَا لَا يَدُلُّ عَلَى مَعْنًى فِي نَفْسِهِ إِلَّا إِذَا رُكِّبَ مَعَ غَيْرِهِ، وَمِنْ فَوَائِدِهِ الرَّبْطُ بَيْنَ الكَلِمَاتِ. الكَلَامُ: هُوَ اللَّفْظُ المُفِيدُ فَائِدَةً يَصِحُّ السُّكُوتُ عَلَيْهَا، وَلَا يَحْصُلُ إِلَّا مِنِ اسْمَيْنِ، أَوِ اسْمٍ وَفِعْلٍ. ^[Bu p.11.]
 
@@ -74,3 +80,4 @@ Classify as nominal or verbal sentence: الصَّوْمُ جُنَّةٌ مِن
 - Bu p.10-12 (dars 3: الحرف p.10, الكلام and الخلاصة p.11, الأسئلة والتمارين p.12)
 - Naw p.26-31
 - Ḥ p.11-13
+- Rec 07-08 (Shariah Program class recordings)

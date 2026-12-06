@@ -64,6 +64,12 @@
 - **When the particle may be dropped.** With a clue, but not with a generic noun, a demonstrative, the one called for help, or the lamented noun. ^[Ḥ p.49, note 5.]
 - **Shortening.** It may drop one letter and sometimes two; outside the vocative it is allowed only out of necessity. ^[Ḥ p.50, note 2.]
 
+## From the teacher
+- **Why the opening example is عَبْدَ اللهِ and not زَيْدٌ.** زَيْدٌ would take a ḍammah, which would clash with the naṣb the example is meant to show; عَبْدَ اللهِ shows the fatḥah. ^[Rec 25, 00:01:51.]
+- **Calling makes a noun definite.** Calling someone singles them out, so even a generic noun becomes definite when called; that is why the vocative is counted among the definite nouns. ^[Rec 25, 00:04:18.]
+- **Why the single definite noun is indeclinable.** The vocative never takes tanwīn, and the teacher stresses that rafʿ and naṣb are states, not vowels, so the ḍammah ending is explained as fixed on a sign instead. ^[Rec 25, 00:05:06.]
+- **Why the lament ends in هْ.** The هَاء signals extremity: it is produced from the deepest part of the throat, so it matches an extreme situation. The teacher adds that the lament is a figurative, secondary use of يَا, not a true calling. ^[Rec 25, 00:09:04; Rec 25, 00:13:36.]
+
 ## Khulāṣah
 المُنَادَى: اسْمٌ مَدْعُوٌّ بِحَرْفِ النِّدَاءِ، وَحُرُوفُ النِّدَاءِ هِيَ: يَا، أَيَا، هَيَا، أَيْ، وَالهَمْزَةُ المَفْتُوحَةُ. أَقْسَامُ المُنَادَى: ١- المُفْرَدُ المَعْرِفَةُ، وَيُبْنَى عَلَى عَلَامَةِ الرَّفْعِ. ٢- المُضَافُ. ٣- المُشَابِهُ لِلمُضَافِ. ٤- النَّكِرَةُ غَيْرُ المَقْصُودَةِ. وَيُنْصَبُ المُنَادَى فِي الأَقْسَامِ: ٢، ٣، ٤. تَرْخِيمُ المُنَادَى: يُرَخَّمُ المُنَادَى بِحَذْفٍ فِي آخِرِهِ لِلتَّخْفِيفِ إِذَا كَانَ عَلَمًا غَيْرَ مُضَافٍ، زَائِدًا عَلَى ثَلَاثَةِ أَحْرُفٍ، أَوْ مُؤَنَّثًا مَخْتُومًا بِتَاءِ التَّأْنِيثِ. المَنْدُوبُ: وَهُوَ المُتَفَجَّعُ عَلَيْهِ بِـ«يَا» أَوْ «وَا»، وَ«يَا» مُشْتَرَكَةٌ بَيْنَ النِّدَاءِ وَالمَنْدُوبِ، وَ«وَا» مُخْتَصَّةٌ بِالمَنْدُوبِ. ^[Bu p.49.]
 
@@ -85,3 +91,4 @@ Which particle belongs only to the lamented noun, and which is shared? ^[Bu p.50
 - HN p.37-39 (matn: المنادى)
 - Bu p.48-51 (dars 13: matn p.48-49, الخلاصة p.49, الأسئلة p.50, التمارين p.50-51)
 - Ḥ p.49-51
+- Rec 25 (Shariah Program class recordings)

@@ -73,6 +73,12 @@
 - **The real feminine.** It is the noun that has a male counterpart among animals, like امْرَأَة among people and نَاقَة among camels. The rule is stated for it alone, not for the non-real feminine. ^[Ḥ p.31, notes 4-5.]
 - **Al-Mubarrad's view.** After a separator, feminine agreement is optional in the matn; al-Mubarrad holds that a real feminine agent must always take the feminine verb. ^[Ḥ p.32, notes 1-2.]
 
+## From the teacher
+- **A verb always brings an agent with it.** Once a verb is used, an agent must follow, overt or implied, so زَيْدٌ قَامَ still has an agent inside the verb. The teacher notes that this gives Arabic verbal sentences that English has no match for, and that word order alone does not decide the grammar. ^[Rec 17, 00:12:55.]
+- **The verb-like word and the negated verb both fit the definition.** In زَيْدٌ ضَارِبٌ أَبُوهُ عَمْرًا the participle comes before أَبُوهُ, so the father is the agent. In مَا ضَرَبَ زَيْدٌ عَمْرًا the lack of hitting is still attributed to زَيْدٌ, though the teacher admits this takes a little stretching. ^[Rec 17, 00:10:25.]
+- **The broken plural is mostly, not fully, like the non-real feminine.** Both allow the feminine verb (قَامَتِ الرِّجَالُ), but the broken plural also allows a plural verb (قَامُوا) and the non-real feminine does not; the teacher puts it at roughly three parts in four alike. ^[Rec 17, 00:21:57.]
+- **Test yourself on the definition.** Pause the recording and write your own translation of the definition. If you can do it accurately you know it; if not, the gap is in the basics. ^[Rec 17, 00:05:38.]
+
 ## Khulāṣah
 المَرْفُوعَاتُ مِنَ الأَسْمَاءِ ثَمَانِيَةٌ. الفَاعِلُ: اسْمٌ يَقَعُ بَعْدَ فِعْلٍ أَوْ شِبْهِهِ، يَقُومُ بِهِ الفِعْلُ وَيُسْنَدُ إِلَيْهِ، وَهُوَ اسْمٌ ظَاهِرٌ أَوْ ضَمِيرٌ. تَأْنِيثُ الفِعْلِ: يَجِبُ إِذَا كَانَ الفَاعِلُ مُؤَنَّثًا حَقِيقِيًّا أَوْ مَجَازِيًّا مُتَقَدِّمًا عَلَى الفِعْلِ، وَيَجُوزُ التَّأْنِيثُ وَالتَّذْكِيرُ إِذَا كَانَ مُؤَنَّثًا حَقِيقِيًّا مَفْصُولًا عَنِ الفِعْلِ، أَوْ مُؤَنَّثًا مَجَازِيًّا. نَائِبُ الفَاعِلِ: مَفْعُولٌ أُقِيمَ مَقَامَ الفَاعِلِ المَحْذُوفِ. ^[Bu p.29.]
 
@@ -94,3 +100,4 @@ Name the subject of the passive verb in كُتِبَ عَلَيْكُمُ الص
 - Bu p.27-31 (dars 8: matn p.27-29, الخلاصة p.29, الأسئلة p.30, التمارين p.30-31)
 - Ḥ p.30-33, 40
 - Naw p.66-72, 85-87
+- Rec 17 (Shariah Program class recordings)

@@ -144,6 +144,13 @@
    "model_answer": "Because the six patterns of deviation do not match the verbal pattern. It does combine with being a proper name, as in عُمَر and زُفَر, and with the adjective, as in ثُلَاث and مَثْلَث.",
    "explanation": "The six patterns of deviation do not match the verbal pattern, and the book's examples show the other two combinations.",
    "ref": "Naw p.63 (question 5); Naw p.46"
+  },
+  {
+   "type": "truefalse",
+   "q": "The teacher says that العَدْل never combining with the verbal pattern is a logical impossibility.",
+   "answer": false,
+   "explanation": "It is a generalisation from the grammarians' survey of instances, not a logical impossibility.",
+   "ref": "Rec 12 00:16:40"
   }
  ]
 }

@@ -151,6 +151,19 @@
    "answer": 0,
    "explanation": "The particle بِ links a verb and a noun, as in the book's example ضَرَبْتُ بِالخَشَبَةِ.",
    "ref": "Naw p.29 (exercise 6); Naw p.27"
+  },
+  {
+   "type": "mcq",
+   "q": "Why does a verbal sentence need case endings, according to the teacher?",
+   "choices": [
+    "Because word order is free, so the endings show which noun does the action and which receives it",
+    "Because the verb has no tense without them",
+    "Because it always begins with a particle",
+    "Because it has only one noun"
+   ],
+   "answer": 0,
+   "explanation": "Word order is free in a verbal sentence, so the endings must mark the agent and the object. In a nominal sentence both parts take rafʿ, so the difficulty is where the subject ends and the predicate begins.",
+   "ref": "Rec 08 00:08:33"
   }
  ]
 }

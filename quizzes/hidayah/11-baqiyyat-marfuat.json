@@ -105,16 +105,16 @@
   },
   {
    "type": "mcq",
-   "q": "In كَأَنَّ المُعَلِّمِينَ آبَاءٌ, which word is the خَبَر of كَأَنَّ?",
+   "q": "According to the teacher, why may a verb of كَانَ and its sisters have its خَبَر placed before it, while a particle such as إِنَّ may not?",
    "choices": [
-    "المُعَلِّمِينَ, in naṣb",
-    "آبَاءٌ, in rafʿ",
-    "كَأَنَّ itself",
-    "المُعَلِّمِينَ, in rafʿ"
+    "A verb is a stronger governing word than a particle",
+    "Verbs are always indefinite",
+    "Particles are in rafʿ",
+    "Only particles take a returning pronoun"
    ],
-   "answer": 1,
-   "explanation": "كَأَنَّ puts the مُبْتَدَأ (المُعَلِّمِينَ) in naṣb as its اسْم and keeps the خَبَر (آبَاءٌ) in rafʿ as its خَبَر.",
-   "ref": "Naw p.105 (exercise: the khabars of inna and its sisters, 2); Naw p.98"
+   "answer": 0,
+   "explanation": "The teacher says a verb is the stronger governing word, so it can keep its effect without the normal order; a particle cannot.",
+   "ref": "Rec 22 00:09:27"
   },
   {
    "type": "short",

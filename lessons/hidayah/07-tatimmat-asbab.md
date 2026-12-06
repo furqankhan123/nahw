@@ -65,6 +65,12 @@
 - **"شَمَّر" and "ضُرِبَ".** The first is the active past with doubling, the second the passive past; both patterns belong only to verbs. As a man's name they are diptotes (name and verbal pattern); as a woman's name the verbal pattern alone is not enough. ^[Ḥ p.28, note 5.]
 - **"يَدْخُلُهُ الكَسْرَة".** The annex and الـ are marks of the noun; they strengthen its noun side, move it away from the verb and weaken the verb-likeness. ^[Ḥ p.29, entry on "يَدْخُلُهُ الكَسْرَة".]
 
+## From the teacher
+- **More than one broken plural.** A noun can have several, by number range or by meaning (أَمْر gives أَوَامِر for "command" and أُمُور for "matter"). Only the furthest plural pattern counts as the cause. ^[Rec 14, 00:11:09.]
+- **سَعْدَان has zero causes.** It is a triptote because it is not a name, and its alif and nūn are also ineffective, so nothing is left to count. ^[Rec 15, 00:06:38.]
+- **The feminine decides the masculine.** Most adjectives on فَعْلَان have the feminine فَعْلَاء and are diptotes; only the minority with the feminine فَعْلَانَة take tanwīn. ^[Rec 15, 00:11:15.]
+- **Nouns have patterns too.** Verb patterns are regular and can be derived by rule; patterns of nouns must be checked in a dictionary. ^[Rec 15, 00:15:19.]
+
 ## Khulāṣah
 الاسْمُ المُعْرَبُ عَلَى نَوْعَيْنِ: ١- مُنْصَرِفٌ: وَهُوَ مَا لَيْسَ فِيهِ سَبَبَانِ مِنْ أَسْبَابِ مَنْعِ الصَّرْفِ التِّسْعَةِ أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَهُمَا، وَتَدْخُلُهُ الحَرَكَاتُ الثَّلَاثُ وَالتَّنْوِينُ. ٢- غَيْرُ مُنْصَرِفٍ: وَهُوَ الَّذِي اجْتَمَعَ فِيهِ سَبَبَانِ مِنَ الأَسْبَابِ التِّسْعَةِ، أَوْ سَبَبٌ وَاحِدٌ يَقُومُ مَقَامَ السَّبَبَيْنِ، وَلَا تَدْخُلُهُ الكَسْرَةُ وَلَا التَّنْوِينُ. الأَسْبَابُ التِّسْعَةُ لِمَنْعِ الصَّرْفِ: ١- العَدْلُ ٢- الوَصْفُ ٣- التَّأْنِيثُ ٤- المَعْرِفَةُ ٥- العُجْمَةُ ٦- الجَمْعُ ٧- التَّرْكِيبُ ٨- الأَلِفُ وَالنُّونُ الزَّائِدَتَانِ ٩- وَزْنُ الفِعْلِ. ^[Bu p.25.]
 
@@ -86,3 +92,4 @@ They take ṣarf (tanwīn): the first has no cause left, the second keeps only o
 - Bu p.23-26 (dars 7: matn p.23-24, الخلاصة p.25, الأسئلة p.25-26, التمارين p.26)
 - Naw p.52-64
 - Ḥ p.26-29
+- Rec 14-15 (Shariah Program class recordings)

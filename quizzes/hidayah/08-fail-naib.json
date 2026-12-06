@@ -126,6 +126,13 @@
    "answer": true,
    "explanation": "Kind 1 of the nine: ḍammah, fatḥah, kasrah.",
    "ref": "HN p.11-12 (lesson 4); Bu p.13"
+  },
+  {
+   "type": "short",
+   "q": "In زَيْدٌ قَامَ, the verb has an agent even though no noun follows it. Why, according to the teacher?",
+   "model_answer": "Once a verb is used, an agent must follow it, either overt or implied; here it is an implicit pronoun inside the verb.",
+   "explanation": "The teacher stresses that every verb brings an agent, so word order alone does not decide the grammar.",
+   "ref": "Rec 17 00:12:55"
   }
  ]
 }

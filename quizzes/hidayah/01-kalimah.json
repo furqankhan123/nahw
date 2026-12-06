@@ -128,6 +128,13 @@
    "model_answer": "Literally it means aim or intention (القَصْد وَالإِرَادَة). Technically it is knowledge of the principles by which the states of the endings of words are known in respect of الإِعْرَاب وَالبِنَاء, and how words are combined.",
    "explanation": "Literally النَّحْو is aim; technically it is the science of word endings in respect of الإِعْرَاب وَالبِنَاء and of how words are combined.",
    "ref": "Naw p.28 (question 1); Naw p.17"
+  },
+  {
+   "type": "truefalse",
+   "q": "The teacher advises looking up every unfamiliar word before reading on.",
+   "answer": false,
+   "explanation": "If you are reasonably sure of a word's sense, move on; looking up every word becomes a bottleneck, and most of the book's vocabulary is grammar terms you already know.",
+   "ref": "Rec 03 00:00:51"
   }
  ]
 }

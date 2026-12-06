@@ -63,6 +63,13 @@
 - **His proof.** Letting the second verb govern forces one of two things: deleting the first verb's agent, or a pronoun before its antecedent. Both are forbidden. ^[Ḥ p.35, note 1.]
 - **Basrans and Kufans.** The Basrans choose the second verb for nearness; the Kufans choose the first because it comes first and has the stronger claim, the point being to avoid a pronoun before its antecedent. ^[Ḥ p.35, notes 4-5.]
 
+## From the teacher
+- **The Basran and Kufan split is about preference, not validity.** The teacher compares it to differences in how the prayer is performed (raising the hands, saying āmīn): most are matters of choice, and only a few weigh more. ^[Rec 18, 00:07:17.]
+- **Rule out two of three and the third is required.** The teacher uses a man searching a three-room house: if he is in neither of the first two rooms, he must be in the third. The same reasoning is applied to the verbs of the heart. ^[Rec 18, 00:26:32.]
+- **Why the heart verbs cannot drop an object.** The two objects of such a verb are, by origin, a مُبْتَدَأ and a خَبَر, so neither can be dropped or mentioned alone; this is why the second object must be stated. ^[Rec 18, 00:28:21.]
+- **Why the Basrans leave the first verb's object unmarked.** In ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا, a pronoun on the first verb would point forward to a noun that belongs to the other verb's sequence, a pure forward reference, so they delete it instead. ^[Rec 19, 00:10:47.]
+- **What the topic is for.** The teacher does not expect students to use it in daily life; its value is in learning how the author reasons, which carries over to hard texts. Listen again every two or three weeks until the method is clear. ^[Rec 19, 00:37:33; Rec 20, 00:01:57.]
+
 ## Khulāṣah
 تَنَازُعُ الفِعْلَيْنِ: هُوَ أَنْ يَتَنَازَعَا فِي اسْمٍ ظَاهِرٍ بَعْدَهُمَا بِأَنْ يُرِيدَ كُلُّ وَاحِدٍ مِنَ الفِعْلَيْنِ أَنْ يَعْمَلَ فِي ذَلِكَ الاسْمِ. وَلَهُ أَرْبَعُ صُوَرٍ: الأَوَّلُ: أَنْ يَتَنَازَعَا فِي الفَاعِلِيَّةِ فَقَطْ، نَحْوُ: ضَرَبَنِي وَأَكْرَمَنِي زَيْدٌ. الثَّانِي: فِي المَفْعُولِيَّةِ فَقَطْ، نَحْوُ: ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا. الثَّالِثُ: فِي الفَاعِلِيَّةِ وَالمَفْعُولِيَّةِ، وَيَقْتَضِي الأَوَّلُ الفَاعِلَ وَالثَّانِي المَفْعُولَ، نَحْوُ: ضَرَبَنِي وَأَكْرَمْتُ زَيْدًا. الرَّابِعُ: عَكْسُهُ، نَحْوُ: ضَرَبْتُ وَأَكْرَمَنِي زَيْدٌ. ^[Bu p.35.]
 
@@ -84,3 +91,4 @@ The Basrans prefer the second verb, for nearness and adjacency; the Kufans the f
 - Bu p.32-36 (dars 9: matn p.32-35, الخلاصة p.35, الأسئلة والتمارين p.36; p.33-35 read from the page images)
 - Ḥ p.34-40
 - Naw p.73-85
+- Rec 18-20 (Shariah Program class recordings)
