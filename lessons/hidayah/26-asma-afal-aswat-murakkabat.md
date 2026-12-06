@@ -21,7 +21,7 @@
 ## Matn
 **النَّوْعُ الرَّابِعُ: أَسْمَاءُ الأَفْعَالِ:** اسْمُ الفِعْلِ: كُلُّ اسْمٍ بِمَعْنَى الأَمْرِ وَالمَاضِي، كَـ«رُوَيْدَ زَيْدًا» أَيْ أَمْهِلْهُ وَ«هَيْهَاتَ زَيْدٌ» أَيْ بَعُدَ، أَوْ كَانَ عَلَى وَزْنِ «فَعَالِ» بِمَعْنَى الأَمْرِ، وَهُوَ مِنَ الثُّلَاثِيِّ قِيَاسٌ، كَـ«نَزَالِ» بِمَعْنَى انْزِلْ، وَ«تَرَاكِ» بِمَعْنَى اتْرُكْ. وَيَلْحَقُ بِهِ «فَعَالِ» مَصْدَرًا مَعْرِفَةً، كَـ«فَجَارِ» بِمَعْنَى الفُجُورِ، أَوْ صِفَةً لِلْمُؤَنَّثِ، نَحْوُ: «يَا فَسَاقِ» بِمَعْنَى فَاسِقَةٍ، وَ«يَا لَكَاعِ» بِمَعْنَى لَاكِعَةٍ، أَوْ عَلَمًا لِلأَعْيَانِ المُؤَنَّثَةِ، كَـ«قَطَامِ» وَ«غَلَابِ» وَ«حَضَارِ»، وَهَذِهِ الثَّلَاثَةُ لَيْسَتْ مِنْ أَسْمَاءِ الأَفْعَالِ، وَإِنَّمَا ذُكِرَتْ هُنَا لِلْمُنَاسَبَةِ.
 
-**النَّوْعُ الخَامِسُ: الأَسْمَاءُ الأَصْوَاتُ:** اسْمُ الصَّوْتِ: كُلُّ لَفْظٍ حُكِيَ بِهِ صَوْتٌ، كَـ«غَاقَ» لِصَوْتِ الغُرَابِ، أَوْ صَوَّتَ بِهِ البَهَائِمَ ^[The image prints these words without vowels; the vowels are supplied here, reading صَوَّتَ with البَهَائِمَ as its object. Bu p.99.]، كَـ«نَخّ» لِإِنَاخَةِ البَعِيرِ.
+**النَّوْعُ الخَامِسُ: الأَسْمَاءُ الأَصْوَاتُ:** اسْمُ الصَّوْتِ: كُلُّ لَفْظٍ حُكِيَ بِهِ صَوْتٌ، كَـ«غَاقِ» لِصَوْتِ الغُرَابِ، أَوْ صَوَّتَ بِهِ البَهَائِمَ ^[The image prints these words without vowels; the vowels are supplied here (غَاقِ is fixed on kasr), reading صَوَّتَ with البَهَائِمَ as its object. Bu p.99.]، كَـ«نَخّ» لِإِنَاخَةِ البَعِيرِ.
 
 **النَّوْعُ السَّادِسُ: المُرَكَّبَاتُ:** المُرَكَّبُ: كُلُّ اسْمٍ رُكِّبَ مِنْ كَلِمَتَيْنِ، لَيْسَ بَيْنَهُمَا نِسْبَةٌ (أَيْ لَيْسَ بَيْنَهُمَا النِّسْبَةُ الإِضَافِيَّةُ وَالإِسْنَادِيَّةُ)، فَإِنْ تَضَمَّنَ الثَّانِي حَرْفًا، يَجِبُ بِنَاؤُهُمَا عَلَى الفَتْحِ، كَـ«أَحَدَ عَشَرَ» إِلَى «تِسْعَةَ عَشَرَ» إِلَّا «اثْنَيْ عَشَرَ» فَإِنَّهَا مُعْرَبَةٌ كَالمُثَنَّى. وَإِنْ لَمْ يَتَضَمَّنْ ذَلِكَ، فَفِيهَا (ثَلَاثُ) ^[The matn digest reports «ثلاث» as a marginal note; the image prints «(ثَلَاثُ)» in brackets inside the line itself, and it is kept in brackets. Bu p.100.] لُغَاتٍ، أَفْصَحُهَا: بِنَاءُ الأَوَّلِ عَلَى الفَتْحِ، وَإِعْرَابُ الثَّانِي إِعْرَابَ غَيْرِ المُنْصَرِفِ، كَـ«بَعْلَبَكَّ» نَحْوُ: «جَاءَنِي بَعْلَبَكُّ وَرَأَيْتُ بَعْلَبَكَّ وَمَرَرْتُ بِبَعْلَبَكَّ». ^[The last vowels of بَعْلَبَكّ in the three examples are small on the scan; they are given as ḍammah, fatḥah, fatḥah as the sense requires, and the shaddah follows the ḥāshiyah's spelling. Bu p.100.]
 
@@ -31,7 +31,7 @@
 
 **What is joined to it.** Three further uses of the pattern فَعَالِ are attached to the verb-like noun: a definite verbal noun (فَجَارِ, meaning الفُجُور), an epithet of the feminine (يَا فَسَاقِ for فَاسِقَة, يَا لَكَاعِ for لَاكِعَة), and a proper name of feminine persons (قَطَامِ، غَلَابِ، حَضَارِ). The author says plainly that these last three are not verb-like nouns; he mentions them here only because they fit the discussion. Naw explains why they fit: they resemble the commanding فَعَالِ in pattern, and also in being "turned aside" (عَدْل) from another form to give emphasis. So فَجَارِ is turned from الفُجُور, and قَطَامِ and غَلَابِ from قَاطِمَة and غَالِبَة.^[Naw p.202.] This is also why قَطَامِ and غَلَابِ are indeclinable yet are not verb-like nouns.^[Naw p.202; Naw p.219, question 8.]
 
-**The onomatopoeic word.** This is any word with which a sound is imitated, such as غَاقَ for the crow, or with which animals are called or driven, such as نَخّ to make a camel kneel.
+**The onomatopoeic word.** This is any word with which a sound is imitated, such as غَاقِ for the crow, or with which animals are called or driven, such as نَخّ to make a camel kneel.
 
 Onomatopoeic words are indeclinable because they do not form part of a compound with other words; if one appears in a sentence, the sentence does not act on it, and it is only quoted as a sound.^[Naw p.204.]
 
@@ -42,7 +42,7 @@ Onomatopoeic words are indeclinable because they do not form part of a compound 
 - رُوَيْدَ زَيْدًا: رُوَيْدَ is a verb-like noun with the meaning أَمْهِلْ. ^[Bu p.99.]
 - هَيْهَاتَ زَيْدٌ: هَيْهَاتَ is a verb-like noun with the meaning of the past بَعُدَ. ^[Bu p.99.]
 - نَزَالِ and تَرَاكِ: the pattern فَعَالِ with the meaning of a command. ^[Bu p.99.]
-- غَاقَ and نَخّ: onomatopoeic words, the first for a crow and the second for making a camel kneel. ^[Bu p.99.]
+- غَاقِ and نَخّ: onomatopoeic words, the first for a crow and the second for making a camel kneel. ^[Bu p.99.]
 - جَاءَنِي بَعْلَبَكُّ: the first part is fixed on fatḥ and the second is declined as a diptote, here in rafʿ. ^[Bu p.100.]
 - هَيْهَاتَ مِنَّا الذِّلَّةُ: هَيْهَاتَ is a verb-like noun meaning بَعُدَ. ^[Bu p.101, exercise 1(هـ); هَيْهَاتَ is the matn's example, Bu p.99; iʿrāb not given in the book.]
 - نَزَالِ عِنْدَ رَأْيِهِ: نَزَالِ is a verb-like noun of the pattern فَعَالِ. ^[Bu p.101, exercise 2(ب); نَزَالِ is the matn's example, Bu p.99; iʿrāb not given in the book.]
@@ -58,7 +58,7 @@ Onomatopoeic words are indeclinable because they do not form part of a compound 
 
 ## From the ḥāshiyah
 - **The three names are not verb-like nouns.** The note quotes the Ṣiḥāḥ on غَلَابِ as a woman's name, and says the three are included here because they have the pattern فَعَالِ of the command, and so are indeclinable like it. ^[Ḥ p.82, note 3.]
-- **The onomatopoeic word is not limited to animals.** It is any word imitating a sound; the note distinguishes the sound of the crow from the call used to make a camel kneel, and says one may say قَالَ زَيْدٌ نَخّ and قَالَ زَيْدٌ غَاقَ. ^[Ḥ p.83, note 1; the digest marks it as partly compressed.]
+- **The onomatopoeic word is not limited to animals.** It is any word imitating a sound; the note distinguishes the sound of the crow from the call used to make a camel kneel, and says one may say قَالَ زَيْدٌ نَخّ and قَالَ زَيْدٌ غَاقِ. ^[Ḥ p.83, note 1; the digest marks it as partly compressed.]
 - **«Two words».** They need not both be nouns; the second may be a verb, as in تَأَبَّطَ شَرًّا, and the relation excluded is annexation and predication. ^[Ḥ p.83, note 5.]
 - **The three dialects.** The note lists them: both parts declined, the first annexed to the second with the second taking tanwīn, and the one in the matn; the best is the matn's. ^[Ḥ p.83, note 8; the digest marks the middle dialect as compressed.]
 

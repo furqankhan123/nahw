@@ -12,7 +12,7 @@
 | الأَمْر | al-amr | the command |
 | النَّهْي | an-nahy | the prohibition |
 | التَّمَنِّي | at-tamannī | the wish (لَيْتَ ...) |
-| العَرْض | al-ʿarḍ | the offer (أَلَا تَنْزِلْ بِنَا) |
+| العَرْض | al-ʿarḍ | the offer (أَلَا تَنْزِلُ بِنَا) |
 | المُضَارِع | al-muḍāriʿ | the present/future imperfect verb |
 | القَسَم | al-qasam | the oath |
 | جَوَاب القَسَم | jawāb al-qasam | the answer to the oath: the sentence sworn to, also called المُقْسَم عَلَيْهَا |

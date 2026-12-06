@@ -94,15 +94,15 @@
   {
    "type": "short",
    "q": "After which kinds of sentence is an إِنْ understood? Give an example of one.",
-   "model_answer": "After the command (تَعَلَّمْ تَنْجُ), the prohibition (لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ), the question (هَلْ تَزُورُنَا نُكْرِمْكَ), the wish (لَيْتَكَ عِنْدِي أَخْدُمْكَ) and the offer (أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا); the matn adds the negation in some places.",
+   "model_answer": "After the command (تَعَلَّمْ تَنْجُ), the prohibition (لَا تَكْذِبْ يَكُنْ خَيْرًا لَكَ), the question (هَلْ تَزُورُنَا نُكْرِمْكَ), the wish (لَيْتَكَ عِنْدِي أَخْدُمْكَ) and the offer (أَلَا تَنْزِلُ بِنَا تُصِبْ خَيْرًا); the matn adds the negation in some places.",
    "explanation": "The meaning of تَعَلَّمْ تَنْجُ is إِنْ تَتَعَلَّمْ تَنْجُ, which requires that the first be the cause of the second.",
    "ref": "HN p.92-93; Bu p.145-146; Bu p.147 (question 12)"
   },
   {
    "type": "truefalse",
-   "q": "One may say لَا تَكْفُرْ تَدْخُلُ النَّارَ, with an understood إِنْ.",
+   "q": "One may say لَا تَكْفُرْ تَدْخُلِ النَّارَ, with an understood إِنْ.",
    "answer": false,
-   "explanation": "The matn says it is not said, since the first cannot be the cause of the second: إِنْ لَا تَكْفُرْ تَدْخُلُ النَّارَ is not sound.",
+   "explanation": "The matn says it is not said, since the first cannot be the cause of the second: إِنْ لَا تَكْفُرْ تَدْخُلِ النَّارَ is not sound.",
    "ref": "HN p.93; Bu p.146"
   },
   {

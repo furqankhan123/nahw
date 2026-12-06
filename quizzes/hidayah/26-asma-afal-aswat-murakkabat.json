@@ -25,7 +25,7 @@
   {
    "type": "short",
    "q": "What is اسْم الصَّوْت? Give two examples.",
-   "model_answer": "A word with which a sound is imitated: غَاقَ for the sound of the crow, and نَخّ, used to make a camel kneel.",
+   "model_answer": "A word with which a sound is imitated: غَاقِ for the sound of the crow, and نَخّ, used to make a camel kneel.",
    "explanation": "The matn and the khulāṣah.",
    "ref": "Bu p.99; Bu p.100 (khulāṣah, question 3)"
   },
@@ -47,7 +47,7 @@
      "category": 0
     },
     {
-     "text": "غَاقَ",
+     "text": "غَاقِ",
      "category": 1
     },
     {
