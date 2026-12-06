@@ -73,7 +73,8 @@ function fnClick(e) {
 const LSEP = /\s*،\s*/;
 function listItems(s) {
   const it = s.split(LSEP);
-  return it.length > 1 && it.every(x => x && x.split(/\s+/).length <= 3 && !/^[وف]/.test(x)) ? it : null;
+  // A وَ/فَ start marks a clause only in a multi-word item: single words like فَرَس are list items.
+  return it.length > 1 && it.every(x => { const w = x.split(/\s+/).length; return x && w <= 3 && !(w > 1 && /^[وف]/.test(x)); }) ? it : null;
 }
 // In English text, a run with unbalanced parens (e.g. "لَمْ (قَامَ ... يَرْكَبْ" before a ")" outside it) is two
 // phrases joined by a paren: split it so the parens stay in the LTR text and each phrase gets its own RTL span.
