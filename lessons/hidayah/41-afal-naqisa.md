@@ -58,6 +58,13 @@
 - **Why the negation is needed.** Without it, مَا زَالَ زَيْدٌ أَمِيرًا would suggest that he was an amīr from his childhood; with it, the sense is that he was fit to be an amīr. The note adds that the negation may be dropped after an oath while its sense stays, as in Q 12:85. ^[Ḥ p.122, note 5; the digest marks the count as uncertain.]
 - **عَسَى as a complete verb.** In عَسَى زَيْدٌ أَنْ يَقُومَ the clause أَنْ يَقُومَ can be read as the agent of عَسَى, with زَيْدٌ as the agent of يَقُومَ. On that reading عَسَى is complete and needs no khabar. ^[Ḥ p.123, note 4.]
 
+## From the teacher
+- **Translate the continuing كَانَ in the present.** In ﴿وَكَانَ اللهُ عَلِيمًا حَكِيمًا﴾ the state has not stopped, so the teacher translates "Allah is all-knowing and all-wise". English "was" suggests that it ended, and كَانَ is not the same as "was". The ended kind is كَانَ زَيْدٌ شَابًّا. ^[Rec 52, 00:25:05.]
+- **Reduce a nominal sentence to a verbal noun.** Every nominal sentence can be reduced to the verbal noun of its khabar annexed to its mubtadaʾ: زَيْدٌ قَائِمٌ becomes قِيَامُ زَيْدٍ, "the standing of Zayd". The teacher uses the same trick on the second and third objects of the previous lesson. ^[Rec 52, 00:28:27.]
+- **مَا دَامَ ties one action to the length of another.** In أَقُومُ مَا دَامَ الأَمِيرُ جَالِسًا the speaker limits their own standing to the time of the emir's sitting. When the sitting stops, the standing stops with it. ^[Rec 52, 00:33:07.]
+- **عَسَى expresses hope, not information.** The sentence expresses desire and does not inform, so the teacher translates عَسَى زَيْدٌ أَنْ يَقُومَ as "I am hopeful that Zayd will stand", or "perhaps Zayd will stand". ^[Rec 53, 00:02:09.]
+- **طَفِقَ is the one to expect.** Among the verbs of beginning the teacher says طَفِقَ is common and will be met often, and that the book is unclear on أَوْشَكَ, so there is no need to dwell on it. ^[Rec 53, 00:05:52.]
+
 ## Khulāṣah
 الأَفْعَالُ النَّاقِصَةُ: أَفْعَالٌ تَدْخُلُ عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَرْفَعُ الأَوَّلَ وَيَكُونُ اسْمَهَا، وَتَنْصِبُ الثَّانِيَ وَيَكُونُ خَبَرَهَا، وَهِيَ كَانَ وَأَخَوَاتُهَا. أَفْعَالُ المُقَارَبَةِ: أَفْعَالٌ وُضِعَتْ؛ لِتَدُلَّ عَلَى قُرْبِ حُصُولِ الخَبَرِ لِفَاعِلِهَا، أَوْ شُرُوعِ الفَاعِلِ فِيهِ، أَوْ رَجَاءِ حُصُولِهِ لَهُ. ^[Bu p.159. The khulāṣah gives no list of the sisters or of the verbs of imminence, only the name «كَانَ وَأَخَوَاتُهَا»; the lists are in the matn.]
 
@@ -79,3 +86,4 @@ Hope: عَسَى, with a present verb and أَنْ as khabar. Coming about: كَ
 - HN p.98-101 (matn: الأفعال الناقصة، أفعال المقاربة; the digest says it begins on HN 98 about line 3 and ends with «وكرب وأخذ» on HN 101 line 1)
 - Bu p.157-160 (dars 41: matn p.157-159, الخلاصة والأسئلة p.159, التمارين p.159-160)
 - Ḥ p.121-123
+- Rec 52-53 (Shariah Program class recordings)

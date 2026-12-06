@@ -61,6 +61,12 @@
 - **Why the pronoun must be confirmed.** The attached rafʿ pronoun is not independent, being like a part of the verb, while the coordinated noun is independent; joining the strong to the weak is ugly, so an independent pronoun is required.^[Ḥ p.69, note 6.]
 - **The substitution test.** Where the coordinated noun can replace the first, the coordination is allowed: قَامَ أَبُوهُ وَقَعَدَ أَخُوهُ is allowed, while زَيْدٌ قَامَ أَبُوهُ وَقَعَدَ عَمْرٌو is not.^[Ḥ p.70, note 3.]
 
+## From the teacher
+- **Why the independent pronoun exists.** The teacher says the ban on joining a noun directly to an attached pronoun in rafʿ is the whole reason the independent pronoun in rafʿ was brought into the language: it is the way to confirm the attached pronoun first. ^[Rec 35, 00:05:36.]
+- **A verse showing both options.** In Sūrat Yūnus, where Nūḥ tells his people to settle their plan, one recitation reads "your partners" in naṣb (شُرَكَاءَكُمْ), as an object of accompaniment, and another reads it with ḍammah (شُرَكَاؤُكُمْ), as coordinated on the pronoun in the verb. The teacher offers it as a live example of what the matn describes. ^[Rec 35, 00:11:47.]
+- **Only one arrangement is valid.** Of the possible orders for the two pairs in فِي الدَّارِ زَيْدٌ وَالحُجْرَةِ عَمْرٌو, only one is valid in the matn's view: the noun in jarr must come first in both halves. Putting it second in either half makes the sentence invalid. ^[Rec 35, 00:16:20.]
+- **Do not lean on the vowels of the printed copy or on forum charts.** The teacher says the vowels of the printed edition were added by a hired editor who is not an authority, so some are wrong, and that circulating verb charts can be wrong too. Students should rely on the rules. ^[Rec 35, 00:07:31.]
+
 ## Khulāṣah
 المَعْطُوفُ بِالحَرْفِ: هُوَ تَابِعٌ يَتَوَسَّطُ بَيْنَهُ وَبَيْنَ مَتْبُوعِهِ أَحَدُ حُرُوفِ العَطْفِ، وَيُسَمَّى عَطْفَ النَّسَقِ أَيْضًا. وَحُكْمُ المَعْطُوفِ هُوَ حُكْمُ المَعْطُوفِ عَلَيْهِ فِي جَمِيعِ الأَحْكَامِ، وَمَتَى عُطِفَ عَلَى ضَمِيرٍ مَرْفُوعٍ مُتَّصِلٍ، يَجِبُ تَأْكِيدُهُ بِضَمِيرٍ مُنْفَصِلٍ، أَوْ يُفْصَلُ بَيْنَهُمَا بِفَاصِلٍ. وَيَجِبُ إِعَادَةُ حَرْفِ الجَرِّ فِي المَعْطُوفِ عَلَى الضَّمِيرِ المَجْرُورِ المُتَّصِلِ. وَيَجُوزُ العَطْفُ عَلَى مَعْمُولَيْ عَامِلَيْنِ مُخْتَلِفَيْنِ، إِذَا كَانَ المَعْطُوفُ عَلَيْهِ مَجْرُورًا، وَمُقَدَّمًا عَلَى المَرْفُوعِ، وَالمَعْطُوفُ مَجْرُورًا، وَمُقَدَّمًا عَلَى المَرْفُوعِ أَيْضًا.^[Bu p.78. The digest copies «والمعطوف محرورا» (undotted); the image reads «مَجْرُورًا», as the matn needs. A printing slip at most, not a different rule.]
 
@@ -82,3 +88,4 @@ The coordinated noun has the ruling of the noun it is joined to: عَمْرٌو 
 - Bu p.77-80 (dars 21: matn p.77-78, الخلاصة p.78, الأسئلة p.78-79, التمارين p.79-80)
 - Naw p.167-171
 - Ḥ p.69-70
+- Rec 35 (Shariah Program class recordings)

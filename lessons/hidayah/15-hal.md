@@ -60,6 +60,11 @@
 - **Why the ḥāl comes first when the noun it describes is indefinite.** If the حَال is placed first, it is known to be a حَال, since an adjective cannot come before what it describes. ^[Ḥ p.54, note 6.]
 - **Why the matn says «العَامِل», not «الفِعْل».** Because «الفِعْل» would limit it to a verb; the intended point is that the governing word, whatever it is, may be dropped with a clue. ^[Ḥ p.55, note 2.]
 
+## From the teacher
+- **A lasting trait against a simultaneous state.** In رَأَيْتُ رَجُلًا رَاكِبًا the teacher contrasts the two readings: an adjective names a lasting trait (the man is a rider by profession, seen or not), while a حَال names a state that happens at the same time as the verb (the man was riding when seen). That difference is why the two must not be confused. ^[Rec 27, 00:03:33.]
+- **Why the matn says «لَفْظ», not «اسْم».** The teacher explains that the حَال need not be one noun. It may be a phrase, such as a rider on a horse, or a whole clause, and «لَفْظ» was chosen to cover all of these. ^[Rec 28, 00:01:52.]
+- **The rule against the reason.** The teacher notes that the confusion with an adjective arises only some of the time, but the rule of putting the حَال first applies every time. It is tied to the noun being indefinite, not to the reason behind it. ^[Rec 28, 00:12:02.]
+
 ## Khulāṣah
 الحَالُ: وَصْفٌ يُبَيِّنُ هَيْئَةَ الفَاعِلِ، أَوِ المَفْعُولِ، أَوْ كِلَيْهِمَا. عَامِلُ الحَالِ: لَا بُدَّ لِلحَالِ مِنْ عَامِلٍ، وَهُوَ إِمَّا فِعْلٌ لَفْظًا، أَوْ مَعْنًى. وَقَدْ يُحْذَفُ العَامِلُ لِوُجُودِ قَرِينَةٍ. وَالحَالُ نَكِرَةٌ دَائِمًا، وَذُو الحَالِ مَعْرِفَةٌ غَالِبًا. ^[Bu p.57.]
 
@@ -81,3 +86,4 @@ When the noun it describes is indefinite: جَاءَنِي رَاكِبًا رَ
 - HN p.41-43 (matn: الحال)
 - Bu p.56-58 (dars 15: matn p.56, الخلاصة والأسئلة p.57, التمارين p.57-58)
 - Ḥ p.53-55
+- Rec 27-28 (Shariah Program class recordings)

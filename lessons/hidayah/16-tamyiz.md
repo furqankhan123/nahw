@@ -60,6 +60,12 @@
 - **Why the jarr form is commoner.** The خَاتَم is ambiguous in its kind, so the تَمْيِيز names the kind by annexation. The note gives two reasons for the jarr form: clarification with lightness, and non-measures do not call for a تَمْيِيز as measures do. ^[Ḥ p.56, notes 2-3; the digest marks the second reason as compressed.]
 - **Tamyīz after a clause.** The note divides the three examples (نَفْسًا، عِلْمًا، أَبًا) by whether the تَمْيِيز belongs to the subject itself or to something connected with it. ^[Ḥ p.56, note 4; compressed in the image, treat as a summary.]
 
+## From the teacher
+- **The «مِنْ» in «مِنْ عَدَدٍ».** The teacher says this «مِنْ» is the explanatory one: it introduces the kind of quantity being specified, whether a number or a measure. ^[Rec 29, 00:01:08.]
+- **The butter-coated date.** For عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا the teacher pictures a date coated in butter, which looks doubled in size. «مِثْلُهَا» leaves open how much butter, and the indefinite noun answers that. This is a quantity that has no standard measure. ^[Rec 29, 00:01:55.]
+- **Tamyīz after a clause is an independent element.** In طَابَ زَيْدٌ أَبًا the teacher stresses that the تَمْيِيز names the respect in which the statement holds, and is a major part of the sentence in its own right, not the second half of a مُمَيَّز-and-تَمْيِيز pair, since no single word is being specified. ^[Rec 29, 00:04:19.]
+- **A correction on جَرِيبَانِ قُطْنًا.** The teacher says جَرِيب is a measure of length, not sacks, and قُطْن is cotton, as cloth or as a pile. The exact size does not matter for the grammar: the unit is the word specified and the cotton is the تَمْيِيز. ^[Rec 30, 00:00:05.]
+
 ## Khulāṣah
 التَّمْيِيزُ: اسْمٌ نَكِرَةٌ يُرْفَعُ بِهِ الإِبْهَامُ عَنِ المُفْرَدِ أَوِ النِّسْبَةِ. ^[Bu p.59.]
 
@@ -81,3 +87,4 @@ Yes, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَف�
 - HN p.43 (matn: التمييز)
 - Bu p.59-60 (dars 16: matn, الخلاصة, الأسئلة p.59, التمارين p.59-60)
 - Ḥ p.55-56
+- Rec 29-30 (Shariah Program class recordings)

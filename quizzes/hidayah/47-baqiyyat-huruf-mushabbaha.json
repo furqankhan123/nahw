@@ -143,6 +143,19 @@
    "answer": 0,
    "explanation": "In lesson 37 the same verse is the softened أَنْ, which does not put the verb in naṣb; here it governs an implicit pronoun of the fact.",
    "ref": "lesson 37; HN p.111; Bu p.180"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, what does the implicit pronoun of the fact in «بَلَغَنِي أَنْ زَيْدٌ قَائِمٌ» refer to?",
+   "choices": [
+    "زَيْدٌ",
+    "Nothing: it only opens the statement and gives it weight",
+    "The speaker",
+    "The word بَلَغَنِي"
+   ],
+   "answer": 1,
+   "explanation": "The teacher says this pronoun refers to nothing and compares it to the pronoun in ﴿قُلْ هُوَ اللهُ أَحَدٌ﴾: it starts the sentence and adds weight to what follows.",
+   "ref": "Rec 56 00:23:43"
   }
  ]
 }

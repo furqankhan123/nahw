@@ -144,6 +144,19 @@
    "answer": 0,
    "explanation": "The agent is an implicit pronoun and رَجُلًا specifies it; Naw glosses it as «Zayd is good in that he is a man». With the article, نِعْمَ الرَّجُلُ زَيْدٌ means «Zayd is a good man».",
    "ref": "Naw p.300"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, what is زَيْدٌ in «نِعْمَ الرَّجُلُ زَيْدٌ»?",
+   "choices": [
+    "The agent of نِعْمَ",
+    "Not the agent: it may be read as a substitute for the agent, or as a delayed مُبْتَدَأ",
+    "The object of نِعْمَ",
+    "A تَمْيِيز in naṣb"
+   ],
+   "answer": 1,
+   "explanation": "The teacher says the agent is الرَّجُلُ and that زَيْدٌ, the one praised, is outside it. It may be analysed as a substitute for the agent, or as a delayed مُبْتَدَأ whose خَبَر is نِعْمَ الرَّجُلُ put first.",
+   "ref": "Rec 54 00:02:02"
   }
  ]
 }

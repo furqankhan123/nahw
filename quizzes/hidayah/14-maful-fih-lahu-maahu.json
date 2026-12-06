@@ -89,16 +89,16 @@
   },
   {
    "type": "mcq",
-   "q": "In جِئْتُ وَزَيْدًا, which is allowed for زَيْدًا?",
+   "q": "According to the teacher, why is the wāw of accompaniment used in جِئْتُ وَزَيْدًا?",
    "choices": [
-    "Rafʿ only",
-    "Naṣb only, since ʿaṭf is not allowed",
-    "Either",
-    "Jarr"
+    "A noun cannot be joined by ʿaṭf to the attached pronoun in the verb, and repeating the verb or adding a separate pronoun is clumsy or adds stress",
+    "Because the verb is intransitive and cannot govern زَيْدًا directly",
+    "Because زَيْدًا is indefinite",
+    "Because the sentence has no verb"
    ],
-   "answer": 1,
-   "explanation": "The matn: if ʿaṭf is not possible, naṣb is fixed: جِئْتُ وَزَيْدًا.",
-   "ref": "Bu p.53; Bu p.54 (question 9)"
+   "answer": 0,
+   "explanation": "The teacher gives the two workarounds, repeating the verb or adding a separate pronoun like أَنَا, and notes the second adds stress; the wāw meaning «مَعَ» avoids both.",
+   "ref": "Rec 27 00:00:19"
   },
   {
    "type": "mcq",

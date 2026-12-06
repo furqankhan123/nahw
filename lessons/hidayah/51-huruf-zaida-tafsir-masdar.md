@@ -63,6 +63,13 @@
 - **أَنْ and the verb of saying.** The verb before أَنْ usually has an understood general object. The note paraphrases ﴿وَنَادَيْنَاهُ أَنْ يَا إِبْرَاهِيمُ﴾ as «we called him with a word, namely يَا إِبْرَاهِيمُ», so أَنْ introduces the saying itself, and the reason for refusing «قُلْتُ لَهُ: أَنِ اكْتُبْ» is that أَنْ explains the wording of the saying, not its meaning. The note continues on the next page with ﴿إِذْ أَوْحَيْنَا إِلَى أُمِّكَ مَا يُوحَى أَنِ اقْذِفِيهِ﴾ as an example with a stated object. ^[Ḥ p.143, note 5, continued on Ḥ p.144.]
 - **Particles of the verbal noun.** The note defines them as particles that make the sentence take the force of a verbal noun, so the annexation relation with the verb is a loose one. ^[Ḥ p.144, note 1.]
 
+## From the teacher
+- **Why إِنْ stops مَا from governing.** The teacher recalls the earlier lesson on مَا and لَا that resemble لَيْسَ, whose condition is that no redundant إِنْ comes after them; once إِنْ is added, مَا no longer governs, and the teacher notes this is the view of the Hijaz Arabs. ^[Rec 58, 00:07:15.]
+- **One مَا, two names.** In «انْتَظِرْ مَا إِنْ يَجْلِسُ الأَمِيرُ» the teacher says this مَا is the particle of the verbal noun and also the one of time, the same word under two names. ^[Rec 58, 00:08:27.]
+- **أَيْ and أَنْ as a colon.** The teacher glosses them as «that is», like a colon, placed after a quoted verse before the word being explained. ^[Rec 58, 00:13:57.]
+- **Which verbs allow أَنْ to explain.** Any verb with the meaning of saying will do, not only قَالَ: the teacher names نَادَى، بَشَّرَ، حَدَّثَ، أَخْبَرَ، أَوْحَى, as in ﴿أَوْحَيْنَا إِلَى أُمِّ مُوسَى أَنْ أَرْضِعِيهِ﴾. ^[Rec 58, 00:15:06.]
+- **The seventeen groups overlap.** Some groups are sorted by what the particle governs and others by its meaning, so one particle may appear under more than one heading. ^[Rec 58, 00:16:46.]
+
 ## Khulāṣah
 حُرُوفُ الزِّيَادَةِ: وَهِيَ إِذَا حُذِفَتْ مِنَ الكَلَامِ لَا يَتَغَيَّرُ مَعْنَاهُ. هِيَ سَبْعَةٌ: إِنْ، وَأَنْ، وَمَا، وَلَا، وَمِنْ، وَالبَاءُ، وَاللَّامُ. الحُرُوفُ المَصْدَرِيَّةُ: ثَلَاثَةٌ: مَا، وَأَنْ، وَأَنَّ. حَرْفَا التَّفْسِيرِ: أَيْ وَأَنْ، وَيُشْتَرَطُ فِي أَنْ أَنْ يَكُونَ التَّفْسِيرُ لِمَعْنَى القَوْلِ لَا لَفْظِهِ. ^[Bu p.195-196; the khulāṣah is split, its first two items on p.195 and the line on حَرْفَا التَّفْسِير on the first line of p.196.]
 
@@ -84,3 +91,4 @@ Because أَنْ explains only a verb that has the meaning of saying; here the v
 - Naw p.338-342
 - Bu p.194-197 (dars 51: matn p.194-195, الخلاصة p.195-196, الأسئلة p.196, التمارين p.196-197)
 - Ḥ p.142-144
+- Rec 58 (Shariah Program class recordings)

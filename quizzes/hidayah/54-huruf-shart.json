@@ -147,6 +147,19 @@
    "answer": 0,
    "explanation": "The verb after لَمْ is past in meaning, as the negation with لَمْ gives the present verb the meaning of the past, so the oath-first rule is met.",
    "ref": "Naw p.350"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, «إِنْ أَنْتَ زَائِرِي» comes from which fuller form?",
+   "choices": [
+    "إِنْ كُنْتَ زَائِرِي, with كَانَ dropped and its pronoun made independent",
+    "إِنْ أَصْبَحْتَ زَائِرِي",
+    "إِنْ كَانَ زَائِرِي",
+    "إِنْ ظَلَلْتَ زَائِرِي"
+   ],
+   "answer": 0,
+   "explanation": "The teacher says كَانَ is dropped, and the pronoun that was attached to it becomes independent.",
+   "ref": "Rec 60 00:02:23"
   }
  ]
 }

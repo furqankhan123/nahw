@@ -94,16 +94,16 @@
   },
   {
    "type": "mcq",
-   "q": "How many particles of affirmation does the matn count?",
+   "q": "According to the teacher, which reply to «أَلَسْتُ بِرَبِّكُمْ» is the proper one, and which is said to amount to disbelief?",
    "choices": [
-    "Four",
-    "Five",
-    "Six",
-    "Seven"
+    "بَلَى is proper; نَعَمْ is said to amount to disbelief",
+    "نَعَمْ is proper; بَلَى is said to amount to disbelief",
+    "أَجَلْ is proper; بَلَى is said to amount to disbelief",
+    "Both are proper"
    ],
-   "answer": 2,
-   "explanation": "The matn: «حُرُوفُ الإِيجَابِ سِتَّةٌ: نَعَمْ وَبَلَى وَإِيْ وَأَجَلْ وَجَيْرِ وَإِنَّ».",
-   "ref": "HN p.118; Bu p.191; Bu p.192 (الخلاصة)"
+   "answer": 0,
+   "explanation": "The teacher mentions the saying that answering this question with نَعَمْ amounts to disbelief, and says it makes sense once the rule for بَلَى is clear: بَلَى affirms what the question negated.",
+   "ref": "Rec 58 00:04:06"
   },
   {
    "type": "mcq",

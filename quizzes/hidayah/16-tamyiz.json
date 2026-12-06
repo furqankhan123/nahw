@@ -143,16 +143,16 @@
   },
   {
    "type": "mcq",
-   "q": "Naw: which of these makes a noun complete (تَامّ) so that it takes a تَمْيِيز?",
+   "q": "The teacher says the «مِنْ» in the matn's phrase «مِنْ عَدَدٍ» is which kind?",
    "choices": [
-    "The nūn of the dual, as in قَفِيزَانِ بُرًّا",
-    "The definite article الـ",
-    "A preposition before it",
-    "The حَال after it"
+    "The explanatory «مِنْ», introducing the kind of quantity being specified",
+    "The «مِنْ» that marks the starting point of a journey",
+    "The redundant «مِنْ»",
+    "The «مِنْ» of partitioning (some of)"
    ],
    "answer": 0,
-   "explanation": "Naw gives five: pronounced tanwīn, implied tanwīn, the nūn of the dual, the nūn of the plural, and annexation; the complete noun is one that can no longer be annexed.",
-   "ref": "Naw p.133"
+   "explanation": "The teacher takes it as the explanatory «مِنْ»: it introduces the kind of quantity, a number or a measure, that the تَمْيِيز then clarifies.",
+   "ref": "Rec 29 00:01:08"
   },
   {
    "type": "truefalse",

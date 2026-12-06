@@ -62,6 +62,12 @@
 - **The vowel of the tā'.** The tā' takes a vowel only to avoid two consecutive vowelless letters, so the vowel is accidental and not original, and it does not bring back the letter dropped because the tā' was vowelless. The note gives «رَمَاتِ المَرْأَةُ» as wrong and the dual «المَرْأَتَانِ رَمَاتَا» as weak. ^[Ḥ p.151, note 6.]
 - **Why the signs are weak.** The note says that adding the dual or plural sign repeats the form of the agent. The tā' is different: it is not a pronoun like the one in ضَرَبْتُ, but a letter put on the past verb to show that the agent is feminine. ^[Ḥ p.151, note 7.]
 
+## From the teacher
+- **Two ways to remember كَلَّا.** When it means «truly», the teacher glosses the noun in English as an adverb; and for the view that it is a particle meaning إِنَّ, the memory aid is «two innas». ^[Rec 60, 00:17:26.]
+- **Why the tā' counts as a حَرْف.** Femininity is a meaning that the noun itself already carries; the tā' points ahead to it, like a foreshadowing, and so it meets the definition of the particle as a letter that shows a meaning in another word. ^[Rec 61, 00:01:04.]
+- **The same rule holds elsewhere.** A vowel given to a vowelless letter for the sake of joining does not bring back what its vowelless state removed. The teacher gives لَمْ يَكُنِ الَّذِينَ: the nūn takes a kasrah, yet the dropped wāw of يَكُونُ does not return. ^[Rec 61, 00:04:12.]
+- **One agent only.** A verb takes either a stated noun or a pronoun in it as its agent, never both, which is the rule from the start of the book. The teacher adds that it is not easy to call everyone's usage a mistake; the author's reading is that the alif and wāw on the verb are marks like a particle, though he still calls the usage weak. ^[Rec 61, 00:05:24.]
+
 ## Khulāṣah
 كَلَّا حَرْفُ رَدْعٍ وَزَجْرٍ، وَيُفِيدُ مَعَ ذَلِكَ النَّفْيَ وَالتَّنْبِيهَ عَلَى الخَطَأِ. وَقَدْ يَأْتِي بِمَعْنَى حَقًّا فَيَكُونُ اسْمًا مَبْنِيًّا. تَاءُ التَّأْنِيثِ السَّاكِنَةِ: تَاءٌ تَلْحَقُ الفِعْلَ المَاضِيَ لِلدَّلَالَةِ عَلَى أَنَّ فَاعِلَهُ مُؤَنَّثٌ. وَإِذَا الْتَقَتْ مَعَ سَاكِنٍ بَعْدَهَا، حُرِّكَتْ بِالكَسْرِ، وَحَرَكَتُهَا لَا تُوجِبُ رَدَّ مَا حُذِفَ لِأَجْلِ سُكُونِهَا. ^[Bu p.210.]
 
@@ -83,3 +89,4 @@ Because the vowel of the tā' is accidental, to avoid two vowelless letters, and
 - Naw p.351-354
 - Bu p.209-211 (dars 55: matn p.209-210, الخلاصة and الأسئلة p.210, التمارين p.211). The scan pages of Bu are out of order (pdf p208-211 carry printed 210, 209, 208, 207); I cite by the printed number.
 - Ḥ p.150-151
+- Rec 60-61 (Shariah Program class recordings)

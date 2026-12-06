@@ -129,6 +129,19 @@
    "answer": 1,
    "explanation": "The glossary entry for التَّمْيِيز: an indefinite noun that removes the ambiguity from a single word or from a sentence's relation.",
    "ref": "lesson 16; HN p.106; Bu p.169"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, what is the ordinary lām in «قُلْتُ لَهُ»?",
+   "choices": [
+    "A lām of specification",
+    "A lām of the reason",
+    "A redundant lām",
+    "A connecting lām that brings the verb to its object"
+   ],
+   "answer": 3,
+   "explanation": "The teacher says it is none of the first three, and that it simply links the verb to what follows, in line with the book's definition of a preposition as what carries the verb across to the noun.",
+   "ref": "Rec 54 00:31:20"
   }
  ]
 }

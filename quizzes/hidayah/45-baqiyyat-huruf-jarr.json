@@ -142,6 +142,19 @@
    "answer": 0,
    "explanation": "The oath-wāw is one of the prepositions and the noun after any pronounced preposition is in jarr.",
    "ref": "lesson 19 (Bu p.69); HN p.108; Bu p.172"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, why is زَيْدٌ قَائِمٌ in «زَيْدٌ قَائِمٌ وَاللهِ» not itself the answer to the oath?",
+   "choices": [
+    "Because a nominal sentence can never answer an oath",
+    "Because the answer must follow the oath, so this sentence only points to an omitted answer",
+    "Because it has no lām",
+    "Because the oath is in the middle"
+   ],
+   "answer": 1,
+   "explanation": "The teacher says the answer must come after the oath, so a sentence placed before it cannot be the answer. It points to an omitted answer, and repeating it would be redundant.",
+   "ref": "Rec 55 00:14:50"
   }
  ]
 }

@@ -145,6 +145,19 @@
    "model_answer": "The particle of bringing near (حَرْف التَّقْرِيب). With a past verb: bringing near (قَدْ رَكِبَ الأَمِيرُ) and emphasis as an answer (قَدْ قَامَ زَيْدٌ). With a present verb: rarity (إِنَّ الكَذُوبَ قَدْ يَصْدُقُ) and certainty (﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾).",
    "explanation": "قَدْ is also called the particle of bringing near. Its meaning depends on the verb after it: two meanings with a past verb, two with a present verb.",
    "ref": "Naw question 22; Naw p.344-345"
+  },
+  {
+   "type": "mcq",
+   "q": "What does the teacher say about the author's reason for قَدْ with a past verb as a حَال?",
+   "choices": [
+    "The rule is right, but the reason is weak, because the two actions in such a sentence are simultaneous",
+    "Both the rule and the reason are wrong",
+    "The reason is right, but the rule is wrong",
+    "The rule applies only to a present verb"
+   ],
+   "answer": 0,
+   "explanation": "The teacher accepts that a past verb as a حَال needs قَدْ, but says the author confuses the time of the حَال with the past; a correct rule can rest on a weak argument.",
+   "ref": "Rec 59 00:08:00"
   }
  ]
 }

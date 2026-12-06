@@ -77,6 +77,12 @@
 - **Why naṣb in the first three cases.** The note says the exception resembles the object in being an addition to the sentence (فَضْلَة).^[Ḥ p.57, note 2; the digest marks the rest of the argument as compressed.]
 - **Why it is called "emptied".** The governing word is left free (يُفَرَّغُ العَامِلُ), since no noun excepted from occupies it. The noun after إِلَّا then takes the iʿrāb its governing word gives, as in مَا جَاءَنِي إِلَّا زَيْدٌ.^[Ḥ p.58, note 3.]
 
+## From the teacher
+- **Which of the two forms is better.** In مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدٌ / زَيْدًا the teacher prefers rafʿ as a بَدَل. The word أَحَد was never the important one; زَيْدٌ is, so the substitution fits the definition of the بَدَل fully. Naṣb is also fine. ^[Rec 30, 00:09:18.]
+- **Jarr needs the preposition repeated.** With a prepositional sentence, the teacher says the بَدَل form has to repeat the preposition: مَا مَرَرْتُ بِأَحَدٍ إِلَّا بِزَيْدٍ, while the naṣb form is إِلَّا زَيْدًا. ^[Rec 30, 00:09:55.]
+- **Why the exception placed first is always naṣb.** If the مُسْتَثْنَى comes first and the noun excepted from is delayed, the teacher says بَدَل is ruled out, since a substitute cannot come before the word it substitutes. Only naṣb remains. ^[Rec 30, 00:11:42.]
+- **إِلَّا as an adjective takes the case of what follows it.** The teacher says إِلَّا is indeclinable, so when it is used like غَيْر the case that غَيْر would have carried passes to the next word, اللَّهُ in لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ. ^[Rec 30, 00:24:42.]
+
 ## Khulāṣah
 الِاسْتِثْنَاءُ: هُوَ إِخْرَاجُ مَا بَعْدَ إِلَّا أَوْ إِحْدَى أَخَوَاتِهَا مِنْ حُكْمِ مَا قَبْلَهَا، وَالمُخْرَجُ يُسَمَّى مُسْتَثْنًى، وَالمُخْرَجُ مِنْهُ مُسْتَثْنًى مِنْهُ. الِاسْتِثْنَاءُ: مُتَّصِلٌ، وَمُنْقَطِعٌ. إِعْرَابُ المُسْتَثْنَى عَلَى أَنْوَاعٍ: ١- النَّصْبُ، وَيَكُونُ فِي أَرْبَعَةِ مَوَاضِعَ: المُسْتَثْنَى المُتَّصِلُ فِي الكَلَامِ المُوجَبِ التَّامِّ، وَالمُسْتَثْنَى المُنْقَطِعُ، وَالمُسْتَثْنَى المُتَقَدِّمُ عَلَى المُسْتَثْنَى مِنْهُ، وَالمُسْتَثْنَى بِـ«عَدَا» وَأَخَوَاتِهَا. ٢- جَوَازُ النَّصْبِ وَالتَّبَعِيَّةِ. ٣- الإِعْرَابُ حَسَبَ العَوَامِلِ. وَيُخْفَضُ المُسْتَثْنَى إِذَا كَانَ الِاسْتِثْنَاءُ بِـ«غَيْرِ» وَ«سِوَى» وَ«سَوَاءٍ» وَ«حَاشَا»، وَخَفْضُهُ فِي «حَاشَا» عِنْدَ الأَكْثَرِ. وَكَلِمَةُ «غَيْرِ» تُعْرَبُ بِإِعْرَابِ المُسْتَثْنَى بِـ«إِلَّا».^[Bu p.62-63. The khulāṣah agrees with the digest line by line.]
 
@@ -98,3 +104,4 @@ In a non-positive sentence with the noun excepted from mentioned, two forms are 
 - HN p.43-46 (matn: المستثنى)
 - Bu p.61-65 (dars 17: matn p.61-62, الخلاصة p.62-63, الأسئلة p.63-64, التمارين p.64-65)
 - Ḥ p.56-59
+- Rec 30 (Shariah Program class recordings)

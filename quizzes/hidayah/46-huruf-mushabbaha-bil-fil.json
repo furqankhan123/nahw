@@ -126,6 +126,19 @@
    "answer": 1,
    "explanation": "قَائِمٌ is خَبَر إِنَّ in rafʿ and زَيْدًا is اسْم إِنَّ in naṣb.",
    "ref": "lesson 11 (Bu p.41); HN p.109; Bu p.177"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, how does the meaning of «إِنَّ زَيْدًا قَائِمٌ» change when the restraining مَا is added (إِنَّمَا زَيْدٌ قَائِمٌ)?",
+   "choices": [
+    "It becomes «Zayd is only standing»: the restriction applies to the last part",
+    "It becomes a question",
+    "It becomes a negation",
+    "Nothing changes; it only stops the governing"
+   ],
+   "answer": 0,
+   "explanation": "The teacher calls إِنَّمَا a word of restriction: إِنَّ زَيْدًا قَائِمٌ is «indeed Zayd is standing», but with مَا it is «Zayd is only standing».",
+   "ref": "Rec 56 00:01:13"
   }
  ]
 }

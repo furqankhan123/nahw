@@ -123,6 +123,19 @@
    "model_answer": "Four: هَلَّا، أَلَّا، لَوْلَا، لَوْمَا. They are called so because التَّحْضِيض means urging or encouraging another person to act; with a present verb they urge (هَلَّا تَأْكُلُ, «why do you not eat?»), with a past verb they reproach (هَلَّا ضَرَبْتَ زَيْدًا, «why did you not strike Zayd?»).",
    "explanation": "The name comes from التَّحْضِيض (urging). With a present verb they urge an action; with a past verb the urging becomes reproach for what was not done.",
    "ref": "Naw question 21; Naw p.342-343"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, how is the second meaning of لَوْلَا explained in «لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ»?",
+   "choices": [
+    "Like an if-then argument: the first sentence is the reason the second did not happen",
+    "Like a reproach for a lost chance",
+    "Like an oath followed by its answer",
+    "Like a question about a past act"
+   ],
+   "answer": 0,
+   "explanation": "The teacher compares it to reasoning: Ali was there, so Umar did not perish.",
+   "ref": "Rec 59 00:04:30"
   }
  ]
 }

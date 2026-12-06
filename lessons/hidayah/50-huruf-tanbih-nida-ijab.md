@@ -67,6 +67,11 @@
 - **The line «أَمَا وَالَّذِي».** The note says the example shows أَمَا before a nominal sentence; it glosses it as an oath by the One who makes laugh and weep and points to ﴿وَأَنَّهُ هُوَ أَضْحَكَ وَأَبْكَى وَأَنَّهُ هُوَ أَمَاتَ وَأَحْيَا﴾. ^[Ḥ p.140, note 5; the verses are النجم: 43-44.]
 - **يَا for near and far; بَلَى and إِيْ.** The note says «لَهُمَا» means the near and the far, with calls for help and lament. For ﴿أَلَسْتُ بِرَبِّكُمْ﴾ the meaning of بَلَى is «بَلَى أَنْتَ رَبُّنَا». إِيْ is used only with an oath, and the verb of swearing is not stated after it. ^[Ḥ p.141, notes 1, 3 and 4.]
 
+## From the teacher
+- **Choosing an English gloss for the alert.** The teacher offers renderings such as «listen carefully», «pay attention» and «make no mistake», and says the gloss should fit the sentence at hand, or a better one should be found. ^[Rec 58, 00:00:22.]
+- **Why نَعَمْ is the wrong reply to «أَلَسْتُ بِرَبِّكُمْ».** The teacher mentions the saying that answering this question with نَعَمْ amounts to disbelief, while بَلَى is the proper reply, and says the saying makes sense once the rule for بَلَى above is clear. ^[Rec 58, 00:04:06.]
+- **أَجَلْ، جَيْرِ، إِنَّ are more than «it is true».** The teacher glosses them as «I acknowledge you» or «I back you in this statement», not only as accepting the report as true. ^[Rec 58, 00:06:12.]
+
 ## Khulāṣah
 حُرُوفُ التَّنْبِيهِ: مَا وُضِعَتْ لِتَنْبِيهِ المُخَاطَبِ؛ لِئَلَّا يَفُوتَهُ شَيْءٌ مِنَ الحُكْمِ^[The khulāṣah says «الحُكْم» where the matn says «الكَلَام».]، وَهِيَ ثَلَاثَةٌ: أَمَا، وَأَلَا، وَهَا. حُرُوفُ النِّدَاءِ خَمْسَةٌ: يَا، وَأَيَا، وَهَيَا، وَأَيْ، وَالهَمْزَةُ المَفْتُوحَةُ. حُرُوفُ الإِيجَابِ سِتَّةٌ: نَعَمْ، وَبَلَى، وَإِي، وَأَجَلْ، وَجَيْرِ، وَإِنَّ. ^[Bu p.192.]
 
@@ -88,3 +93,4 @@ Which particles of calling are for the near, which for the far, and which are sh
 - Naw p.335-338
 - Bu p.191-193 (dars 50: matn p.191-192, الخلاصة p.192, الأسئلة p.192-193, التمارين p.193)
 - Ḥ p.140-141
+- Rec 58 (Shariah Program class recordings)

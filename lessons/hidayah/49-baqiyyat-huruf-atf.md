@@ -54,6 +54,12 @@
 - **An objection on the camel and the sheep.** The note explains the example as turning from «a camel» when you see it is not, and asking if it is a sheep. It then raises an objection: this joins a question to a report, which the grammarians do not allow. One answer is that the second sentence is a new one; the note doubts it, since it would stop the disjunctive أَمْ from being a conjunction at all. ^[Ḥ p.139, note 4; the last argument is only partly legible in the digest.]
 - **Why لَكِنْ needs a negation.** The note says the negation is required, and the reason is that لَا وَبَلْ وَلَكِنْ express a difference in meaning between the coordinated noun and the noun it follows. ^[Ḥ p.140, note 2.]
 
+## From the teacher
+- **Matching the two sides of أَمْ.** The teacher gives أَفِي الدَّارِ زَيْدٌ أَمْ فِي السُّوقِ؟ as correct, since a prepositional phrase follows both the hamzah and أَمْ. أَزَيْدٌ فِي الدَّارِ أَمْ فِي السُّوقِ؟ is a mistake, because a noun follows the hamzah and a prepositional phrase follows أَمْ. ^[Rec 57, 00:08:38.]
+- **Repairing a mismatch.** To ask whether someone saw زَيْدٌ or عَمْرٌو, the teacher says the matn's rejected أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا must be reworded so that the noun follows the hamzah, giving أَزَيْدًا رَأَيْتَ أَمْ عَمْرًا. ^[Rec 57, 00:09:54.]
+- **A question with أَوْ rules out a third person.** The teacher says that asking أَزَيْدٌ فِي الدَّارِ أَوْ عَمْرٌو؟ with أَوْ does not ask for a choice. It asks whether it is true that one of those two is there, so the answer is yes or no, and the question rules out anyone else. ^[Rec 57, 00:11:04.]
+- **بَلْ does not have to negate the first.** The teacher says بَلْ turns attention away from the first statement without denying it: the first simply stops mattering, and all the weight goes to the second. ^[Rec 57, 00:17:34.]
+
 ## Khulāṣah
 (تَتِمَّةُ حُرُوفِ العَطْفِ) أَمْ عَلَى قِسْمَيْنِ: مُتَّصِلَةٌ وَمُنْقَطِعَةٌ. وَيُشْتَرَطُ فِي اسْتِعْمَالِ المُتَّصِلَةِ ثَلَاثَةُ أُمُورٍ: ١- أَنْ تَتَقَدَّمَهَا هَمْزَةٌ. ٢- أَنْ يَكُونَ مَا بَعْدَهَا مُمَاثِلًا لِمَا بَعْدَ الهَمْزَةِ. ٣- أَنْ يَكُونَ ثُبُوتُ أَحَدِ الأَمْرَيْنِ مُحَقَّقًا لَدَى السَّائِلِ. وَلَا تُسْتَعْمَلُ أَمْ المُنْقَطِعَةُ إِلَّا فِي الخَبَرِ أَوِ الِاسْتِفْهَامِ. وَتُسْتَعْمَلُ لَا وَبَلْ وَلَكِنْ لِثُبُوتِ الحُكْمِ لِأَحَدِ الأَمْرَيْنِ مُعَيَّنًا. ^[Bu p.188-189.]
 
@@ -75,3 +81,4 @@ The first means «بَلْ جَاءَنِي عَمْرٌو» (not زَيْدٌ b
 - Bu p.187-190 (dars 49: matn p.187-188, الخلاصة p.188-189, الأسئلة p.189, التمارين p.189-190)
 - Naw p.332-334
 - Ḥ p.138-140
+- Rec 57 (Shariah Program class recordings)

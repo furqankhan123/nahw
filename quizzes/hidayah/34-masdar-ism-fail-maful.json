@@ -129,36 +129,17 @@
    "ref": "HN p.79; Bu p.127; HN p.22-25 (lesson 8)"
   },
   {
-   "type": "classify",
-   "q": "Sort these participles.",
-   "categories": [
-    "Active participle (اسْم الفَاعِل)",
-    "Passive participle (اسْم المَفْعُول)"
+   "type": "mcq",
+   "q": "According to the teacher, why is the active participle كَاتِبٌ still a noun although it is tied to a time?",
+   "choices": [
+    "Its first meaning is the person; the time belongs only to the writing attributed to that person",
+    "It never carries any tense",
+    "It has no agent",
+    "It always carries الـ"
    ],
-   "items": [
-    {
-     "text": "سَارِق",
-     "category": 0
-    },
-    {
-     "text": "آكِلُو",
-     "category": 0
-    },
-    {
-     "text": "تَارِك",
-     "category": 0
-    },
-    {
-     "text": "آخِذُو",
-     "category": 0
-    },
-    {
-     "text": "مَقْطُوعَة",
-     "category": 1
-    }
-   ],
-   "explanation": "سَارِق، آكِلُو، تَارِك and آخِذُو name the agent (the pattern فَاعِل). مَقْطُوعَة names the one the cutting is done to (the pattern مَفْعُول). The nūn of آكِلُو and آخِذُو dropped because of annexation.",
-   "ref": "Naw p.262 (التمارين 5); Naw p.245, 247"
+   "answer": 0,
+   "explanation": "The teacher says the first meaning of the word is the entity, and the writing is then attributed to it within a time; that tense is only second-level, so the word does not become a verb.",
+   "ref": "Rec 46 00:13:41"
   },
   {
    "type": "mcq",

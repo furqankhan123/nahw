@@ -174,17 +174,11 @@
    "ref": "Naw p.303 (exercise); Naw p.277"
   },
   {
-   "type": "mcq",
-   "q": "What is the difference between لَمْ and لَمَّا in قَامَ الأَمِيرُ لَمْ يَرْكَبْ and قَامَ الأَمِيرُ لَمَّا يَرْكَبْ?",
-   "choices": [
-    "لَمَّا only negates, and لَمْ expects the act to happen",
-    "لَمْ only negates, and لَمَّا negates while expecting the act to happen later",
-    "Both are the same in every way",
-    "لَمْ is for the future and لَمَّا for the past"
-   ],
-   "answer": 1,
-   "explanation": "Both give the present verb the sense of a negated past. With لَمَّا mounting has not happened yet but is expected; with لَمْ there is only the negation. Only after لَمَّا may the verb be dropped.",
-   "ref": "Naw p.302 (question 3); Naw p.275"
+   "type": "truefalse",
+   "q": "According to the teacher, the matn's understood إِنْ after a negation, as in لَا تَفْعَلُ شَرًّا يَكُنْ خَيْرًا لَكَ, is sound when the first clause is the cause of the second.",
+   "answer": true,
+   "explanation": "Not doing evil is the cause of good reaching you, so the negated form is allowed. This is the teacher's reading of the matn; Naw calls the matn's remark a scribe's slip.",
+   "ref": "Rec 50 00:15:03"
   }
  ]
 }

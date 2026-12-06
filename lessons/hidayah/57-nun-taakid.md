@@ -63,6 +63,12 @@
 - **The request in each place.** The note says the sense of request is in each of them, so it suits emphasis: directly in the command and the prohibition, and in the wish and the offer because they stand like the command. ^[Ḥ p.154, note 2; the digest marks the opening wording and the last clause as partly read.]
 - **The light nūn and the dual.** The note says that if the nūn were given a vowel it would not stay light and would not keep its original form, and that if it were left vowelless two vowelless letters, the alif and the nūn, would meet in poor style; it adds that the light nūn is not used with the dual or the feminine plural at all. ^[Ḥ p.156, note 2.]
 
+## From the teacher
+- **English for the examples.** The teacher renders اضْرِبَنَّ as «definitely hit» and لَا تَضْرِبَنَّ as «absolutely do not hit»: the nūn adds the force of "definitely" or "absolutely" to the plain command or prohibition. ^[Rec 61, 00:24:08.]
+- **The oath also takes a lām.** In the answer to an oath the emphatic nūn goes with an emphatic لَام at the start, as in «وَاللهِ لَأَفْعَلَنَّ». ^[Rec 61, 00:22:50.]
+- **Some meetings of two vowelless letters are allowed.** The teacher says the language tolerates such a meeting in certain cases, as in «وَلَا الضَّالِّينَ»; the one that the light nūn would create in the dual and the feminine plural falls outside those limits. ^[Rec 61, 00:28:44.]
+- **The light table is smaller.** Because the light nūn is excluded from the dual and the feminine plural, those forms can carry the emphasis only with the heavy nūn. ^[Rec 61, 00:29:10.]
+
 ## Khulāṣah
 نُونُ التَّأْكِيدِ: نُونٌ يُؤْتَى بِهَا لِتَأْكِيدِ الأَمْرِ، وَالمُضَارِعِ إِذَا كَانَ فِيهِ مَعْنَى الأَمْرِ^[The khulāṣah says «مَعْنَى الأَمْرِ» (a sense of command) where the matn says «طَلَبٌ» (a request).]. نُونُ التَّأْكِيدِ عَلَى قِسْمَيْنِ: ١- خَفِيفَةٌ سَاكِنَةٌ. ٢- ثَقِيلَةٌ مُشَدَّدَةٌ. وَيَجُوزُ دُخُولُهُمَا عَلَى الأَمْرِ، وَالنَّهْيِ، وَالِاسْتِفْهَامِ، وَالتَّمَنِّي، وَالعَرْضِ. وَتَدْخُلُ نُونُ التَّأْكِيدِ عَلَى جُمْلَةِ القَسَمِ لِلدَّلَالَةِ عَلَى تَأْكِيدِ طَلَبِ الفِعْلِ. وَيَجِبُ أَنْ تَكُونَ حَرَكَةُ مَا قَبْلَهَا عَلَى مَا يَأْتِي: ١- الضَّمُّ فِي الجَمْعِ المُذَكَّرِ. ٢- الكَسْرُ فِي المُؤَنَّثَةِ المُخَاطَبَةِ. ٣- الفَتْحُ فِيمَا عَدَاهُمَا. وَلَا تَدْخُلُ نُونُ التَّأْكِيدِ الخَفِيفَةُ عَلَى التَّثْنِيَةِ وَالجَمْعِ المُؤَنَّثِ أَصْلًا. ^[Bu p.216-217.]
 
@@ -84,3 +90,4 @@ If the nūn took a vowel it would no longer be light and would not keep its orig
 - Naw p.357-359
 - Bu p.215-218 (dars 57: matn p.215-216, الخلاصة p.216-217, الأسئلة p.217, التمارين p.217-218; the Bu body ends on printed 218 with «تَمَّتْ بِمَنِّهِ تَعَالَى»)
 - Ḥ p.153-156
+- Rec 61 (Shariah Program class recordings)

@@ -131,6 +131,19 @@
    "answer": 1,
    "explanation": "The khabar is the verbal clause قَامَ أَبُوهُ, with the returning pronoun هُ.",
    "ref": "Bu p.37 (lesson 10)"
+  },
+  {
+   "type": "mcq",
+   "q": "The teacher explains the difference between an adjective and a ḥāl in رَأَيْتُ رَجُلًا رَاكِبًا. Which is correct?",
+   "choices": [
+    "An adjective names a lasting trait; a ḥāl names a state at the same time as the verb",
+    "An adjective is always in rafʿ; a ḥāl is always in jarr",
+    "An adjective is definite; a ḥāl is a verb",
+    "There is no difference in meaning"
+   ],
+   "answer": 0,
+   "explanation": "The man could be a rider by profession whether or not he was seen (adjective), whereas seeing him riding means the riding and the seeing happened together (ḥāl). That is why the two must be kept distinct.",
+   "ref": "Rec 27 00:03:33"
   }
  ]
 }

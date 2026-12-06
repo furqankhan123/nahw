@@ -157,11 +157,11 @@
    "ref": "Naw p.217-218"
   },
   {
-   "type": "short",
-   "q": "What do قَطُّ and عَوْضُ mean? Give an example of each.",
-   "model_answer": "قَطُّ is used for the past after a negation, as in مَا رَأَيْتُهُ قَطُّ (I have never seen him). عَوْضُ is used for the future after a negation, as in لَا أَضْرِبُهُ عَوْضُ (I will never hit him).",
-   "explanation": "Naw glosses قَطُّ as «never» in the past and عَوْضُ as «never» in the future; both are indeclinable adverbs.",
-   "ref": "Naw p.219 (question 18); Naw p.217"
+   "type": "truefalse",
+   "q": "According to the teacher, أَصْلًا, meaning \"at all\" after a negation, is an indeclinable adverb like قَطُّ.",
+   "answer": false,
+   "explanation": "The teacher says أَصْلًا is an ordinary noun used in that slot, not an adverb, which is why the matn does not list it.",
+   "ref": "Rec 41 00:26:41"
   }
  ]
 }

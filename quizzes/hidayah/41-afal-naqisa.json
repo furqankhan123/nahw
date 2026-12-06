@@ -136,6 +136,19 @@
    "answer": 0,
    "explanation": "The base meanings of زَالَ، بَرِحَ، فَتِئَ and انْفَكَّ are «end», «leave», «part» and «move away»; with a negation they give continuity: مَا زَالَ means «he stayed and did not change».",
    "ref": "Naw p.294"
+  },
+  {
+   "type": "mcq",
+   "q": "How does the teacher advise translating كَانَ in ﴿وَكَانَ اللهُ عَلِيمًا حَكِيمًا﴾?",
+   "choices": [
+    "In the present: Allah is all-knowing and all-wise",
+    "Allah was all-knowing, but is no longer",
+    "Allah became all-knowing",
+    "Allah will be all-knowing"
+   ],
+   "answer": 0,
+   "explanation": "The state has not stopped. English \"was\" suggests that it ended, and كَانَ is not the same as \"was\"; the ended kind is كَانَ زَيْدٌ شَابًّا.",
+   "ref": "Rec 52 00:25:05"
   }
  ]
 }

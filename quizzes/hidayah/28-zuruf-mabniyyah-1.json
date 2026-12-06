@@ -69,38 +69,17 @@
    "ref": "Bu p.106 (matn; question 6)"
   },
   {
-   "type": "classify",
-   "q": "Which group does each belong to?",
-   "categories": [
-    "Cut off from the annexation",
-    "حَيْثُ",
-    "إِذَا",
-    "إِذْ"
+   "type": "mcq",
+   "q": "According to the teacher, why may a speaker put a past verb after إِذَا for something that has not yet happened?",
+   "choices": [
+    "To show certainty, treating the event as already done",
+    "Because إِذَا refers to the past",
+    "Because a future verb is not allowed after إِذَا",
+    "To put the verb in jazm"
    ],
-   "items": [
-    {
-     "text": "قَبْلُ",
-     "category": 0
-    },
-    {
-     "text": "تَحْتُ",
-     "category": 0
-    },
-    {
-     "text": "حَيْثُ",
-     "category": 1
-    },
-    {
-     "text": "إِذَا",
-     "category": 2
-    },
-    {
-     "text": "إِذْ",
-     "category": 3
-    }
-   ],
-   "explanation": "The khulāṣah lists four groups.",
-   "ref": "Bu p.106 (khulāṣah)"
+   "answer": 0,
+   "explanation": "The teacher says a future event expressed with a past verb is treated as already done, which shows the speaker's certainty; a future verb is also allowed, so the choice carries meaning.",
+   "ref": "Rec 41 00:13:17"
   },
   {
    "type": "mcq",

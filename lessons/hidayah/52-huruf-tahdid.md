@@ -58,6 +58,11 @@
 - **The noun after هَلَّا.** The note says the noun after هَلَّا is the object of an implied verb, in naṣb. It cites al-Raḍī on the case of a noun after it and gives a line of verse where a nominal sentence follows هَلَّا by necessity. ^[Ḥ p.145, note 1; the details are partly read.]
 - **لَوْلَا عَلِيٌّ هَلَكَ عُمَرُ.** The note glosses it as «لَوْلَا عَلِيٌّ مَوْجُودٌ هَلَكَ عُمَرُ» (had Ali not been there, Umar would have perished) and explains the sense of ruling out. On the Basran view the first sentence is nominal; it adds the view of al-Kisāʾī, on which it is verbal. ^[Ḥ p.145, note 2; the last part is partly read.]
 
+## From the teacher
+- **Why reproach with a past verb.** The teacher explains it as blame for a chance that was lost: looking back at the mistake is meant to stop the hearer repeating it. ^[Rec 59, 00:01:47.]
+- **Do not dwell on how the four are made.** The teacher calls the breakdown of each particle into its two parts «not a big deal»; what a student needs is the purpose, urging or blame, not the composition. ^[Rec 59, 00:03:07.]
+- **لَوْلَا as an if-then argument.** The teacher compares the second meaning to reasoning: in «لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ» the first sentence is the reason the second did not happen. ^[Rec 59, 00:04:30.]
+
 ## Khulāṣah
 حُرُوفُ التَّحْضِيضِ: حُرُوفٌ تُفِيدُ الحَضَّ إِذَا دَخَلَتْ عَلَى الفِعْلِ المُضَارِعِ، وَاللَّوْمَ وَالتَّعْيِيرَ إِذَا دَخَلَتْ عَلَى المَاضِي. وَلِلتَّحْضِيضِ أَرْبَعَةُ حُرُوفٍ: هَلَّا، أَلَّا، لَوْلَا، لَوْمَا، وَلَا تَقَعُ إِلَّا فِي صَدْرِ الكَلَامِ، وَلَا تَدْخُلُ إِلَّا عَلَى الفِعْلِ. وَلِـ لَوْلَا وَلَوْمَا مَعْنًى آخَرُ، وَهُوَ امْتِنَاعُ الجُمْلَةِ الثَّانِيَةِ؛ لِوُجُودِ الأُولَى، وَحِينَئِذٍ لَا بُدَّ أَنْ تَكُونَ الجُمْلَةُ الأُولَى اسْمِيَّةً أَبَدًا. ^[Bu p.198-199; the printed khulāṣah has one sentence on p.198 and continues on p.199.]
 
@@ -79,3 +84,4 @@ Yes: the second sentence is ruled out because the first holds (لَوْلَا ع
 - HN p.120-121 (matn: حروف التحضيض; the digest says the فصل starts at the foot of HN 120 and that حرف التوقع, at the foot of HN 121, is dars 53)
 - Bu p.198-200 (dars 52: matn p.198, الخلاصة p.198-199, الأسئلة p.199, التمارين p.199-200)
 - Ḥ p.144-145
+- Rec 59 (Shariah Program class recordings)

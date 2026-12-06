@@ -56,6 +56,12 @@
 - **The two kinds of cause.** The note divides the cause into the aim the agent intends and the cause of the act's taking place; تَأْدِيب is an aim, which is the kind that is the object for it. ^[Ḥ p.52, note 3; the digest marks the second half as compressed in the image, so it is not stated here.]
 - **Why جِئْتُ وَزَيْدًا is naṣb.** The attached pronoun of the verb is not reinforced by a separate pronoun, so ʿaṭf is not allowed in the author's view, and naṣb is fixed. ^[Ḥ p.53, note 3.]
 
+## From the teacher
+- **A way to see the naṣb of the adverbs.** The teacher says a preposition such as «فِي» temporarily overrides the verb's governing effect, because the verb cannot reach the noun directly, so the noun shows jarr. If the preposition is dropped, the noun goes back to its original naṣb, which is what "naṣb by an implied «فِي»" means. The teacher adds that few others present it this way. ^[Rec 26, 00:04:07.]
+- **Why the wāw of accompaniment exists.** The teacher explains that a noun cannot be joined by ʿaṭf to the attached pronoun in the verb. The two ways round it are to repeat the verb or to add a separate pronoun like أَنَا, and the second puts more stress on the speaker than may be intended. The wāw meaning «مَعَ» avoids both. ^[Rec 27, 00:00:19.]
+- **A reason is not a strict test.** The teacher cautions that the reason behind a structure only explains why it arose, and speakers then use the structure beyond that reason, so the reason should not be treated as a rule of use. ^[Rec 27, 00:01:45.]
+- **Why ʿaṭf is fixed when the verb is only in meaning.** The teacher says every preposition presupposes a verb. In مَا لِزَيْدٍ وَعَمْرٍو that verb is only understood, and the accompaniment form needs a verb that is actually pronounced, so ʿaṭf is the only option. ^[Rec 27, 00:09:12.]
+
 ## Khulāṣah
 المَفْعُولُ فِيهِ: اسْمٌ يُذْكَرُ لِبَيَانِ زَمَانِ وُقُوعِ الفِعْلِ أَوْ مَكَانِهِ، وَيُسَمَّى ظَرْفًا، وَالظَّرْفُ سَوَاءٌ كَانَ زَمَانًا أَوْ مَكَانًا عَلَى قِسْمَيْنِ: مُبْهَمٌ وَمَحْدُودٌ. المَفْعُولُ لَهُ: اسْمٌ يُذْكَرُ بَعْدَ الفِعْلِ لِبَيَانِ سَبَبِ وُقُوعِهِ. المَفْعُولُ مَعَهُ: اسْمٌ يُذْكَرُ بَعْدَ «وَاوِ» المَعِيَّةِ لِيَدُلَّ عَلَى المُصَاحَبَةِ. ^[Bu p.53.]
 
@@ -77,3 +83,4 @@ The limited places (فِي الدَّارِ، فِي السُّوقِ، فِي �
 - HN p.39-41 (matn: المفعول فيه، له، معه)
 - Bu p.52-55 (dars 14: matn p.52-53, الخلاصة p.53, الأسئلة p.53-54, التمارين p.54-55)
 - Ḥ p.51-53
+- Rec 26-27 (Shariah Program class recordings)

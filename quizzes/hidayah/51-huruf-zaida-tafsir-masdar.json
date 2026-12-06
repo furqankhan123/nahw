@@ -107,10 +107,10 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn gives أَنَّ for the nominal sentence, with the example «عَلِمْتُ أَنَّكَ قَائِمٌ».",
-   "answer": true,
-   "explanation": "The matn: «وَأَنَّ لِلْجُمْلَةِ الاسْمِيَّةِ، نَحْوُ: عَلِمْتُ أَنَّكَ قَائِمٌ أَيْ قِيَامُكَ».",
-   "ref": "HN p.120; Bu p.195"
+   "q": "According to the teacher, أَنْ can explain only the verb قَالَ itself.",
+   "answer": false,
+   "explanation": "The teacher says any verb with the meaning of saying will do, such as نَادَى، بَشَّرَ، حَدَّثَ، أَخْبَرَ، أَوْحَى; only the word «saying» itself is excluded.",
+   "ref": "Rec 58 00:15:06"
   },
   {
    "type": "mcq",

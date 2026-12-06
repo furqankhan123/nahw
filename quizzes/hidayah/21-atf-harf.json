@@ -112,6 +112,13 @@
    "model_answer": "The coordinated noun is المُشَاةُ, joined to الحُجَّاجُ, by the conjunction حَتَّى; it is in rafʿ like the noun it is joined to.",
    "explanation": "The coordinated noun has the ruling of the noun it follows (here the agent in rafʿ), and حَتَّى is one of the ten conjunctions of the matn.",
    "ref": "Naw p.183 (exercise 3 on coordination)"
+  },
+  {
+   "type": "truefalse",
+   "q": "The teacher says the ban on joining a noun directly to an attached pronoun in rafʿ is the reason the independent pronoun in rafʿ was introduced.",
+   "answer": true,
+   "explanation": "The independent pronoun gives a way to confirm the attached pronoun before the coordinated noun is joined, as in ضَرَبْتُ أَنَا وَزَيْدٌ.",
+   "ref": "Rec 35 00:05:36"
   }
  ]
 }

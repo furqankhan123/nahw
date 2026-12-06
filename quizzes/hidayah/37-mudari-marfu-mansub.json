@@ -142,16 +142,16 @@
   },
   {
    "type": "mcq",
-   "q": "In لَنْ تُفْشُوا سِرَّ صَدِيقِكُمْ, what is the sign of naṣb of the verb?",
+   "q": "According to the teacher, what is the ism of the softened أَنْ in عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى?",
    "choices": [
-    "fatḥah",
-    "dropping the nūn",
-    "sukūn",
-    "an implied fatḥah"
+    "An omitted pronoun, the ضَمِير الشَّأْن (pronoun of the fact)",
+    "سَيَكُونُ",
+    "مَرْضَى",
+    "The verb عَلِمَ"
    ],
-   "answer": 1,
-   "explanation": "«تُفْشُوا» is a masculine plural form, so it is in the second class: naṣb after لَنْ by dropping the nūn.",
-   "ref": "Naw p.303 (exercise); Naw p.270"
+   "answer": 0,
+   "explanation": "The softened أَنْ is the sister of إِنَّ, so it has an ism and a khabar: the ism is an implied pronoun, and the following sentence is the khabar.",
+   "ref": "Rec 49b 00:15:34"
   }
  ]
 }

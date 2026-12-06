@@ -70,6 +70,13 @@
 - **The definition of the explicative apposition.** تَابِع is the genus; «غَيْر صِفَة» leaves out the naʿt; «يُوضِّحُ مَتْبُوعَهُ» leaves out the other appositives. The example عُمَرُ is an explicative apposition of أَبُو حَفْصٍ, the nickname of the Commander of the Faithful ʿUmar ibn al-Khaṭṭāb.^[Ḥ p.74, notes 2-4.]
 - **Substitute against explicative apposition.** In the substitute, the substitute is intended in the ruling, and the first is mentioned as a lead-in; in the explicative apposition only the word it follows is intended.^[Ḥ p.74, note 5.]
 
+## From the teacher
+- **A cover test for the substitute.** Put a finger over the first word and read only the second: if the sentence still reads correctly with no loss of meaning, the second word is the one meant, and it is a sound بَدَل. ^[Rec 37, 00:02:05.]
+- **A verse for the substitute of inclusion.** In يَسْأَلُونَكَ عَنِ الشَّهْرِ الحَرَامِ قِتَالٍ فِيهِ, the month and the fighting mean different things, but the fighting happens in the month, so قِتَالٍ is a بَدَل الاشْتِمَال of الشَّهْرِ. ^[Rec 37, 00:07:05.]
+- **When in doubt, say عَطْف البَيَان.** If you can tell that an appositive is present and the iʿrāb matches, but none of the four kinds of substitute clearly applies, fall back on عَطْف البَيَان. The teacher adds that commentators on the Qurʾān often say "substitute or explicative apposition" and leave it open. ^[Rec 37, 00:18:25.]
+- **Why عَبْدُ اللَّهِ ابْنُ عُمَرَ is an explicative apposition.** When a person has two names, the better-known one is placed second. For most people ابْنُ عُمَرَ would be an adjective of عَبْدُ اللَّهِ, but this Companion is better known by the second name, so it is عَطْف البَيَان, as with أَبُو حَفْصٍ عُمَرُ. ^[Rec 37, 00:20:52.]
+- **Why التَّارِكِ keeps its article in the verse.** The teacher says التَّارِكِ is annexed to البَكْرِيِّ in formal annexation, which gives no definiteness, so the article may stay, as in lesson 19. ^[Rec 37, 00:23:44.]
+
 ## Khulāṣah
 البَدَلُ: تَابِعٌ يُوَضِّحُ المَتْبُوعَ، وَيُنْسَبُ إِلَيْهِ مَا نُسِبَ إِلَى مَتْبُوعِهِ. أَقْسَامُ البَدَلِ: ١- بَدَلُ الكُلِّ مِنَ الكُلِّ. ٢- بَدَلُ البَعْضِ مِنَ الكُلِّ. ٣- بَدَلُ الِاشْتِمَالِ. ٤- بَدَلُ الغَلَطِ. شَرْطُ البَدَلِ مِنَ المَعْرِفَةِ بِالنَّكِرَةِ: أَنْ تَكُونَ النَّكِرَةُ مَوْصُوفَةً. عَطْفُ البَيَانِ: تَابِعٌ يَدُلُّ عَلَى التَّوْضِيحِ وَالتَّخْصِيصِ، وَهُوَ أَشْهَرُ اسْمَيِ المَتْبُوعِ.^[Bu p.86.]
 
@@ -91,3 +98,4 @@ Yes, on condition that the indefinite noun is described: بِالنَّاصِي�
 - Bu p.85-87 (dars 23: matn p.85-86, الخلاصة p.86, الأسئلة p.86, التمارين p.87)
 - Naw p.177-181
 - Ḥ p.73-75
+- Rec 37 (Shariah Program class recordings)

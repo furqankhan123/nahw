@@ -125,45 +125,17 @@
    "ref": "HN p.15-16; Bu p.17-18 (lesson 5)"
   },
   {
-   "type": "classify",
-   "q": "Sort these plurals.",
-   "categories": [
-    "Broken plural (مُكَسَّر)",
-    "Sound masculine plural",
-    "Sound feminine plural"
+   "type": "mcq",
+   "q": "According to the teacher, when فُلْك has the same pattern as a singular and as a plural, what does a masculine singular verb show?",
+   "choices": [
+    "That a single ship is meant",
+    "That several ships are meant",
+    "That the word is a dual",
+    "That the word is a proper name"
    ],
-   "items": [
-    {
-     "text": "العُمَّالُ",
-     "category": 0
-    },
-    {
-     "text": "جِبَالٌ",
-     "category": 0
-    },
-    {
-     "text": "البُغَاةَ",
-     "category": 0
-    },
-    {
-     "text": "مُجْتَهِدُونَ",
-     "category": 1
-    },
-    {
-     "text": "المُجَاهِدُونَ",
-     "category": 1
-    },
-    {
-     "text": "الظَّبَيَاتُ",
-     "category": 2
-    },
-    {
-     "text": "شَامِخَاتٌ",
-     "category": 2
-    }
-   ],
-   "explanation": "العُمَّال، جِبَال and البُغَاة change the form of their singular, so they are broken. مُجْتَهِدُونَ and المُجَاهِدُونَ keep the singular and add wāw and nūn. الظَّبَيَات and شَامِخَات keep the singular and add alif and tāʾ.",
-   "ref": "Naw p.262 (التمارين 4); Naw p.237"
+   "answer": 0,
+   "explanation": "The teacher says to look at the verb: a masculine singular verb marks the singular, and a feminine singular verb marks the plural, because a non-rational plural is treated as a feminine singular.",
+   "ref": "Rec 45 00:11:32"
   },
   {
    "type": "truefalse",

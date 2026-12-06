@@ -68,6 +68,12 @@
 - **The start of the sentence.** Both particles must come first because they signal a question, so the hearer knows from the start that the sentence is a question. The note adds that when a verb follows the hamzah, the noun after the hamzah is better taken as an agent of an implied verb than as a مُبْتَدَأ, as in «أَزَيْدٌ قَائِمٌ». ^[Ḥ p.146, note 3.]
 - **The places of the hamzah.** The note lists: a noun after the hamzah with a stated verb (أَزَيْدًا ضَرَبْتَ)؛ denial or objection (أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ)؛ the form with أَمْ (أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو)؛ and the forms with a joining letter (أَوَمَنْ كَانَ، أَفَمَنْ كَانَ، أَثُمَّ إِذَا مَا وَقَعَ), and says that هَلْ is not used in these. ^[Ḥ p.147, note 2; the digest marks the last group as partly read.]
 
+## From the teacher
+- **The teacher's view of the author's reason.** The teacher accepts the rule that a past verb as a حَال needs قَدْ, but rejects the reason given for it. The author mixes up the time of the حَال with the past, whereas the two actions in such a sentence are simultaneous, whether both past, both present or both future; a sound rule can rest on a weak argument. ^[Rec 59, 00:08:00.]
+- **A rule of thumb for the meaning of قَدْ.** With a past verb it brings the action near the present in about 95 percent of cases, and this can combine with emphasis, especially as a reply to a question. With a present verb it usually means «sometimes»; in ﴿قَدْ يَعْلَمُ اللَّهُ﴾ it is certainty, since God always knows. ^[Rec 59, 00:13:00.]
+- **Only two question particles.** The other question words (مَنْ، مَا and the like) are nouns with their own fixed meanings, not particles. ^[Rec 59, 00:14:06.]
+- **«أَزَيْدًا ضَرَبْتَ؟» as a reprimand.** The teacher reads it as a rebuke, «was it Zayd you hit?», meaning that the hearer should not have done it; هَلْ cannot be used in this structure. ^[Rec 59, 00:16:44.]
+
 ## Khulāṣah
 قَدْ حَرْفُ التَّوَقُّعِ يَدْخُلُ عَلَى المَاضِي، فَيُفِيدُ تَقْرِيبَهُ إِلَى الحَالِ. وَيَدْخُلُ عَلَى المُضَارِعِ، فَيُفِيدُ التَّقْلِيلَ، وَقَدْ يَأْتِي لِلتَّحْقِيقِ أَيْضًا، وَيَجُوزُ الفَصْلُ بَيْنَهُ وَبَيْنَ الفِعْلِ بِالقَسَمِ. حَرْفَا الاسْتِفْهَامِ: الهَمْزَةُ وَهَلْ، وَهُمَا تَقَعَانِ فِي صَدْرِ الكَلَامِ، وَتَدْخُلَانِ عَلَى الجُمْلَةِ الاسْمِيَّةِ قَلِيلًا، وَعَلَى الفِعْلِيَّةِ كَثِيرًا، وَتُسْتَعْمَلُ الهَمْزَةُ فِي مَوَاضِعَ لَا تُسْتَعْمَلُ فِيهَا هَلْ. ^[Bu p.202.]
 
@@ -89,3 +95,4 @@ Only the hamzah. The matn lists it among the places where the hamzah may be used
 - Naw p.344-347
 - Bu p.201-203 (dars 53: matn p.201-202, الخلاصة p.202, الأسئلة p.202-203, التمارين p.203)
 - Ḥ p.145-147
+- Rec 59 (Shariah Program class recordings)

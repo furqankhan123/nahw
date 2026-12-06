@@ -53,6 +53,10 @@
 - **Why «one of two».** The author wrote لِأَحَدِ الأَمْرَيْنِ, not لِأَحَدِ الأُمُورِ, using the least wording that is needed; he does the same elsewhere, as in «الكَلَامُ مَا تَضَمَّنَ كَلِمَتَيْنِ». The next note raises ﴿وَلَا تُطِعْ مِنْهُمْ آثِمًا أَوْ كَفُورًا﴾ (الإنسان: ٢٤), where أَوْ seems to mean each of them; one answer is that أَوْ keeps its sense of one of two and the generality comes from the indefinite falling under a negation. ^[Ḥ p.137, notes 2 and 3.]
 - **إِمَّا and أَوْ.** The matn's wording «وَإِمَّا إِنَّمَا» points to the difference between إِمَّا and أَوْ, which share a meaning; إِمَّا is a conjunction only when another إِمَّا comes before it. ^[Ḥ p.138, note 1.]
 
+## From the teacher
+- **The surprise of حَتَّى.** In مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ the prophets are part of the people, and the gain of the sentence is surprise: even they, whom one would not expect to die, died. The teacher reads قَدِمَ الحَاجُّ حَتَّى المُشَاةُ the same way, as «everyone arrived, even those on foot». ^[Rec 57, 00:03:38.]
+- **A speaker who does not know.** مَرَرْتُ بِرَجُلٍ أَوِ امْرَأَةٍ fits a speaker who knows someone was passed but not whether it was a man or a woman. The ruling is established for one of the two without saying which. ^[Rec 57, 00:04:35.]
+
 ## Khulāṣah
 حُرُوفُ العَطْفِ هِيَ: الوَاوُ وَالفَاءُ وَثُمَّ وَحَتَّى وَأَوْ وَإِمَّا وَأَمْ وَلَا وَبَلْ وَلَكِنْ. الوَاوُ لِلْجَمْعِ مُطْلَقًا. الفَاءُ لِلْجَمْعِ مَعَ التَّرْتِيبِ بِلَا مُهْلَةٍ. ثُمَّ لِلتَّرْتِيبِ مَعَ مُهْلَةٍ. وَحَتَّى مِثْلُ ثُمَّ فِي التَّرْتِيبِ وَالمُهْلَةِ إِلَّا أَنَّ مُهْلَتَهَا أَقَلُّ. وَأَوْ، وَإِمَّا، وَأَمْ لِثُبُوتِ الحُكْمِ لِأَحَدِ الأَمْرَيْنِ لَا بِعَيْنِهِ. وَسَيَأْتِي الحَدِيثُ عَنْ أَمْ، لَا، بَلْ وَلَكِنْ فِي الدَّرْسِ القَادِمِ. ^[Bu p.185.]
 
@@ -74,3 +78,4 @@ Only when another إِمَّا has come before it, as in العَدَدُ إِم
 - Bu p.184-186 (dars 48: matn p.184-185, الخلاصة p.185, الأسئلة p.185, التمارين p.186)
 - Naw p.330-332
 - Ḥ p.136-138
+- Rec 57 (Shariah Program class recordings)

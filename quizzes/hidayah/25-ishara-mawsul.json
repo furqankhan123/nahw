@@ -185,16 +185,16 @@
   },
   {
    "type": "mcq",
-   "q": "In رَأَيْتُ القَرْيَتَيْنِ اللَّتَيْنِ فَوْقَ الجَبَلِ, what is اللَّتَيْنِ?",
+   "q": "According to the teacher, why is the sentence unable to describe a definite noun directly, so that the relative was introduced?",
    "choices": [
-    "The feminine dual relative, in the form used for naṣb and jarr",
-    "The masculine dual relative",
-    "The feminine plural relative",
-    "The feminine singular relative"
+    "A sentence has the value of an indefinite noun, as its use as a ḥāl shows",
+    "A sentence is always in rafʿ",
+    "A sentence has no returning pronoun",
+    "A sentence cannot be a statement"
    ],
    "answer": 0,
-   "explanation": "اللَّتَانِ is the feminine dual in rafʿ and اللَّتَيْنِ in naṣb and jarr; here it follows a noun in naṣb. The clause فَوْقَ الجَبَلِ is its صِلَة.",
-   "ref": "Naw p.220 (exercise); Naw p.198"
+   "explanation": "A ḥāl is always indefinite, and a sentence can serve as a ḥāl, so the sentence has the value of an indefinite noun. It cannot describe a definite noun directly, and the relative bridges the gap.",
+   "ref": "Rec 39 00:09:04"
   }
  ]
 }

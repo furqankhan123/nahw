@@ -60,7 +60,11 @@ It takes **fatḥah in seven places**: when it stands as the fāʿil (agent) (ب
 - **The lām in the predicate.** The lām confirms the sense of the whole clause. For this reason the hamzah takes kasrah also after a command, a prohibition or a supplication, as in «رَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي» (آل عمران: ١٩٣), and after a call. ^[Ḥ p.133, note 6; the digest marks the count as unconfirmed.]
 - **After لَوْ.** The clause after لَوْ is an agent, because لَوْ must be followed by a verb, in fact or by implication, and the clause with أَنَّ stands as that verb's agent. ^[Ḥ p.134, note 2; the digest marks the reason as partly read.]
 
-## Khulāṣah
+## From the teacher
+- **What the restraining مَا adds to إِنَّ.** With مَا, إِنَّمَا becomes a word of restriction, and the restriction applies to the last part of the sentence: إِنَّ زَيْدًا قَائِمٌ is «indeed Zayd is standing», while إِنَّمَا زَيْدٌ قَائِمٌ is «Zayd is only standing». The teacher adds that مَا can attach to all six particles and holds them back from governing. ^[Rec 56, 00:01:13.]
+- **Why المَكْسُورَةَ keeps its article.** The word الهَمْزَةِ after المَكْسُورَةَ may take rafʿ (as the governed word of a passive participle) or kasrah. With the kasrah the annexation is formal, so the first word gets no definiteness from the second and must carry the article itself to agree with the definite إِنَّ, as in زَيْدٌ الحَسَنُ الوَجْهِ. ^[Rec 56, 00:04:21.]
+- **A study test.** The teacher asks students to pause and try to justify the kasrah reading before hearing the explanation, and advises going back over the book if the attempt is far from it. ^[Rec 56, 00:02:53.]
+
 الحُرُوفُ المُشَبَّهَةُ بِالفِعْلِ سِتَّةٌ: وَهِيَ: إِنَّ وَأَنَّ، وَكَأَنَّ، وَلَيْتَ، وَلَكِنَّ، وَلَعَلَّ. وَهَذِهِ الحُرُوفُ تَدْخُلُ عَلَى الجُمْلَةِ الِاسْمِيَّةِ، فَتَنْصِبُ الِاسْمَ، وَتَرْفَعُ الخَبَرَ. قَدْ تَلْحَقُهَا «مَا» الكَافَّةُ، فَتَكُفُّهَا عَنِ العَمَلِ. يَجِبُ كَسْرُ هَمْزَةِ إِنَّ فِي أَرْبَعَةِ مَوَاضِعَ: ١- إِذَا كَانَتْ فِي ابْتِدَاءِ الكَلَامِ ٢- بَعْدَ القَوْلِ ٣- بَعْدَ المَوْصُولِ ٤- إِذَا كَانَتِ اللَّامُ فِي خَبَرِهَا. وَيَجِبُ فَتْحُهَا فِي سَبْعَةِ مَوَاضِعَ: ١- إِذَا وَقَعَتْ فَاعِلًا ٢- إِذَا وَقَعَتْ مَفْعُولًا ٣- إِذَا وَقَعَتْ مُضَافًا إِلَيْهِ ٤- إِذَا وَقَعَتْ مُبْتَدَأً ٥- إِذَا وَقَعَتْ مَجْرُورَةً ٦- بَعْدَ لَوْ ٧- بَعْدَ لَوْلَا. وَيَجُوزُ فِي المَعْطُوفِ عَلَى اسْمِ إِنَّ الرَّفْعُ وَالنَّصْبُ بِاعْتِبَارِ المَحَلِّ وَاللَّفْظِ. ^[Bu p.178. The khulāṣah gives the list of the six and the places, and no meanings.]
 
 ## Check yourself
@@ -81,3 +85,4 @@ Kasrah in four: at the beginning of speech, after saying, after a relative, and 
 - Bu p.177-179 (dars 46: matn p.177-178, الخلاصة p.178, الأسئلة والتمارين p.179)
 - Naw p.322-325
 - Ḥ p.133-134
+- Rec 56 (Shariah Program class recordings)

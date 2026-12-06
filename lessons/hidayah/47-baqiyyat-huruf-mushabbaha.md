@@ -68,6 +68,12 @@
 - **Why كَأَنَّ keeps the fatḥah.** A preposition (the kāf) is used only with a single noun, so the particle is kept in fatḥah for the shape, though the meaning follows the kasrah. ^[Ḥ p.135, note 3; the digest marks the count as unconfirmed.]
 - **The wāw with لَكِنَّ.** It is allowed so that this لَكِنَّ is told apart from the لَكِنْ that joins, since a conjunction cannot be placed before the conjunction لَكِنْ. ^[Ḥ p.136, note 1.]
 
+## From the teacher
+- **The shaddah in the verse from سورة هود.** The teacher recites ﴿وَإِنْ كُلًّا لَمَا لَيُوَفِّيَنَّهُمْ﴾ with no shaddah on the mīm, and says the shaddah printed in the matn above is a mistake. This is the teacher's view, and the teacher notes that the readings of the verse differ. On that reading, the softened إِنْ still governs (hence كُلًّا in naṣb), the first lām tells it apart from the negative إِنْ, مَا is redundant, and the second lām is on the predicate. ^[Rec 56, 00:16:25.]
+- **The verse in سورة يس, read two ways.** Without the shaddah, كُلٌّ is a مُبْتَدَأ (the softened إِنْ has stopped governing), the lām separates it from the negative إِنْ, مَا is redundant, and the nominal sentence جَمِيعٌ لَدَيْنَا مُحْضَرُونَ is its خَبَر. With the shaddah, the teacher analyses لَمَّا as a contraction of a longer form that lost one of its مِيمَات, and gives a separate analysis for that reading. ^[Rec 56, 00:20:09.]
+- **What the pronoun of the fact refers to.** In the softened أَنْ with an implicit pronoun, the teacher says the pronoun refers to nothing. It only opens the statement and gives it weight, like the pronoun in ﴿قُلْ هُوَ اللهُ أَحَدٌ﴾. ^[Rec 56, 00:23:43.]
+- **Do not translate the wāw of لَكِنَّ.** In قَامَ زَيْدٌ وَلَكِنَّ عَمْرًا قَاعِدٌ the wāw is not rendered in English: «Zayd stood, but Amr sat». ^[Rec 56, 00:28:03.]
+
 ## Khulāṣah
 إِذَا خُفِّفَتْ إِنَّ المَكْسُورَةُ، تَلْزَمُ فِي خَبَرِهَا اللَّامُ فَرْقًا بَيْنَهَا وَبَيْنَ إِنِ النَّافِيَةِ، وَيَجُوزُ حِينَئِذٍ إِلْغَاؤُهَا عَنِ العَمَلِ، وَدُخُولُهَا عَلَى الأَفْعَالِ. وَإِذَا خُفِّفَتْ أَنَّ المَفْتُوحَةُ، يَجِبُ إِعْمَالُهَا فِي ضَمِيرِ شَأْنٍ مُقَدَّرٍ، وَتَدْخُلُ حِينَئِذٍ عَلَى الجُمْلَةِ الِاسْمِيَّةِ وَالفِعْلِيَّةِ. وَإِذَا دَخَلَتْ أَنْ المَفْتُوحَةُ عَلَى الجُمْلَةِ الفِعْلِيَّةِ، يَجِبُ دُخُولُ السِّينِ أَوْ سَوْفَ أَوْ قَدْ أَوْ حَرْفِ النَّفْيِ عَلَى الفِعْلِ. وَكَأَنَّ لِلتَّشْبِيهِ، وَقَدْ تُخَفَّفُ، فَتُلْغَى عَنِ العَمَلِ، وَلَكِنَّ لِلِاسْتِدْرَاكِ، وَتَقَعُ بَيْنَ كَلَامَيْنِ مُتَغَايِرَيْنِ فِي اللَّفْظِ وَالمَعْنَى، وَإِذَا خُفِّفَتْ، تُلْغَى عَنِ العَمَلِ. وَلَيْتَ لِلتَّمَنِّي. وَلَعَلَّ لِلتَّرَجِّي وَشَذَّ الجَرُّ بِهَا. ^[Bu p.181-182. On لَكِنَّ the khulāṣah reads «فِي اللَّفْظِ وَالمَعْنَى», where the matn has «فِي المَعْنَى» only; as printed. The reason for the lām («to tell it from the negative إِنْ») is in the khulāṣah, not in the matn.]
 
@@ -89,3 +95,4 @@ Give the meaning of كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَل�
 - Bu p.180-183 (dars 47: matn p.180-181, الخلاصة p.181-182, الأسئلة والتمارين p.182-183)
 - Naw p.325-329
 - Ḥ p.134-136
+- Rec 56 (Shariah Program class recordings)

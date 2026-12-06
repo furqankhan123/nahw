@@ -63,6 +63,13 @@
 - **Why the صِلَة is a statement.** A sentence that only asks or commands has no stable truth of its own, and attaching a clause to a thing presupposes that the clause is already established. ^[Ḥ p.80, note 2.]
 - **The returning word.** It is usually a pronoun but may rarely be a noun in its place; the note records the objection that the matn should say عَائِد, not ضَمِير. ^[Ḥ p.80, note 3.]
 
+## From the teacher
+- **Two different reasons for being indeclinable.** The relative cannot form a unit without its صِلَة, so its fixed ending comes from dependence. A demonstrative can stand alone, so the teacher gives another reason: every particle carries a meaning (asking, starting point, destination, denial, prohibition), pointing is also a meaning, yet no particle exists for it, so the demonstrative resembles that missing particle. ^[Rec 38, 00:06:33.]
+- **The two jobs in هَذَا.** The هَا alerts the listener and the rest of the word does the pointing, so the two parts can be kept apart. ^[Rec 39, 00:01:47.]
+- **The duals are declinable.** Not every demonstrative is indeclinable: the teacher says the dual forms change between ذَانِ and ذَيْنِ, so they are declinable. ^[Rec 39, 00:02:24.]
+- **The kāf agrees with the person addressed.** In the well-known hadith about the slander against ʿĀʾishah (the background of the verses of Sūrat al-Nūr), the question uses the feminine تِي with كُمْ, as in كَيْفَ تِيكُمْ, because the people asked were men. ^[Rec 39, 00:06:40.]
+- **Why the relative exists.** The teacher says the book never states this. A sentence has the value of an indefinite noun (it can serve as a ḥāl, and a ḥāl is always indefinite), so it cannot directly describe a definite noun. The relative fills that gap. ^[Rec 39, 00:09:04.]
+
 ## Khulāṣah
 اسْمُ الإِشَارَةِ: اسْمٌ يُشَارُ بِهِ إِلَى مُسَمًّى مَحْسُوسٍ، وَأَلْفَاظُ اسْمِ الإِشَارَةِ هِيَ: ذَا، وَذَانِ، وَذَيْنِ لِلْمُفْرَدِ المُذَكَّرِ وَمُثَنَّاهُ. تَا، وَتَانِ، وَتَيْنِ لِلْمُفْرَدِ المُؤَنَّثِ وَمُثَنَّاهُ. أُولَاءِ بِالمَدِّ وَالقَصْرِ لِلْجَمْعِ المُذَكَّرِ وَالمُؤَنَّثِ، وَيُسْتَعْمَلُ ذَا لِلْقَرِيبِ، وَذَلِكَ لِلْبَعِيدِ، وَذَاكَ لِلْمُتَوَسِّطِ. الاسْمُ المَوْصُولُ: اسْمٌ يَحْتَاجُ إِلَى جُمْلَةٍ تُفَسِّرُهُ، وَفِيهَا ضَمِيرٌ يَعُودُ إِلَيْهِ. وَالأَسْمَاءُ المَوْصُولَةُ هِيَ: ١- الَّذِي وَاللَّذَانِ وَاللَّذَيْنِ وَالأُلَى لِلْمُفْرَدِ المُذَكَّرِ، وَتَثْنِيَتِهِ، وَجَمْعِهِ عَلَى التَّوَالِي. ٢- الَّتِي وَاللَّتَانِ وَاللَّتَيْنِ وَاللَّوَاتِي وَاللَّاءِ وَاللَّائِي وَاللَّاتِي لِلْمُفْرَدِ المُؤَنَّثِ، وَتَثْنِيَتِهِ، وَجَمْعِهِ. ٣- مَنْ وَمَا وَيَسْتَوِي فِيهِمَا المُذَكَّرُ وَالمُؤَنَّثُ، وَمَنْ تَخْتَصُّ بِالعَاقِلِ، وَمَا يَشْتَرِكُ فِيهِ العَاقِلُ وَغَيْرُهُ. ٤- أَيٌّ وَأَيَّةٌ وَهُمَا مُعْرَبَانِ إِلَّا إِذَا حُذِفَ صَدْرُ صِلَتِهِمَا، فَيُبْنَيَانِ. ٥- الأَلِفُ وَاللَّامُ وَذُو بِمَعْنَى الَّذِي. ^[Bu p.95.]
 
@@ -85,3 +92,4 @@ It is declinable, except when the beginning of its صِلَة is dropped; then i
 - Bu p.93-98 (dars 25: matn p.93-94, الخلاصة p.95, الأسئلة p.96, التمارين p.96-98)
 - Ḥ p.79-81
 - Naw p.195-200
+- Rec 38-39 (Shariah Program class recordings)

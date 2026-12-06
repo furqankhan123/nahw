@@ -128,33 +128,17 @@
    "ref": "HN p.80; Bu p.130; Bu p.127 (lesson 34)"
   },
   {
-   "type": "classify",
-   "q": "In which way is each comparative used?",
-   "categories": [
-    "Annexed",
-    "With الـ",
-    "With مِنْ"
+   "type": "mcq",
+   "q": "According to the teacher, what is the only gain from annexing the governed word of the adjective-like noun in the eighteen forms?",
+   "choices": [
+    "A lighter pronunciation, because the tanwīn can be dropped",
+    "A change in meaning",
+    "A stronger sense of permanence",
+    "A definite meaning"
    ],
-   "items": [
-    {
-     "text": "أَفْضَلُ إِمَامٍ",
-     "category": 0
-    },
-    {
-     "text": "أَخْلَصُ المُعَلِّمَاتِ",
-     "category": 0
-    },
-    {
-     "text": "الأَفْضَلَانِ",
-     "category": 1
-    },
-    {
-     "text": "أَفْتَكُ مِنَ الوُحُوشِ",
-     "category": 2
-    }
-   ],
-   "explanation": "أَفْضَلُ إِمَامٍ and أَخْلَصُ المُعَلِّمَاتِ are annexed to the noun that follows; الأَفْضَلَانِ carries الـ; أَفْتَكُ is followed by مِنْ.",
-   "ref": "Naw p.262 (التمارين 6); Naw p.258"
+   "answer": 0,
+   "explanation": "The teacher says the eighteen forms all have the same meaning; annexing the governed word only lightens the pronunciation by dropping the tanwīn.",
+   "ref": "Rec 47 00:12:47"
   },
   {
    "type": "mcq",

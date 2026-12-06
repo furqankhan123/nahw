@@ -89,11 +89,17 @@
    "ref": "HN p.85; Bu p.136"
   },
   {
-   "type": "truefalse",
-   "q": "The letters سِين and سَوْف limit the present verb to the future, and the open lām limits it to the present.",
-   "answer": true,
-   "explanation": "The matn gives سَيَضْرِبُ، سَوْفَ يَضْرِبُ for the future and لَيَضْرِبُ for the present.",
-   "ref": "HN p.85; Bu p.135; Bu p.137 (الخلاصة)"
+   "type": "mcq",
+   "q": "According to the teacher, what is the real reason the present verb takes iʿrāb?",
+   "choices": [
+    "To remove ambiguity between meanings, as in لَا تَأْكُلِ السَّمَكَ وَتَشْرَبَ اللَّبَنَ",
+    "Because it is tied to a time",
+    "Because a pronoun is attached to it",
+    "Because it resembles the command"
+   ],
+   "answer": 0,
+   "explanation": "The vowel on the second verb decides whether both actions are banned (jazm), only the first (rafʿ), or the two together (naṣb). The past verb and the command face no such ambiguity.",
+   "ref": "Rec 49 00:07:36"
   },
   {
    "type": "mcq",

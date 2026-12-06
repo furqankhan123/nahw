@@ -16,17 +16,11 @@
    "ref": "HN p.95; Bu p.153; Bu p.154 (الخلاصة); Bu p.155 (question 1)"
   },
   {
-   "type": "mcq",
-   "q": "How many verbs are in the three-object group of the matn?",
-   "choices": [
-    "Three",
-    "Five",
-    "Seven",
-    "Nine"
-   ],
-   "answer": 2,
-   "explanation": "The matn says «وَهَذِهِ السَّبْعَةُ»: أَعْلَمَ and the six named after «وَمِنْهُ» (أَرَى، أَنْبَأَ، نَبَّأَ، أَخْبَرَ، خَبَّرَ، حَدَّثَ).",
-   "ref": "HN p.96; Bu p.153"
+   "type": "truefalse",
+   "q": "In the three-object group, the teacher treats the second and third objects as one unit, so one may say أَعْلَمَ اللهُ عَمْرًا فَاضِلًا, keeping only those two.",
+   "answer": true,
+   "explanation": "One may keep the first object alone or the last two together; what is not allowed is to keep only one of the last two, as with the two objects of عَلِمْتُ.",
+   "ref": "Rec 52 00:09:20"
   },
   {
    "type": "truefalse",

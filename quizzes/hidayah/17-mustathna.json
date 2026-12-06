@@ -138,10 +138,10 @@
   },
   {
    "type": "short",
-   "q": "Naw: why can إِلَّا in لَا إِلَهَ إِلَّا اللَّهُ not be a true exception, and what does it mean instead?",
-   "model_answer": "If the exception were of the same kind, Allah would first be counted among the gods and then taken out, which contradicts tawḥīd; if of a different kind, false gods would be affirmed, which contradicts it too. So إِلَّا means غَيْر: there is no god other than Allah.",
-   "explanation": "Naw also adds that exception from an indefinite plural (آلِهَة) is not allowed.",
-   "ref": "Naw p.140"
+   "q": "The teacher says that when the exception is placed before the noun excepted from, a بَدَل is impossible. Why, and what case results?",
+   "model_answer": "A substitute cannot come before the word it substitutes, so only naṣb remains: مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ.",
+   "explanation": "Without the inversion, the non-positive sentence would allow naṣb or بَدَل; the inversion removes the second option.",
+   "ref": "Rec 30 00:11:42"
   },
   {
    "type": "truefalse",

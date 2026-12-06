@@ -132,48 +132,17 @@
    "ref": "HN p.69; Bu p.112; lesson 25 (Bu p.93-98)"
   },
   {
-   "type": "classify",
-   "q": "Sort these nouns into definite and indefinite.",
-   "categories": [
-    "Definite (المَعْرِفَة)",
-    "Indefinite (النَّكِرَة)"
+   "type": "mcq",
+   "q": "According to the teacher, which parts of the numbers eleven and twelve match the gender of the counted noun?",
+   "choices": [
+    "Both parts",
+    "Only the first part",
+    "Only the second part",
+    "Neither part"
    ],
-   "items": [
-    {
-     "text": "المُدَرِّسُ",
-     "category": 0
-    },
-    {
-     "text": "مُحَمَّدٌ",
-     "category": 0
-    },
-    {
-     "text": "نَحْنُ",
-     "category": 0
-    },
-    {
-     "text": "وَالِدِي",
-     "category": 0
-    },
-    {
-     "text": "تِلْمِيذًا",
-     "category": 1
-    },
-    {
-     "text": "وَرَقَةً",
-     "category": 1
-    },
-    {
-     "text": "مَنْزِلٌ",
-     "category": 1
-    },
-    {
-     "text": "رَجُلٌ",
-     "category": 1
-    }
-   ],
-   "explanation": "المُدَرِّسُ carries الـ; مُحَمَّدٌ is a proper name; نَحْنُ is a pronoun; وَالِدِي is annexed to a pronoun. The others do not refer to a particular thing.",
-   "ref": "Naw p.262 (التمارين 1)"
+   "answer": 0,
+   "explanation": "For eleven and twelve both parts match the counted noun (أَحَدَ عَشَرَ رَجُلًا، إِحْدَى عَشْرَةَ امْرَأَةً). From thirteen the first part takes the opposite gender and only the second part matches.",
+   "ref": "Rec 43 00:11:36"
   },
   {
    "type": "truefalse",

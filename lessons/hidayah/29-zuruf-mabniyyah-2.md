@@ -62,6 +62,12 @@
 - **قَطُّ.** It means «in none of the past times, from now back to any point», and is negated only with the past. ^[Ḥ p.89, note 3.]
 - **Fixing on fatḥ.** An adverb annexed to a sentence may be fixed on fatḥ, and يَوْمَئِذٍ and حِينَئِذٍ follow it; the fixed ending is for lightness ^[Ḥ p.89, notes 5-6; the digest marks the note as compressed.]
 
+## From the teacher
+- **Against the gloss of كَيْفَ.** The teacher objects to the word حَالًا in the matn's gloss, which reads as present time and so forces كَيْفَ into the frame of an adverb. In grammar ḥāl means circumstance, not the present: a ḥāl can be past, as in "Zayd came riding". The teacher would leave كَيْفَ out of the adverbs and say it is indeclinable because every question word resembles the question hamzah. ^[Rec 41, 00:16:44.]
+- **لَدُنْ is the closer word.** Besides needing the thing to be present, لَدُنْ is more intimate than عِنْدَ, which is why it is used of God, as in مِنْ لَدُنْكَ. ^[Rec 41, 00:25:22.]
+- **أَصْلًا is not on the list.** After a negation أَصْلًا can mean "at all" or "ever", like قَطُّ, but the teacher says it is an ordinary noun used in that slot, not an indeclinable adverb, so the matn leaves it out. ^[Rec 41, 00:26:41.]
+- **When fatḥ proves anything.** On an adverb annexed to a sentence, fatḥ shows indeclinability only where the word would otherwise be in rafʿ or jarr, as with يَوْمَ as a predicate or after a preposition. In naṣb fatḥ is the ordinary mark, so it proves nothing. ^[Rec 41, 00:29:40.]
+
 ## Khulāṣah
 (بَقِيَّةُ الظُّرُوفِ المَبْنِيَّةِ) ٥- أَيْنَ، أَنَّى ٦- مَتَى ٧- كَيْفَ ٨- أَيَّانَ ٩- مُذْ وَمُنْذُ ١٠- لَدَى وَلَدُنْ ١١- قَطُّ ١٢- عَوْضُ. ^[Bu p.109; this khulāṣah is a list only, with no definition, and continues the numbering of the last lesson.]
 
@@ -83,3 +89,4 @@ What is the difference between لَدَى, لَدُنْ and عِنْدَ? ^[Bu p
 - Bu p.108-111 (dars 29: matn p.108-109, الخلاصة p.109, الأسئلة p.109-110, التمارين p.110-111)
 - Ḥ p.87-90
 - Naw p.214-218
+- Rec 41 (Shariah Program class recordings)

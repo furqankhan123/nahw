@@ -140,11 +140,17 @@
    "ref": "Naw p.220 (exercise); Naw p.201"
   },
   {
-   "type": "truefalse",
-   "q": "قَطَامِ and غَلَابِ are verb-like nouns.",
-   "answer": false,
-   "explanation": "They are indeclinable proper names of women on the pattern فَعَالِ, turned aside from قَاطِمَة and غَالِبَة; they are not verb-like nouns.",
-   "ref": "Naw p.219 (question 8); Naw p.202"
+   "type": "mcq",
+   "q": "According to the teacher, what does هَيْهَاتَ express when it is said in reply to an outrageous claim?",
+   "choices": [
+    "Far from it: a rejection of the claim",
+    "A measure of physical distance",
+    "A request to wait",
+    "The sound of an animal"
+   ],
+   "answer": 0,
+   "explanation": "The teacher says the gloss «he is far» is not about physical distance; used this way it means \"far from it\" or \"absolutely not\".",
+   "ref": "Rec 39 00:24:54"
   }
  ]
 }

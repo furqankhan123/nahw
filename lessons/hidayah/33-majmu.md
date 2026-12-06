@@ -72,6 +72,13 @@ The book also sets further conditions on the singular of the adjective. It must 
 - **What the pronoun in «بِآخِرِهِ» refers to.** It refers to ما, that is, to the singular, and the vowel before the wāw in rafʿ is ḍammah to suit the wāw. ^[Ḥ p.98, note 7.]
 - **The author should have said «from its kind».** The note says «أَكْثَرَ مِنْهُ» ought to be «مِنْ جِنْسِهِ» to exclude the shared-name noun, which cannot take the plural; it answers that the author defined the plural in itself. ^[Ḥ p.99, note 1; partly compressed in the image.]
 
+## From the teacher
+- **A typo in the definition.** The teacher reads the printed «بِحُرُوفٍ مُفْرَدَةٍ» as a typo: with the dots corrected it is بِحُرُوفِ مُفْرَدِهِ, «by the letters of its singular». The way to catch such an error is to notice that the reading is awkward and then test the typo, instead of twisting the meaning to fit. ^[Rec 45, 00:03:00.]
+- **Three words that are not alike.** A true plural keeps the letters of its singular with some change. A word with a plural sense and no singular, such as نَاسٌ or قَوْمٌ, is an اِسْمُ جَمْعٍ (a collective with no singular). A word whose singular differs only by the tāʾ, as تَمْرٌ and تَمْرَةٌ, is an اِسْمُ جِنْسٍ جَمْعِيٌّ (a collective noun). ^[Rec 45, 00:04:25.]
+- **They agree differently.** A true plural of things that are not rational is treated as a feminine singular (أَصْنَامٌ كَثِيرَةٌ), while the collective that differs by the tāʾ is treated as a masculine singular, as in ﴿إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ﴾, with a masculine verb and adjective. ^[Rec 45, 00:05:41.]
+- **Telling فُلْك singular from plural.** When a singular and a plural share a pattern, look at the verb: a masculine singular verb marks one ship, and a feminine singular verb marks several, since a non-rational plural is treated as a feminine singular. ^[Rec 45, 00:11:32.]
+- **Why the Qurʾān avoids أَرَضُونَ.** The teacher says the form is not a mistake, only heavy on the tongue, and the Qurʾān avoids it, as it avoids a number with the earth: ﴿وَمِنَ الْأَرْضِ مِثْلَهُنَّ﴾ follows the seven heavens without saying seven. Grammar follows the language, and سِنِينَ does occur in the Qurʾān. ^[Rec 45, 00:18:12.]
+
 ## Khulāṣah
 الخُلَاصَةُ: الجَمْعُ: مَا دَلَّ عَلَى ثَلَاثَةٍ فَأَكْثَرَ، وَتَقْسِيمَاتُهُ كَمَا يَأْتِي: (أ) ١- لَفْظِيٌّ، نَحْوُ: رِجَالٌ. ٢- تَقْدِيرِيٌّ، نَحْوُ: فُلْكٌ. (ب) ١- مُصَحَّحٌ، وَهُوَ مَا لَمْ يَتَغَيَّرْ بِنَاءُ مُفْرَدِهِ، وَهُوَ عَلَى قِسْمَيْنِ: (أ) الجَمْعُ المُذَكَّرُ السَّالِمُ: وَهُوَ مَا يَلْحَقُ بِآخِرِهِ وَاوٌ وَنُونٌ مَفْتُوحَةٌ، أَوْ يَاءٌ وَنُونٌ مَفْتُوحَةٌ، نَحْوُ: مُسْلِمُونَ، مُسْلِمِينَ. (ب) الجَمْعُ المُؤَنَّثُ السَّالِمُ: وَهُوَ مَا يَلْحَقُ بِآخِرِهِ أَلِفٌ وَتَاءٌ نَحْوُ: مُسْلِمَاتٌ. ٢- مُكَسَّرٌ، وَهُوَ مَا تَغَيَّرَ بِنَاءُ مُفْرَدِهِ، مِثْلُ: رِجَالٌ. (ج) ١- جَمْعُ القِلَّةِ، وَهُوَ مَا يُطْلَقُ عَلَى العَشَرَةِ فَمَا دُونَهَا. ٢- جَمْعُ الكَثْرَةِ، وَهُوَ مَا يُطْلَقُ عَلَى مَا فَوْقَ العَشَرَةِ. وَقَدْ يُسْتَعْمَلُ جَمْعُ القِلَّةِ فِي مَوْضِعِ الكَثْرَةِ وَبِالعَكْسِ عِنْدَ وُجُودِ قَرِينَةٍ. ^[Bu p.124. The khulāṣah gives «ثَلَاثَةٍ فَأَكْثَرَ» as the least, which the matn does not say, and it does not repeat the conditions. The image prints the first marker as «(أ)», not «(١)».]
 
@@ -93,3 +100,4 @@ The nūn must be dropped (مُسْلِمُو مِصْرَ). Either plural may st
 - Bu p.122-125 (dars 33: matn p.122-123, الخلاصة p.124, الأسئلة p.124-125, التمارين p.125)
 - Ḥ p.98-100
 - Naw p.236-241
+- Rec 45 (Shariah Program class recordings)

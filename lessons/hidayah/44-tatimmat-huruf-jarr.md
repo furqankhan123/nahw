@@ -63,6 +63,12 @@ The restraining مَا may attach to it, and it then holds رُبَّ back from 
 - **«رَدِفَ لَكُمْ».** It means «رَدِفَكُمْ» (it followed you), and the lām is redundant because the verb is transitive by itself. ^[Ḥ p.129, note 1.]
 - **The lām of the oath for wonder.** It is used only with the divine name and only for grave matters, so one does not say «لَقَدْ طَارَ الذُّبَابُ» in this sense; the note joins it to the oath-wāw, which the next dars treats. ^[Ḥ p.129, note 2.]
 
+## From the teacher
+- **The ordinary lām after «say».** The lām in قُلْتُ لَهُ («I said to him») is neither for specification, nor for the reason, nor redundant, and is not the «about» lām of the matn. The teacher calls it a connecting lām that brings the verb to its object, which fits the book's definition of a preposition. ^[Rec 54, 00:31:20.]
+- **Learn verb-and-preposition pairs.** Many meanings that English gives to a plain object need a particular preposition in Arabic, and the verb decides which. The teacher advises learning each pair as it comes. ^[Rec 54, 00:32:31.]
+- **A different analysis of رُبَّ رَجُلٍ كَرِيمٍ لَقِيتُهُ.** The teacher says this departs from the usual parsing. Following the comparison with the reporting كَمْ, رُبَّ رَجُلٍ كَرِيمٍ is a مُبْتَدَأ in rafʿ in position (and in jarr in form), and لَقِيتُهُ is its خَبَر, not a verb to which the phrase is attached. The few noble men are the point of the sentence, not a detail. ^[Rec 55, 00:02:02.]
+- **A phrase with a preposition can be the subject of a passive verb.** Nearly always the pair is attached to a verb, but when the bāʾ or lām is redundant, or the verb is passive, it can become the نَائِب الفَاعِل, as in ﴿وَأُحِيطَ بِثَمَرِهِ﴾ (الكهف: ٤٢), where بِثَمَرِهِ is in rafʿ in position. ^[Rec 55, 00:03:24.]
+
 ## Khulāṣah
 تُسْتَعْمَلُ البَاءُ فِي المَعَانِي التَّالِيَةِ: ١- الإِلْصَاقِ ٢- الِاسْتِعَانَةِ ٣- التَّعْدِيَةِ ٤- الظَّرْفِيَّةِ ٥- المُصَاحَبَةِ ٦- المُقَابَلَةِ ٧- زَائِدَةً. وَتُسْتَعْمَلُ اللَّامُ فِي المَعَانِي التَّالِيَةِ: ١- الِاخْتِصَاصِ ٢- التَّعْلِيلِ ٣- بِمَعْنَى عَنْ ٤- بِمَعْنَى وَاوِ القَسَمِ مَعَ التَّعَجُّبِ ٥- زَائِدَةً. وَتُسْتَعْمَلُ رُبَّ لِلتَّقْلِيلِ، وَلَا تَدْخُلُ إِلَّا عَلَى النَّكِرَةِ، أَوْ ضَمِيرٍ مُبْهَمٍ مُفْرَدٍ مُذَكَّرٍ مُمَيَّزٍ بِنَكِرَةٍ مَنْصُوبَةٍ، وَقَدْ تَلْحَقُهَا مَا الكَافَّةُ، فَتَكُفُّهَا عَنِ العَمَلِ، وَتَجْعَلُهَا صَالِحَةً لِلدُّخُولِ عَلَى الجُمْلَةِ. ^[Bu p.170. The khulāṣah lists seven uses for بِ (adhesion, tool, carrying across, containment, accompaniment, exchange, redundant) and leaves out the reason, which the matn gives; and it says that رُبَّ is used with «النَّكِرَة» without the word «مَوْصُوفَة» that the matn has.]
 
@@ -84,3 +90,4 @@ It is used with an indefinite noun that is described, or an implicit vague prono
 - Bu p.168-171 (dars 44: matn p.168-169, الخلاصة والأسئلة p.170, التمارين p.171)
 - Naw p.311-316
 - Ḥ p.128-129
+- Rec 54-55 (Shariah Program class recordings)

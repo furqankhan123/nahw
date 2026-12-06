@@ -69,6 +69,12 @@
 - **The parts of a comparison.** In «زَيْدٌ كَعَمْرٍو» the note finds four parts: the compared (زَيْدٌ), the one compared to (عَمْرٌو), the likeness that joins them, and the particle of comparison, the كَاف. ^[Ḥ p.132, note 3; the digest marks the count as unconfirmed.]
 - **The words of exception and their governing.** They carry the sense of exception when they put the following noun in jarr, and then they are particles of jarr; when they put it in naṣb they are verbs. ^[Ḥ p.133, note 7; the digest marks the note's remark on other particles as partly read and does not summarize it.]
 
+## From the teacher
+- **Nineteen or seventeen.** The author reaches nineteen prepositions because he lists the wāw of رُبَّ and the oath-wāw separately, and the oath-bāʾ apart from the bāʾ. Other scholars treat each pair as one preposition with two senses, which gives the usual count of seventeen. ^[Rec 55, 00:11:00.]
+- **Why an oath answer may be dropped.** An oath's answer must follow it, so a sentence like زَيْدٌ قَائِمٌ وَاللهِ, placed before the oath, cannot itself be the answer. The teacher says it points to an answer that is omitted, and that saying the answer again would be redundant. ^[Rec 55, 00:14:50.]
+- **A كَاف after a preposition is a noun.** In يَضْحَكْنَ عَنْ كَالبَرَدِ, the kāf comes right after عَنْ, and one preposition cannot directly follow another, so it is read as a noun. ^[Rec 55, 00:19:23.]
+- **مُذْ and مُنْذُ are listed twice.** The teacher notes they also belong to the adverbs of time, and that the reasons for counting them among the prepositions as well belong to more advanced study. ^[Rec 55, 00:20:24.]
+
 ## Khulāṣah
 وَاوُ رُبَّ، وَتُسْتَعْمَلُ فِي أَوَّلِ الكَلَامِ بِمَعْنَى رُبَّ. وَاوُ القَسَمِ، وَتُسْتَعْمَلُ لِلقَسَمِ، وَتَخْتَصُّ بِالِاسْمِ الظَّاهِرِ، وَلَا تَدْخُلُ عَلَى الضَّمِيرِ. وَتَاءُ القَسَمِ، وَتُسْتَعْمَلُ لِلقَسَمِ، وَهِيَ مُخْتَصَّةٌ بِلَفْظِ الجَلَالَةِ فَقَطْ. وَبَاءُ القَسَمِ، وَتُسْتَعْمَلُ لِلقَسَمِ، وَهِيَ تَدْخُلُ عَلَى الِاسْمِ الظَّاهِرِ وَالضَّمِيرِ. وَعَنْ تُسْتَعْمَلُ لِلمُجَاوَزَةِ، وَبِمَعْنَى الجَانِبِ إِذَا دَخَلَتْ عَلَيْهَا مِنْ. وَعَلَى تُسْتَعْمَلُ لِلِاسْتِعْلَاءِ، وَبِمَعْنَى فَوْقَ إِذَا دَخَلَتْ عَلَيْهَا مِنْ. وَالكَافُ تُسْتَعْمَلُ لِلتَّشْبِيهِ، وَزَائِدَةً. وَمُذْ وَمُنْذُ تُسْتَعْمَلَانِ لِابْتِدَاءِ الزَّمَانِ فِي المَاضِي. وَحَاشَا وَعَدَا وَخَلَا تُسْتَعْمَلُ لِلاسْتِثْنَاءِ. ^[Bu p.174.]
 
@@ -90,3 +96,4 @@ A positive answer needs the lām (وَاللهِ لَزَيْدٌ قَائِمٌ
 - Bu p.172-176 (dars 45: matn p.172-173, الخلاصة والأسئلة p.174-175, التمارين p.175-176)
 - Naw p.315-322
 - Ḥ p.130-133
+- Rec 55 (Shariah Program class recordings)

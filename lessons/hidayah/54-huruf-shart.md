@@ -60,6 +60,11 @@
 - **«يُلْغَى».** The note says it means that the answer is made the answer of the condition: the oath is ignored as to the answer, and the clause follows the condition. It adds that this is the answer to an implied question. ^[Ḥ p.149, note 1.]
 - **The fā' and the dropped verb.** The note says the answer of أَمَّا must have the fā' and the first part must be the cause of the second; the fā' is required to mark the answer, and the verb of the condition is dropped to show that what is meant is the noun after أَمَّا. ^[Ḥ p.149, note 2; the digest marks the clause on the fā' as partly read.]
 
+## From the teacher
+- **How the verb is assumed after إِنْ.** The teacher shows that «إِنْ أَنْتَ زَائِرِي» comes from «إِنْ كُنْتَ زَائِرِي»: كَانَ is dropped and the pronoun that was attached to it becomes an independent one. ^[Rec 60, 00:02:23.]
+- **أَمَّا is listed twice.** The teacher notes that أَمَّا does more than state a condition, so the book lists it again separately among its seventeen groups. ^[Rec 60, 00:00:37.]
+- **The parts of the full form.** In «مَهْمَا يَكُنْ مِنْ شَيْءٍ فَزَيْدٌ مُنْطَلِقٌ», the teacher says شَيْءٍ is the اسْم of يَكُنْ and مِنْ is redundant. ^[Rec 60, 00:13:10.]
+
 ## Khulāṣah
 حُرُوفُ الشَّرْطِ ثَلَاثَةٌ: وَهِيَ إِنْ، وَلَوْ، وَأَمَّا. وَتَقَعُ فِي صَدْرِ الكَلَامِ، وَتَدْخُلُ عَلَى جُمْلَتَيْنِ، اسْمِيَّتَيْنِ أَوْ فِعْلِيَّتَيْنِ أَوْ مُخْتَلِفَتَيْنِ. وَإِنْ لِلِاسْتِقْبَالِ، وَإِنْ دَخَلَتْ عَلَى الفِعْلِ المَاضِي. وَلَا تُسْتَعْمَلُ إِنْ إِلَّا فِي الأُمُورِ الَّتِي لَمْ يُتَيَقَّنْ وُقُوعُهَا. وَلَوْ تَدُلُّ عَلَى انْتِفَاءِ الجُمْلَةِ الثَّانِيَةِ بِسَبَبِ انْتِفَاءِ الأُولَى، وَهِيَ لِلْمَاضِي، وَإِنْ دَخَلَتْ عَلَى المُضَارِعِ. وَإِذَا وَقَعَ القَسَمُ مُقَدَّمًا عَلَى حَرْفِ الشَّرْطِ، يَجِبُ أَنْ يَكُونَ فِعْلُ الشَّرْطِ مَاضِيًا، كَمَا يَجِبُ فِي الجُمْلَةِ الثَّانِيَةِ مَا يَجِبُ فِي جَوَابِ القَسَمِ مِنَ اللَّامِ وَنَحْوِهَا. وَإِذَا وَقَعَ القَسَمُ فِي وَسَطِ الكَلَامِ، جَازَ فِي الجُمْلَةِ الثَّانِيَةِ الوَجْهَانِ: مِنْ كَوْنِهَا جَوَابًا لِلْقَسَمِ أَوْ جَوَابًا لِلشَّرْطِ. وَأَمَّا لِتَفْصِيلِ مَا ذُكِرَ مُجْمَلًا، وَيَجِبُ فِي جَوَابِهِ: ١- الفَاءُ. ٢- سَبَبِيَّةُ الأَوَّلِ لِلثَّانِي. ٣- حَذْفُ فِعْلِ الشَّرْطِ. ^[Bu p.206.]
 
@@ -81,3 +86,4 @@ Because the second sentence is then the answer to the oath and not the result of
 - Naw p.349-351
 - Bu p.204-208 (dars 54: matn p.204-205, الخلاصة p.206, الأسئلة p.207, التمارين p.207-208). The scan pages of Bu are out of order (pdf p208-211 carry printed 210, 209, 208, 207); I cite by the printed number.
 - Ḥ p.147-149
+- Rec 60 (Shariah Program class recordings)

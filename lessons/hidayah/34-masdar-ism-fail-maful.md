@@ -42,7 +42,7 @@
 - الغِيبَةُ جُهْدُ العَاجِزِ: «الغِيبَةُ» is the subject in rafʿ; «جُهْدُ» is its predicate in rafʿ, annexed; «العَاجِزِ» is in jarr, the second noun of the annexation, and is an active participle. ^[Bu p.129, exercise 3(ب); iʿrāb not given in the book.]
 - الحِلْمُ غِطَاءٌ سَاتِرٌ: «الحِلْمُ» is the subject in rafʿ; «غِطَاءٌ» is its predicate in rafʿ; «سَاتِرٌ» is an adjective in rafʿ, an active participle. ^[Bu p.129, exercise 3(ج); iʿrāb not given in the book.]
 - زَيْدٌ الضَّارِبُ أَبُوهُ عَمْرًا الآنَ أَوْ غَدًا أَوْ أَمْسِ: الضَّارِبُ carries الـ, so it governs in every time; أَبُوهُ is its agent in rafʿ with the wāw and عَمْرًا its direct object in naṣb. ^[Naw p.246.]
-- زَيْدٌ مَضْرُوبٌ غُلَامُهُ الآنَ أَوْ غَدًا أَوْ أَمْسِ: زَيْدٌ is the مُبْتَدَأ; مَضْرُوبٌ is the passive participle; غُلَامُهُ is annexed and is the subject of the passive verb (نَائِب فَاعِل) in rafʿ; الآنَ and غَدًا and أَمْسِ are the adverbs of time (مَفْعُول فِيه). ^[Naw p.247.]
+- زَيْدٌ المَضْرُوبُ غُلَامُهُ الآنَ أَوْ غَدًا أَوْ أَمْسِ: زَيْدٌ is the مُبْتَدَأ; المَضْرُوبُ is the passive participle, and because it carries الـ it governs in every time; غُلَامُهُ is annexed and is the subject of the passive verb (نَائِب فَاعِل) in rafʿ; الآنَ and غَدًا and أَمْسِ are the adverbs of time (مَفْعُول فِيه). ^[Bu p.127; Naw p.247.] Naw prints the participle without الـ (مَضْرُوبٌ); in that form أَوْ أَمْسِ would break the condition of present or future time, which is why the teacher strikes it out. ^[Rec 46, 00:27:19.]
 
 ## Common confusions
 - **The verbal noun and the absolute object.** A verbal noun governs like its verb only when it is not an absolute object; as an absolute object it does not govern, the verb does.
@@ -56,6 +56,13 @@
 - **How the verbal noun governs.** The note says it is equivalent to «أَنْ» with a verb, and that verb may be past, present or future; the clause «إِنْ لَمْ يَكُنْ مَفْعُولًا مُطْلَقًا» is there because the absolute object has its own rule. ^[Ḥ p.101, note 7.]
 - **Why its governed word may not come before it.** «أَنْ» is a relative particle, and what stands in its clause may not come before it; the note adds that al-Raḍī allowed it with adverbs. ^[Ḥ p.101, note 8; partly compressed in the image.]
 - **Why both «مُدْخِل» and «مُسْتَخْرِج» are given.** One differs from the present verb only by the mīm in place of the prefix, the other also in the vowel of the mīm. ^[Ḥ p.102, note 4; compressed in the image.]
+
+## From the teacher
+- **A verbal noun can be passive in form.** In ﴿وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ﴾ the verbal noun غَلَبِهِمْ is annexed to the subject of the passive verb, since the Romans were the ones defeated. So a verbal noun may have an active or a passive voice, though it has no tense. ^[Rec 46, 00:01:28.]
+- **The author cares about validity, not style.** The teacher says he will set a verbal noun with tanwīn beside its agent in rafʿ, which is valid but awkward; the usual style is annexation, joining the verbal noun and its agent as مُضَاف and مُضَاف إِلَيْهِ. ^[Rec 46, 00:04:25.]
+- **Why the governed word cannot come first.** The teacher offers two reasons: a verbal noun is a weak governing word that governs in one direction only, and a fronted noun might attach to something else. In أَعْجَبَنِي زَيْدٌ ضَرْبٌ عَمْرًا, زَيْدٌ would become the agent of أَعْجَبَنِي. ^[Rec 46, 00:06:37.]
+- **The tense of the active participle is a second-level meaning.** The first meaning of كَاتِبٌ is the person; the writing is then attributed to that person, in a time. The word has a tense, but only at that second level, so it does not become a verb. ^[Rec 46, 00:13:41.]
+- **The article before a participle is a noun.** The teacher says every الـ at the start of an active or passive participle means «the one who», so it is a noun; any other الـ is a particle. In مَرَرْتُ بِالضَّارِبِ, the الـ is that relative noun. ^[Rec 46, 00:17:00.]
 
 ## Khulāṣah
 الخُلَاصَةُ: المَصْدَرُ: اسْمٌ يَدُلُّ عَلَى الحَدَثِ فَقَطْ. وَيَعْمَلُ المَصْدَرُ عَمَلَ فِعْلِهِ بِرَفْعِ الفَاعِلِ، وَنَصْبِ المَفْعُولِ بِهِ إِنْ لَمْ يَكُنْ مَفْعُولًا مُطْلَقًا، وَلَا يَجُوزُ تَقْدِيمُ مَعْمُولِهِ عَلَيْهِ. اسْمُ الفَاعِلِ: اسْمٌ يَدُلُّ عَلَى مَنْ صَدَرَ عَنْهُ الفِعْلُ بِمَعْنَى الحُدُوثِ لَا الثُّبُوتِ، وَيُشْتَقُّ مِنَ الفِعْلِ المَعْلُومِ، وَيَعْمَلُ عَمَلَ فِعْلِهِ إِذَا كَانَ بِمَعْنَى الحَالِ أَوِ الاسْتِقْبَالِ، وَمُعْتَمِدًا عَلَى المُبْتَدَأِ، أَوْ ذِي الحَالِ، أَوْ هَمْزَةِ الاسْتِفْهَامِ، أَوْ حَرْفِ النَّفْيِ، أَوِ المَوْصُوفِ. وَإِنْ كَانَ اسْمُ الفَاعِلِ مُعَرَّفًا بِاللَّامِ، فَلَا يُشْتَرَطُ فِي عَمَلِهِ كَوْنُهُ بِمَعْنَى الحَالِ وَالاسْتِقْبَالِ. اسْمُ المَفْعُولِ: اسْمٌ يَدُلُّ عَلَى مَنْ وَقَعَ عَلَيْهِ الفِعْلُ، وَيُشْتَقُّ مِنَ الفِعْلِ المَجْهُولِ، وَيَعْمَلُ عَمَلَ فِعْلِهِ بِالشُّرُوطِ المُتَقَدِّمَةِ فِي اسْمِ الفَاعِلِ. ^[Bu p.128. Its list of supports for the active participle names five and leaves out the relative, which the matn names.]
@@ -78,3 +85,4 @@ It follows the form of the present verb, with a ḍammah mīm in place of the le
 - Bu p.126-129 (dars 34: matn p.126-127, الخلاصة p.128, الأسئلة p.128-129, التمارين p.129)
 - Ḥ p.101-103
 - Naw p.242-247
+- Rec 46 (Shariah Program class recordings)

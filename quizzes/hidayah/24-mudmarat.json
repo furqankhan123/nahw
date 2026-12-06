@@ -157,6 +157,13 @@
    "answer": 0,
    "explanation": "The khabar السَّمِيعُ is definite, so an independent pronoun is put between the two to show that the khabar is not an adjective.",
    "ref": "Naw p.220 (exercise); Naw p.193-194"
+  },
+  {
+   "type": "truefalse",
+   "q": "According to the teacher, the alif and wāw in a dual or plural participle such as ضَارِبَانِ are the implicit pronoun.",
+   "answer": false,
+   "explanation": "The teacher says they are signs of the dual and plural, that is iʿrāb, because they change with the governing word; a pronoun does not change. The pronoun in ضَارِبَانِ is the implicit هُمَا.",
+   "ref": "Rec 38 00:24:37"
   }
  ]
 }

@@ -57,16 +57,16 @@
   },
   {
    "type": "mcq",
-   "q": "The command is fixed on the sign of jazm. Which is the form with the nūn dropped?",
+   "q": "According to the teacher, why does the matn say the command is fixed on the sign of jazm and not that it is in jazm?",
    "choices": [
-    "اِضْرِبْ",
-    "اِغْزُ",
-    "اِضْرِبُوا",
-    "اِسْعَ"
+    "No governing word before it causes the sukūn, so the sukūn is a fixed ending",
+    "Because it ends in a nūn",
+    "Because it is a noun",
+    "Because it is passive"
    ],
-   "answer": 2,
-   "explanation": "اِضْرِبْ is fixed on sukūn, اِغْزُ and اِسْعَ on the dropping of the last letter, اِضْرِبَا، اِضْرِبُوا، اِضْرِبِي on the dropping of the nūn.",
-   "ref": "HN p.93; Bu p.149"
+   "answer": 0,
+   "explanation": "A verb is in jazm when a governing word causes it. The command has no such word before it, so its sukūn belongs to the word itself.",
+   "ref": "Rec 51 00:06:30"
   },
   {
    "type": "mcq",

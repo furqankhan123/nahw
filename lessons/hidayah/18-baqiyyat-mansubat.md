@@ -76,6 +76,12 @@
 - **Why the single indefinite is fixed on fatḥah.** لَا carries the sense of the «مِنْ» of totality (مِنْ الاسْتِغْرَاقِيَّة): لَا رَجُلَ فِي الدَّارِ answers the question «هَلْ مِنْ رَجُلٍ فِي الدَّارِ؟», and the مِنْ is dropped for lightness.^[Ḥ p.60, note 3.]
 - **Why a definite noun takes rafʿ and لَا is repeated.** لَا loses its naṣb effect there, and repeating it makes the negation general, as in لَا زَيْدٌ فِي الدَّارِ وَلَا عَمْرٌو.^[Ḥ p.60, note 4; the digest marks the full reasoning as compressed.]
 
+## From the teacher
+- **Why the khabar of كَانَ may come before a definite ism.** The teacher notes that the order matters in meaning: القَائِمُ زَيْدٌ tells the listener who the standing man is, while زَيْدٌ القَائِمُ points to a known Zayd and says he is the one standing. In a nominal sentence both nouns are in rafʿ, so the order alone shows which is the مُبْتَدَأ. After كَانَ the khabar is in naṣb and the ism in rafʿ, so the case already shows the roles and the khabar can safely come first. ^[Rec 31, 00:01:29.]
+- **Why the single noun after لَا is not just naṣb.** The teacher labels it indeclinable, fixed on a sign of naṣb, since an indefinite noun without the article and not annexed should carry tanwīn, and its absence needs a reason. Indeclinable words take no tanwīn, as in يَا زَيْدُ. ^[Rec 31, 00:07:16.]
+- **A stronger negation than لَيْسَ.** The teacher says the لَا that denies the class negates every member of the category, which makes it more forceful than لَيْسَ, even though the same aim can be reached with لَيْسَ. ^[Rec 31, 00:08:23.]
+- **Why the noun after it must be indefinite.** The teacher says a definite noun would use this لَا against the reason it was coined: it would negate one named member rather than a class, and لَا then loses its governing effect. ^[Rec 31, 00:14:18.]
+
 ## Khulāṣah
 وَإِنْ وَقَعَ الخَبَرُ بَعْدَ «إِلَّا»، أَوْ تَقَدَّمَ الخَبَرُ عَلَى الاسْمِ، أَوْ زِيدَتْ «إِنْ» بَعْدَ «مَا» بَطَلَ العَمَلُ.^[No khulāṣah is printed in this dars; the nearest statement is the matn's closing rule for مَا and لَا, Bu p.67.]
 
@@ -97,3 +103,4 @@ When the khabar follows إِلَّا (مَا زَيْدٌ إِلَّا قَائ�
 - HN p.46-48 (matn: the four remaining naṣb nouns; the verse closes at the top of p.48)
 - Bu p.66-68 (dars 18: matn p.66-67, الأسئلة p.67, التمارين p.68)
 - Ḥ p.59-62
+- Rec 31 (Shariah Program class recordings)

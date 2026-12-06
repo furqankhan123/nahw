@@ -64,7 +64,12 @@
 - **The time example.** For the pair of starting and end point the note gives a time example, «صُمْتُ مِنْ يَوْمِ الجُمُعَةِ إِلَى يَوْمِ الخَمِيسِ». ^[Ḥ p.127, note 1.]
 - **Two kinds of containment.** The note divides it into real, where the thing before فِي is a container (زَيْدٌ فِي الدَّارِ، المَاءُ فِي الكُوزِ), and notional (نَظَرْتُ فِي الكِتَابِ، النَّجَاةُ فِي الصِّدْقِ). ^[Ḥ p.128, note 1; the digest marks the closing wording as partly unread.]
 
-## Khulāṣah
+## From the teacher
+- **One particle may sit in more than one list.** The teacher says the seventeen kinds are sorted partly by governing and partly by meaning, so a particle can appear twice. مِنْ and بِ appear among the prepositions and among the redundant particles, and أَنَّ appears among the verb-like particles and among the particles of the verbal noun, since it turns a sentence into a verbal noun («the fact that you are standing impressed me»). ^[Rec 54, 00:09:40.]
+- **Two levels of grammar.** The teacher explains that the verb cannot reach the noun by itself, so the preposition carries its effect across. The noun after it is in naṣb in meaning, as a detail of the verb, and in jarr in form. ^[Rec 54, 00:13:31.]
+- **The test for حَتَّى and إِلَى.** When an end point is named, the speaker either stops short of it or includes it. «With» means included, which is why the elbows are washed in the verse and why the walkers arrived with the pilgrims in قَدِمَ الحَاجُّ حَتَّى المُشَاةِ. ^[Rec 54, 00:21:47.]
+- **The explaining مِنْ is common after a relative.** The teacher says the مِنْ that explains the vagueness of a relative word (مَا or الَّذِي) is the usual place to find it, and that it is quite frequent. ^[Rec 54, 00:18:11.]
+
 الحَرْفُ: كَلِمَةٌ لَا تَدُلُّ عَلَى مَعْنًى إِلَّا مَعَ غَيْرِهَا. حُرُوفُ الجَرِّ: حُرُوفٌ وُضِعَتْ لِإِيصَالِ الفِعْلِ وَشِبْهِهِ إِلَى الاسْمِ. وَتُسْتَعْمَلُ مِنْ: ١- لِابْتِدَاءِ الغَايَةِ ٢- لِلتَّبْيِينِ ٣- لِلتَّبْعِيضِ ٤- زَائِدَةً. وَتُسْتَعْمَلُ إِلَى لِانْتِهَاءِ الغَايَةِ، وَبِمَعْنَى مَعَ قَلِيلًا، وَتُسْتَعْمَلُ حَتَّى بِمَعْنَى إِلَى وَبِمَعْنَى مَعَ كَثِيرًا، وَلَا تَدْخُلُ عَلَى الضَّمِيرِ. وَتُسْتَعْمَلُ فِي لِلظَّرْفِيَّةِ، وَبِمَعْنَى عَلَى قَلِيلًا. ^[Bu p.165-166. The heading is faint in print, but its first line «الحرف: كلمة لا تدلّ على معنى إلّا مع غيرها» is clear at the foot of printed p.165 and the rest runs on p.166.]
 
 ## Check yourself
@@ -85,3 +90,4 @@ No: it is used only with an overt noun, so one does not say حَتَّاهُ. It
 - Bu p.164-167 (dars 43: matn p.164-165, الخلاصة p.165-166, الأسئلة p.166, التمارين p.166-167)
 - Naw p.305-310
 - Ḥ p.126-128
+- Rec 54 (Shariah Program class recordings)

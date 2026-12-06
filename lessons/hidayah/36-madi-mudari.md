@@ -75,6 +75,13 @@
 - **Why two examples are given.** The note says the first (ضَارِبٌ) has three vowels and one sukūn, while the second (مُسْتَخْرِجٌ) has four vowels and two sukūn, so the two cover both shapes of the resemblance. ^[Ḥ p.108, note 4; the digest marks the note's place as uncertain.]
 - **The original of the verb.** The note says the original of the verb is indeclinability, because the verb does not take the features that call for iʿrāb (being an agent, an object, an annexed noun); it is declinable only through resembling the noun. ^[Ḥ p.109, note 2.]
 
+## From the teacher
+- **Why the past verb ends on fatḥah.** What follows the last letter of the past verb is either a letter (the tāʾ of فَعَلَتْ) or a pronoun, and this is what fixes the ending on fatḥah. ^[Rec 49, 00:01:33.]
+- **The real reason for iʿrāb is to remove ambiguity.** In لَا تَأْكُلِ السَّمَكَ وَتَشْرَبَ اللَّبَنَ the vowel on the second verb decides the meaning: jazm bans both, rafʿ bans only the first and starts a new statement, and naṣb bans the two together. Without iʿrāb a listener could not tell which is meant. The past verb and the command face no such problem. ^[Rec 49, 00:07:36.]
+- **A method for answering "why does this have iʿrāb?"** The teacher says not to stop at resemblance: state a problem that the iʿrāb solves, then present the iʿrāb as the solution, as is done with nouns. ^[Rec 49, 00:08:31.]
+- **The resemblance is mutual.** The active participle also resembles the present verb, which is why it governs like a verb. The two accounts do not exclude each other, but the teacher calls them superficial: the real reason is the need for clarity. ^[Rec 49, 00:11:37.]
+- **A step method for the present verb's iʿrāb.** Set aside the two feminine plural forms, which are indeclinable. The twelve that remain split into five and seven, and the five singular forms are sorted by their last letter: sound, wāw or yāʾ, or alif. The sound group takes ḍammah, fatḥah and sukūn. ^[Rec 49, 00:20:08.]
+
 ## Khulāṣah
 الفِعْلُ: كَلِمَةٌ تَدُلُّ عَلَى مَعْنًى يَقْتَرِنُ بِأَحَدِ الأَزْمِنَةِ الثَّلَاثَةِ، وَيَنْقَسِمُ إِلَى المَاضِي وَالمُضَارِعِ وَالأَمْرِ. الفِعْلُ المَاضِي: فِعْلٌ يَدُلُّ عَلَى زَمَانٍ مَضَى وَانْقَضَى. الفِعْلُ المُضَارِعُ: فِعْلٌ يَدُلُّ عَلَى زَمَانِ الحَالِ وَالاسْتِقْبَالِ، وَيُشْبِهُ الاسْمَ بِأَحَدِ حُرُوفِ أَتَيْنَ وَلِذَلِكَ سُمِّيَ مُضَارِعًا، وَيَخْتَصُّ الفِعْلُ المُضَارِعُ بِالاسْتِقْبَالِ إِذَا دَخَلَتْ عَلَيْهِ السِّينُ أَوْ سَوْفَ، وَيَخْتَصُّ بِالحَالِ إِذَا دَخَلَتْ عَلَيْهِ اللَّامُ المَفْتُوحَةُ. وَيُعْرَبُ الفِعْلُ المُضَارِعُ؛ لِمُشَابَهَتِهِ الاسْمَ. ^[Bu p.137. The khulāṣah does not list the four classes of iʿrāb. The digest garbled the clause «ولذلك سمّي الفعل المضارع بالاستقبال»: the image reads «سُمِّيَ مُضَارِعًا» as the end of that clause, and «بِالاسْتِقْبَالِ» belongs to the next one.]
 
@@ -96,3 +103,4 @@ For the sound singular: ḍammah, fatḥah, sukūn (هُوَ يَضْرِبُ، 
 - HN p.84-86 (matn: القسم الثاني: الماضي، المضارع، أصناف إعراب الفعل; the digest says the section on the classes of iʿrāb starts on HN 86 and the syllabus row's «83» is still dars 35)
 - Bu p.135-139 (dars 36: matn p.135-137, الخلاصة p.137, الأسئلة p.138, التمارين p.138-139)
 - Ḥ p.108-109
+- Rec 49 (Shariah Program class recordings)

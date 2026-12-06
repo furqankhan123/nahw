@@ -67,6 +67,12 @@ Naw gives the reasons. A past verb is indeclinable, so the effect does not show 
 - **Why إِذَا can replace the fā'.** It is the إِذَا of sudden surprise, and it takes the place of the fā' because it shows immediate following, as the fā' does. ^[Ḥ p.115, note 2.]
 - **The offer is positive in sense.** The note says أَلَا تَنْزِلْ بِنَا تُصِبْ خَيْرًا is an offer that means إِنْ تَنْزِلْ بِنَا تُصِبْ خَيْرًا; the offer uses a negative particle but the implied condition is read as affirmative. ^[Ḥ p.115, note 5.]
 
+## From the teacher
+- **Why a past result takes no fāʾ.** A past clause used as a ḥāl needs قَدْ. So when the past result has no قَدْ, it cannot be read as a ḥāl, and it can only be the result, with no need for the fāʾ to separate it from the condition. ^[Rec 50, 00:08:02.]
+- **Meaning of إِذَا after the condition.** The إِذَا of sudden surprise before a nominal sentence is glossed as "then, all of a sudden". ^[Rec 50, 00:13:17.]
+- **Translating the understood إِنْ.** After a command, prohibition, question, wish or offer, read the pair as "if you do X, then Y". For example, هَلْ تَزُورُنَا نُكْرِمْكَ is "if you visit us, we will honour you". ^[Rec 50, 00:14:34.]
+- **A negation may also have a jazm result.** The teacher accepts the matn's understood إِنْ after a negation when the first clause is the cause of the second: not doing evil is the cause of good reaching you, as in لَا تَفْعَلُ شَرًّا يَكُنْ خَيْرًا لَكَ. This is the teacher's reading of the matn, which Naw rejects (see above). ^[Rec 50, 00:15:03.]
+
 ## Khulāṣah
 كَلِمَةُ المُجَازَاةِ تَدْخُلُ عَلَى جُمْلَتَيْنِ، عَلَى أَنْ تَكُونَ الأُولَى سَبَبًا لِلثَّانِيَةِ، وَالجُمْلَةُ الأُولَى تُسَمَّى فِعْلَ الشَّرْطِ وَالثَّانِيَةُ جَزَاءَ الشَّرْطِ. يَجِبُ الجَزْمُ فِي المُضَارِعِ شَرْطًا أَوْ جَزَاءً، إِلَّا إِذَا كَانَ الشَّرْطُ وَحْدَهُ مَاضِيًا، فَيَجُوزُ حِينَئِذٍ الوَجْهَانِ: الجَزْمُ وَالرَّفْعُ. دُخُولُ الفَاءِ عَلَى الجَزَاءِ: لِلْفَاءِ مَعَ جُمْلَةِ الجَزَاءِ ثَلَاثَةُ أَحْكَامٍ: أَوَّلًا: يَجِبُ دُخُولُ الفَاءِ عَلَى الجَزَاءِ فِي أَرْبَعَةِ مَوَاضِعَ: ١- إِذَا كَانَ الجَزَاءُ مَاضِيًا مَعَ قَدْ. ٢- إِذَا كَانَ الجَزَاءُ مُضَارِعًا مَنْفِيًّا بِغَيْرِ لَا. ٣- إِذَا كَانَ الجَزَاءُ جُمْلَةً اسْمِيَّةً. ٤- إِذَا كَانَ الجَزَاءُ جُمْلَةً إِنْشَائِيَّةً. ثَانِيًا: يَجُوزُ الوَجْهَانِ إِذَا كَانَ المُضَارِعُ مُثْبَتًا، أَوْ كَانَ مَنْفِيًّا بِحَرْفِ لَا. ثَالِثًا: لَا يَجُوزُ دُخُولُ الفَاءِ إِذَا كَانَ الجَزَاءُ مَاضِيًا بِغَيْرِ قَدْ. ^[Bu p.146.]
 
@@ -88,3 +94,4 @@ Required: a past verb with قَدْ, a present verb negated by something other t
 - HN p.89-93 (matn: المجزوم وكلمة المجازاة; the digest says the section begins on HN 89 and ends before «الثالث: الأمر» on HN 93)
 - Bu p.144-148 (dars 38: matn p.144-146, الخلاصة p.146, الأسئلة p.147, التمارين p.147-148)
 - Ḥ p.112-116
+- Rec 50 (Shariah Program class recordings)

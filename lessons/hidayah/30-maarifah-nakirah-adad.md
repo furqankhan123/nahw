@@ -67,6 +67,12 @@
 - **Why «بِوَضْعٍ وَاحِدٍ».** It is added so that a name shared by several bearers by separate impositions (such as زَيْد given to more than one man) still counts as a proper name. ^[Ḥ p.91, note 3.]
 - **The order of definiteness.** The note says this is the well-known view of Sībawayh. ^[Ḥ p.91, note 4; the digest marks the last clause as compressed in the image.]
 
+## From the teacher
+- **Why the khātimah comes last.** The khātimah runs to about HN p.84. The author held back definiteness, gender, number and the rest until the declinable and indeclinable material was finished. The teacher reads this as a sign that these topics matter but are secondary, since they do not decide rafʿ or indeclinability. ^[Rec 42, 00:02:45.]
+- **Definiteness decides the order of two pronoun objects.** When a verb takes two pronoun objects, the more definite comes first: «the dirham you gave me» is الدِّرْهَمُ أَعْطَيْتَنِيهِ, with the speaker's pronoun before the third person's. ^[Rec 42, 00:06:05.]
+- **The number pages are about the gender of the number itself.** The teacher stresses that the passage is not about how to count a thing: for one and two the counted noun already says the quantity. The question is which gender the number takes when it stands alone, for example in answer to «how many men are in the house?». ^[Rec 43, 00:06:30.]
+- **Eleven and twelve agree in both parts.** For eleven and twelve both parts of the number match the gender of the counted noun. From thirteen to nineteen the first part takes the opposite gender and the second part, the one next to the noun, matches. ^[Rec 43, 00:11:36.]
+
 ## Khulāṣah
 الخُلَاصَةُ: جُمْلَةٌ مِنْ أَحْكَامِ الاسْمِ وَلَوَاحِقِهِ. يَنْقَسِمُ الاسْمُ إِلَى قِسْمَيْنِ: ١- المَعْرِفَةُ: وَهِيَ اسْمٌ يَدُلُّ عَلَى شَيْءٍ مُعَيَّنٍ، وَتَنْقَسِمُ إِلَى الأَقْسَامِ التَّالِيَةِ: ١- المُضْمَرُ ٢- العَلَمُ ٣- المُبْهَمَاتُ ٤- المُعَرَّفُ بِاللَّامِ ٥- المُضَافُ إِلَى أَحَدِهَا ٦- المُعَرَّفُ بِالنِّدَاءِ. ٢- النَّكِرَةُ: وَهِيَ اسْمٌ يَدُلُّ عَلَى غَيْرِ مُعَيَّنٍ. اسْمُ العَدَدِ: اسْمٌ يَدُلُّ عَلَى كَمِّيَّةِ آحَادِ الأَشْيَاءِ، وَأُصُولُهُ اثْنَتَا عَشْرَةَ كَلِمَةً. وَاسْتِعْمَالُهُ فِي عَدَدَيْنِ ١، ٢ عَلَى القِيَاسِ فِي كَوْنِ المُذَكَّرِ بِدُونِ التَّاءِ، وَالمُؤَنَّثِ بِالتَّاءِ، وَفِي أَعْدَادِ ٣ إِلَى ١٠ عَلَى خِلَافِ القِيَاسِ. ^[Bu p.113-114; the list is split over two pages (see the note on page order in the Matn). The khulāṣah says nothing about the numbers after ten.]
 
@@ -88,3 +94,4 @@ For one and two it is regular: masculine without tāʾ, feminine with tāʾ (و�
 - Bu p.112-115 (dars 30: matn p.112-113, الخلاصة p.113-114, الأسئلة p.114, التمارين p.115; printed 113 and 114 are swapped in the scan)
 - Ḥ p.90-93
 - Naw p.221-224
+- Rec 42-43 (Shariah Program class recordings)

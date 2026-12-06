@@ -60,6 +60,13 @@
 - **Why the independent pronoun.** نَفْس and عَيْن often serve as the fāʿil (agent), so confirming an attached rafʿ pronoun with them could be mistaken for the agent of the verb; for a pronoun in naṣb or jarr there is no doubt, as in ضَرَبْتُكَ نَفْسَكَ.^[Ḥ p.72, notes 3-4.]
 - **The appositives of أَجْمَع.** أَكْتَع، أَبْتَع، أَبْصَع are used only as appositives, since they show plurality only when joined to أَجْمَع.^[Ḥ p.73, notes 2-5.]
 
+## From the teacher
+- **The purpose: closing the door on a figurative reading.** The teacher explains confirmation as removing the chance that the listener takes the speaker's words figuratively, since Arabic always leaves room for that. ^[Rec 36, 00:01:56.]
+- **Figurative speech is not metonymy.** With a figure of speech the literal meaning is tried first and dropped when it is impossible. With metonymy the literal words are only a bridge to a deeper meaning and the plain statement may still be true: a long sword belt for tallness, abundant ashes for generosity. ^[Rec 36, 00:02:22.]
+- **Why كُلّ and أَجْمَع come as a pair.** In فَسَجَدَ المَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ, the plural المَلَائِكَةُ alone could mean three or more, so كُلُّهُمْ shows that none was left out. أَجْمَعُونَ adds that they all prostrated together, as a standing ovation differs from scattered clapping. ^[Rec 36, 00:07:02.]
+- **The dual is better confirmed with the plural form.** أَنْفُسُهُمَا is preferred to نَفْسَاهُمَا, since a dual directly followed by a dual in an annexation sounds awkward. The teacher says both are correct. ^[Rec 36, 00:11:42.]
+- **A test for كُلّ.** The thing confirmed needs parts that can really be separated, in fact or in effect. "I ate the pizza, all of it" is fine; the teacher says "I hit Zayd, all of him" does not, since a person's parts cannot be separated that way. ^[Rec 36, 00:20:22.]
+
 ## Khulāṣah
 التَّأْكِيدُ: تَمْكِينُ المَعْنَى فِي نَفْسِ المُخَاطَبِ، وَإِزَالَةُ الغَلَطِ عَنْ فَهْمِ المَقْصُودِ. التَّأْكِيدُ عَلَى قِسْمَيْنِ: ١- لَفْظِيٌّ: وَهُوَ تَكْرَارُ اللَّفْظِ الأَوَّلِ بِعَيْنِهِ، وَيَجُوزُ تَكْرَارُ الحُرُوفِ أَيْضًا. ٢- مَعْنَوِيٌّ: يَتَحَقَّقُ بِأَلْفَاظٍ مَخْصُوصَةٍ، وَهِيَ: ١- نَفْسٌ وَعَيْنٌ. ٢- كِلَا وَكِلْتَا. ٣- كُلٌّ، وَأَجْمَعُ وَأَخَوَاتُهَا. لَا يُؤَكَّدُ الضَّمِيرُ المُتَّصِلُ بِالنَّفْسِ وَالعَيْنِ إِلَّا بَعْدَ تَأْكِيدِهِ بِضَمِيرٍ مَرْفُوعٍ مُنْفَصِلٍ. وَشَرْطُ التَّأْكِيدِ بِلَفْظَيْ (كُلٍّ وَأَجْمَعَ)، صِحَّةُ افْتِرَاقِ أَجْزَاءِ المُؤَكَّدِ حِسًّا أَوْ حُكْمًا. وَلَا يَجُوزُ ذِكْرُ أَكْتَعَ وَأَخَوَاتِهَا فِي الكَلَامِ إِلَّا بَعْدَ ذِكْرِ أَجْمَعَ.^[Bu p.82-83. The khulāṣah agrees with the digest; its three groups match the matn.]
 
@@ -81,3 +88,4 @@ Confirm it first with an independent pronoun in rafʿ: ضَرَبْتَ أَنْ
 - Bu p.81-84 (dars 22: matn p.81-82, الخلاصة p.82-83, الأسئلة p.83, التمارين p.83-84)
 - Naw p.172-177
 - Ḥ p.71-73
+- Rec 36 (Shariah Program class recordings)

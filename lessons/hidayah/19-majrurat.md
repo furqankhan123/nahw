@@ -80,6 +80,13 @@
 - **Annexation to an indefinite.** It reduces commonness (تَقْلِيل الشُّيُوع), as in غُلَامُ رَجُلٍ; compare غُلَامُ امْرَأَةٍ, which gives specification.^[Ḥ p.64, note 1.]
 - **The Hudhayl form.** Hudhayl change the alif to yāʾ and merge it with the speaker's yāʾ, giving عَصَيَّ وَرَحَيَّ, where the matn keeps the alif in عَصَايَ وَرَحَايَ.^[Ḥ p.65, note 1.]
 
+## From the teacher
+- **Why the author starts with one category.** Beginners are usually taught two places of jarr: any noun after a preposition, and the مُضَاف إِلَيْهِ. The author instead defines a single broad مُضَاف إِلَيْهِ that covers both, and the prepositions themselves are listed later in the book. ^[Rec 32, 00:00:41.]
+- **Why مَرَرْتُ needs بِ.** The verb is too weak to reach زَيْدٍ alone, so the preposition forces the link between the passing and زَيْدٍ. A verb of crossing can take its object directly, but not every verb can. ^[Rec 32, 00:02:11.]
+- **Which words count as an "adjective" in formal annexation.** The teacher stresses that the matn means verb-like words: the active participle, the passive participle, the resembling adjective, the comparative and the intensive pattern. ^[Rec 32, 00:09:20.]
+- **حَسَنُ الوَجْهِ stays indefinite.** Formal annexation is equivalent to the separated form (حَسَنٌ وَجْهُهُ), so the first noun gains no definiteness, even though it looks definite. ^[Rec 32, 00:10:52.]
+- **The line with ذَوُوهُ.** The teacher calls it irregular and an error, not a genuine exception to the rule that ذُو is never annexed to a pronoun. ^[Rec 33, 00:07:11.]
+
 ## Khulāṣah
 الِاسْمُ المَجْرُورُ نَوْعَانِ: ١- المَجْرُورُ بِحَرْفِ الجَرِّ. ٢- المَجْرُورُ بِالإِضَافَةِ. الإِضَافَةُ قِسْمَانِ: ١- مَعْنَوِيَّةٌ: وَهِيَ تُفِيدُ تَعْرِيفَ المُضَافِ أَوْ تَخْصِيصَهُ. ٢- لَفْظِيَّةٌ: وَهِيَ لَا تُفِيدُ تَعْرِيفَ المُضَافِ وَلَا تَخْصِيصَهُ، وَفَائِدَتُهَا تَخْفِيفُ اللَّفْظِ فَقَطْ. وَالِاسْمُ الصَّحِيحُ وَشِبْهُهُ إِذَا أُضِيفَ إِلَى يَاءِ المُتَكَلِّمِ، يُكْسَرُ آخِرُهُمَا، وَتُسَكَّنُ اليَاءُ أَوْ تُفْتَحُ. وَإِنْ كَانَتْ فِي آخِرِ الِاسْمِ وَاوٌ أَوْ مَضْمُومٌ مَا قَبْلَهَا، قُلِبَتِ الوَاوُ يَاءً، وَكُسِرَ مَا قَبْلَهَا، وَأُدْغِمَتِ اليَاءُ فِي اليَاءِ.^[Bu p.71]
 
@@ -101,3 +108,4 @@ It must have no tanwīn and no nūn of the dual or plural: جَاءَنِي غُ
 - Bu p.69-72 (dars 19: matn p.69-70, الخلاصة p.71, الأسئلة p.71-72, التمارين p.72)
 - Naw p.150-159
 - Ḥ p.62-66
+- Rec 32-33 (Shariah Program class recordings)

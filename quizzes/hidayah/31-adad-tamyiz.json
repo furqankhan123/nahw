@@ -145,16 +145,16 @@
   },
   {
    "type": "mcq",
-   "q": "In «ذَبَحَ الجَزَّارُ إِحْدَى وَخَمْسِينَ شَاةً», what is the tamyīz of the number, and in what form?",
+   "q": "According to the teacher, why does أَرْبَعَةُ take the tāʾ in أَرْبَعَةُ آلَافٍ وَتِسْعُ مِائَةٍ وَخَمْسٌ وَأَرْبَعُونَ امْرَأَةً?",
    "choices": [
-    "شَاةً: singular, in naṣb",
-    "شَاةٍ: singular, in jarr",
-    "شِيَاهٍ: plural, in jarr",
-    "شَاةٌ: singular, in rafʿ"
+    "Because آلَاف is the plural of the masculine أَلْف",
+    "Because امْرَأَة is feminine",
+    "Because the number is four",
+    "Because مِائَة is feminine"
    ],
    "answer": 0,
-   "explanation": "From eleven to ninety-nine the tamyīz is singular and in naṣb. The first part إِحْدَى agrees with the feminine noun, and the ten stays as it is.",
-   "ref": "Naw p.262 (التمارين 2); Naw p.228"
+   "explanation": "The gender of the number follows its own counted word, آلَاف, which is masculine; it has nothing to do with the women. The last unit, خَمْسٌ, is the one that looks at the women.",
+   "ref": "Rec 43 00:19:50"
   }
  ]
 }

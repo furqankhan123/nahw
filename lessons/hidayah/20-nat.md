@@ -60,6 +60,12 @@
 - **Why the naʿt comes first.** It is the closest to the noun, the most used and the most useful.^[Ḥ p.67, note 1.]
 - **Takhṣīṣ and tawḍīḥ.** Takhṣīṣ reduces what is common among indefinite nouns: رَجُلٌ is shared by every man, and عَالِمٌ narrows it to the knowing. Tawḍīḥ removes doubt among definite nouns.^[Ḥ p.68, notes 1-4.]
 
+## From the teacher
+- **A short definition.** The teacher defines an appositive group as a phrase in which, besides the link in meaning between the two nouns, the grammatical position of the first noun carries forward to the second. The نَعْت is the standard example. ^[Rec 34, 00:02:47.]
+- **The same case is not enough.** Several nouns in naṣb in a row are not appositives of one another when each is in naṣb for a different reason: for example a cognate object, an adverb of time or place and a manner word after the same verb. The cause of the case must be the same. ^[Rec 34, 00:06:04.]
+- **A quick contrast with the substitute.** In أَبُوهُ يَعْقُوبُ the second word is the one really meant and the first only prepares the way for it, so it is a بَدَل. If the order is reversed, the same pair counts as عَطْف البَيَان; the teacher leaves the detail for the later lessons. ^[Rec 34, 00:08:21.]
+- **When the separating pronoun is needed.** Normally the break between the two halves of a nominal sentence is automatic. Only when both halves are meant to be definite, and the reader could be unsure where the predicate starts, is a pronoun placed between them as a wall. A pronoun can do this because it is never described and never describes. ^[Rec 34, 00:21:40.]
+
 ## Khulāṣah
 التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ. التَّوَابِعُ خَمْسَةُ أَقْسَامٍ: ١- النَّعْتُ ٢- العَطْفُ بِالحُرُوفِ ٣- عَطْفُ البَيَانِ ٤- التَّأْكِيدُ ٥- البَدَلُ. النَّعْتُ، وَيُسَمَّى صِفَةً أَيْضًا: هُوَ مَا يُذْكَرُ بَعْدَ اسْمٍ؛ لِيُبَيِّنَ بَعْضَ أَحْوَالِهِ أَوْ أَحْوَالِ المُتَعَلِّقِ بِهِ. وَالنَّعْتُ إِنْ كَانَ صِفَةً لِنَفْسِ المَنْعُوتِ، يَجِبُ أَنْ يُطَابِقَهُ فِي الإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ فَقَطْ.^[Bu p.74. The image reads three items for the naʿt of the noun itself, «فِي الإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ فَقَطْ»; the digest has an additional «والتذكير». Three items does not match the ten items of the matn for this kind; the khulāṣah wording agrees with the second kind.] وَفَائِدَةُ النَّعْتِ: تَخْصِيصُ المَنْعُوتِ إِذَا كَانَا نَكِرَتَيْنِ، وَتَوْضِيحُهُ إِذَا كَانَا مَعْرِفَتَيْنِ.^[Bu p.74.]
 
@@ -81,3 +87,4 @@ In the first case in ten things: three cases, definite or indefinite, singular, 
 - Bu p.73-76 (dars 20: matn p.73-74, الخلاصة p.74, الأسئلة p.75, التمارين p.75-76)
 - Naw p.160-166
 - Ḥ p.66-68
+- Rec 34 (Shariah Program class recordings)

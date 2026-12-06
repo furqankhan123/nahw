@@ -62,6 +62,12 @@ Onomatopoeic words are indeclinable because they do not form part of a compound 
 - **«Two words».** They need not both be nouns; the second may be a verb, as in تَأَبَّطَ شَرًّا, and the relation excluded is annexation and predication. ^[Ḥ p.83, note 5.]
 - **The three dialects.** The note lists them: both parts declined, the first annexed to the second with the second taking tanwīn, and the one in the matn; the best is the matn's. ^[Ḥ p.83, note 8; the digest marks the middle dialect as compressed.]
 
+## From the teacher
+- **هَيْهَاتَ is an idiom of rejection.** The teacher says the matn's gloss «he is far» does not point to physical distance. Said in reply to an outrageous claim, it means "far from it" or "absolutely not". ^[Rec 39, 00:24:54.]
+- **Why these are not verbs.** The teacher recalls the signs of a verb given at the start of the book: it can be conjugated (past, present, command, prohibition) and can take pronouns. A verb-like noun has one meaning and one form and takes none of these, so it could not be called a verb. Some grammarians make this small group a fourth part of speech; the author and most others keep it among the indeclinable nouns. ^[Rec 39, 00:22:47.]
+- **A second view on why they are indeclinable.** The author's reason is resemblance to the command, which is indeclinable. The teacher adds the view of those who allow only one cause, resemblance to a particle: these nouns govern without being governed, as particles do, while a verb can also be governed. ^[Rec 39, 00:26:44.]
+- **يَا فَسَاقِ is rude.** The feminine address يَا فَسَاقِ (for فَاسِقَة) is an insult, not a neutral form, so learners should know its register before using it. ^[Rec 39, 00:28:44.]
+
 ## Khulāṣah
 اسْمُ الفِعْلِ: اسْمٌ يَدُلُّ عَلَى الأَمْرِ أَوِ المَاضِي، وَلَهُ وَزْنٌ قِيَاسِيٌّ هُوَ فَعَالِ مِنَ الثُّلَاثِيِّ المُجَرَّدِ. اسْمُ الصَّوْتِ: اسْمٌ يُحْكَى بِهِ صَوْتٌ. المُرَكَّبُ: لَفْظٌ يُرَكَّبُ مِنْ كَلِمَتَيْنِ، لَيْسَ بَيْنَهُمَا نِسْبَةٌ إِضَافِيَّةٌ وَلَا إِسْنَادِيَّةٌ. ^[Bu p.100.]
 
@@ -85,3 +91,4 @@ When the second part does not include a particle: بَعْلَبَكُّ، بَ�
 - Bu p.99-101 (dars 26: matn p.99-100, الخلاصة والأسئلة p.100, التمارين p.101)
 - Ḥ p.82-83
 - Naw p.201-204
+- Rec 39 (Shariah Program class recordings)

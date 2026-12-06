@@ -70,6 +70,13 @@
 - **Noun and verb.** The note says the four kinds belong to the noun and that the fifth, the tanwin of rhyme, is not so but is shared with the verb. ^[Ḥ p.153, note 1.]
 - **Why it is dropped.** The note says dropping the tanwin in this case is to make the word lighter, since a proper name is heavy and used often. ^[Ḥ p.153, note 5; the digest says the count is from the image.]
 
+## From the teacher
+- **Put the tanwin in first.** The teacher says many students forget it where it belongs, and advises adding it first unless the noun is مُضَاف (the first noun of an annexation) or has الـ. زَيْدٌ is definite by being a name, and رَجُلٌ is indefinite from the absence of الـ, not from the tanwin. ^[Rec 61, 00:10:39.]
+- **The tanwin of indefiniteness is rare.** The tanwin does not normally mark indefiniteness; that holds only in a handful of words like صَهٍ, and otherwise the tanwin is simply the default sign of a fully declinable noun. ^[Rec 61, 00:12:14.]
+- **Parsing the tanwin of compensation.** For iʿrāb the teacher says one need only circle كُلٌّ and call it مُضَاف; its tanwin compensates for the dropped وَاحِد. ^[Rec 61, 00:13:00.]
+- **The tanwin of correspondence carries no meaning.** The noun it sits on is not fully declinable, so the definition of the tanwin of full declension does not apply; it is there only to answer the nūn of the sound masculine plural. ^[Rec 61, 00:15:20.]
+- **The tanwin of rhyme is not for nouns alone.** It can come on a word with الـ, as in العِتَابَنْ, on a verb, or on a particle or a pronoun. ^[Rec 61, 00:17:56.]
+
 ## Khulāṣah
 التَّنْوِينُ: نُونٌ سَاكِنَةٌ تَلْحَقُ آخِرَ الاسْمِ، وَهِيَ خَمْسَةُ أَقْسَامٍ: ١- تَنْوِينُ التَّمَكُّنِ. ٢- تَنْوِينُ التَّنْكِيرِ. ٣- تَنْوِينُ العِوَضِ. ٤- تَنْوِينُ المُقَابَلَةِ. وَهُنَاكَ تَنْوِينٌ خَامِسٌ، يُسَمَّى تَنْوِينَ التَّرَنُّمِ، وَهُوَ يَلْحَقُ الاسْمَ وَالفِعْلَ فِي الضَّرُورَاتِ الشِّعْرِيَّةِ. ^[Bu p.213. The matn says only that the tanwin of rhyme comes at the end of lines and half-lines; the mention of noun and verb is in the khulāṣah.]
 
@@ -91,3 +98,4 @@ What is the difference between «صَهٍ» and «صَهْ»? ^[Bu p.213, questi
 - Naw p.355-357
 - Bu p.212-214 (dars 56: matn p.212-213, الخلاصة and الأسئلة p.213-214, التمارين p.214)
 - Ḥ p.152-153
+- Rec 61 (Shariah Program class recordings)

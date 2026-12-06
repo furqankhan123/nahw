@@ -93,10 +93,10 @@
   },
   {
    "type": "truefalse",
-   "q": "The khabar of كَانَ may precede its ism even when it is definite, unlike the khabar of the mubtadaʾ.",
+   "q": "The teacher says the khabar of كَانَ can safely come before a definite ism because its case (naṣb) differs from the ism's (rafʿ), so the roles stay clear.",
    "answer": true,
-   "explanation": "The matn: بِخِلَافِ خَبَرِ المُبْتَدَأِ، نَحْوُ: كَانَ القَائِمَ زَيْدٌ.",
-   "ref": "Bu p.66; Bu p.66 (matn)"
+   "explanation": "In a nominal sentence both nouns are in rafʿ, so order alone decides which is the mubtadaʾ. After كَانَ the khabar is in naṣb and the ism in rafʿ, so fronting causes no confusion.",
+   "ref": "Rec 31 00:03:06"
   },
   {
    "type": "mcq",

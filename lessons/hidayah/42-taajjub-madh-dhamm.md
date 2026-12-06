@@ -60,6 +60,12 @@
 - **The forms are fixed.** The helper forms are fixed like proverbs, so they admit no fronting, delaying or separation. ^[Ḥ p.124, note 5; the digest marks the reason as partly compressed.]
 - **Why نِعْمَ رَجُلًا زَيْدٌ is given.** It is more restricted than نِعْمَ الرَّجُلُ زَيْدٌ, so it is a shorter way to say it. ^[Ḥ p.125, note 1.]
 
+## From the teacher
+- **The natural English of wonder.** The teacher renders مَا أَحْسَنَ زَيْدًا as «how beautiful Zayd is». The literal «what thing made Zayd beautiful» gives the same sense, but the first reads better in English. ^[Rec 53, 00:07:15.]
+- **A verse that depends on this grammar.** In ﴿أَسْمِعْ بِهِمْ وَأَبْصِرْ يَوْمَ يَأْتُونَنَا﴾ (مريم: ٣٨), the teacher says the right translation, «how sharp their hearing and sight will be on the day they come to Us», cannot be reached without knowing the second form of wonder. ^[Rec 53, 00:08:57.]
+- **Colours and defects go through a تَمْيِيز.** The teacher links the limit in the matn to the comparative: for a colour or a defect one cannot make the comparative directly, so one forms it from a word of intensity and brings the meaning as a تَمْيِيز, as in أَشَدُّ حُمْرَةً («more intensely red»). The same helper is what the matn uses for the wonder forms. ^[Rec 53, 00:10:06.]
+- **The one praised: two analyses.** The teacher stresses that زَيْدٌ in نِعْمَ الرَّجُلُ زَيْدٌ is not the agent. It may be read as a بَدَل (substitute) for the agent, or as a delayed مُبْتَدَأ with نِعْمَ الرَّجُلُ as its خَبَر put first. ^[Rec 54, 00:02:02.]
+
 ## Khulāṣah
 فِعْلُ التَّعَجُّبِ: فِعْلٌ وُضِعَ لِإِنْشَاءِ التَّعَجُّبِ، وَلَا يُبْنَى إِلَّا مِمَّا يُبْنَى مِنْهُ أَفْعَلُ التَّفْضِيلِ، وَصِيغَتُهُ مَا أَفْعَلَهُ وَأَفْعِلْ بِهِ. أَفْعَالُ المَدْحِ وَالذَّمِّ: أَفْعَالٌ وُضِعَتْ لِإِنْشَاءِ المَدْحِ أَوِ الذَّمِّ، وَصِيغَتُهُ نِعْمَ وَحَبَّذَا لِلمَدْحِ، وَسَاءَ وَبِئْسَ لِلذَّمِّ. ^[Bu p.162. The image prints «و ساء و بئس للذم» with wide spacing (the digest had «وساءو»); it is two words joined by «و».]
 
@@ -81,3 +87,4 @@ Praise: نِعْمَ and حَبَّذَا. Blame: بِئْسَ and سَاءَ. T
 - HN p.101-103 (matn: فعلا التعجب، أفعال المدح والذم; the digest says the matn ends with «وساء مثل بئس» on HN 103 about line 5, before «القسم الثالث»)
 - Bu p.161-163 (dars 42: matn p.161-162, الخلاصة والأسئلة p.162-163, التمارين p.163)
 - Ḥ p.124-125
+- Rec 53-54 (Shariah Program class recordings)

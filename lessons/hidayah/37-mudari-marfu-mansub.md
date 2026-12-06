@@ -66,6 +66,12 @@
 - **Why the ḍammah is implied.** In the third class the rafʿ is by an implied ḍammah because the ḍammah is heavy on wāw and yāʾ. ^[Ḥ p.110, note 3.]
 - **Why the understood «أَنْ» has no examples.** The note says the author gives none because the seven places already cover them. ^[Ḥ p.111, note 1.]
 
+## From the teacher
+- **Reading the fāʾ clause.** After a prohibition the clause with the fāʾ is read as "lest": لَا تَعْصِ فَتُعَذَّبَ is "do not disobey, lest you be punished". After a command it is read as "so that": أَسْلِمْ فَتَسْلَمَ is "embrace Islam so that you are safe". ^[Rec 49b, 00:05:29.]
+- **Two readings of أَوْ.** Most grammarians read the particle as إِلَى أَنْ, while Sībawayh reads it as إِلَّا أَنْ. The structure and the outcome are the same either way. ^[Rec 49b, 00:10:39.]
+- **The implied subject after the softened أَنْ.** In عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى the أَنْ is the softened sister of إِنَّ, so it needs an ism and a khabar. The ism is an implied third-person pronoun, the ضَمِير الشَّأْن (the pronoun of the fact), and the following sentence is the khabar. ^[Rec 49b, 00:15:34.]
+- **Conditional مَا and مَنْ.** The teacher glosses the conditional مَا as "what you read, I will read" and the conditional مَنْ as "whoever honours you, I will honour him"; the first verb is the condition and the second the result. ^[Rec 50, 00:02:23.]
+
 ## Khulāṣah
 إِعْرَابُ المُضَارِعِ: يُرْفَعُ المُضَارِعُ إِذَا كَانَ مُجَرَّدًا عَنِ النَّاصِبِ وَالجَازِمِ. وَيُنْصَبُ إِذَا دَخَلَ عَلَيْهِ أَحَدُ النَّوَاصِبِ الخَمْسَةِ، وَهِيَ: أَنْ، لَنْ، كَيْ، إِذَنْ، وَأَنْ المُقَدَّرَةُ. وَأَمَّا «أَنْ» الوَاقِعَةُ بَعْدَ العِلْمِ فَلَيْسَتْ بِنَاصِبَةٍ، وَإِنَّمَا هِيَ مُخَفَّفَةٌ مِنَ المُثَقَّلَةِ. وَالوَاقِعَةُ بَعْدَ الظَّنِّ يَجُوزُ جَعْلُهَا نَاصِبَةً كَمَا يَجُوزُ أَنْ تَجْعَلَهَا كَالوَاقِعَةِ بَعْدَ العِلْمِ. وَيُجْزَمُ الفِعْلُ المُضَارِعُ إِذَا دَخَلَ عَلَيْهِ أَحَدُ الجَوَازِمِ، وَهِيَ: لَمْ، لَمَّا، لَامُ الأَمْرِ، وَلَاءُ النَّهْيِ، أَوْ إِحْدَى كَلِمَاتِ المُجَازَاةِ، وَهِيَ: إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى، وَإِنْ المُقَدَّرَةُ. وَالفَرْقُ بَيْنَ لَمْ وَلَمَّا أَنَّ الفِعْلَ يُتَوَقَّعُ وُقُوعُهُ بَعْدَ الثَّانِي دُونَ الأَوَّلِ. ^[Bu p.142. The particle lists on this page are clipped and blurred in the image; they were checked against the matn lines of p.140-141, which are clear. The image prints «ولاء النهي», a print typo for «وَلَا» as the matn on p.141 («وَ«لَا» فِي النَّهْيِ») shows.]
 
@@ -87,3 +93,4 @@ Both turn the present verb into a negated past, but لَمَّا carries an expe
 - HN p.86-89 (matn: المضارع المرفوع، المنصوب، المجزوم; the digest says the section on the jussive begins on HN 89)
 - Bu p.140-143 (dars 37: matn p.140-141, الخلاصة p.142, الأسئلة p.142-143, التمارين p.143)
 - Ḥ p.109-112
+- Rec 49b and 50 (Shariah Program class recordings)

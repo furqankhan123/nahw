@@ -125,6 +125,13 @@
    "model_answer": "The tanwin is a vowelless nūn that follows the vowel of the last letter of a word and is not for emphasizing a verb. Five kinds: full declension (زَيْدٌ), indefiniteness (صَهٍ), compensation (حِينَئِذٍ), correspondence (مُسْلِمَاتٌ), rhyme (وَالعِتَابَنْ).",
    "explanation": "The last part of the definition, «not for emphasizing a verb», separates the tanwin from the emphatic nūn. Each kind is named for what it does.",
    "ref": "Naw question 23; Naw p.355-357"
+  },
+  {
+   "type": "short",
+   "q": "According to the teacher, what does the tanwin of correspondence in مُسْلِمَاتٌ mean?",
+   "model_answer": "Nothing. The noun is not fully declinable, so the definition of the tanwin of full declension does not apply; the tanwin is there only to answer the nūn of the sound masculine plural.",
+   "explanation": "The teacher says there is no meaning attached to this tanwin; it is set only against the nūn of مُسْلِمِينَ.",
+   "ref": "Rec 61 00:15:20"
   }
  ]
 }

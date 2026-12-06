@@ -141,6 +141,13 @@
    "answer": 0,
    "explanation": "Naw names three: the sign is needless, it would be a pronoun before its referent, and the agent would be repeated (a pronoun and a stated noun).",
    "ref": "Naw p.354"
+  },
+  {
+   "type": "truefalse",
+   "q": "According to the teacher, a verb may take both a stated noun and a pronoun in it as its agent.",
+   "answer": false,
+   "explanation": "The teacher says a verb takes one agent only, a noun after it or a pronoun in it, never both; this is the basic rule from the start of the book.",
+   "ref": "Rec 61 00:05:24"
   }
  ]
 }

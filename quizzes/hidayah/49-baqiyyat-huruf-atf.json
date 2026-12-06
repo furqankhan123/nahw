@@ -137,6 +137,19 @@
    "answer": 2,
    "explanation": "The matn of lesson 48: «وَثُمَّ لِلتَّرْتِيبِ بِمُهْلَةٍ»; الفَاء has no gap.",
    "ref": "lesson 48; HN p.113; Bu p.184"
+  },
+  {
+   "type": "mcq",
+   "q": "According to the teacher, which question is correctly formed with the equative أَمْ?",
+   "choices": [
+    "أَزَيْدٌ فِي الدَّارِ أَمْ فِي السُّوقِ؟",
+    "أَفِي الدَّارِ زَيْدٌ أَمْ فِي السُّوقِ؟",
+    "أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا؟",
+    "هَلْ زَيْدٌ فِي الدَّارِ أَمْ فِي السُّوقِ؟"
+   ],
+   "answer": 1,
+   "explanation": "The same kind of phrase must follow the hamzah and أَمْ: here a prepositional phrase after both. In the first a noun follows the hamzah and a prepositional phrase follows أَمْ, which the teacher calls a mistake.",
+   "ref": "Rec 57 00:08:38"
   }
  ]
 }

@@ -72,6 +72,13 @@ The book gives these rules without their reasons; the ḥāshiyah supplies some,
 - **Why مِآت and مِئِين are not used.** The note says the usage turns away from the plural: after choosing the singular in eleven to ninety-nine, speakers preferred the nearby rule. ^[Ḥ p.95, note 1; wording partly compressed.]
 - **The tamyīz of مِائَة and أَلْف.** The note weighs plural against singular and gives «رِعَايَةً لِلتَّعَادُلِ» (keeping a balance) as the reason for the singular. ^[Ḥ p.95, note 4; the digest calls this a paraphrase.]
 
+## From the teacher
+- **Why the book says المُمَيِّز.** Every number is vague on its own, and the noun after it removes the vagueness. The teacher says the author avoids the word تَمْيِيز because it is normally kept for a noun in naṣb, while after three to ten the noun is in jarr. So call that noun the مُضَاف إِلَيْهِ of the number, rather than inventing an exception for a تَمْيِيز in jarr. ^[Rec 43, 00:21:45.]
+- **The number looks at its own counted word.** In أَرْبَعَةُ آلَافٍ وَتِسْعُ مِائَةٍ وَخَمْسٌ وَأَرْبَعُونَ امْرَأَةً, أَرْبَعَةُ takes the tāʾ because آلَاف is the plural of the masculine أَلْف, not because of the women. تِسْعُ has none because مِائَة is feminine, and only the last unit, خَمْسٌ, looks at the women. ^[Rec 43, 00:19:50.]
+- **A mistake in the book's example.** The teacher calls the matn's «ثَلْثُ آلَافِ امْرَأَةٍ» an error. The number must still be ثَلَاثَةُ, since its gender follows آلَاف and not the thing counted; whoever wrote it looked at the woman. This is the teacher's view of the printed form. ^[Rec 43, 00:31:45.]
+- **A number after its noun is emphasis.** In the Qurʾānic زَوْجَيْنِ اثْنَيْنِ the number follows a dual that already says two, so it only stresses the duality and is not the counting structure of this lesson. ^[Rec 43, 00:24:07.]
+- **The gender-specific examples add nothing.** For eleven to ninety-nine the rule is a singular in naṣb whatever the gender, so the teacher finds the separate masculine and feminine examples unnecessary. ^[Rec 43, 00:28:01.]
+
 ## Khulāṣah
 الخُلَاصَةُ: فِي تَمْيِيزِ العَدَدِ: يُسْتَغْنَى عَنْ ذِكْرِ العَدَدِ بِلَفْظِ المُمَيِّزِ فِي الوَاحِدِ وَالِاثْنَيْنِ. وَلَا بُدَّ فِي غَيْرِهِمَا مِنَ الأَعْدَادِ مِنْ ذِكْرِ العَدَدِ وَالمُمَيِّزِ مَعًا. وَالمُمَيِّزُ فِي الثَّلَاثَةِ إِلَى العَشَرَةِ مَخْفُوضٌ وَمَجْمُوعٌ، إِلَّا إِذَا كَانَ المُمَيِّزُ لَفْظَ المِائَةِ، فَحِينَئِذٍ يَكُونُ مُفْرَدًا مَجْرُورًا وَالمُمَيِّزُ لِـ ١١ إِلَى ٩٩ مُفْرَدٌ وَمَنْصُوبٌ. وَالمُمَيِّزُ فِي المِائَةِ، وَالأَلْفِ، وَتَثْنِيَتِهِمَا، وَجَمْعِ الأَلْفِ مُفْرَدٌ مَجْرُورٌ. ^[Bu p.117. After «والمميّز لـ» the numerals are printed ٩٩١١; they are read as eleven to ninety-nine (11 to 99), which agrees with the matn («أَحَدَ عَشَرَ» إِلَى «تِسْعَةٍ وَتِسْعِينَ»). The khulāṣah says nothing about the order of the larger numbers.]
 
@@ -93,3 +100,4 @@ One and two, because the tamyīz itself shows the quantity (عِنْدِي رَ�
 - Bu p.116-118 (dars 31: matn p.116-117, الخلاصة p.117, الأسئلة p.117-118, التمارين p.118)
 - Ḥ p.94-95
 - Naw p.224-230
+- Rec 43 (Shariah Program class recordings)

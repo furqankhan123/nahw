@@ -105,10 +105,10 @@
   },
   {
    "type": "truefalse",
-   "q": "The تَمْيِيز of the reporting كَمْ is single and in naṣb.",
+   "q": "According to the teacher, the reporting كَمْ tells the listener an exact number, so what the speaker says can be judged true or false.",
    "answer": false,
-   "explanation": "It is single or plural and in jarr.",
-   "ref": "Bu p.102; Bu p.103 (khulāṣah)"
+   "explanation": "The teacher says it expresses a feeling such as excitement or frustration, not a number, so it cannot be judged true or false.",
+   "ref": "Rec 40 00:04:55"
   },
   {
    "type": "mcq",

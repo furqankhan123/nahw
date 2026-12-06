@@ -63,6 +63,11 @@ The khulāṣah says the same: naṣb when a verb that does not already govern a
 - **Naṣb after a verb that does not already govern a pronoun.** The note limits the rule to a following verb that is free of the pronoun, and sets apart cases like كَمْ رَجُلٍ ضَرَبْتَهُ, which fall under rafʿ ^[Ḥ p.84, note 5; the digest marks it as compressed.]
 - **Rafʿ.** It is joined to the jarr case: كَمْ is marfūʿ when neither jarr nor naṣb applies, as a mubtadaʾ when it is not a ẓarf (كَمْ رَجُلًا أَخُوكَ) and as a khabar when it is a ẓarf (كَمْ يَوْمًا سَفَرُكَ). ^[Ḥ p.85, note 2.]
 
+## From the teacher
+- **كَيْتَ وَذَيْتَ are like «blah blah».** The teacher compares this kind of report to ending a statement with "blah blah blah" or "yada yada": it stands in when the details are not the point. ^[Rec 40, 00:01:31.]
+- **The reporting كَمْ voices a feeling.** It does not tell the listener a number; it expresses excitement or frustration, as in "look how many men I have met!". Because it is an emotion, it cannot be judged true or false. ^[Rec 40, 00:04:55.]
+- **مُضَاف and مُضَاف إِلَيْهِ here mean association, not ownership.** The teacher says كَمْ and the noun after the reporting كَمْ are rightly labelled this way, since the relation is only one of association, and the label covers much more than possession. ^[Rec 40, 00:04:03.]
+
 ## Khulāṣah
 الكِنَايَاتُ: أَسْمَاءٌ تَدُلُّ عَلَى عَدَدٍ مُبْهَمٍ أَوْ حَدِيثٍ مُبْهَمٍ. أَقْسَامُ (كَمْ): وَهِيَ عَلَى قِسْمَيْنِ: ١- اسْتِفْهَامِيَّةٌ، وَتَمْيِيزُهَا مُفْرَدٌ مَنْصُوبٌ. ٢- خَبَرِيَّةٌ، وَتَمْيِيزُهَا مُفْرَدٌ مَجْرُورٌ أَوْ جَمْعٌ مَجْرُورٌ. إِعْرَابُ كَمْ وَهِيَ: ١- النَّصْبُ، إِذَا كَانَ بَعْدَهَا فِعْلٌ غَيْرُ مُشْتَغِلٍ عَنْهَا بِضَمِيرِهَا وَكَانَتْ مَفْعُولًا بِهِ أَوْ فِيهِ أَوْ مَصْدَرًا. ٢- الجَرُّ، إِذَا كَانَ مَا قَبْلَهَا حَرْفَ جَرٍّ أَوْ مُضَافًا. ٣- الرَّفْعُ، إِذَا كَانَتْ مُبْتَدَأً، أَوْ خَبَرًا. ^[Bu p.103.]
 
@@ -85,3 +90,4 @@ In jarr when a preposition or an annexed noun is before it (بِكَمْ رَج�
 - Bu p.102-104 (dars 27: matn p.102-103, الخلاصة p.103, الأسئلة p.103-104, التمارين p.104)
 - Ḥ p.84-85
 - Naw p.205-209
+- Rec 40 (Shariah Program class recordings)

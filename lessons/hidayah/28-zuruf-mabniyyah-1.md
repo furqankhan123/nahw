@@ -62,6 +62,12 @@
 - **Why حَيْثُ is indeclinable.** The note gives reasons, including its use with the three vowels and with wāw, and the view of the Kāfiyah that it is a place-word within a sentence ^[Ḥ p.86, note 4; the digest marks the reasons as partly compressed.]
 - **The surprise إِذَا.** The note distinguishes it from the conditional one, and says the mubtadaʾ after it is preferred, not required ^[Ḥ p.87, note 3.]
 
+## From the teacher
+- **Why the ḍammah.** Rafʿ never falls on an adverb, since rafʿ belongs to entities such as the subject and the predicate. So the ḍammah, the vowel of rafʿ, was free to serve as the fixed vowel. The teacher adds that sukūn is the default for an indeclinable word, so any other vowel invites the question why, and calls this a minor point. ^[Rec 41, 00:02:25.]
+- **ظَرْف is a kind of word; مَفْعُول فِيهِ is a use.** Every ظَرْف ends up as a مَفْعُول فِيهِ in the sentence, but not every مَفْعُول فِيهِ is a ظَرْف: شَهْرًا in صُمْتُ شَهْرًا is an ordinary noun in that slot. ^[Rec 41, 00:08:29.]
+- **A past verb after إِذَا shows certainty.** The verb takes a future sense, and the speaker may choose the past form to show the event is as good as done; a future verb is also allowed, with a different effect. ^[Rec 41, 00:13:17.]
+- **إِذَا of surprise means "lo and behold".** With this sense the noun after it is a مُبْتَدَأ, as in the matn's example of coming out to find a lion standing there. ^[Rec 41, 00:14:44.]
+
 ## Khulāṣah
 الظَّرْفُ: اسْمٌ يَدُلُّ عَلَى زَمَانٍ أَوْ مَكَانٍ، وَهُوَ مُعْرَبٌ وَمَبْنِيٌّ. الظُّرُوفُ المَبْنِيَّةُ هِيَ: ١- الظُّرُوفُ المَقْطُوعَةُ عَنِ الإِضَافَةِ نَحْوُ: قَبْلُ وَبَعْدُ وَفَوْقُ وَتَحْتُ. ٢- حَيْثُ ٣- إِذَا ٤- إِذْ. ^[Bu p.106.]
 
@@ -83,3 +89,4 @@ When it comes after a clause that tells what happened, as in خَرَجْتُ ف
 - Bu p.105-107 (dars 28: matn p.105-106, الخلاصة p.106, الأسئلة p.106-107, التمارين p.107)
 - Ḥ p.85-87
 - Naw p.210-214
+- Rec 41 (Shariah Program class recordings)

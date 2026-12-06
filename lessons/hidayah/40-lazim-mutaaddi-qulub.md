@@ -59,6 +59,12 @@
 - **Cancellation.** Cancellation means the verb loses its effect in both form and meaning. It is allowed in the middle or at the end because each of the two objects is a complete statement. ^[Ḥ p.120, note 3; the digest says the note's count is uncertain.]
 - **Two pronouns for one person.** With other verbs the agent and the object cannot be two pronouns for one person, so ضَرَبْتُنِي is not said; one says ضَرَبْتُ نَفْسِي. The verbs of the heart are the exception. ^[Ḥ p.120, note 6.]
 
+## From the teacher
+- **The second and third objects count as one unit.** In the three-object group the teacher treats the second and third objects together as a single idea (the virtue of ʿAmr given to Zayd). So one may keep the first alone (أَعْلَمَ اللهُ زَيْدًا) or the last two together (أَعْلَمَ اللهُ عَمْرًا فَاضِلًا), but not one of the last two alone. ^[Rec 52, 00:09:20.]
+- **Leaving out an object is a topic of rhetoric.** The teacher says whether the object is mentioned or left out is often decided for a rhetorical benefit, and it is studied in the rhetoric science of fitting speech to the situation, along with fronting, delaying and emphasis. ^[Rec 52, 00:04:42.]
+- **Two pronouns for one person in the Qurʾān.** The verb رَأَى takes the speaker twice in ﴿إِنِّي أَرَانِي أَعْصِرُ خَمْرًا﴾ (Q 12:36), so there is no need to add نَفْس. Other verbs do need it: one says ضَرَبْتُ نَفْسِي, not ضَرَبْتُنِي. ^[Rec 52, 00:16:39.]
+- **The meaning of رَأَى decides the parse.** Whether رَأَى means seeing with the eye or is a verb of the heart changes how the rest of the sentence is parsed and translated. The teacher says the commentators usually state which it is in each Qurʾānic verse. ^[Rec 52, 00:18:41.]
+
 ## Khulāṣah
 الفِعْلُ يَنْقَسِمُ إِلَى اللَّازِمِ وَالمُتَعَدِّي. الفِعْلُ اللَّازِمُ: فِعْلٌ لَا يَتَجَاوَزُ مِنَ الفَاعِلِ إِلَى المَفْعُولِ بِهِ. الفِعْلُ المُتَعَدِّي: فِعْلٌ يَتَجَاوَزُ مِنَ الفَاعِلِ إِلَى المَفْعُولِ بِهِ، وَهُوَ يَتَعَدَّى إِلَى: ١- مَفْعُولٌ وَاحِدٌ. ٢- مَفْعُولَانِ. ٣- ثَلَاثَةُ مَفَاعِيلَ. أَفْعَالُ القُلُوبِ: أَفْعَالٌ تُفِيدُ اليَقِينَ أَوِ الرُّجْحَانَ، وَتَدْخُلُ عَلَى المُبْتَدَأِ وَالخَبَرِ، فَتَنْصِبُهُمَا. أَفْعَالُ القُلُوبِ قَدْ تُعَلَّقُ عَنِ العَمَلِ، وَقَدْ تُلْغَى. وَالتَّعْلِيقُ: عَدَمُ إِعْمَالِ الفِعْلِ لَفْظًا لَا مَعْنًى. وَالإِلْغَاءُ: عَدَمُ إِعْمَالِهَا لَفْظًا وَمَعْنًى. ^[Bu p.154-155.]
 
@@ -80,3 +86,4 @@ Name the seven verbs of the heart, and say in which cases they take only one obj
 - HN p.95-98 (matn: الفعل إما متعد، أفعال القلوب; the digest says it begins on HN 95 and ends before فصل الأفعال الناقصة on HN 98)
 - Bu p.153-156 (dars 40: matn p.153-154, الخلاصة p.154-155, الأسئلة p.155-156, التمارين p.156)
 - Ḥ p.118-121
+- Rec 52 (Shariah Program class recordings)

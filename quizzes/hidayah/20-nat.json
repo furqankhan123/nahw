@@ -126,6 +126,13 @@
    "answer": 1,
    "explanation": "كَثِيرَةٌ describes فَوَائِدُهُ, which belongs to كِتَابٌ, so it is the second kind and agrees only in case and definiteness (it is feminine beside a masculine noun). Both nouns are indefinite, so its use is specification.",
    "ref": "Naw p.183 (exercise 1); Naw p.164"
+  },
+  {
+   "type": "truefalse",
+   "q": "According to the teacher, several nouns in naṣb in a row are appositives of one another because they share the same case.",
+   "answer": false,
+   "explanation": "The teacher says each must be in naṣb for the same cause. After one verb a cognate object, an adverb and a manner word are each in naṣb for a different reason, so none of them is an appositive of another.",
+   "ref": "Rec 34 00:06:04"
   }
  ]
 }

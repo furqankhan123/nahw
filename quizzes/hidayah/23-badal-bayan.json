@@ -139,11 +139,17 @@
    "ref": "Naw p.179; Naw p.182 (question 17)"
   },
   {
-   "type": "short",
-   "q": "Name the substitute and its kind in أَكَلْتُ الرَّغِيفَ ثُلُثَهُ.",
-   "model_answer": "ثُلُثَهُ is a substitute of a part for the whole of الرَّغِيفَ, in naṣb.",
-   "explanation": "A third is a part of the loaf, and the pronoun هُ returns to it, as in ضَرَبْتُ زَيْدًا رَأْسَهُ.",
-   "ref": "Naw p.183 (exercise 4); Naw p.178"
+   "type": "mcq",
+   "q": "Why is ابْنُ عُمَرَ in عَبْدُ اللَّهِ ابْنُ عُمَرَ called an explicative apposition and not an adjective, according to the teacher?",
+   "choices": [
+    "Because this Companion is better known by the second name, which is placed second",
+    "Because ابْنُ is never an adjective",
+    "Because it is in a different case from عَبْدُ اللَّهِ",
+    "Because the second name is indefinite"
+   ],
+   "answer": 0,
+   "explanation": "When one person has two names, the better-known one is placed second and is the explicative apposition. For another man, عَبْدُ اللَّهِ would be the qualified noun and ابْنُ عُمَرَ its adjective.",
+   "ref": "Rec 37 00:20:52"
   }
  ]
 }

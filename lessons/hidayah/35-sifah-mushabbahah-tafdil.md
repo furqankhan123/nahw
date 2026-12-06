@@ -53,6 +53,13 @@
 - **Why the two forms are impossible.** The note says the annexation in «الحَسَنُ وَجْهِهِ» does not serve its purpose of lightening, and joins a definite word to an indefinite. ^[Ḥ p.105, note 1; partly compressed in the image.]
 - **The exception of الكُحْل.** The note treats it as an exception to the rule that the comparative does not govern an explicit noun, because الكُحْل stands in a relation to the thing described, and it calls the example open to debate. ^[Ḥ p.107, note 3; partly compressed in the image.]
 
+## From the teacher
+- **The one annexed word that may keep الـ.** The teacher notes that this is the only place where a مُضَاف may carry the article, unlike كِتَابُ زَيْدٍ. So the article on the adjective does not make a form invalid in itself; the fault in the impossible forms lies elsewhere. ^[Rec 47, 00:07:22.]
+- **Annexation changes no meaning.** All eighteen forms say the same thing: annexing the governed word only gives a lighter pronunciation, because the tanwīn can be dropped. The naṣb forms are translated like a tamyīz (the one beautiful in respect of his face), and the rafʿ and jarr forms read the same. ^[Rec 47, 00:12:47.]
+- **Why the adjective has no pronoun in rafʿ.** In rafʿ the adjective acts like a verb whose agent is an overt noun, and such a verb is empty of any pronoun. So when the governed word is in rafʿ, one only checks whether a pronoun is attached to the governed word, to decide between "better", "good" and "ugly". ^[Rec 47, 00:23:27.]
+- **The objection to حَسَنٌ وَجْهِهِ.** Those who reject it say the pronoun in حَسَنٌ and the one on وَجْهِهِ refer to the same face, so the word seems annexed to itself. Those who allow it answer that حَسَن is wider in meaning than وَجْه, so the two are not identical. ^[Rec 47, 00:20:14.]
+- **Parsing the كُحْل sentence.** The teacher takes الكُحْل as the agent of أَحْسَنَ and both phrases, فِي عَيْنِهِ and فِي عَيْنِ زَيْدٍ, as states of الكُحْل. Attaching فِي عَيْنِ زَيْدٍ directly to the comparative is the mistake. ^[Rec 48, 00:13:03.]
+
 ## Khulāṣah
 الخُلَاصَةُ: الصِّفَةُ المُشَبَّهَةُ: اسْمٌ يُشْتَقُّ مِنَ الفِعْلِ اللَّازِمِ؛ لِيَدُلَّ عَلَى الاتِّصَافِ بِصِفَةٍ عَلَى نَحْوِ اللُّزُومِ وَالثُّبُوتِ. وَهِيَ تَعْمَلُ عَمَلَ فِعْلِهَا بِشُرُوطٍ تَقَدَّمَتْ فِي اسْمِ الفَاعِلِ. اسْمُ التَّفْضِيلِ: اسْمٌ يُشْتَقُّ مِنَ الفِعْلِ؛ لِيَدُلَّ عَلَى زِيَادَةِ المَوْصُوفِ عَلَى غَيْرِهِ فِي صِفَةٍ، وَصِيغَتُهُ أَفْعَلُ غَالِبًا، وَلَا يُبْنَى إِلَّا مِنَ الثُّلَاثِيِّ المُجَرَّدِ، لَيْسَ بِلَوْنٍ، وَلَا عَيْبٍ، فَإِذَا لَمْ تَتَوَفَّرِ الشُّرُوطُ المَذْكُورَةُ فِيهِ، يَجِبُ أَنْ يُبْنَى مِنَ الثُّلَاثِيِّ المُجَرَّدِ مَا يَدُلُّ عَلَى المُبَالَغَةِ وَالشِّدَّةِ، ثُمَّ يُذْكَرُ بَعْدَهُ مَصْدَرُ الفِعْلِ المَقْصُودِ تَفْضِيلُهُ، مَنْصُوبًا عَلَى التَّمْيِيزِ. وَيُسْتَعْمَلُ أَفْعَلُ التَّفْضِيلِ إِمَّا مُضَافًا، أَوْ مُعَرَّفًا بِاللَّامِ، أَوْ مَعَ مِنْ. وَلَا يَعْمَلُ أَفْعَلُ التَّفْضِيلِ فِي الاسْمِ الظَّاهِرِ أَصْلًا. ^[Bu p.132. The Khulāṣah does not repeat the eighteen cases, the five grades or the exception of الكُحْل.]
 
@@ -74,3 +81,4 @@ Annexed (أَفْضَلُ القَوْمِ), with the article (الأَفْضَ�
 - Bu p.130-134 (dars 35: matn p.130-132, الخلاصة p.132, الأسئلة p.133, التمارين p.133-134)
 - Ḥ p.104-107
 - Naw p.248-260
+- Rec 47-48 (Shariah Program class recordings)

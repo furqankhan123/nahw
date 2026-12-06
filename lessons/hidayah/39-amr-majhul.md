@@ -63,6 +63,12 @@ In the present, the letter of the present takes ḍammah and the letter before t
 - **The sign in the present passive.** The ḍammah on the letter of the present is shared with the active, so the distinguishing mark is the fatḥah before the last letter. The note lists the patterns مُفَاعَلَة، إِفْعَال، تَفْعِيل، فَعْلَلَة and their eight added forms as ones where the mark is still fatḥah before the last, as in يُحَاسَبُ and يُدَحْرَجُ. ^[Ḥ p.118, note 1; the digest marks its last clause as compressed.]
 - **Three forms for the hollow verb.** The note lists the three forms of the past passive (قِيلَ، بِيعَ; قُيلَ، بُيعَ; قُولَ، بُوعَ). It says the pattern اُخْتِيرَ، اُنْقِيدَ follows the same rule, while اُسْتُخِيرَ and أُقِيمَ do not, since they lack the form فُعِلَ that the rule needs. ^[Ḥ p.118, note 2.]
 
+## From the teacher
+- **Why the command is not called "in jazm".** The matn says the command is fixed on the sign of jazm because no governing word before it causes the sukūn. The sukūn belongs to the word itself, so it is a fixed ending and not a result of a governing word. ^[Rec 51, 00:06:30.]
+- **The passive of an intransitive verb.** The teacher says the matn's restriction to the transitive verb is not strict: an intransitive verb can also be made passive when a prepositional phrase, an adverb or a verbal noun takes the place of the subject. ^[Rec 51, 00:08:43.]
+- **A misprint in the hollow verb line.** The teacher says the printed copy has a stray dotted letter in the word after وَفِي الأَجْوَفِ, and that the sense requires مَاضِيهِ ("its past"). The parallel وَفِي مُضَارِعِهِ two lines later shows that the author deals with the hollow verb's past first and its present second. The matn above follows this reading. ^[Rec 51, 00:15:54.]
+- **The eight added forms are not worth the time.** The teacher does not teach the eight added forms of فَعْلَلَة, because a reader will almost never meet them, though the classical books on sarf give them much space. What matters is that their present passive starts with ḍammah, like يُدَحْرَجُ. ^[Rec 51, 00:14:09.]
+
 ## Khulāṣah
 فِعْلُ الأَمْرِ: كَلِمَةٌ تَدُلُّ عَلَى طَلَبِ الفِعْلِ. وَيُؤْتَى بِهَمْزَةِ وَصْلٍ فِي أَوَّلِهِ إِذَا كَانَ بَعْدَ حَرْفِ المُضَارَعَةِ سَاكِنٌ، وَالهَمْزَةُ مَكْسُورَةٌ، إِلَّا إِذَا كَانَ عَيْنُ الفِعْلِ فِي مُضَارِعِهِ مَضْمُومًا، فَتُضَمُّ. الفِعْلُ المَجْهُولُ: فِعْلٌ حُذِفَ فَاعِلُهُ، وَأُقِيمَ المَفْعُولُ بِهِ مَقَامَهُ. وَعَلَامَتُهُ فِي المَاضِي أَنْ يَكُونَ كُلُّ حَرْفٍ مُتَحَرِّكٍ مِنْهُ مَضْمُومًا وَمَا قَبْلَ آخِرِهِ مَكْسُورًا. وَفِي المُضَارِعِ أَنْ يَكُونَ الحَرْفُ الأَوَّلُ مَضْمُومًا، وَمَا قَبْلَ آخِرِهِ مَفْتُوحًا، وَتَبْقَى بَقِيَّةُ حُرُوفِهِ عَلَى حَالِهَا. ^[Bu p.150. The khulāṣah does not name the hollow verb.]
 
@@ -84,3 +90,4 @@ In the past, the first letter takes ḍammah and the letter before the last take
 - HN p.93-95 (matn: الأمر، فعل ما لم يسم فاعله; the digest says «الثالث: الأمر» begins on HN 93 and the next section on the transitive and intransitive verb starts on HN 95)
 - Bu p.149-152 (dars 39: matn p.149-150, الخلاصة p.150, الأسئلة p.151, التمارين p.151-152)
 - Ḥ p.116-118
+- Rec 51 (Shariah Program class recordings)

@@ -69,6 +69,13 @@
 - **What «ثُلَاثِيًّا» means.** It is trilateral in the lexical sense (stripped and of three radicals), not a word of three letters; the quadrilateral is excluded. ^[Ḥ p.97, note 2; partly compressed.]
 - **Why the feminine hamzah becomes wāw.** The note says the sign of the feminine may not stand in the middle, so it turns to wāw; the dropping of the tāʾ in خُصْيَان and أَلْيَان is an anomaly (شَاذّ), though keeping it is accepted by consensus. ^[Ḥ p.97, notes 4 and 6; compressed.]
 
+## From the teacher
+- **Why the feminine is taken first.** There are only two kinds, so once the feminine is fully known, the masculine follows by elimination. This is why the author gives the feminine's sign and defines the masculine only as what lacks it. ^[Rec 44, 00:01:23.]
+- **طَلْحَة is a man but feminine in form.** The teacher says the tāʾ makes it feminine in form only: a verb before it, a pronoun referring to it and an adjective describing it are all masculine. The form matters only for the rule of tanwīn and the diptote, since طَلْحَة is both feminine in form and a proper name. ^[Rec 44, 00:02:35.]
+- **Two kinds of feminine with no visible sign.** Words such as أَرْض and دَار are known to be feminine only from usage. The wider class, the feminine in meaning, also covers names such as زَيْنَب and countries and tribes, which are feminine by a standard rule. Every word of the first kind belongs to the second, but not the reverse. The matn does not give these terms, but other books do. ^[Rec 44, 00:04:23.]
+- **The verb after a feminine should be known by heart.** After a real feminine with nothing between, the verb must be feminine; with something between, either gender is allowed; after a non-real feminine noun, either gender is allowed; after a pronoun referring to it, the feminine verb is required, as in الشَّمْسُ طَلَعَتْ. The teacher suggests making a short presentation of each topic of this kind. ^[Rec 44, 00:08:20.]
+- **A second example of a dual annexed to a dual.** Besides ﴿فَاقْطَعُوا أَيْدِيَهُمَا﴾, the teacher cites ﴿فَقَدْ صَغَتْ قُلُوبُكُمَا﴾: the address is to two people, each with one heart, and the plural is used because two duals together are awkward, especially for parts of the body. ^[Rec 44, 00:20:54.]
+
 ## Khulāṣah
 الخُلَاصَةُ: الاسْمُ المُؤَنَّثُ: مَا فِيهِ عَلَامَةُ التَّأْنِيثِ لَفْظًا أَوْ تَقْدِيرًا، وَيُشَارُ إِلَيْهِ بِـ «هَذِهِ»، وَالمُذَكَّرُ: مَا هُوَ بِخِلَافِهِ، وَيُشَارُ إِلَيْهِ بِـ «هَذَا». الاسْمُ المُثَنَّى: اسْمٌ أُلْحِقَ بِآخِرِهِ أَلِفٌ وَنُونٌ مَكْسُورَةٌ، وَيُفْتَحُ مَا قَبْلَ اليَاءِ؛ لِلْفَرْقِ بَيْنَهُ وَبَيْنَ الجَمْعِ. وَيَجِبُ حَذْفُ نُونِ التَّثْنِيَةِ عِنْدَ الإِضَافَةِ. ^[Bu p.120. The khulāṣah of the dual prints only «أَلِفٌ وَنُونٌ مَكْسُورَةٌ» and then «وَيُفْتَحُ مَا قَبْلَ اليَاءِ», while the matn says «أَلِفٌ أَوْ يَاءٌ»; it says nothing of the maqṣūr, the mamdūd or the two anomalous duals.]
 
@@ -91,3 +98,4 @@ The nūn must be dropped (غُلَامَا زَيْدٍ). When one dual is annex
 - Bu p.119-121 (dars 32: matn p.119-120, الخلاصة p.120, الأسئلة p.120-121, التمارين p.121)
 - Ḥ p.96-98
 - Naw p.231-235
+- Rec 44 (Shariah Program class recordings)
