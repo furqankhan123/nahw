@@ -1,4 +1,4 @@
-# 27. الكِنَايَات: كَمْ، كَذَا، كَيْتَ، ذَيْتَ
+# 27. الكِنَايَاتُ: كَمْ، كَذَا، كَيْتَ، ذَيْتَ
 
 **Objective:** Learn the seventh kind of indeclinable noun: the kināyāt, the two kinds of كَمْ and the case of the noun after each, when the noun after كَمْ may be dropped, and the three cases of كَمْ itself: naṣb, jarr and rafʿ.
 

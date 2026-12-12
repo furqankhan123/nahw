@@ -1,4 +1,4 @@
-# 06. المُنْصَرِف وَغَيْر المُنْصَرِف: the triptote, the diptote and the first causes
+# 06. المُنْصَرِفُ وَغَيْرُ المُنْصَرِفِ: the triptote, the diptote and the first causes
 
 **Objective:** Define المُنْصَرِف and غَيْر المُنْصَرِف with their rule, list the nine causes that block صَرْف, and learn the first three causes in detail (العَدْل، الوَصْف، التَّأْنِيث), plus the start of المَعْرِفَة.
 

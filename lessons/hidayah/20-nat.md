@@ -1,4 +1,4 @@
-# 20. التَّوَابِع وَالنَّعْت: the appositives and the adjective
+# 20. التَّوَابِعُ وَالنَّعْتُ: the appositives and the adjective
 
 **Objective:** Learn what a تَابِع (appositive) is, the five appositives, and the first of them, the نَعْت (adjective): its two kinds, what it agrees with, and what it is for.
 

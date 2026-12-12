@@ -1,4 +1,4 @@
-# 16. التَّمْيِيز: the specifying accusative
+# 16. التَّمْيِيزُ: the specifying accusative
 
 **Objective:** Learn what the التَّمْيِيز is (an indefinite noun that removes ambiguity), after which things it comes, and that it may also follow a whole clause.
 

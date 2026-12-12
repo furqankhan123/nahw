@@ -1,4 +1,4 @@
-# 46. الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (I): what they govern, the restraining مَا, the kasrah and the fatḥah of إِنَّ
+# 46. الحُرُوفُ المُشَبَّهَةُ بِالفِعْلِ: the verb-like particles (I): what they govern, the restraining مَا, the kasrah and the fatḥah of إِنَّ
 
 **Objective:** Learn the six verb-like particles and what they govern, the restraining مَا, the difference between إِنَّ and أَنَّ, and the places where the hamzah takes kasrah (four) or fatḥah (seven), with the coordination to the noun of إِنَّ.
 

@@ -1,4 +1,4 @@
-# 30. المَعْرِفَة وَالنَّكِرَة وَأَسْمَاء العَدَد: definite and indefinite; number words I
+# 30. المَعْرِفَةُ وَالنَّكِرَةُ وَأَسْمَاءُ العَدَدِ: definite and indefinite; number words I
 
 **Objective:** Learn the two divisions of the noun (المَعْرِفَة and النَّكِرَة), the six kinds of المَعْرِفَة and their order of definiteness, then the twelve roots of number and how the numbers from one to ninety-nine agree with the thing counted.
 

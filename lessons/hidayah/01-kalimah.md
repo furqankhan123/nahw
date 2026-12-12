@@ -1,4 +1,4 @@
-# 01. الكَلِمَة وَأَقْسَامُهَا: the word and its three kinds
+# 01. الكَلِمَةُ وَأَقْسَامُهَا: the word and its three kinds
 
 **Objective:** State what naḥw is, its aim and subject matter, and define the word (كَلِمَة) and its three kinds: اِسْم, فِعْل, حَرْف.
 

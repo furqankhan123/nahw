@@ -1,4 +1,4 @@
-# 41. الأَفْعَال النَّاقِصَة: the incomplete verbs and the verbs of imminence
+# 41. الأَفْعَالُ النَّاقِصَةُ: the incomplete verbs and the verbs of imminence
 
 **Objective:** Learn how كَانَ and its sisters govern a nominal sentence, the three kinds of كَانَ, the meanings of the sisters, and the three groups of the verbs of imminence.
 

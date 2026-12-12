@@ -1,4 +1,4 @@
-# 10. المُبْتَدَأ وَالخَبَر: the subject and the predicate of the nominal sentence
+# 10. المُبْتَدَأُ وَالخَبَرُ: the subject and the predicate of the nominal sentence
 
 **Objective:** Learn the definition of the مُبْتَدَأ and the خَبَر, their abstract governing factor, the rules on definite and indefinite, the kinds of khabar, the returning pronoun, and the second kind of mubtadaʾ.
 

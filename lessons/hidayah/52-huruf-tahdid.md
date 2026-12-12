@@ -1,4 +1,4 @@
-# 52. حُرُوف التَّحْضِيض: the urging particles (هَلَّا، أَلَّا، لَوْلَا، لَوْمَا)
+# 52. حُرُوفُ التَّحْضِيضِ: the urging particles (هَلَّا، أَلَّا، لَوْلَا، لَوْمَا)
 
 **Objective:** Learn the four urging particles, what they mean with a present verb and with a past verb, why a noun after them needs an implied verb, how they are made, and the other meaning of لَوْلَا and لَوْمَا.
 

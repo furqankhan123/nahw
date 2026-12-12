@@ -1,4 +1,4 @@
-# 47. بَقِيَّة الحُرُوف المُشَبَّهَة بِالفِعْل: the verb-like particles (II): the softened إِنْ and أَنْ, كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ
+# 47. بَقِيَّةُ الحُرُوفِ المُشَبَّهَةِ بِالفِعْلِ: the verb-like particles (II): the softened إِنْ and أَنْ, كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ
 
 **Objective:** Learn the lām in the predicate and the softened إِنْ, the softened أَنْ with its implicit pronoun of the fact, and the meanings of كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ with the book's examples.
 

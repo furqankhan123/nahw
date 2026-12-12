@@ -1,4 +1,4 @@
-# 33. المَجْمُوع: the plural
+# 33. المَجْمُوعُ: the plural
 
 **Objective:** Learn the definition of the plural, its division into sound and broken, the two sound plurals with their conditions, and the plural of a small number against the plural of abundance.
 

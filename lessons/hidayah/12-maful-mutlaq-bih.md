@@ -1,4 +1,4 @@
-# 12. المَفْعُول المُطْلَق وَالمَفْعُول بِهِ: the absolute object and the direct object
+# 12. المَفْعُولُ المُطْلَقُ وَالمَفْعُولُ بِهِ: the absolute object and the direct object
 
 **Objective:** Learn the twelve nouns in naṣb, then the المَفْعُول المُطْلَق (its three purposes and when its verb is dropped) and the المَفْعُول بِهِ (its definition, its order, and three of the four places where its verb must be dropped).
 

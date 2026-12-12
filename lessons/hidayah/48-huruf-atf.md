@@ -1,4 +1,4 @@
-# 48. حُرُوف العَطْف: the conjunctions (الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا)
+# 48. حُرُوفُ العَطْفِ: the conjunctions (الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا)
 
 **Objective:** Learn the ten conjunctions, then what the first four (الوَاو، الفَاء، ثُمَّ، حَتَّى) and the group أَوْ، إِمَّا، أَمْ each give, with the book's examples.
 

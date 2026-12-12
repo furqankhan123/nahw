@@ -1,4 +1,4 @@
-# 02. حَدُّ الاسْمِ وَالفِعْل: the definition and marks of the noun and the verb
+# 02. حَدُّ الاسْمِ وَالفِعْلِ: the definition and marks of the noun and the verb
 
 **Objective:** Define the اسْم and the فِعْل and recognise each by its marks (عَلَامَات).
 

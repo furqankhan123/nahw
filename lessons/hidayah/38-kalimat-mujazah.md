@@ -1,4 +1,4 @@
-# 38. كَلِمَة المُجَازَاة: the conditional word, the condition and its result
+# 38. كَلِمَةُ المُجَازَاةِ: the conditional word, the condition and its result
 
 **Objective:** Learn how the conditional word joins a condition and a result, when both verbs are in jazm, when the fā' joins the result, and after which five kinds of sentence an إِنْ is understood.
 

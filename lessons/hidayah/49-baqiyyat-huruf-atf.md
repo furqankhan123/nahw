@@ -1,4 +1,4 @@
-# 49. بَقِيَّة حُرُوف العَطْف: the rest of the conjunctions (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)
+# 49. بَقِيَّةُ حُرُوفِ العَطْفِ: the rest of the conjunctions (أَمْ المُتَّصِلَة وَالمُنْقَطِعَة، لَا، بَلْ، لَكِنْ)
 
 **Objective:** Learn the two kinds of أَمْ with the three conditions of the connected one, and then لَا، بَلْ، لَكِنْ, which give the ruling to one of two things specified, with the book's examples.
 

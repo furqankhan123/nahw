@@ -1,4 +1,4 @@
-# 23. البَدَل وَعَطْف البَيَان: the substitute and the explicative apposition
+# 23. البَدَلُ وَعَطْفُ البَيَانِ: the substitute and the explicative apposition
 
 **Objective:** Learn the last two appositives: the four kinds of البَدَل, when an indefinite substitute for a definite noun needs a description, and what عَطْف البَيَان is.
 

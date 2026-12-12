@@ -1,4 +1,4 @@
-# 11. بَقِيَّة المَرْفُوعَات: the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا, the khabar of لَا
+# 11. بَقِيَّةُ المَرْفُوعَاتِ: the khabar of إِنَّ, the ism of كَانَ, the ism of مَا and لَا, the khabar of لَا
 
 **Objective:** Learn the four remaining marfūʿ nouns: what comes before the mubtadaʾ and khabar and puts one of them in naṣb, and which of the two stays in rafʿ.
 

@@ -1,4 +1,4 @@
-# 37. المُضَارِع المَرْفُوع وَالمَنْصُوب: the present verb in rafʿ and in naṣb
+# 37. المُضَارِعُ المَرْفُوعُ وَالمَنْصُوبُ: the present verb in rafʿ and in naṣb
 
 **Objective:** Learn what puts the present verb in rafʿ, the five governing words of naṣb with the seven places where أَنْ is understood, أَنْ after verbs of knowing and thinking, and the governing words of jazm with the difference between لَمْ and لَمَّا.
 

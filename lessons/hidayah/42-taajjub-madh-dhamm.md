@@ -1,4 +1,4 @@
-# 42. فِعْل التَّعَجُّب وَالمَدْح وَالذَّمّ: the verbs of wonder, praise and blame
+# 42. فِعْلُ التَّعَجُّبِ وَالمَدْحِ وَالذَّمِّ: the verbs of wonder, praise and blame
 
 **Objective:** Learn the two forms of wonder and their limits, then the praise verbs نِعْمَ and حَبَّذَا and the blame verbs بِئْسَ and سَاءَ, with their fāʿil (agent) and the one praised or blamed.
 

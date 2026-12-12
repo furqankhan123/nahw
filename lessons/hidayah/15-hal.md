@@ -1,4 +1,4 @@
-# 15. الحَال: the circumstantial adverb
+# 15. الحَالُ: the circumstantial adverb
 
 **Objective:** Learn the definition of the حَال (it describes the state of the fāʿil (agent) or the object), its governing word, its being indefinite, the rule when the noun it describes is indefinite, the clause as حَال and the dropping of its governing word.
 

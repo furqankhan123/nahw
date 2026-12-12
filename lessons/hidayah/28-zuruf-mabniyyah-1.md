@@ -1,4 +1,4 @@
-# 28. الظُّرُوف المَبْنِيَّة (1): قَبْلُ وَبَعْدُ، حَيْثُ، إِذَا، إِذْ
+# 28. الظُّرُوفُ المَبْنِيَّةُ (1): قَبْلُ وَبَعْدُ، حَيْثُ، إِذَا، إِذْ
 
 **Objective:** Learn the first four groups of indeclinable adverbs: those cut off from their annexation (the ghāyāt), حَيْثُ and its condition, إِذَا with its conditional and sudden senses, and إِذْ.
 

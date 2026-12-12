@@ -1,4 +1,4 @@
-# 32. المُذَكَّر وَالمُؤَنَّث وَالمُثَنَّى: gender; dual
+# 32. المُذَكَّرُ وَالمُؤَنَّثُ وَالمُثَنَّى: gender; dual
 
 **Objective:** Learn the division of the noun into masculine and feminine, the three signs of the feminine and its two kinds, then the dual: its definition, how the maqṣūr and the mamdūd are made dual, the dropping of the dual nūn in annexation, and the two nouns that lose their tāʾ.
 

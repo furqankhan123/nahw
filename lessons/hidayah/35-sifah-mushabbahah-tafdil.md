@@ -1,4 +1,4 @@
-# 35. الصِّفَة المُشَبَّهَة وَاسْم التَّفْضِيل: the adjective-like noun; the comparative
+# 35. الصِّفَةُ المُشَبَّهَةُ وَاسْمُ التَّفْضِيلِ: the adjective-like noun; the comparative
 
 **Objective:** Learn the definition of the adjective-like noun, its eighteen cases and which of them are allowed, then the comparative: its pattern and conditions, how it is formed when they are missing, its three uses and how it governs only a pronoun.
 

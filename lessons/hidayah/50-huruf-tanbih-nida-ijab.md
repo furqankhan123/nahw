@@ -1,4 +1,4 @@
-# 50. حُرُوف التَّنْبِيه وَالنِّدَاء وَالإِيجَاب: the particles of alert, calling and affirmation
+# 50. حُرُوفُ التَّنْبِيهِ وَالنِّدَاءِ وَالإِيجَابِ: the particles of alert, calling and affirmation
 
 **Objective:** Learn the three particles of alert, the five particles of calling with their near and far uses, and the six particles of affirmation with what each is used for, using the book's examples.
 

@@ -1,4 +1,4 @@
-# 53. حُرُوف التَّوَقُّع وَحَرْفَا الاسْتِفْهَام: the particle of expectation and the two question particles
+# 53. حُرُوفُ التَّوَقُّعِ وَحَرْفَا الاسْتِفْهَامِ: the particle of expectation and the two question particles
 
 **Objective:** Learn the meanings of قَدْ with the past and the present verb, the oath that may stand between قَدْ and its verb, the dropping of the verb after it, and the two question particles الهَمْزَة and هَلْ with the places where only the hamzah may be used.
 

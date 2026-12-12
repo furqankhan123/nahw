@@ -1,4 +1,4 @@
-# 57. نُون التَّأْكِيد: the emphatic nūn
+# 57. نُونُ التَّأْكِيدِ: the emphatic nūn
 
 **Objective:** Learn the emphatic nūn in its two forms, the sentences where it may be used and the one where it must be used, the vowel of the letter before it, why an alif is added in the feminine plural, and why the light nūn is not used with the dual and the feminine plural.
 

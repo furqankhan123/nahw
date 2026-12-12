@@ -1,4 +1,4 @@
-# 44. تَتِمَّة حُرُوف الجَرّ: the prepositions (II): بِ، لِ، رُبَّ
+# 44. تَتِمَّةُ حُرُوفِ الجَرِّ: the prepositions (II): بِ، لِ، رُبَّ
 
 **Objective:** Learn the uses of بِ and لِ and the rules of رُبَّ (what it is used with, the small number it expresses, the restraining مَا and its deleted verb), with the book's examples.
 

@@ -1,4 +1,4 @@
-# 31. بَقِيَّة أَسْمَاء العَدَد وَتَمْيِيز العَدَد: number words II and the tamyīz of numbers
+# 31. بَقِيَّةُ أَسْمَاءِ العَدَدِ وَتَمْيِيزُ العَدَدِ: number words II and the tamyīz of numbers
 
 **Objective:** Learn how مِائَة and أَلْف are used, the order in which larger numbers are said, and the rule for the tamyīz (المُمَيِّز) after each group of numbers: none for one and two, plural in jarr for three to ten, singular in naṣb for eleven to ninety-nine, singular in jarr after a hundred or a thousand.
 

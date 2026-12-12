@@ -1,4 +1,4 @@
-# 18. بَقِيَّة المَنْصُوبَات: the khabar of كَانَ, the ism of إِنَّ, the noun after لَا, the khabar of مَا and لَا
+# 18. بَقِيَّةُ المَنْصُوبَاتِ: the khabar of كَانَ, the ism of إِنَّ, the noun after لَا, the khabar of مَا and لَا
 
 **Objective:** Learn the last four naṣb nouns (the four that complete the twelve): what each is, the rule for the noun after لَا that denies the whole class (with its five forms in لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ), and when مَا and لَا stop governing like لَيْسَ.
 

@@ -1,4 +1,4 @@
-# 56. التَّنْوِين وَأَقْسَامُهُ: nunation and its five kinds
+# 56. التَّنْوِينُ وَأَقْسَامُهُ: nunation and its five kinds
 
 **Objective:** Learn the definition of the nunation and its five kinds in the book (the tanwin of full declension, of indefiniteness, of compensation, of correspondence and of rhyme), which four belong to the noun only, and when the tanwin is dropped from a proper name.
 

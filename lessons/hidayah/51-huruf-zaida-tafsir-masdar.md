@@ -1,4 +1,4 @@
-# 51. الحُرُوف الزَّائِدَة وَحَرْفَا التَّفْسِير وَحُرُوف المَصْدَر: the redundant particles, the two explanatory particles and the particles of the verbal noun
+# 51. الحُرُوفُ الزَّائِدَةُ وَحَرْفَا التَّفْسِيرِ وَحُرُوفُ المَصْدَرِ: the redundant particles, the two explanatory particles and the particles of the verbal noun
 
 **Objective:** Learn the seven redundant particles with where the matn says each is added, the two explanatory particles (أَيْ and أَنْ) with the condition on أَنْ, and the three particles that turn a sentence into a verbal noun (مَا، أَنْ، أَنَّ).
 

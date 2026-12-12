@@ -1,4 +1,4 @@
-# 24. المُضْمَرَات: the indeclinable noun and the pronouns
+# 24. المُضْمَرَاتُ: the indeclinable noun and the pronouns
 
 **Objective:** Learn what the indeclinable noun is and its eight kinds, then the first kind: the pronoun, its attached and independent forms, when it is implicit, when the independent form is allowed, and the pronoun of the fact, the pronoun of the story and the separating pronoun.
 

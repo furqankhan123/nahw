@@ -1,4 +1,4 @@
-# 43. حُرُوف الجَرّ: the prepositions (مِنْ، إِلَى، حَتَّى، فِي)
+# 43. حُرُوفُ الجَرِّ: the prepositions (مِنْ، إِلَى، حَتَّى، فِي)
 
 **Objective:** Learn what the prepositions are used for, then the uses of مِنْ (four, each with a sign), of إِلَى and حَتَّى (the end point), and of فِي (containment), with the book's examples.
 

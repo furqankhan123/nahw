@@ -1,4 +1,4 @@
-# 45. بَقِيَّة حُرُوف الجَرّ: the prepositions (III): the wāw of رُبَّ, the oath, عَنْ، عَلَى، الكَاف، مُذْ، مُنْذُ، خَلَا، عَدَا، حَاشَا
+# 45. بَقِيَّةُ حُرُوفِ الجَرِّ: the prepositions (III): the wāw of رُبَّ, the oath, عَنْ، عَلَى، الكَاف، مُذْ، مُنْذُ، خَلَا، عَدَا، حَاشَا
 
 **Objective:** Learn the wāw of رُبَّ, the three oath particles and the answer to the oath, then عَنْ and عَلَى (also as nouns), the كَاف, مُذْ and مُنْذُ, and the three of exception.
 

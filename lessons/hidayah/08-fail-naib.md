@@ -1,4 +1,4 @@
-# 08. الفَاعِل وَنَائِب الفَاعِل: the fāʿil (agent), its verb, and the noun that stands in for it
+# 08. الفَاعِلُ وَنَائِبُ الفَاعِلِ: the fāʿil (agent), its verb, and the noun that stands in for it
 
 **Objective:** Learn the eight marfūʿ nouns, define the الفَاعِل (the agent) with the rules for its verb (number, gender, order, omission), and the نَائِب الفَاعِل (the subject of the passive verb).
 

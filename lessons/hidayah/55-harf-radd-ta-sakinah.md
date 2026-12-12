@@ -1,4 +1,4 @@
-# 55. حَرْف الرَّدْع وَتَاء التَّأْنِيث السَّاكِنَة: the particle of deterrence and the vowelless feminine tā
+# 55. حَرْفُ الرَّدْعِ وَتَاءُ التَّأْنِيثِ السَّاكِنَةِ: the particle of deterrence and the vowelless feminine tā
 
 **Objective:** Learn كَلَّا as the particle of deterrence with its three uses, then the vowelless feminine tā: what it shows on the past verb, why it takes a kasrah before a vowelless letter, and why that vowel does not bring back a dropped letter.
 

@@ -1,4 +1,4 @@
-# 19. المَجْرُورَات: the nouns in jarr and the annexation
+# 19. المَجْرُورَاتُ: the nouns in jarr and the annexation
 
 **Objective:** Learn that the only noun in jarr is the المُضَاف إِلَيْهِ, the two kinds of annexation (in meaning and in form), what the annexed noun must lose, and what happens to a noun annexed to the speaker's yāʾ.
 

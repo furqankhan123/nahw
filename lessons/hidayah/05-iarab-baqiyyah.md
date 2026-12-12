@@ -1,4 +1,4 @@
-# 05. بَقِيَّة أَصْنَاف إِعْرَاب الاسْم: the dual, the sound masculine plural and the implied endings
+# 05. بَقِيَّةُ أَصْنَافِ إِعْرَابِ الاسْمِ: the dual, the sound masculine plural and the implied endings
 
 **Objective:** Learn kinds five to nine of noun إِعْرَاب (the dual, the sound masculine plural, the implied endings of the مَقْصُور، المَنْقُوص and the noun annexed to the speaker's yāʾ), and the rule of the two nūns.
 

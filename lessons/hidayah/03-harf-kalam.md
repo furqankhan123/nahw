@@ -1,4 +1,4 @@
-# 03. الحَرْف وَالكَلَام: the particle and the sentence
+# 03. الحَرْفُ وَالكَلَامُ: the particle and the sentence
 
 **Objective:** Define the حَرْف and its uses, and define الكَلَام and its two kinds of جُمْلَة.
 

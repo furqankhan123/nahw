@@ -1,4 +1,4 @@
-# 39. الأَمْر وَالفِعْل المَجْهُول: the command and the passive verb
+# 39. الأَمْرُ وَالفِعْلُ المَجْهُولُ: the command and the passive verb
 
 **Objective:** Learn how the command is made from the present verb and when its hamzat al-waṣl takes ḍammah or kasrah, then the passive verb: what it is, and how the past and the present are changed, with the hollow verb.
 

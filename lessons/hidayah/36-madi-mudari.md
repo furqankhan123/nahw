@@ -1,4 +1,4 @@
-# 36. المَاضِي وَالمُضَارِع: the past verb and the present verb
+# 36. المَاضِي وَالمُضَارِعُ: the past verb and the present verb
 
 **Objective:** Learn the three kinds of verb, the past verb and why it is indeclinable, why the present verb resembles the noun and is therefore declinable, and the four classes of its iʿrāb.
 

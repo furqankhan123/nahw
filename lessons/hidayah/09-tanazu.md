@@ -1,4 +1,4 @@
-# 09. تَنَازُع الفِعْلَيْنِ: two verbs competing for one noun
+# 09. تَنَازُعُ الفِعْلَيْنِ: two verbs competing for one noun
 
 **Objective:** Learn the four forms of conflict between two verbs over one overt noun, the rule that either verb may govern, the Basran and Kufan preferences, and what each choice does to the other verb.
 

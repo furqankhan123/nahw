@@ -1,4 +1,4 @@
-# 34. المَصْدَر وَاسْم الفَاعِل وَاسْم المَفْعُول: the verbal noun; the active and passive participles
+# 34. المَصْدَرُ وَاسْمُ الفَاعِلِ وَاسْمُ المَفْعُولِ: the verbal noun; the active and passive participles
 
 **Objective:** Learn the definition of the verbal noun and when it governs like its verb, then the active and passive participles: their patterns, and the conditions under which they govern like their verbs.
 

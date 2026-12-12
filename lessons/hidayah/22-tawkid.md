@@ -1,4 +1,4 @@
-# 22. التَّأْكِيد: confirmation
+# 22. التَّأْكِيدُ: confirmation
 
 **Objective:** Learn the third appositive, the تَأْكِيد, its two kinds (by repeating the word and by set words), the words of the second kind, and the conditions on كُلّ، أَجْمَع and the confirmation of an attached pronoun.
 

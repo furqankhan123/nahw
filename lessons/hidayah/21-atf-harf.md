@@ -1,4 +1,4 @@
-# 21. العَطْف بِالحَرْف: the coordination with a conjunction
+# 21. العَطْفُ بِالحَرْفِ: the coordination with a conjunction
 
 **Objective:** Learn the second appositive, the مَعْطُوف joined by a particle, what it takes from the مَعْطُوف عَلَيْهِ, and the rules for joining to an attached pronoun.
 

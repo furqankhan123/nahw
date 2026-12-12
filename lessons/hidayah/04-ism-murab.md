@@ -1,4 +1,4 @@
-# 04. الاسْم المُعْرَب: the declinable noun, its rule and the first types of إِعْرَاب
+# 04. الاسْمُ المُعْرَبُ: the declinable noun, its rule and the first types of إِعْرَاب
 
 **Objective:** Define the اسْم مُعْرَب and its rule, define الإِعْرَاب with its terms (العَامِل, مَحَلّ الإِعْرَاب), and learn the first four of the nine kinds of noun إِعْرَاب.
 

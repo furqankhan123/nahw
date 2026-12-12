@@ -1,4 +1,4 @@
-# 14. المَفْعُول فِيهِ وَلَهُ وَمَعَهُ: the objects "in it", "for it" and "with it"
+# 14. المَفْعُولُ فِيهِ وَلَهُ وَمَعَهُ: the objects "in it", "for it" and "with it"
 
 **Objective:** Learn the three objects that answer when, where, why and with whom: the المَفْعُول فِيهِ (time and place), the المَفْعُول لَهُ (the reason) and the المَفْعُول مَعَهُ (accompaniment), with the rules of the unbounded and the bounded and of رفع or نصب after the wāw.
 

@@ -1,4 +1,4 @@
-# 40. اللَّازِم وَالمُتَعَدِّي وَأَفْعَال القُلُوب: the intransitive and the transitive verb, and the verbs of the heart
+# 40. اللَّازِمُ وَالمُتَعَدِّي وَأَفْعَالُ القُلُوبِ: the intransitive and the transitive verb, and the verbs of the heart
 
 **Objective:** Learn what makes a verb transitive or intransitive, how many objects a transitive verb takes, and the seven verbs of the heart with their four special rulings.
 

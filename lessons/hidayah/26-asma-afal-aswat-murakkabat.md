@@ -1,4 +1,4 @@
-# 26. أَسْمَاء الأَفْعَال وَالأَصْوَات وَالمُرَكَّبَات: verb-like nouns, onomatopoeic words and compounds
+# 26. أَسْمَاءُ الأَفْعَالِ وَالأَصْوَاتِ وَالمُرَكَّبَاتِ: verb-like nouns, onomatopoeic words and compounds
 
 **Objective:** Learn the fourth, fifth and sixth kinds of indeclinable noun: the verb-like noun and its pattern فَعَالِ, what is joined to it, the onomatopoeic word, and the compound with its two cases of indeclinability.
 

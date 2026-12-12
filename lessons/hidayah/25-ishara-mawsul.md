@@ -1,4 +1,4 @@
-# 25. أَسْمَاء الإِشَارَة وَالاسْم المَوْصُول: the demonstratives and the relatives
+# 25. أَسْمَاءُ الإِشَارَةِ وَالاسْمُ المَوْصُولُ: the demonstratives and the relatives
 
 **Objective:** Learn the second and third kinds of indeclinable noun: the demonstratives with their forms, the particle of alert and the particle of address, and the relatives with their clause, their returning pronoun and the cases where أَيّ is declinable.
 

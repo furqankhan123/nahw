@@ -1,4 +1,4 @@
-# 54. حُرُوف الشَّرْط: the conditional particles (إِنْ، لَوْ، أَمَّا)
+# 54. حُرُوفُ الشَّرْطِ: the conditional particles (إِنْ، لَوْ، أَمَّا)
 
 **Objective:** Learn the three conditional particles, the time each gives, the use of إِنْ only for doubtful matters, the meaning of لَوْ, what happens when an oath comes before or inside the condition, and what أَمَّا needs in its answer.
 

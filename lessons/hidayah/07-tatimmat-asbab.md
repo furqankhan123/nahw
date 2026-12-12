@@ -1,4 +1,4 @@
-# 07. تَتِمَّة أَسْبَاب مَنْع الصَّرْف: the remaining causes of the diptote
+# 07. تَتِمَّةُ أَسْبَابِ مَنْعِ الصَّرْفِ: the remaining causes of the diptote
 
 **Objective:** Learn the remaining five causes that block صَرْف (العُجْمَة، الجَمْع، التَّرْكِيب، الأَلِف وَالنُّون الزَّائِدَتَان، وَزْن الفِعْل), and the rule when a diptote becomes indefinite or is annexed.
 
