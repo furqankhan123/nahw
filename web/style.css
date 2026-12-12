@@ -71,3 +71,6 @@ a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
   .rd-tbl td.rd-gl { font-weight: 600; }
   .rd-tbl td.rd-ir { font-size: .92rem; }
 }
+
+/* long Arabic titles must wrap on narrow screens */
+@media (max-width: 600px) { .ar-short { white-space: normal; } }
