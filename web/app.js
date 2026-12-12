@@ -306,9 +306,9 @@ createApp({
           </div>
           <div v-if="rd.vocab && rd.vocab.length" class="rd-style mt-6"><h2>Vocabulary</h2>
             <div v-for="(v, i) in rd.vocab" :key="i" class="d-flex ga-3 mb-1"><span v-html="v.ar" style="min-width:90px"></span><span v-html="noteHtml(v.note)"></span></div></div>
-          <div class="d-flex justify-space-between mt-8">
-            <v-btn v-if="rdNav.prev" :href="'#/read/' + rdNav.prev.id" variant="tonal" prepend-icon="mdi-chevron-left">{{ rdNav.prev.title }}</v-btn><span v-else></span>
-            <v-btn v-if="rdNav.next" :href="'#/read/' + rdNav.next.id" variant="tonal" append-icon="mdi-chevron-right">{{ rdNav.next.title }}</v-btn>
+          <div class="rd-navrow mt-8">
+            <v-btn v-if="rdNav.prev" :href="'#/read/' + rdNav.prev.id" variant="tonal" prepend-icon="mdi-chevron-left" class="rd-navbtn rd-prev"><span dir="ltr" class="notranslate" v-html="bidiWrap(rdNav.prev.title)"></span></v-btn>
+            <v-btn v-if="rdNav.next" :href="'#/read/' + rdNav.next.id" variant="tonal" append-icon="mdi-chevron-right" class="rd-navbtn rd-next"><span dir="ltr" class="notranslate" v-html="bidiWrap(rdNav.next.title)"></span></v-btn>
           </div>
         </template>
         <p v-else-if="cur && !cur.reader">No reader for this lesson.</p>
