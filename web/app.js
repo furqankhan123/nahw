@@ -240,7 +240,7 @@ createApp({
       </template>
     </v-list>
   </v-navigation-drawer>
-  <v-navigation-drawer v-if="kind === 'read'" v-model="rdOpen" location="end" width="360" :temporary="$vuetify.display.smAndDown">
+  <v-navigation-drawer v-if="kind === 'read'" v-model="rdOpen" :location="$vuetify.display.smAndDown ? 'bottom' : 'end'" width="360" :temporary="$vuetify.display.smAndDown" :scrim="false" class="rd-sheet">
     <div v-if="sel" class="rd-drawer rd-style pa-4">
       <v-btn icon="mdi-close" variant="text" size="small" class="float-right" @click="sel = null"></v-btn>
       <div class="rd-big notranslate" translate="no" v-html="sel.ar"></div>
@@ -296,11 +296,11 @@ createApp({
           <div v-else class="rd-full rd-style">
             <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
               <div class="rd-tr text-medium-emphasis mb-2">{{ sc.translation }}</div>
-              <table><thead><tr><th>Word</th><th>Gloss</th><th>Iʿrāb</th></tr></thead><tbody>
+              <table class="rd-tbl"><thead><tr><th>Word</th><th>Gloss</th><th>Iʿrāb</th></tr></thead><tbody>
                 <tr v-for="(w, j) in sc.words.filter(x => !x.punct)" :key="j">
                   <td class="rd-ar-cell notranslate" translate="no"><span class="ar-raw" v-html="arCell(w)"></span></td>
-                  <td v-html="bidiWrap(w.gloss || '—')"></td>
-                  <td v-html="bidiWrap(w.irab || '') + markerBoxes(w)"></td>
+                  <td class="rd-gl" v-html="bidiWrap(w.gloss || '—')"></td>
+                  <td class="rd-ir" v-html="bidiWrap(w.irab || '') + markerBoxes(w)"></td>
                 </tr></tbody></table>
             </div>
           </div>

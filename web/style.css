@@ -57,3 +57,17 @@ a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
 .rd-navbtn .v-btn__content { white-space: normal; text-align: start; }
 .rd-next { margin-inline-start: auto; }
 @media (max-width: 600px) { .rd-navrow { flex-direction: column; } .rd-navbtn { max-width: 100%; } }
+
+/* reader on mobile: bottom sheet for word panel, stacked cards for full irab */
+@media (max-width: 600px) {
+  .rd-sheet { height: auto !important; max-height: 55vh; border-top: 2px solid rgb(var(--v-theme-primary)); box-shadow: 0 -4px 16px rgba(0,0,0,.25); }
+  .rd-sheet .rd-drawer { padding: 8px 16px 16px !important; }
+  .rd-sheet .rd-big { font-size: 1.9rem; line-height: 1.6; }
+  .rd-tbl, .rd-tbl tbody { display: block; width: 100%; }
+  .rd-tbl thead { display: none; }
+  .rd-tbl tr { display: block; border: 1px solid rgba(128,128,128,.35); border-radius: 8px; padding: 8px 10px; margin: 0 0 10px; }
+  .rd-tbl td { display: block; border: 0 !important; padding: 2px 0 !important; width: auto !important; }
+  .rd-tbl td.rd-ar-cell { text-align: right; font-size: 1.6rem; }
+  .rd-tbl td.rd-gl { font-weight: 600; }
+  .rd-tbl td.rd-ir { font-size: .92rem; }
+}
