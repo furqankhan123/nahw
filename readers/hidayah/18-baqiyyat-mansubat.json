@@ -742,7 +742,7 @@
    ]
   },
   {
-   "translation": "If a indefinite singular noun comes after \"lā\", it is built on the fatḥa, like: \"There is no man in the house.\"",
+   "translation": "If an indefinite singular noun comes after \"lā\", it is fixed on the fatḥa, like: \"There is no man in the house.\"",
    "words": [
     {
      "ar": "فَإِنْ",
@@ -805,7 +805,7 @@
     },
     {
      "ar": "تُبْنَى",
-     "gloss": "it is built",
+     "gloss": "it is indeclinable",
      "irab": "fiʿl muḍāriʿ majhūl, jawāb al-sharṭ, marfūʿ by ḍamma muqaddara, in the position of jazm (the fāʾ is omitted); nāʾib al-fāʿil (mafʿūl mā lam yusamma fāʿiluh) is a suppressed pronoun, taqdīruhu هِيَ, referring to نَكِرَةٌ.",
      "punct": false,
      "alt": "The jawāb al-sharṭ is a clause that is not joined by fāʾ, as the verb is muḍāriʿ and affirmative.",
@@ -1516,7 +1516,7 @@
    ]
   },
   {
-   "translation": "The twelfth category: the khabar of \"mā\" and \"lā\", the two particles likened to \"laysa\". It is the predicate after they enter, as in \"mā Zaydun qāʾiman\" and \"lā rajulun ḥāḍiran\" (\"Zayd is not standing\" and \"no man is present\").",
+   "translation": "The twelfth category: the khabar of \"mā\" and \"lā\", the two particles likened to \"laysa\". It is the predicate after they are added to the sentence, as in \"mā Zaydun qāʾiman\" and \"lā rajulun ḥāḍiran\" (\"Zayd is not standing\" and \"no man is present\").",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -1607,7 +1607,7 @@
     },
     {
      "ar": "دُخُولِهِمَا",
-     "gloss": "their entering",
+     "gloss": "their coming before them",
      "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf of the dual ها (muḍāf ilayhi in the position of jarr), referring to مَا and لَا.",
      "punct": false
     },
@@ -1699,7 +1699,7 @@
    ]
   },
   {
-   "translation": "If the predicate comes after \"illā\", as in \"mā Zaydun illā qāʾimun\", or the predicate precedes the noun, as in \"mā qāʾimun Zaydun\", or \"in\" is added after \"mā\", as in \"mā in Zaydun qāʾimun\", the working is voided, as you have seen in the examples.",
+   "translation": "If the predicate comes after \"illā\", as in \"mā Zaydun illā qāʾimun\", or the predicate precedes the noun, as in \"mā qāʾimun Zaydun\", or \"in\" is added after \"mā\", as in \"mā in Zaydun qāʾimun\", the governing effect is cancelled, as you have seen in the examples.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -2006,7 +2006,7 @@
     },
     {
      "ar": "الْعَمَلُ",
-     "gloss": "the working",
+     "gloss": "the governing effect",
      "irab": "fāʿil of بَطَلَ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -2150,7 +2150,7 @@
    ]
   },
   {
-   "translation": "As for Banū Tamīm, they do not make them [mā and lā] work at all, as in the saying of the poet, speaking on behalf of Banū Tamīm: \"And many a slender-waisted one, like a branch, I said to him, 'Trace your lineage,' and he replied: 'The killing of the lover is not forbidden.'\" [This is] with the reading of ḥarām in the nominative.",
+   "translation": "As for Banū Tamīm, they do not make them [mā and lā] govern at all, as in the saying of the poet, speaking on behalf of Banū Tamīm: \"And many a slender-waisted one, like a branch, I said to him, 'Trace your lineage,' and he replied: 'The killing of the lover is not forbidden.'\" [This is] with the reading of ḥarām in the nominative.",
    "words": [
     {
      "ar": "أَمَّا",
@@ -2187,7 +2187,7 @@
     },
     {
      "ar": "يُعْمِلُونَهُمَا",
-     "gloss": "they make them work",
+     "gloss": "they make them govern",
      "irab": "fiʿl muḍāriʿ marfūʿ by thubūt al-nūn; the wāw is the fāʿil, ḍamīr muttaṣil mabnī ʿalā al-sukūn in the position of rafʿ, referring to بَنُو تَمِيمٍ; the hā is the first mafʿūl bihi, mabnī ʿalā al-ḍamm in the position of naṣb, referring to مَا and لَا; the mā is the second mafʿūl bihi in meaning only: the dual hum-mā is the mafʿūl bihi, and the clause is khabar of بَنُو, in the position of rafʿ.",
      "punct": false
     },

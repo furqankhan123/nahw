@@ -1110,11 +1110,11 @@
    ]
   },
   {
-   "translation": "And [the second kind is] the detached one, which is that which has the meaning of \"rather\" together with the question hamza. For example, you see a shape from afar and say with certainty, \"It is surely camels\", then a doubt arises in you that it is a sheep, so you say, \"Or is it a sheep?\", intending to turn away from the first statement and to begin anew with another question, whose meaning is: \"Rather, is it a sheep?\"",
+   "translation": "And [the second kind is] the independent one, which is that which has the meaning of \"rather\" together with the question hamza. For example, you see a shape from afar and say with certainty, \"It is surely camels\", then a doubt arises in you that it is a sheep, so you say, \"Or is it a sheep?\", intending to turn away from the first statement and to begin anew with another question, whose meaning is: \"Rather, is it a sheep?\"",
    "words": [
     {
      "ar": "وَمُنْقَطِعَةٌ",
-     "gloss": "and the detached one",
+     "gloss": "and the independent one",
      "irab": "wāw is ḥarf istiʾnāf (it follows the full stop); مُنْقَطِعَةٌ is khabar of a suppressed mubtadaʾ, taqdīruhu أَمْ (the second kind of it), marfūʿ by ḍamma.",
      "punct": false,
      "alt": "Could be mubtadaʾ with its khabar suppressed (وَمِنْهَا مُنْقَطِعَةٌ).",
@@ -1154,7 +1154,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is khabar of تَكُونُ, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1879,7 +1879,7 @@
     },
     {
      "ar": "فَلِنَفْيِ",
-     "gloss": "it is for negating",
+     "gloss": "it expresses negation",
      "irab": "fāʾ is ḥarf jazāʾ (rābiṭa) for the jawāb of أَمَّا; lām is ḥarf jarr; the noun is majrūr by lām, majrūr by kasra; muḍāf. The jār-majrūr is mutaʿalliq bi- a suppressed khabar, taqdīruhu مَوْضُوعَةٌ, of لَا.",
      "punct": false,
      "sentenceRole": "حرف جزاء"

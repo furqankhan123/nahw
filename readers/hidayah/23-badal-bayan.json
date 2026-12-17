@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The fourth division: the badal (substitute). It is a follower (tābiʿ) to which is attributed what was attributed to its antecedent, and it is the one intended by the attribution, not its antecedent.",
+   "translation": "The fourth division: the badal (substitute). It is an appositive (tābiʿ) to which is attributed what was attributed to its antecedent, and it is the one intended by the attribution, not its antecedent.",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -41,7 +41,7 @@
     },
     {
      "ar": "تَابِعٌ",
-     "gloss": "a follower",
+     "gloss": "an appositive",
      "irab": "khabar of الْبَدَلُ, marfūʿ by ḍamma (tanwīn).",
      "punct": false,
      "sentenceRole": "خبر"
@@ -970,7 +970,7 @@
     },
     {
      "ar": "تَابِعٌ",
-     "gloss": "a follower",
+     "gloss": "an appositive",
      "irab": "khabar of a suppressed mubtadaʾ, taqdīruhu هُوَ (referring to عَطْفُ الْبَيَانِ), marfūʿ by ḍamma; or a badal from عَطْفُ.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -1168,7 +1168,7 @@
     },
     {
      "ar": "لَفْظًا",
-     "gloss": "in wording",
+     "gloss": "in form",
      "irab": "tamyīz (or mafʿūl muṭlaq or ḥāl), manṣūb by fatḥa tanwīn.",
      "punct": false,
      "alt": "It may be analyzed as a tamyīz of the nisba.",

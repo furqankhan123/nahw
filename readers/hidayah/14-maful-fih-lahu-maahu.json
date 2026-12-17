@@ -143,7 +143,7 @@
    ]
   },
   {
-   "translation": "The adverbs of time are of two kinds: the vague (mubham), which is that which has no fixed limit, like \"a long time\" and \"a while\".",
+   "translation": "The adverbs of time are of two kinds: the indefinite (unbounded, mubham), which is that which has no fixed limit, like \"a long time\" and \"a while\".",
    "words": [
     {
      "ar": "وَظُرُوفُ",
@@ -626,7 +626,7 @@
    ]
   },
   {
-   "translation": "The adverbs of place are likewise: the vague kind, which is also accusative by the implied \"fī\" (in), as in: \"I sat behind you and in front of you.\"",
+   "translation": "The adverbs of place are likewise: the indefinite (unbounded) kind, which is also accusative by the implied \"fī\" (in), as in: \"I sat behind you and in front of you.\"",
    "words": [
     {
      "ar": "وَظُرُوفُ",
@@ -1327,7 +1327,7 @@
    ]
   },
   {
-   "translation": "The fifth category: the object of accompaniment (mafʿūl maʿahu). It is the noun mentioned after the wāw because of its accompanying the object of the verb's action, in the sense of \"with\", like: \"The cold came along with the cloaks,\" and \"I came, along with Zayd,\" that is: with the cloaks and with Zayd.",
+   "translation": "The fifth category: the object of accompaniment (mafʿūl maʿahu). It is the noun mentioned after the wāw because of its accompanying the object of the verb's action, with the meaning of \"with\", like: \"The cold came along with the cloaks,\" and \"I came, along with Zayd,\" that is: with the cloaks and with Zayd.",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -1430,7 +1430,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- مَحْذُوفٍ, a ḥāl from الْوَاوِ or a khabar.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1602,7 +1602,7 @@
     },
     {
      "ar": "لَفْظًا",
-     "gloss": "in wording",
+     "gloss": "in form",
      "irab": "khabar kāna, manṣūb by fatḥa.",
      "punct": false,
      "alt": "It may be tamyīz or ḥāl, but khabar fits the sentence.",

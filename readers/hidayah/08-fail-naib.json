@@ -625,7 +625,7 @@
    ]
   },
   {
-   "translation": "Every verb must have a fāʿil that is nominative: either an explicit noun, as in \"Zayd went\"; or a manifest pronoun, as in \"I struck Zayd\"; or a concealed pronoun, as in \"Zayd went\" (where the subject is hidden in the verb).",
+   "translation": "Every verb must have a fāʿil that is nominative: either an explicit noun, as in \"Zayd went\"; or a manifest pronoun, as in \"I struck Zayd\"; or a concealed pronoun, as in \"Zayd went\" (where the subject is implicit in the verb).",
    "words": [
     {
      "ar": "وَكُلُّ",
@@ -2819,7 +2819,7 @@
    ]
   },
   {
-   "translation": "Sometimes the agent is omitted and the object is made to stand in its place when the verb is passive, as in \"Zayd was beaten\"; and this is the second division of the marfūʿāt.",
+   "translation": "Sometimes the agent is omitted and the object is made to take its place when the verb is passive, as in \"Zayd was beaten\"; and this is the second division of the marfūʿāt.",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -2987,7 +2987,7 @@
    ]
   },
   {
-   "translation": "The second division: the object whose agent is not named. It is every object whose agent has been omitted and which has been made to stand in its place, as in \"Zayd was beaten\".",
+   "translation": "The second division: the object whose agent is not named. It is every object whose agent has been omitted and which has been made to take its place, as in \"Zayd was beaten\".",
    "words": [
     {
      "ar": "الْقِسْمُ",

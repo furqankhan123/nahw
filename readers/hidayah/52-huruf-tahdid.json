@@ -107,7 +107,7 @@
    ]
   },
   {
-   "translation": "They take the head of the sentence, and their meaning is urging to do the action when they enter a present verb, as in \"Why do you not eat?\"",
+   "translation": "They must come first in the sentence, and their meaning is urging to do the action when they come before a present verb, as in \"Why do you not eat?\"",
    "words": [
     {
      "ar": "وَلَهَا",
@@ -172,7 +172,7 @@
     },
     {
      "ar": "دَخَلَتْ",
-     "gloss": "they enter",
+     "gloss": "they come before",
      "irab": "fiʿl māḍin, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ in the position of jazm; tāʾ al-taʾnīth sākina; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to the particles. The jawāb al-sharṭ is suppressed, indicated by مَعْنَاهَا حَضٌّ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
@@ -243,7 +243,7 @@
    ]
   },
   {
-   "translation": "And [their meaning is] reproach if they enter a past verb, as in \"Why did you not hit Zayd?\" In that case they are urging only in respect of what has passed, and they enter only upon a verb, as already mentioned.",
+   "translation": "And [their meaning is] reproach if they come before a past verb, as in \"Why did you not hit Zayd?\" In that case they are urging only in respect of what has passed, and they come only before a verb, as already mentioned.",
    "words": [
     {
      "ar": "وَلَوْمٌ",
@@ -261,7 +261,7 @@
     },
     {
      "ar": "دَخَلَتْ",
-     "gloss": "they enter",
+     "gloss": "they come before",
      "irab": "fiʿl māḍin, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ in the position of jazm; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to the particles. The jawāb al-sharṭ is suppressed, indicated by لَوْمٌ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
@@ -399,7 +399,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "they enter",
+     "gloss": "they come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to the particles.",
      "punct": false
     },

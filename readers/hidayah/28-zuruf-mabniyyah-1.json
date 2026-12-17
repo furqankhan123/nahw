@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The eighth type: the built adverbs. They fall into several categories. Among them is what is cut off from annexation by deleting the noun annexed to it, such as \"before,\" \"after,\" \"above\" and \"below.\"",
+   "translation": "The eighth type: the indeclinable adverbs. They fall into several categories. Among them is what is cut off from annexation by deleting the noun annexed to it, such as \"before,\" \"after,\" \"above\" and \"below.\"",
    "words": [
     {
      "ar": "النَّوْعُ",
@@ -35,7 +35,7 @@
     },
     {
      "ar": "الْمَبْنِيَّةُ",
-     "gloss": "the built",
+     "gloss": "the indeclinable",
      "irab": "naʿt of الظُّرُوفُ, marfūʿ by ḍamma (single word).",
      "punct": false,
      "sentenceRole": "صفة"
@@ -593,7 +593,7 @@
    ]
   },
   {
-   "translation": "Among them is \"where\": it was built by likening it to the terminals, because it is generally bound to annexation to a sentence.",
+   "translation": "Among them is \"where\": it was made indeclinable by likening it to the terminals, because it is generally bound to annexation to a sentence.",
    "words": [
     {
      "ar": "وَمِنْهَا",
@@ -630,7 +630,7 @@
     },
     {
      "ar": "بُنِيَتْ",
-     "gloss": "it was built",
+     "gloss": "it was made indeclinable",
      "irab": "fiʿl māḍī majhūl, mabnī ʿalā al-fatḥ; nāʾib al-fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to حَيْثُ; the clause is mustaʾnafa bayāniyya, with no position.",
      "punct": false,
      "alt": "The clause could be ḥāl of حَيْثُ."
@@ -967,7 +967,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "meaning",
      "irab": "bāʾ is ḥarf jarr; maʿnā is majrūr by kasra muqaddara and muḍāf. The jār-majrūr is mutaʿalliq bi- a suppressed khabar, taqdīruhu كَائِنٌ, for حَيْثُ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1140,7 +1140,7 @@
    ]
   },
   {
-   "translation": "When it enters a past verb, that verb becomes future, as in His saying, Almighty: \"When God's help comes\"; and it carries the meaning of a condition.",
+   "translation": "When it comes before a past verb, that verb becomes future, as in His saying, Almighty: \"When God's help comes\"; and it carries the meaning of a condition.",
    "words": [
     {
      "ar": "وَإِذَا",
@@ -1151,7 +1151,7 @@
     },
     {
      "ar": "دَخَلَتْ",
-     "gloss": "it enters",
+     "gloss": "it comes before",
      "irab": "fiʿl māḍin, mabnī ʿalā al-fatḥa, fiʿl al-sharṭ; tāʾ is the taʾnīth sākina, and the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to إِذَا.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
@@ -1602,7 +1602,7 @@
    ]
   },
   {
-   "translation": "And among them [the built adverbs] is \"idh\"; it is for the past, and two kinds of sentences may follow it: the nominal and the verbal, as in: \"I came to you when the sun rose\" and \"when the sun [was] rising.\"",
+   "translation": "And among them [the indeclinable adverbs] is \"idh\"; it is for the past, and two kinds of sentences may follow it: the nominal and the verbal, as in: \"I came to you when the sun rose\" and \"when the sun [was] rising.\"",
    "words": [
     {
      "ar": "وَمِنْهَا",

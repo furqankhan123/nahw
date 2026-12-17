@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The third division is emphasis (tawkīd): a follower that indicates the reinforcement of the word followed with respect to what is attributed to it, as in \"Zayd came to me himself\"; or that indicates the ruling's inclusion of every individual among the individuals of the word followed, as in: \"So the angels prostrated, all of them together.\"",
+   "translation": "The third division is emphasis (tawkīd): an appositive that indicates the reinforcement of the word followed with respect to what is attributed to it, as in \"Zayd came to me himself\"; or that indicates the ruling's inclusion of every individual among the individuals of the word followed, as in: \"So the angels prostrated, all of them together.\"",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -41,7 +41,7 @@
     },
     {
      "ar": "تَابِعٌ",
-     "gloss": "a follower",
+     "gloss": "an appositive",
      "irab": "khabar of التَّأْكِيدُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -1330,7 +1330,7 @@
    ]
   },
   {
-   "translation": "When you want to confirm an attached nominative pronoun with \"nafs\" or \"ʿayn\", it is obligatory to confirm it first with the detached pronoun, as in: \"You yourself struck.\"",
+   "translation": "When you want to confirm an attached nominative pronoun with \"nafs\" or \"ʿayn\", it is obligatory to confirm it first with the independent pronoun, as in: \"You yourself struck.\"",
    "words": [
     {
      "ar": "وَإِذَا",
@@ -1417,7 +1417,7 @@
     },
     {
      "ar": "الْمُنْفَصِلِ",
-     "gloss": "detached",
+     "gloss": "independent",
      "irab": "naʿt of الضَّمِيرِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"
@@ -1714,7 +1714,7 @@
    ]
   },
   {
-   "translation": "And know that \"aktaʿ\", \"abtaʿ\" and \"abṣaʿ\" are followers of \"ajmaʿ\", since they have no meaning without it. So it is not permissible to put them before \"ajmaʿ\", nor to mention them without it.",
+   "translation": "And know that \"aktaʿ\", \"abtaʿ\" and \"abṣaʿ\" are appositives of \"ajmaʿ\", since they have no meaning without it. So it is not permissible to put them before \"ajmaʿ\", nor to mention them without it.",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -1759,7 +1759,7 @@
     },
     {
      "ar": "أَتْبَاعٌ",
-     "gloss": "followers",
+     "gloss": "appositives",
      "irab": "khabar anna, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر أنَّ"

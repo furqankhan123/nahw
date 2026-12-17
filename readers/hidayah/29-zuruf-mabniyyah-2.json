@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "Among them is \"أَيْنَ\" and \"أَنَّى\", used for place in the sense of a question, e.g. \"Where are you walking?\" and \"Where do you sit?\"; and in the sense of a condition, e.g. \"Wherever you sit, I will sit\" and \"Wherever you stand, I will stand.\"",
+   "translation": "Among them is \"أَيْنَ\" and \"أَنَّى\", used for place with the meaning of a question, e.g. \"Where are you walking?\" and \"Where do you sit?\"; and with the meaning of a condition, e.g. \"Wherever you sit, I will sit\" and \"Wherever you stand, I will stand.\"",
    "words": [
     {
      "ar": "وَمِنْهَا",
@@ -73,7 +73,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf; mutaʿalliq bi- مُسْتَعْمَلَانِ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -174,7 +174,7 @@
     },
     {
      "ar": "وَبِمَعْنَى",
-     "gloss": "and in the sense of",
+     "gloss": "and with the meaning of",
      "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on بِمَعْنَى الِاسْتِفْهَامِ (the whole jār-majrūr), majrūr by kasra muqaddara, muḍāf; bāʾ is ḥarf jarr.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -703,7 +703,7 @@
    ]
   },
   {
-   "translation": "Among them [the built adverbs]: مُذْ and مُنْذُ, in the sense of the beginning of a period, if it can serve as an answer to \"مَتَى\" (when?), like: \"I have not seen him since Friday,\" in answer to someone who says: \"When did you last see Zayd?\", i.e. the beginning of the period during which my seeing him has been cut off is Friday.",
+   "translation": "Among them [the indeclinable adverbs]: مُذْ and مُنْذُ, with the meaning of the beginning of a period, if it can serve as an answer to \"مَتَى\" (when?), like: \"I have not seen him since Friday,\" in answer to someone who says: \"When did you last see Zayd?\", i.e. the beginning of the period during which my seeing him has been cut off is Friday.",
    "words": [
     {
      "ar": "وَمِنْهَا",
@@ -765,7 +765,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara and muḍāf; the jār-majrūr is mutaʿalliq bi- ḥāl from مُذْ وَمُنْذُ, i.e. كَائِنَيْنِ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1048,11 +1048,11 @@
    ]
   },
   {
-   "translation": "And in the sense of the whole of the period, if it can serve as an answer to \"كَمْ\" (how long?), like: \"I have not seen him for two days,\" in answer to someone who says: \"For how long have you not seen Zayd?\", i.e. the whole period of my not having seen him is two days.",
+   "translation": "And with the meaning of the whole of the period, if it can serve as an answer to \"كَمْ\" (how long?), like: \"I have not seen him for two days,\" in answer to someone who says: \"For how long have you not seen Zayd?\", i.e. the whole period of my not having seen him is two days.",
    "words": [
     {
      "ar": "وَبِمَعْنَى",
-     "gloss": "and in the sense of",
+     "gloss": "and with the meaning of",
      "irab": "wāw is ḥarf ʿaṭf; bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara and muḍāf; the phrase is maʿṭūf on the jār-majrūr بِمَعْنَى أَوَّلِ المُدَّةِ and shares its mutaʿalliq.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -1324,7 +1324,7 @@
    ]
   },
   {
-   "translation": "And among them: لَدَى and لَدُنْ, in the sense of \"عِنْدَ\" (at, with), like: \"The property is with you.\"",
+   "translation": "And among them: لَدَى and لَدُنْ, with the meaning of \"عِنْدَ\" (at, with), like: \"The property is with you.\"",
    "words": [
     {
      "ar": "وَمِنْهَا",
@@ -1386,7 +1386,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara and muḍāf; mutaʿalliq bi- ḥāl from لَدَى وَلَدُنْ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1941,7 +1941,7 @@
    ]
   },
   {
-   "translation": "And know: when an adverb is annexed to a sentence, or to \"idh\", it may be built on the fatḥa, as in the words of the Exalted: \"This is a Day on which the truthful will benefit from their truthfulness\", and as in \"yawma'idhin\" (on that day) and \"ḥīna'idhin\" (at that time).",
+   "translation": "And know: when an adverb is annexed to a sentence, or to \"idh\", it may be fixed on the fatḥa, as in the words of the Exalted: \"This is a Day on which the truthful will benefit from their truthfulness\", and as in \"yawma'idhin\" (on that day) and \"ḥīna'idhin\" (at that time).",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -2046,7 +2046,7 @@
     },
     {
      "ar": "بِنَاؤُهُ",
-     "gloss": "its being built",
+     "gloss": "its fixed ending",
      "irab": "fāʿil, marfūʿ by ḍamma, and muḍāf; the hāʾ is muḍāf ilayhi, mabnī in the position of jarr, referring to الظَّرْفُ.",
      "punct": false,
      "sentenceRole": "فاعل"

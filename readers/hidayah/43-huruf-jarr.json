@@ -49,7 +49,7 @@
    ]
   },
   {
-   "translation": "Its definition has already been given, and its divisions are seventeen: the prepositions, the particles resembling the verb, the conjunctions, the particles of alerting, the particles of the vocative, the particles of affirmation, the redundant particles, the two particles of explanation, the particles of the verbal noun, the particles of urging, the particle of expectation, the two particles of interrogation, the particles of condition, the particle of rebuke, the silent tāʾ of the feminine, the tanwīn, and the two nūns of emphasis.",
+   "translation": "Its definition has already been given, and its divisions are seventeen: the prepositions, the particles resembling the verb, the conjunctions, the particles of alerting, the particles of the vocative, the particles of affirmation, the redundant particles, the two particles of explanation, the particles of the verbal noun, the particles of urging, the particle of expectation, the two particles of interrogation, the particles of condition, the particle of rebuke, the vowelless tāʾ of the feminine, the tanwīn, and the two nūns of emphasis.",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -392,7 +392,7 @@
     },
     {
      "ar": "السَّاكِنَةُ",
-     "gloss": "silent",
+     "gloss": "vowelless",
      "irab": "naʿt of تَاءُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "صفة"
@@ -438,7 +438,7 @@
    ]
   },
   {
-   "translation": "The prepositions are particles set down to carry the verb, or what resembles it, or the sense of the verb, over to the noun that follows it,",
+   "translation": "The prepositions are particles used to carry the verb, or what resembles it, or the sense of the verb, over to the noun that follows it,",
    "words": [
     {
      "ar": "حُرُوفُ",
@@ -468,7 +468,7 @@
     },
     {
      "ar": "وُضِعَتْ",
-     "gloss": "were set down",
+     "gloss": "were coined",
      "irab": "fiʿl majhūl māḍin, mabnī ʿalā al-fatḥa; the tāʾ is tāʾ al-taʾnīth al-sākina; nāʾib al-fāʿil (mafʿūl mā lam yusamma fāʿiluh) is a suppressed pronoun, taqdīruhu هِيَ, referring to حُرُوفٌ; the clause is naʿt of حُرُوفٌ, in the position of rafʿ.",
      "punct": false
     },
@@ -1603,11 +1603,11 @@
    ]
   },
   {
-   "translation": "And it comes rarely in the sense of «with», as in the saying of Allah, Exalted is He: «So wash your faces and your hands up to [with] the elbows».",
+   "translation": "And it comes rarely with the meaning of «with», as in the saying of Allah, Exalted is He: «So wash your faces and your hands up to [with] the elbows».",
    "words": [
     {
      "ar": "وَبِمَعْنَى",
-     "gloss": "and in the sense of",
+     "gloss": "and with the meaning of",
      "irab": "wāw is ḥarf ʿaṭf; maʿṭūf on the whole preceding clause; bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara and is muḍāf; jār-majrūr is khabar of a suppressed مُبْتَدَأٍ taqdīruhu هِيَ (referring to إِلَى), mutaʿalliq bi- كَائِنَةٌ.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -1871,11 +1871,11 @@
    ]
   },
   {
-   "translation": "And it is used very often in the sense of «with», e.g. «The pilgrims arrived, even those on foot».",
+   "translation": "And it is used very often with the meaning of «with», e.g. «The pilgrims arrived, even those on foot».",
    "words": [
     {
      "ar": "وَبِمَعْنَى",
-     "gloss": "and in the sense of",
+     "gloss": "and with the meaning of",
      "irab": "wāw is ḥarf ʿaṭf; maʿṭūf on the whole preceding clause; bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara and is muḍāf; jār-majrūr is khabar of a suppressed mubtadaʾ taqdīruhu هِيَ (referring to حَتَّى).",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -1972,7 +1972,7 @@
    ]
   },
   {
-   "translation": "And it does not enter except upon a noun, so one does not say «حَتَّاهُ», contrary to al-Mubarrad.",
+   "translation": "And it comes only before a noun, so one does not say «حَتَّاهُ», contrary to al-Mubarrad.",
    "words": [
     {
      "ar": "وَلَا",
@@ -1983,7 +1983,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "it enters",
+     "gloss": "it comes before",
      "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma (not preceded by an ʿāmil jāzim); the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to حَتَّى.",
      "punct": false
     },

@@ -146,7 +146,7 @@
    ]
   },
   {
-   "translation": "These particles enter upon the mubtadaʾ and the khabar, so they put the mubtadaʾ in the accusative, which is called the ism of inna, and they put the khabar in the nominative, which is called the khabar of inna. So the khabar of inna is that which is predicated after their entry, as in: \"Indeed, Zayd is standing.\"",
+   "translation": "These particles come before the mubtadaʾ and the khabar, so they put the mubtadaʾ in the accusative, which is called the ism of inna, and they put the khabar in the nominative, which is called the khabar of inna. So the khabar of inna is that which is predicated after their entry, as in: \"Indeed, Zayd is standing.\"",
    "words": [
     {
      "ar": "فَهَذِهِ",
@@ -164,7 +164,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to الْحُرُوفُ; the clause is khabar of هَذِهِ, in the position of rafʿ.",
      "punct": false
     },
@@ -1128,7 +1128,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to الْأَفْعَالُ; the clause is khabar of هَذِهِ, in the position of rafʿ.",
      "punct": false
     },
@@ -1302,7 +1302,7 @@
     },
     {
      "ar": "دُخُولِهَا",
-     "gloss": "its entering",
+     "gloss": "its coming before it",
      "irab": "muḍāf ilayhi, majrūr by kasra; it is a maṣdar muḍāf, and the hāʾ is muḍāf ilayhi, mabnī ʿalā al-sukūn in the position of jarr (referring to كَانَ and its sisters).",
      "punct": false
     },
@@ -1897,7 +1897,7 @@
    ]
   },
   {
-   "translation": "The seventh category: the subject (ism) of mā and lā, the two particles likened to laysa, is the one to which predication is attributed after they enter, as in: \"Zayd is not standing, and no man is better than you.\"",
+   "translation": "The seventh category: the subject (ism) of mā and lā, the two particles likened to laysa, is the one to which predication is attributed after they are added to the sentence, as in: \"Zayd is not standing, and no man is better than you.\"",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -1988,7 +1988,7 @@
     },
     {
      "ar": "دُخُولِهِمَا",
-     "gloss": "their entering",
+     "gloss": "their coming before them",
      "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf; the hāʾ and mīm-alif is a dual pronoun, muḍāf ilayhi in the position of jarr, referring to مَا and لَا.",
      "punct": false
     },
@@ -2086,7 +2086,7 @@
     },
     {
      "ar": "وَيَدْخُلُ",
-     "gloss": "and it enters",
+     "gloss": "and it comes before",
      "irab": "wāw is ḥarf ʿaṭf; the verb is fiʿl muḍāriʿ marfūʿ by ḍamma; maʿṭūf on the whole preceding clause.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -2179,7 +2179,7 @@
    ]
   },
   {
-   "translation": "The eighth category: the predicate (khabar) of lā that negates the genus, which is the one predicated after it enters, as in: \"No man is standing.\"",
+   "translation": "The eighth category: the predicate (khabar) of lā that negates the genus, which is the one predicated after it is added to the noun, as in: \"No man is standing.\"",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -2263,7 +2263,7 @@
     },
     {
      "ar": "دُخُولِهَا",
-     "gloss": "its entering",
+     "gloss": "its coming before it",
      "irab": "muḍāf ilayhi, majrūr by kasra; muḍāf; the hāʾ is a pronoun muḍāf ilayhi in the position of jarr, referring to لَا.",
      "punct": false
     },

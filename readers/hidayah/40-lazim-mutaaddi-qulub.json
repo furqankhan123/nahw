@@ -1221,7 +1221,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ; the clause is khabar of هِيَ, in the position of rafʿ.",
      "punct": false
     },
@@ -2025,7 +2025,7 @@
    ]
   },
   {
-   "translation": "So in these cases they do not act in the wording but do act in meaning, and for that reason it is called suspension (taʿlīq).",
+   "translation": "So in these cases they do not act in form but do act in meaning, and for that reason it is called suspension (taʿlīq).",
    "words": [
     {
      "ar": "(",
@@ -2077,7 +2077,7 @@
     },
     {
      "ar": "لَفْظًا",
-     "gloss": "in wording",
+     "gloss": "in form",
      "irab": "manṣūb by fatḥa ʿalā nazʿ al-khāfiḍ (i.e. فِي اللَّفْظِ), mutaʿalliq bi- تَعْمَلُ.",
      "punct": false,
      "alt": "It could be tamyīz."
@@ -2303,7 +2303,7 @@
    ]
   },
   {
-   "translation": "And know: sometimes ظَنَنْتُ is used in the sense of \"I suspected\", عَلِمْتُ in the sense of \"I recognized\", رَأَيْتُ in the sense of \"I saw\", and وَجَدْتُ in the sense of \"I found\" the stray animal; then it takes only one object, and in that case it is not among the verbs of the heart.",
+   "translation": "And know: sometimes ظَنَنْتُ is used with the meaning of \"I suspected\", عَلِمْتُ with the meaning of \"I recognized\", رَأَيْتُ with the meaning of \"I saw\", and وَجَدْتُ with the meaning of \"I found\" the stray animal; then it takes only one object, and in that case it is not among the verbs of the heart.",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -2347,7 +2347,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara (maqṣūr), and muḍāf; the jār-majrūr is mutaʿalliq bi- يَكُونُ (or bi- ḥāl suppressed).",
      "punct": false,
      "sentenceRole": "جار"
@@ -2373,7 +2373,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, and muḍāf; the jār-majrūr is mutaʿalliq bi- a suppressed verb like يَكُونُ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -2399,7 +2399,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, and muḍāf; the jār-majrūr is mutaʿalliq bi- a suppressed verb like يَكُونُ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -2425,7 +2425,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, and muḍāf; the jār-majrūr is mutaʿalliq bi- a suppressed verb like يَكُونُ.",
      "punct": false,
      "sentenceRole": "جار"

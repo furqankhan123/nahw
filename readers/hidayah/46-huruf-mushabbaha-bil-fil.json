@@ -178,7 +178,7 @@
    ]
   },
   {
-   "translation": "These particles enter upon the nominal sentence, so they put the subject in the accusative and the predicate in the nominative, as you have learned, e.g. \"Indeed Zayd is standing.\"",
+   "translation": "These particles come before the nominal sentence, so they put the subject in the accusative and the predicate in the nominative, as you have learned, e.g. \"Indeed Zayd is standing.\"",
    "words": [
     {
      "ar": "وَهَذِهِ",
@@ -196,7 +196,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to الْحُرُوفُ; the clause is khabar of هَذِهِ, in the position of rafʿ.",
      "punct": false
     },
@@ -336,7 +336,7 @@
    ]
   },
   {
-   "translation": "Sometimes the \"mā\" of prevention attaches to them and prevents them from working, and then they enter upon verbs; you say: \"Zayd only stood.\"",
+   "translation": "Sometimes the \"mā\" of prevention attaches to them and prevents them from governing, and then they come before verbs; you say: \"Zayd only stood.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -393,7 +393,7 @@
     },
     {
      "ar": "الْعَمَلِ",
-     "gloss": "working",
+     "gloss": "governing effect",
      "irab": "ism majrūr by ʿan, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
@@ -413,7 +413,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to الْحُرُوفُ.",
      "punct": false
     },

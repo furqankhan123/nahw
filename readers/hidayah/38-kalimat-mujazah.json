@@ -28,7 +28,7 @@
    ]
   },
   {
-   "translation": "As for the conditional particles, whether they are particles or nouns, they enter upon two sentences to indicate that the first is the cause of the second; the first is called the protasis (sharṭ) and the second the apodosis (jazāʾ).",
+   "translation": "As for the conditional particles, whether they are particles or nouns, they come before two sentences to indicate that the first is the cause of the second; the first is called the protasis (sharṭ) and the second the apodosis (jazāʾ).",
    "words": [
     {
      "ar": "وَأَمَّا",
@@ -93,7 +93,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ; the clause is khabar of هِيَ, in the position of rafʿ.",
      "punct": false
     },
@@ -738,7 +738,7 @@
    ]
   },
   {
-   "translation": "And know that when the jazāʾ (the answer clause) is a past verb without «qad», the fāʾ is not permissible in it, such as: \"If you honor me, I will honor you.\" God Almighty said: \"And whoever enters it is secure.\"",
+   "translation": "And know that when the jazāʾ (the answer clause) is a past verb without «qad», the fāʾ is not permissible in it, such as: \"If you honor me, I will honor you.\" God Almighty said: \"And whoever goes into it is secure.\"",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -934,7 +934,7 @@
     },
     {
      "ar": "دَخَلَهُ",
-     "gloss": "enters it",
+     "gloss": "goes into it",
      "irab": "fiʿl māḍī, fiʿl al-sharṭ, mabnī ʿalā al-fatḥ in the position of jazm; its fāʿil is a suppressed pronoun, taqdīruhu هُوَ, referring to مَنْ. The hā' is mafʿūl bihi, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
@@ -3046,7 +3046,7 @@
    ]
   },
   {
-   "translation": "Hence the saying \"Do not disbelieve, you will enter the Fire\" is impossible, because causality is impossible; for it is not valid to say, \"If you do not disbelieve, you will enter the Fire.\"",
+   "translation": "Hence the saying \"Do not disbelieve, you will go into the Fire\" is impossible, because causality is impossible; for it is not valid to say, \"If you do not disbelieve, you will go into the Fire.\"",
    "words": [
     {
      "ar": "فَلِذَلِكَ",
@@ -3095,7 +3095,7 @@
     },
     {
      "ar": "تَدْخُلِ",
-     "gloss": "you will enter",
+     "gloss": "you will go into",
      "irab": "fiʿl muḍāriʿ, majzūm as the answer to the prohibition, by sukūn, with kasra added to avoid two sukūns before النَّارَ; its fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ. This is the form the matn rejects, since not disbelieving cannot cause entering the Fire.",
      "punct": false
     },
@@ -3194,7 +3194,7 @@
     },
     {
      "ar": "تَدْخُلِ",
-     "gloss": "you will enter",
+     "gloss": "you will go into",
      "irab": "fiʿl muḍāriʿ, jawāb al-sharṭ, majzūm by sukūn, with kasra added to avoid two sukūns before النَّارَ; its fāʿil is a suppressed pronoun, taqdīruhu أَنْتَ.",
      "punct": false,
      "alt": "I followed the reading jawāb al-sharṭ majzūm by sukūn (تَدْخُلْ); the written ḍamma would be marfūʿ.",

@@ -161,7 +161,7 @@
    ]
   },
   {
-   "translation": "The accusative present verb: its governor is five particles: أَنْ, لَنْ, كَيْ, إِذَنْ and the implied أَنْ. For example: \"I want you to be good to me, and I will never strike you, and I became Muslim so that I may enter Paradise, and so Allah will forgive you.\"",
+   "translation": "The accusative present verb: its governor is five particles: أَنْ, لَنْ, كَيْ, إِذَنْ and the implied أَنْ. For example: \"I want you to be good to me, and I will never strike you, and I became Muslim so that I may go into Paradise, and so Allah will forgive you.\"",
    "words": [
     {
      "ar": "الْمُضَارِعُ",
@@ -349,7 +349,7 @@
    ]
   },
   {
-   "translation": "For example: \"I want you to be good to me, and I will never strike you, and I became Muslim so that I may enter Paradise, and so Allah will forgive you.\"",
+   "translation": "For example: \"I want you to be good to me, and I will never strike you, and I became Muslim so that I may go into Paradise, and so Allah will forgive you.\"",
    "words": [
     {
      "ar": "نَحْوُ",
@@ -445,7 +445,7 @@
     },
     {
      "ar": "أَدْخُلَ",
-     "gloss": "I enter",
+     "gloss": "I go into",
      "irab": "fiʿl muḍāriʿ, manṣūb by fatḥa after كَيْ; the fāʿil is a suppressed pronoun, taqdīruhu أَنَا. With كَيْ it is a maṣdar muʾawwal majrūr by an implied lām, mutaʿalliq bi- أَسْلَمْتُ.",
      "punct": false
     },
@@ -504,7 +504,7 @@
    ]
   },
   {
-   "translation": "The particle «أَنْ» is implied in seven places: (1) after «حَتَّى», as in \"I accepted Islam so that I may enter Paradise\".",
+   "translation": "The particle «أَنْ» is implied in seven places: (1) after «حَتَّى», as in \"I accepted Islam so that I may go into Paradise\".",
    "words": [
     {
      "ar": "وَتُقَدَّرُ",
@@ -628,7 +628,7 @@
     },
     {
      "ar": "أَدْخُلَ",
-     "gloss": "I enter",
+     "gloss": "I go into",
      "irab": "fiʿl muḍāriʿ manṣūb by fatḥa after أَنْ muqaddara following حَتَّى; the fāʿil is a suppressed pronoun, taqdīruhu أَنَا. أَنْ with the verb is a maṣdar muʾawwal majrūr by حَتَّى.",
      "punct": false
     },
@@ -1359,7 +1359,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "meaning",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- a suppressed ḥāl of أَوْ (taqdīruhu كَائِنَةً).",
      "punct": false,
      "sentenceRole": "جار"
@@ -1615,7 +1615,7 @@
    ]
   },
   {
-   "translation": "It is permissible to show \"an\" with the lām of \"kay\" (purpose), as in: \"I became Muslim in order to enter Paradise\"; and with the wāw of conjunction, as in: \"Your standing up pleased me, and so did your leaving.\"",
+   "translation": "It is permissible to show \"an\" with the lām of \"kay\" (purpose), as in: \"I became Muslim in order to go into Paradise\"; and with the wāw of conjunction, as in: \"Your standing up pleased me, and so did your leaving.\"",
    "words": [
     {
      "ar": "وَيَجُوزُ",
@@ -1714,7 +1714,7 @@
     },
     {
      "ar": "أَدْخُلَ",
-     "gloss": "I enter",
+     "gloss": "I go into",
      "irab": "fiʿl muḍāriʿ manṣūb by fatḥa after أَنْ; the fāʿil is a suppressed pronoun, taqdīruhu أَنَا.",
      "punct": false
     },
@@ -1982,7 +1982,7 @@
    ]
   },
   {
-   "translation": "And know: the \"an\" that comes after knowledge is not the one that puts the present-tense verb in the subjunctive; rather it is the lightened form of the heavy one, as in His words, Exalted is He: \"He knows that there will be among you the sick.\"",
+   "translation": "And know: the \"an\" that comes after knowledge is not the one that puts the present-tense verb in the subjunctive; rather it is the softened form of the heavy one, as in His words, Exalted is He: \"He knows that there will be among you the sick.\"",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -2098,7 +2098,7 @@
     },
     {
      "ar": "الْمُخَفَّفَةُ",
-     "gloss": "the lightened",
+     "gloss": "the softened",
      "irab": "khabar of the mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -2200,7 +2200,7 @@
    ]
   },
   {
-   "translation": "As for \"an\" that comes after verbs of thinking, two options are allowed for it: that you make it govern the subjunctive, or that you treat it like the one after knowing, as in: \"I thought that he would stand.\"",
+   "translation": "As for \"an\" that comes after verbs of thinking, two options are allowed for it: that you make it govern the subjunctive, or that you treat it like the one after verbs of knowing, as in: \"I thought that he would stand.\"",
    "words": [
     {
      "ar": "وَ",
@@ -2394,7 +2394,7 @@
    ]
   },
   {
-   "translation": "The jussive muḍāriʿ verb: its governor is lam, lammā, the lām of the command, lā in prohibition, and the words of requital (conditional particles). These are: in, mahmā, idhmā, ḥaythumā, ayna, matā, mā, man, ayyun, annā, and an implied in. Examples: \"lam yaḍrib, wa-lammā yaḍrib, wa-li-yaḍrib, wa-lā taḍrib, wa-in taḍrib aḍrib\" (he did not hit; he has not yet hit; let him hit; do not hit; if you hit, I will hit), and so on to the end of them.",
+   "translation": "The jussive muḍāriʿ verb: its governor is lam, lammā, the lām of the command, lā in prohibition, and the conditional words (conditional particles). These are: in, mahmā, idhmā, ḥaythumā, ayna, matā, mā, man, ayyun, annā, and an implied in. Examples: \"lam yaḍrib, wa-lammā yaḍrib, wa-li-yaḍrib, wa-lā taḍrib, wa-in taḍrib aḍrib\" (he did not hit; he has not yet hit; let him hit; do not hit; if you hit, I will hit), and so on to the end of them.",
    "words": [
     {
      "ar": "الْمُضَارِعُ",
@@ -2530,7 +2530,7 @@
     },
     {
      "ar": "الْمُجَازَاتِ",
-     "gloss": "of requital",
+     "gloss": "of conditionals",
      "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },

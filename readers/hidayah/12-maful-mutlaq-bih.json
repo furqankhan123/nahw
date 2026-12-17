@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The second objective: the accusatives. The accusative nouns are twelve kinds: the absolute object, the direct object, the adverbial object, the object of purpose, the object of accompaniment, the circumstantial accusative, the specifier, the excepted noun, the predicate of \"kāna\" and its sisters, the subject of \"inna\" and its sisters, the noun accusative after \"lā\" that negates the genus, and the predicate of \"mā\" and \"lā\" when the two resemble \"laysa\".",
+   "translation": "The second objective: the accusatives. The accusative nouns are twelve kinds: the absolute object, the direct object, the adverbial object, the object of purpose, the object of accompaniment, the circumstantial accusative, the tamyīz, the excepted noun, the predicate of \"kāna\" and its sisters, the subject of \"inna\" and its sisters, the noun accusative after \"lā\" that negates the genus, and the predicate of \"mā\" and \"lā\" when the two resemble \"laysa\".",
    "words": [
     {
      "ar": "الْمَقْصِدُ",
@@ -167,7 +167,7 @@
     },
     {
      "ar": "وَالتَّمْيِيزُ",
-     "gloss": "and the specifier",
+     "gloss": "and the tamyīz",
      "irab": "wāw is ḥarf ʿaṭf; the noun is maʿṭūf on the word الْمَفْعُولُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -400,7 +400,7 @@
    ]
   },
   {
-   "translation": "The first division: the absolute object. It is a verbal noun in the sense of a verb mentioned before it.",
+   "translation": "The first division: the absolute object. It is a verbal noun with the meaning of a verb mentioned before it.",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -459,7 +459,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bi- is ḥarf jarr; maʿnā is majrūr by kasra muqaddara, muḍāf; mutaʿalliq bi- a suppressed naʿt of مَصْدَرٌ (taqdīruhu كَائِنٌ).",
      "punct": false,
      "sentenceRole": "جار"
@@ -1044,7 +1044,7 @@
     },
     {
      "ar": "الْمَوْصُوفِ",
-     "gloss": "the described noun",
+     "gloss": "the qualified noun",
      "irab": "muḍāf ilayhi of اعْتِبَارِ, majrūr by kasra.",
      "punct": false
     },
@@ -2255,7 +2255,7 @@
    ]
   },
   {
-   "translation": "The third: that whose governing verb is suppressed on the condition of explanation, and it is every noun after which comes a verb or its like, [and] that verb or its like is occupied with a pronoun referring to that noun, or with something connected to it, in such a way that, if that verb or its like, or one suited to it, were made to act upon the noun, it would put it in the accusative. For example: \"Zayd, I struck him\"; here \"Zayd\" is accusative by a suppressed, implied verb, namely \"I struck\", which the verb mentioned after it explains, namely \"I struck him\". And this chapter has many branches.",
+   "translation": "The third: that whose governing verb is suppressed on the condition of explanation, and it is every noun after which comes a verb or its like, [and] that verb or its like already governs a pronoun referring to that noun, or something connected to it, in such a way that, if that verb or its like, or one suited to it, were made to act upon the noun, it would put it in the accusative. For example: \"Zayd, I struck him\"; here \"Zayd\" is accusative by a suppressed, implied verb, namely \"I struck\", which the verb mentioned after it explains, namely \"I struck him\". And this chapter has many branches.",
    "words": [
     {
      "ar": "الثَّالِثُ",

@@ -1374,7 +1374,7 @@
    ]
   },
   {
-   "translation": "It is necessary that [the singular] \"afʿal\" not have a feminine of the pattern \"faʿlāʾ\", like \"aḥmar\" and \"ḥamrāʾ\"; nor \"faʿlān\" whose feminine is \"fuʿlā\", like \"sakrān\" and \"sukrā\"; nor \"faʿīl\" in the sense of \"mafʿūl\", like \"jarīḥ\" in the sense of \"majrūḥ\"; nor \"faʿūl\" in the sense of \"fāʿil\", like \"ṣabūr\" in the sense of \"ṣābir\".",
+   "translation": "It is necessary that [the singular] \"afʿal\" not have a feminine of the pattern \"faʿlāʾ\", like \"aḥmar\" and \"ḥamrāʾ\"; nor \"faʿlān\" whose feminine is \"fuʿlā\", like \"sakrān\" and \"sukrā\"; nor \"faʿīl\" with the meaning of \"mafʿūl\", like \"jarīḥ\" with the meaning of \"majrūḥ\"; nor \"faʿūl\" with the meaning of \"fāʿil\", like \"ṣabūr\" with the meaning of \"ṣābir\".",
    "words": [
     {
      "ar": "وَيَجِبُ",
@@ -1594,7 +1594,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf. The jār-majrūr is mutaʿalliq bi- ḥāl maḥdhūf from فَعِيلًا (كَائِنًا).",
      "punct": false,
      "sentenceRole": "جار"
@@ -1633,7 +1633,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- ḥāl of جَرِيحٍ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1684,7 +1684,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- ḥāl maḥdhūf from فَعُولًا.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1723,7 +1723,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- ḥāl of صَبُورٍ.",
      "punct": false,
      "sentenceRole": "جار"

@@ -1,6 +1,6 @@
 {
  "_note": "Fluent English for grammar terms. 'ban' = regex of calques that must not appear in English prose (Key terms Meaning column, lesson body, quiz text). 'use' = the fluent term. Arabic names kept as names: rafʿ, naṣb, jarr, jazm, iʿrāb, mubtadaʾ, khabar, fāʿil, ḥāl, tamyīz, tanwīn, kināyāt, khulāṣah, matn, ḥāshiyah. Matn and Arabic script are never touched.",
- "allow": "be silent|(corruption|gods) (is|are) absent|## Worked examples",
+ "allow": "be silent|remain silent|(corruption|gods) (is|are) absent|(is|be) absent|absent from|Zayd entered|in front of you|(connection is|was) firmly established|^odd$|## Worked examples",
  "terms": [
   {"ar": "مَبْنِيّ", "use": "indeclinable (noun/word); 'built on X' -> 'indeclinable, ending fixed on X' or 'fixed on X'", "ban": "\\bbuilt\\b|fixed word"},
   {"ar": "بِنَاء", "use": "indeclinability (fixed endings)", "ban": "\\bbuilding\\b"},

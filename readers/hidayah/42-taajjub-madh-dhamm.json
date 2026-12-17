@@ -979,7 +979,7 @@
    ]
   },
   {
-   "translation": "Sometimes its subject is a hidden pronoun, in which case its specifier must be an indefinite accusative noun, such as \"How excellent a man is Zayd\", or مَا, such as the saying of the Exalted: \"How excellent it is\", that is, \"How excellent a thing it is\".",
+   "translation": "Sometimes its subject is an implicit pronoun, in which case its specifier must be an indefinite accusative noun, such as \"How excellent a man is Zayd\", or مَا, such as the saying of the Exalted: \"How excellent it is\", that is, \"How excellent a thing it is\".",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -1002,7 +1002,7 @@
     },
     {
      "ar": "مُضْمَرًا",
-     "gloss": "a hidden pronoun",
+     "gloss": "an implicit pronoun",
      "irab": "khabar yakūnu, manṣūb by fatḥa tanwīn.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -1241,7 +1241,7 @@
     },
     {
      "ar": "الْمَخْصُوصَ",
-     "gloss": "the specified one",
+     "gloss": "the one singled out",
      "irab": "mafʿūl bihi thānin of يُسَمَّى, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -1346,7 +1346,7 @@
     },
     {
      "ar": "وَالْمَخْصُوصُ",
-     "gloss": "and the specified one",
+     "gloss": "and the one singled out",
      "irab": "wāw is ḥarf ʿaṭf; the noun is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "حرف العطف"

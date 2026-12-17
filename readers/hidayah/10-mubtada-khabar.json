@@ -56,7 +56,7 @@
    ]
   },
   {
-   "translation": "They are two nouns free of verbal governors. One of them is that to which something is attributed, and it is called the mubtadaʾ; the second is that which is attributed, and it is called the khabar, as in: \"Zayd is standing.\" The governor in both is an abstract one, namely ibtidāʾ (beginning the sentence with a noun).",
+   "translation": "They are two nouns free of verbal governing words. One of them is that to which something is attributed, and it is called the mubtadaʾ; the second is that which is attributed, and it is called the khabar, as in: \"Zayd is standing.\" The governor in both is an abstract one, namely ibtidāʾ (beginning the sentence with a noun).",
    "words": [
     {
      "ar": "وَهُمَا",
@@ -89,7 +89,7 @@
     },
     {
      "ar": "الْعَوَامِلِ",
-     "gloss": "the governors",
+     "gloss": "the governing words",
      "irab": "majrūr by kasra; the jār-majrūr is mutaʿalliq bi- مُجَرَّدَانِ.",
      "punct": false,
      "sentenceRole": "مجرور"
@@ -661,7 +661,7 @@
     },
     {
      "ar": "ذَا",
-     "gloss": "the owner of",
+     "gloss": "the one with",
      "irab": "mafʿūl bihi, manṣūb by alif (one of the five nouns), muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول به"

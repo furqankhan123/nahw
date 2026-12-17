@@ -490,7 +490,7 @@
    ]
   },
   {
-   "translation": "The proper noun (ʿalam) is that which is set for one specific thing and does not apply to anything else, by a single act of imposition.",
+   "translation": "The proper noun (ʿalam) is that which is used for one specific thing and does not apply to anything else, by a single act of imposition.",
    "words": [
     {
      "ar": "الْعَلَمُ",
@@ -785,7 +785,7 @@
     },
     {
      "ar": "الْمُبْهَمَاتُ",
-     "gloss": "the vague nouns",
+     "gloss": "the ambiguous nouns",
      "irab": "maʿṭūf on الْمُضْمَرُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -893,7 +893,7 @@
    ]
   },
   {
-   "translation": "The indefinite (nakira) is that which is set for a non-specific thing, such as \"a man\" and \"a horse\".",
+   "translation": "The indefinite (nakira) is that which is used for a non-specific thing, such as \"a man\" and \"a horse\".",
    "words": [
     {
      "ar": "وَالنَّكِرَةُ",
@@ -1008,7 +1008,7 @@
    ]
   },
   {
-   "translation": "Chapter Two: on the number words. The number word is that which is set to indicate the quantity of the units of things.",
+   "translation": "Chapter Two: on the number words. The number word is that which is used to indicate the quantity of the units of things.",
    "words": [
     {
      "ar": "الْفَصْلُ",
@@ -1509,7 +1509,7 @@
    ]
   },
   {
-   "translation": "And from \"three\" to \"ten\" it goes against the rule, that is, the masculine takes the tāʾ.",
+   "translation": "And from \"three\" to \"ten\" it is irregular, that is, the masculine takes the tāʾ.",
    "words": [
     {
      "ar": "وَمِنْ",

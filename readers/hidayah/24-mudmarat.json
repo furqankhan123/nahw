@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "Chapter Two: on the built noun.",
+   "translation": "Chapter Two: on the indeclinable noun.",
    "words": [
     {
      "ar": "الْبَابُ",
@@ -42,7 +42,7 @@
     },
     {
      "ar": "الْمَبْنِيِّ",
-     "gloss": "built",
+     "gloss": "indeclinable",
      "irab": "naʿt of الِاسْمِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"
@@ -56,7 +56,7 @@
    ]
   },
   {
-   "translation": "It is a noun that occurs uncompounded with anything else, such as the letter names alif, bāʾ, tāʾ, thāʾ, and such as one, two, three, and like the single word “Zayd” on its own: it is built in actuality, on sukūn, and declinable in potentiality;",
+   "translation": "It is a noun that occurs uncompounded with anything else, such as the letter names alif, bāʾ, tāʾ, thāʾ, and such as one, two, three, and like the single word “Zayd” on its own: it is indeclinable in actuality, on sukūn, and declinable in potentiality;",
    "words": [
     {
      "ar": "وَهُوَ",
@@ -273,7 +273,7 @@
     },
     {
      "ar": "مَبْنِيٌّ",
-     "gloss": "built",
+     "gloss": "indeclinable",
      "irab": "first khabar of inna, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -328,7 +328,7 @@
    ]
   },
   {
-   "translation": "or it resembles a noun built by origin, by being, in indicating its meaning, in need of a contextual indicator, like the demonstrative nouns, for example “these” and the like; or by being of fewer than three letters; or it includes the meaning of a particle, for example “this”, “who”, and “eleven” up to “nineteen”.",
+   "translation": "or it resembles a noun indeclinable by origin, by being, in indicating its meaning, in need of a contextual indicator, like the demonstrative nouns, for example “these” and the like; or by being of fewer than three letters; or it includes the meaning of a particle, for example “this”, “who”, and “eleven” up to “nineteen”.",
    "words": [
     {
      "ar": "أَوْ",
@@ -345,7 +345,7 @@
     },
     {
      "ar": "مَبْنِيَّ",
-     "gloss": "a built noun",
+     "gloss": "an indeclinable noun",
      "irab": "mafʿūl bihi, manṣūb by fatḥa; muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -1007,7 +1007,7 @@
    ]
   },
   {
-   "translation": "The pronoun is a noun coined to indicate a first person, a second person or a third person whose mention has preceded, whether in wording, in meaning or by implication.",
+   "translation": "The pronoun is a noun coined to indicate a first person, a second person or a third person whose mention has preceded, whether in form, in meaning or by implication.",
    "words": [
     {
      "ar": "الْمُضْمَرُ",
@@ -1099,7 +1099,7 @@
     },
     {
      "ar": "لَفْظًا",
-     "gloss": "in wording",
+     "gloss": "in form",
      "irab": "manṣūb by fatḥa on removal of the preposition (nazʿ al-khāfiḍ, i.e. بِاللَّفْظِ), mutaʿalliq bi- تَقَدَّمَ.",
      "punct": false,
      "alt": "Could also be tamyīz."
@@ -1567,11 +1567,11 @@
    ]
   },
   {
-   "translation": "And the detached is what is used on its own: it is either nominative, like \"I\" through \"they (f.)\", or accusative, like \"me\" through \"them (f.)\".",
+   "translation": "And the independent is what is used on its own: it is either nominative, like \"I\" through \"they (f.)\", or accusative, like \"me\" through \"them (f.)\".",
    "words": [
     {
      "ar": "وَمُنْفَصِلٌ",
-     "gloss": "and detached",
+     "gloss": "and independent",
      "irab": "wāw is ḥarf ʿaṭf, maʿṭūf on the whole clause مُتَّصِلٌ…; the noun is khabar of a suppressed mubtadaʾ, taqdīruhu الثَّانِي, marfūʿ by ḍamma.",
      "punct": false,
      "alt": "Wāw could be ḥarf istiʾnāf, since it follows a full stop.",
@@ -1810,7 +1810,7 @@
    ]
   },
   {
-   "translation": "Know that the attached nominative pronoun in particular is hidden in the past tense for the third-person masculine and feminine, as in \"ضَرَبَ\" (\"he hit\", i.e. he) and \"ضَرَبَتْ\" (\"she hit\", i.e. she); in the present tense of the first person without restriction, as in \"أَضْرِبُ\" (\"I hit\", i.e. I) and \"نَضْرِبُ\" (\"we hit\", i.e. we); for the second person, as in \"تَضْرِبُ\" (\"you hit\", i.e. you); for the third-person masculine and feminine, as in \"يَضْرِبُ\" (\"he hits\", i.e. he) and \"تَضْرِبُ\" (\"she hits\", i.e. she); and in the adjective, by which I mean the active participle, the passive participle and others, without restriction.",
+   "translation": "Know that the attached nominative pronoun in particular is implicit in the past tense for the third-person masculine and feminine, as in \"ضَرَبَ\" (\"he hit\", i.e. he) and \"ضَرَبَتْ\" (\"she hit\", i.e. she); in the present tense of the first person without restriction, as in \"أَضْرِبُ\" (\"I hit\", i.e. I) and \"نَضْرِبُ\" (\"we hit\", i.e. we); for the second person, as in \"تَضْرِبُ\" (\"you hit\", i.e. you); for the third-person masculine and feminine, as in \"يَضْرِبُ\" (\"he hits\", i.e. he) and \"تَضْرِبُ\" (\"she hits\", i.e. she); and in the adjective, by which I mean the active participle, the passive participle and others, without restriction.",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -1862,7 +1862,7 @@
     },
     {
      "ar": "مُسْتَتِرًا",
-     "gloss": "hidden",
+     "gloss": "implicit",
      "irab": "khabar yakūnu, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -2343,7 +2343,7 @@
    ]
   },
   {
-   "translation": "The detached pronoun may not be used except when the attached one is impossible, as in \"You alone we worship\", \"None struck you but I\", \"I am Zayd\", and \"You are not standing\".",
+   "translation": "The independent pronoun may not be used except when the attached one is impossible, as in \"You alone we worship\", \"None struck you but I\", \"I am Zayd\", and \"You are not standing\".",
    "words": [
     {
      "ar": "وَلَا",
@@ -2367,7 +2367,7 @@
     },
     {
      "ar": "الْمُنْفَصِلِ",
-     "gloss": "of the detached [pronoun]",
+     "gloss": "of the independent [pronoun]",
      "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
@@ -2550,7 +2550,7 @@
    ]
   },
   {
-   "translation": "And know that they have a third-person pronoun that comes before a sentence which explains it. It is called the pronoun of the matter in the masculine and the pronoun of the story in the feminine, as in: \"Say: He—God is One\" and \"It is the case that Zaynab is standing.\"",
+   "translation": "And know that they have a third-person pronoun that comes before a sentence which explains it. It is called the pronoun of the fact (ḍamīr ash-shaʾn) in the masculine and the pronoun of the story in the feminine, as in: \"Say: He—God is One\" and \"It is the case that Zaynab is standing.\"",
    "words": [
     {
      "ar": "وَاِعْلَمْ",
@@ -2798,11 +2798,11 @@
    ]
   },
   {
-   "translation": "A detached nominative form enters between the subject and the predicate, agreeing with the subject, when the predicate is definite or of the form \"more … than such-and-such\"; it is called a separator (faṣl) because it separates the predicate from the adjective, as in: \"Zayd, he is the one standing\" and \"Zayd was better than ʿAmr.\"",
+   "translation": "An independent nominative form comes between the subject and the predicate, agreeing with the subject, when the predicate is definite or of the form \"more … than such-and-such\"; it is called a separator (faṣl) because it separates the predicate from the adjective, as in: \"Zayd, he is the one standing\" and \"Zayd was better than ʿAmr.\"",
    "words": [
     {
      "ar": "وَيَدْخُلُ",
-     "gloss": "and there enters",
+     "gloss": "and there comes in",
      "irab": "wāw is ḥarf istiʾnāf (new sentence after a full stop); the verb is fiʿl muḍāriʿ, marfūʿ by ḍamma; its fāʿil is the explicit noun صِيغَةُ.",
      "punct": false,
      "sentenceRole": "حرف استئناف"
@@ -2842,7 +2842,7 @@
     },
     {
      "ar": "مُنْفَصِلٍ",
-     "gloss": "detached",
+     "gloss": "independent",
      "irab": "naʿt of مَرْفُوعٍ, a single word; majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"

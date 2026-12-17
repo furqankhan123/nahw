@@ -492,7 +492,7 @@
    ]
   },
   {
-   "translation": "And the bāʾ of oath, which enters upon both the explicit noun and the pronoun, as in \"By God, and by the Merciful, and by you\".",
+   "translation": "And the bāʾ of oath, which comes before both the explicit noun and the pronoun, as in \"By God, and by the Merciful, and by you\".",
    "words": [
     {
      "ar": "وَبَاءُ",
@@ -523,7 +523,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "comes before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ; the clause is khabar of هِيَ, in the position of rafʿ.",
      "punct": false
     },
@@ -709,7 +709,7 @@
    ]
   },
   {
-   "translation": "If it is affirmative, the lām must enter the nominal and the verbal [sentence], like: \"By God, Zayd is surely standing\" and \"By God, I will surely do such-and-such\", and inna [must enter] in the nominal [sentence], like: \"By God, Zayd is indeed standing.\"",
+   "translation": "If it is affirmative, the lām must come before the nominal and the verbal [sentence], like: \"By God, Zayd is surely standing\" and \"By God, I will surely do such-and-such\", and inna [must come before] in the nominal [sentence], like: \"By God, Zayd is indeed standing.\"",
    "words": [
     {
      "ar": "فَإِنْ",
@@ -983,7 +983,7 @@
    ]
   },
   {
-   "translation": "And if it is negative, then mā and lā must enter, like: \"By God, Zayd is not standing\" and \"By God, Zayd will not stand.\"",
+   "translation": "And if it is negative, then mā and lā must come before, like: \"By God, Zayd is not standing\" and \"By God, Zayd will not stand.\"",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -1732,7 +1732,7 @@
    ]
   },
   {
-   "translation": "And sometimes ʿan and ʿalā are nouns, when min enters them; then ʿan means \"side\", as you say: \"I sat on his right side\", and ʿalā means \"above\", such as: \"I came down from on top of the horse.\"",
+   "translation": "And sometimes ʿan and ʿalā are nouns, when min comes before them; then ʿan means \"side\", as you say: \"I sat on his right side\", and ʿalā means \"above\", such as: \"I came down from on top of the horse.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -1807,7 +1807,7 @@
     },
     {
      "ar": "دَخَلَ",
-     "gloss": "enters",
+     "gloss": "comes before",
      "irab": "fiʿl māḍin, fiʿl al-sharṭ, mabnī ʿalā al-fatḥa; the fāʿil is مِنْ (cited as a word); the jawāb al-sharṭ is فَيَكُونُ and what follows.",
      "punct": false,
      "sentenceRole": "جواب الشرط"

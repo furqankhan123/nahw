@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "Conclusion: on the followers.",
+   "translation": "Conclusion: on the appositives.",
    "words": [
     {
      "ar": "الْخَاتِمَةُ",
@@ -28,7 +28,7 @@
     },
     {
      "ar": "التَّوَابِعِ",
-     "gloss": "the followers",
+     "gloss": "the appositives",
      "irab": "majrūr by kasra after فِي; the jār-majrūr is mutaʿalliq bi- كَائِنَةٌ, the khabar of الْخَاتِمَةُ.",
      "punct": false,
      "sentenceRole": "مجرور"
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "translation": "Know that the declinable nouns covered so far were inflected by origin, in that the governing factors entered them, whether nominatives, accusatives or genitives.",
+   "translation": "Know that the declinable nouns covered so far were inflected by origin, in that the governing factors were added to them, whether nominatives, accusatives or genitives.",
    "words": [
     {
      "ar": "اِعْلَمْ",
@@ -138,7 +138,7 @@
     },
     {
      "ar": "دَخَلَتْهَا",
-     "gloss": "entered them",
+     "gloss": "were added to them",
      "irab": "fiʿl māḍī, mabnī ʿalā al-fatḥa, fiʿl al-ṣila of أَنْ (mansūb, mabnī); the tāʾ is tāʾ al-taʾnīth; the hā is mafʿūl bihi muqaddam, in the position of naṣb, referring to الْأَسْمَاءِ.",
      "punct": false
     },
@@ -186,7 +186,7 @@
    ]
   },
   {
-   "translation": "Sometimes the inflection of a noun is by following what precedes it, and it is called the follower, because it follows what precedes it in inflection; it is every second word inflected like the one before it, in one respect.",
+   "translation": "Sometimes the inflection of a noun is by following what precedes it, and it is called the appositive, because it follows what precedes it in inflection; it is every second word inflected like the one before it, in one respect.",
    "words": [
     {
      "ar": "فَقَدْ",
@@ -250,7 +250,7 @@
     },
     {
      "ar": "التَّابِعَ",
-     "gloss": "the follower",
+     "gloss": "the appositive",
      "irab": "mafʿūl bihi thānin, manṣūb by fatḥa.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -380,11 +380,11 @@
    ]
   },
   {
-   "translation": "The followers are five kinds: the adjective, conjunction by particles, corroboration, the substitute, and explanatory apposition.",
+   "translation": "The appositives are five kinds: the adjective, conjunction by particles, corroboration, the substitute, and explanatory apposition.",
    "words": [
     {
      "ar": "وَالتَّوَابِعُ",
-     "gloss": "and the followers",
+     "gloss": "and the appositives",
      "irab": "wāw is ḥarf istiʾnāf (after a full stop); the noun is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "حرف استئناف"
@@ -490,7 +490,7 @@
    ]
   },
   {
-   "translation": "The first kind is the adjective: a follower that indicates a meaning in what it follows, as in \"A learned man came to me\", or in something connected to what it follows, as in \"A man whose father is learned came to me\".",
+   "translation": "The first kind is the adjective: an appositive that indicates a meaning in what it follows, as in \"A learned man came to me\", or in something connected to what it follows, as in \"A man whose father is learned came to me\".",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -527,7 +527,7 @@
     },
     {
      "ar": "تَابِعٌ",
-     "gloss": "a follower",
+     "gloss": "an appositive",
      "irab": "khabar of a suppressed mubtadaʾ, taqdīruhu هُوَ, referring to النَّعْتُ, marfūʿ by ḍamma (the definition).",
      "punct": false,
      "sentenceRole": "خبر"
@@ -1489,7 +1489,7 @@
    ]
   },
   {
-   "translation": "At times the attribute is only for praise and commendation, like \"In the name of Allah, the Most Merciful, the Especially Merciful\"; at times it is for censure, like \"I seek refuge in Allah from the accursed Satan\"; and at times it is for emphasis, like His saying, Exalted is He: \"a single blast\".",
+   "translation": "At times the attribute is only for praise and commendation, like \"In the name of Allah, the Most Merciful, the Especially Merciful\"; at times it is for censure, like \"I seek refuge in Allah from the accursed Satan\"; and at times it expresses emphasis, like His saying, Exalted is He: \"a single blast\".",
    "words": [
     {
      "ar": "وَقَدْ",

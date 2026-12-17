@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The second division: conjunction by a particle. It is a follower to which is ascribed what was ascribed to the word it follows, and both are intended by that ascription. It is also called ʿaṭf al-nasaq.",
+   "translation": "The second division: conjunction by a particle. It is an appositive to which is attributed what was attributed to the word it follows, and both are intended by that ascription. It is also called ʿaṭf al-nasaq.",
    "words": [
     {
      "ar": "الْقِسْمُ",
@@ -49,7 +49,7 @@
     },
     {
      "ar": "تَابِعٌ",
-     "gloss": "a follower",
+     "gloss": "an appositive",
      "irab": "khabar of a suppressed mubtadaʾ, taqdīruhu هُوَ (referring to الْعَطْفُ), marfūʿ by ḍamma (tanwīn).",
      "punct": false,
      "sentenceRole": "خبر"
@@ -365,7 +365,7 @@
    ]
   },
   {
-   "translation": "When [a word] is conjoined to the attached nominative pronoun, it is obligatory to reinforce it with the detached pronoun, as in: \"I struck, I and Zayd\", except when there is a separator, as in: \"I struck today, and Zayd.\"",
+   "translation": "When [a word] is conjoined to the attached nominative pronoun, it is obligatory to reinforce it with the independent pronoun, as in: \"I struck, I and Zayd\", except when there is a separator, as in: \"I struck today, and Zayd.\"",
    "words": [
     {
      "ar": "وَإِذَا",
@@ -438,7 +438,7 @@
     },
     {
      "ar": "الْمُنْفَصِلِ",
-     "gloss": "detached",
+     "gloss": "independent",
      "irab": "naʿt of الضَّمِيرِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"
@@ -1069,7 +1069,7 @@
    ]
   },
   {
-   "translation": "Conjunction upon the two dependents of two different governors is permissible when the word conjoined to is genitive and put before the nominative, and the conjoined word likewise, as in: \"In the house is Zayd, and in the room, ʿAmr.\"",
+   "translation": "Conjunction upon the two dependents of two different governing words is permissible when the word conjoined to is genitive and put before the nominative, and the conjoined word likewise, as in: \"In the house is Zayd, and in the room, ʿAmr.\"",
    "words": [
     {
      "ar": "وَالْعَطْفُ",
@@ -1094,7 +1094,7 @@
     },
     {
      "ar": "عَامِلَيْنِ",
-     "gloss": "of two governors",
+     "gloss": "of two governing words",
      "irab": "muḍāf ilayhi, majrūr by the yāʾ as a dual.",
      "punct": false
     },

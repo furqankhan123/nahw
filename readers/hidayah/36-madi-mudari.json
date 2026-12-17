@@ -122,7 +122,7 @@
    ]
   },
   {
-   "translation": "The first: the past. It is a verb that indicates a time before your time, and it is indeclinable with fatḥa if it has with it neither a raised, moving pronoun nor a wāw, like \"ḍaraba\" (he struck); and with a raised, moving pronoun it is indeclinable with sukūn, like \"ḍarabtu\" (I struck); and with the wāw, with ḍamma, like \"ḍarabū\" (they struck).",
+   "translation": "The first: the past. It is a verb that indicates a time before your time, and it is indeclinable with fatḥa if it has with it neither a raised, vowelled pronoun nor a wāw, like \"ḍaraba\" (he struck); and with a raised, vowelled pronoun it is indeclinable with sukūn, like \"ḍarabtu\" (I struck); and with the wāw, with ḍamma, like \"ḍarabū\" (they struck).",
    "words": [
     {
      "ar": "الْأَوَّلُ",
@@ -485,7 +485,7 @@
    ]
   },
   {
-   "translation": "The second [type] is the muḍāriʿ (the present-tense verb). It is a verb that resembles the noun in form, by one of the letters of «أَتَيْنَ» at its beginning, in the agreement of vowels and sukūns, such as \"he strikes\" and \"he extracts\", for it is like \"striker\" and \"extractor\"; and in that the emphatic lām can enter at the beginning of both, as you say, \"Zayd indeed stands\", just as you say, \"Zayd is indeed standing\"; and in their equality in the number of letters; and in meaning, in that it is shared between the present and the future, like the active participle. For that reason they called it muḍāriʿ (\"resembling\").",
+   "translation": "The second [type] is the muḍāriʿ (the present-tense verb). It is a verb that resembles the noun in form, by one of the letters of «أَتَيْنَ» at its beginning, in the agreement of vowels and sukūns, such as \"he strikes\" and \"he extracts\", for it is like \"striker\" and \"extractor\"; and in that the emphatic lām can be added at the beginning of both, as you say, \"Zayd indeed stands\", just as you say, \"Zayd is indeed standing\"; and in their equality in the number of letters; and in meaning, in that it is shared between the present and the future, like the active participle. For that reason they called it muḍāriʿ (\"resembling\").",
    "words": [
     {
      "ar": "الثَّانِي",
@@ -993,7 +993,7 @@
     },
     {
      "ar": "الْفَاعِلِ",
-     "gloss": "of the doer",
+     "gloss": "of the agent",
      "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
@@ -2407,7 +2407,7 @@
    ]
   },
   {
-   "translation": "The third [type]: that the rafʿ be by an implied ḍamma, the naṣb by a fatḥa pronounced in the word, and the jazm by dropping the lām. It is specific to the defective verb, whether ending in yāʾ or wāw, other than the dual, the plural and the second-person feminine.",
+   "translation": "The third [type]: that the rafʿ be by an implied ḍamma, the naṣb by a fatḥa pronounced in the word, and the jazm by dropping the lām. It is specific to the final-weak verb, whether ending in yāʾ or wāw, other than the dual, the plural and the second-person feminine.",
    "words": [
     {
      "ar": "الثَّالِثُ",
@@ -2524,7 +2524,7 @@
     },
     {
      "ar": "بِالنَّاقِصِ",
-     "gloss": "to the defective verb",
+     "gloss": "to the final-weak verb",
      "irab": "bi- is ḥarf jarr; the noun is majrūr by kasra; the jār-majrūr is mutaʿalliq bi- يَخْتَصُّ.",
      "punct": false,
      "sentenceRole": "جار"
@@ -2687,7 +2687,7 @@
    ]
   },
   {
-   "translation": "The fourth [type]: that the rafʿ be by an implied ḍamma, the naṣb by an implied fatḥa, and the jazm by dropping the lām. It is specific to the defective verb ending in alif, other than the dual, the plural and the second-person feminine.",
+   "translation": "The fourth [type]: that the rafʿ be by an implied ḍamma, the naṣb by an implied fatḥa, and the jazm by dropping the lām. It is specific to the final-weak verb ending in alif, other than the dual, the plural and the second-person feminine.",
    "words": [
     {
      "ar": "الرَّابِعُ",
@@ -2802,7 +2802,7 @@
     },
     {
      "ar": "بِالنَّاقِصِ",
-     "gloss": "to the defective verb",
+     "gloss": "to the final-weak verb",
      "irab": "bi- is ḥarf jarr; the noun is majrūr by kasra; the jār-majrūr is mutaʿalliq bi- يَخْتَصُّ.",
      "punct": false,
      "sentenceRole": "جار"

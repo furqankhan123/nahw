@@ -580,11 +580,11 @@
    ]
   },
   {
-   "translation": "The operator on the ḥāl is a verb or the meaning of a verb.",
+   "translation": "The governing word for the ḥāl is a verb or the meaning of a verb.",
    "words": [
     {
      "ar": "وَالْعَامِلُ",
-     "gloss": "and the operator",
+     "gloss": "and the governing word",
      "irab": "wāw is ḥarf istiʾnāf; الْعَامِلُ is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "مبتدأ"
@@ -639,7 +639,7 @@
    ]
   },
   {
-   "translation": "The ḥāl is always indefinite, and the owner of the ḥāl is usually definite, as you saw in the examples mentioned.",
+   "translation": "The ḥāl is always indefinite, and the noun the ḥāl describes is usually definite, as you saw in the examples mentioned.",
    "words": [
     {
      "ar": "وَالْحَالُ",
@@ -670,7 +670,7 @@
     },
     {
      "ar": "وَذُو",
-     "gloss": "and the owner",
+     "gloss": "and the noun it describes",
      "irab": "wāw is ḥarf ʿaṭf; ذُو is mubtadaʾ, marfūʿ by the wāw (one of the five nouns); muḍāf.",
      "punct": false,
      "sentenceRole": "مبتدأ"

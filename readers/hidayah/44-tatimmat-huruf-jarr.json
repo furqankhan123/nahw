@@ -1307,7 +1307,7 @@
    "words": [
     {
      "ar": "وَبِمَعْنَى",
-     "gloss": "and in the sense of",
+     "gloss": "and with the meaning of",
      "irab": "wāw is ḥarf ʿaṭf, on the whole preceding clause; bāʾ is ḥarf jarr; maʿnā is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- the suppressed khabar كَائِنَةٌ of هِيَ.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -1525,11 +1525,11 @@
    ]
   },
   {
-   "translation": "And [it comes] in the sense of the wāw in oaths, to express wonder, as in the saying of the Hudhalī: \"By God! The one with the twisted horns endures through the days, on a towering mountain where the ẓayyān and the myrtle grow.\"",
+   "translation": "And [it comes] with the meaning of the wāw in oaths, to express wonder, as in the saying of the Hudhalī: \"By God! The one with the twisted horns endures through the days, on a towering mountain where the ẓayyān and the myrtle grow.\"",
    "words": [
     {
      "ar": "وَبِمَعْنَى",
-     "gloss": "and in the sense of",
+     "gloss": "and with the meaning of",
      "irab": "wāw is ḥarf ʿaṭf, maʿṭūf on the whole preceding clause; bi- is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara and is muḍāf; the jār-majrūr is mutaʿalliq bi- a suppressed khabar, taqdīruhu كَائِنَةٌ (the subject being the lām, the mubtadaʾ).",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -1669,7 +1669,7 @@
    ]
   },
   {
-   "translation": "And rubba [\"many a / few a\"] is for diminution, just as the khabarī kam is for multiplication; it claims the front of the sentence and enters only upon a described indefinite noun, for example \"Many a generous man have I met\", or upon an indeterminate, singular, always masculine pronoun, specified by an accusative indefinite noun, for example \"Many a man, and many two men, and many men, and many a woman, and many two women.\"",
+   "translation": "And rubba [\"many a / few a\"] is for diminution, just as the khabarī kam is for multiplication; it claims the front of the sentence and comes only before a described indefinite noun, for example \"Many a generous man have I met\", or upon an indeterminate, singular, always masculine pronoun, specified by an accusative indefinite noun, for example \"Many a man, and many two men, and many men, and many a woman, and many two women.\"",
    "words": [
     {
      "ar": "وَ",
@@ -1807,7 +1807,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "it enters",
+     "gloss": "it comes before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; its fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to رُبَّ.",
      "punct": false
     },
@@ -2199,7 +2199,7 @@
    ]
   },
   {
-   "translation": "Sometimes the \"mā\" of prevention (that is, the one that prevents [rubba] from governing) attaches to it and then enters upon the two sentences, like: \"Perhaps Zayd stood\" and \"Perhaps Zayd is standing.\"",
+   "translation": "Sometimes the \"mā\" of prevention (that is, the one that prevents [rubba] from governing) attaches to it and then comes before the two sentences, like: \"Perhaps Zayd stood\" and \"Perhaps Zayd is standing.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -2267,7 +2267,7 @@
     },
     {
      "ar": "الْعَمَلِ",
-     "gloss": "working",
+     "gloss": "governing effect",
      "irab": "majrūr by ḥarf al-jarr عَنْ, by kasra.",
      "punct": false,
      "sentenceRole": "مجرور"
@@ -2280,7 +2280,7 @@
     },
     {
      "ar": "فَتَدْخُلُ",
-     "gloss": "and so it enters",
+     "gloss": "and so it comes before",
      "irab": "fāʾ is ḥarf ʿaṭf; the verb is fiʿl muḍāriʿ marfūʿ by ḍamma, maʿṭūf on the whole clause تَلْحَقُهَا مَا; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to مَا.",
      "punct": false,
      "sentenceRole": "حرف العطف"

@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The fourth of the things whose verb is deleted obligatorily is the vocative (al-munādā). It is a noun that is called by means of a vocative particle, explicitly in the wording, such as \"O ʿAbd Allāh!\", that is, \"I call ʿAbd Allāh\". The vocative particle stands in the place of \"I call\" and \"I summon\".",
+   "translation": "The fourth of the things whose verb is deleted obligatorily is the vocative (al-munādā). It is a noun that is called by means of a vocative particle, explicitly in form, such as \"O ʿAbd Allāh!\", that is, \"I call ʿAbd Allāh\". The vocative particle takes the place of \"I call\" and \"I summon\".",
    "words": [
     {
      "ar": "الرَّابِعُ",
@@ -406,7 +406,7 @@
    ]
   },
   {
-   "translation": "Sometimes the vocative particle is omitted in the wording, as in the saying of God Most High: \"Yūsuf, turn away from this.\"",
+   "translation": "Sometimes the vocative particle is omitted in form, as in the saying of God Most High: \"Yūsuf, turn away from this.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -436,7 +436,7 @@
     },
     {
      "ar": "لَفْظًا",
-     "gloss": "in the wording",
+     "gloss": "in form",
      "irab": "ḥāl from حَرْفُ in the sense of malfūẓan, manṣūb by fatḥa.",
      "punct": false,
      "alt": "Or manṣūb ʿalā nazʿ al-khāfiḍ.",
@@ -515,7 +515,7 @@
    ]
   },
   {
-   "translation": "And know that the vocative has several types. If it is a single (non-annexed) definite noun, it is built on the sign of rafʿ, such as the ḍamma and its like, as in \"O Zayd!\", \"O man!\", \"O two Zayds!\" and \"O Zayds!\".",
+   "translation": "And know that the vocative has several types. If it is a single (non-annexed) definite noun, it is fixed on the sign of rafʿ, such as the ḍamma and its like, as in \"O Zayd!\", \"O man!\", \"O two Zayds!\" and \"O Zayds!\".",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -602,7 +602,7 @@
     },
     {
      "ar": "يُبْنَى",
-     "gloss": "is built",
+     "gloss": "is indeclinable",
      "irab": "fiʿl muḍāriʿ majhūl, marfūʿ by ḍamma muqaddara ʿalā al-alif, jawāb al-sharṭ; its nāʾib al-fāʿil is a suppressed pronoun, taqdīruhu هُوَ, referring to الْمُنَادَى. The clause of the sharṭ and its jawāb is the khabar of ... see إِنْ.",
      "punct": false,
      "sentenceRole": "جواب الشرط"
@@ -1964,7 +1964,7 @@
     },
     {
      "ar": "الْمَنْدُوبِ",
-     "gloss": "the lamented one",
+     "gloss": "the lamented noun",
      "irab": "majrūr by kasra after فِي.",
      "punct": false,
      "sentenceRole": "مجرور"

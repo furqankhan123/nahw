@@ -68,7 +68,7 @@
    ]
   },
   {
-   "translation": "The adjective resembling the active participle is a noun derived from an intransitive verb, to indicate one in whom the action subsists, in the sense of permanence.",
+   "translation": "The adjective resembling the active participle is a noun derived from an intransitive verb, to indicate one in whom the action subsists, with the meaning of permanence.",
    "words": [
     {
      "ar": "الصِّفَةُ",
@@ -424,7 +424,7 @@
     },
     {
      "ar": "عَمَلَ",
-     "gloss": "the work",
+     "gloss": "the governing effect",
      "irab": "mafʿūl muṭlaq, manṣūb by fatḥa; muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول مطلق"

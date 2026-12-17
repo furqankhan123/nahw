@@ -154,7 +154,7 @@
    ]
   },
   {
-   "translation": "As for ألا and أما, they enter only upon a sentence, whether nominal, as in the saying of God, Exalted is He: \"Indeed, it is they who are the corrupters,\" and the saying of the poet: \"Indeed, by Him who made [us] weep and laugh, and by Him who caused death and gave life, and by Him whose command is the Command,\" or verbal, as in \"Beware, do not do [it]\" and \"Beware, do you strike?\"",
+   "translation": "As for ألا and أما, they come only before a sentence, whether nominal, as in the saying of God, Exalted is He: \"Indeed, it is they who are the corrupters,\" and the saying of the poet: \"Indeed, by Him who made [us] weep and laugh, and by Him who caused death and gave life, and by Him whose command is the Command,\" or verbal, as in \"Beware, do not do [it]\" and \"Beware, do you strike?\"",
    "words": [
     {
      "ar": "فَأَلَا",
@@ -180,7 +180,7 @@
     },
     {
      "ar": "تَدْخُلَانِ",
-     "gloss": "enter",
+     "gloss": "come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by thubūt al-nūn; the alif is fāʿil, a dual pronoun referring to أَلَا and أَمَا. The clause is khabar of the mubtadaʾ, in the position of rafʿ.",
      "punct": false
     },
@@ -514,7 +514,7 @@
    ]
   },
   {
-   "translation": "The third, هَا, enters upon the nominal sentence, as in \"Here is Zayd, standing,\" and upon the single word, as in \"this\" and \"these.\"",
+   "translation": "The third, هَا, comes before the nominal sentence, as in \"Here is Zayd, standing,\" and before the single word, as in \"this\" and \"these.\"",
    "words": [
     {
      "ar": "وَالثَّالِثُ",
@@ -534,7 +534,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "comes before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to هَا. The clause is khabar of الثَّالِثُ, in the position of rafʿ.",
      "punct": false
     },

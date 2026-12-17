@@ -482,7 +482,7 @@
    ]
   },
   {
-   "translation": "Thumma is for ordering with a delay, as in \"Zayd entered, then ʿAmr\", when Zayd was ahead and there is a delay between them.",
+   "translation": "Thumma is for ordering with a delay, as in \"Zayd came in, then ʿAmr\", when Zayd was ahead and there is a delay between them.",
    "words": [
     {
      "ar": "وَثُمَّ",
@@ -532,7 +532,7 @@
     },
     {
      "ar": "دَخَلَ",
-     "gloss": "entered",
+     "gloss": "came in",
      "irab": "fiʿl māḍī mabnī ʿalā al-fatḥ.",
      "punct": false
     },

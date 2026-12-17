@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "On the emphatic nūn: it was set down to emphasize the imperative and the present-tense verb when it contains a request, corresponding to \"qad\", which emphasizes the past tense.",
+   "translation": "On the emphatic nūn: it was coined to emphasize the imperative and the present-tense verb when it contains a request, corresponding to \"qad\", which emphasizes the past tense.",
    "words": [
     {
      "ar": "فِي",
@@ -40,7 +40,7 @@
     },
     {
      "ar": "وُضِعَتْ",
-     "gloss": "was set down",
+     "gloss": "was coined",
      "irab": "fiʿl majhūl māḍin mabnī ʿalā al-fatḥ; the tāʾ is tāʾ al-taʾnīth; nāʾib al-fāʿil (mafʿūl mā lam yusamma fāʿiluh) is a suppressed pronoun, taqdīruhu هِيَ, referring to هِيَ. The clause is khabar of هِيَ, in the position of rafʿ.",
      "punct": false
     },
@@ -512,11 +512,11 @@
    ]
   },
   {
-   "translation": "It enters, without restriction, upon the imperative, the prohibition, the question, the wish and the offer, as a permissible option, because each of them contains a request, as in \"strike!\", \"do not strike\", \"will you strike?\", \"would that you struck\" and \"will you not stop with us and so gain good?\"",
+   "translation": "It is added, without restriction, to the imperative, the prohibition, the question, the wish and the offer, as a permissible option, because each of them contains a request, as in \"strike!\", \"do not strike\", \"will you strike?\", \"would that you struck\" and \"will you not stop with us and so gain good?\"",
    "words": [
     {
      "ar": "وَتَدْخُلُ",
-     "gloss": "and it enters",
+     "gloss": "and it is added to",
      "irab": "wāw is ḥarf istiʾnāf (after a full stop); the verb is fiʿl muḍāriʿ marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to نُونِ التَّأْكِيدِ.",
      "punct": false,
      "sentenceRole": "حرف استئناف"
@@ -825,7 +825,7 @@
    ]
   },
   {
-   "translation": "It [the emphatic nūn] may enter an oath, and then it is obligatory, because an oath usually falls on something the speaker wants to bring about. So they wanted the end of the oath not to be devoid of the meaning of emphasis, just as its beginning is not devoid of it, as in: \"By God, I will surely do such-and-such.\"",
+   "translation": "It [the emphatic nūn] may be added to an oath, and then it is obligatory, because an oath usually falls on something the speaker wants to bring about. So they wanted the end of the oath not to be devoid of the meaning of emphasis, just as its beginning is not devoid of it, as in: \"By God, I will surely do such-and-such.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -836,7 +836,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "is added to",
      "irab": "Fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to the emphatic nūn.",
      "punct": false
     },
@@ -1794,7 +1794,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "is added to",
      "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to نُونُ; the clause is khabar of نُونُ, in the position of rafʿ.",
      "punct": false
     },
@@ -1968,7 +1968,7 @@
     },
     {
      "ar": "سَاكِنَةً",
-     "gloss": "silent",
+     "gloss": "vowelless",
      "irab": "the second mafʿūl bihi, manṣūb by fatḥa; or ḥāl of the hāʾ, since the verb is of two objects.",
      "punct": false,
      "sentenceRole": "مفعول به"
@@ -1995,7 +1995,7 @@
     },
     {
      "ar": "السَّاكِنَيْنِ",
-     "gloss": "the two silent letters",
+     "gloss": "the two vowelless letters",
      "irab": "muḍāf ilayhi, majrūr by yāʾ because it is a dual.",
      "punct": false
     },

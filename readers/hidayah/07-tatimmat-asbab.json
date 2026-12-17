@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "As for non-Arabic origin: its condition is that the word be a proper name in the foreign language and exceed three letters, as in \"Ibrāhīm and Ismāʿīl\", or be triliteral with a vowelled middle letter, as in \"Shatar\". So \"lijām\" (bridle) is fully declinable, because it is not a proper name in the foreign language, and \"Nūḥ\" is fully declinable, because its middle letter is silent.",
+   "translation": "As for non-Arabic origin: its condition is that the word be a proper name in the foreign language and exceed three letters, as in \"Ibrāhīm and Ismāʿīl\", or be triliteral with a vowelled middle letter, as in \"Shatar\". So \"lijām\" (bridle) is fully declinable, because it is not a proper name in the foreign language, and \"Nūḥ\" is fully declinable, because its middle letter is vowelless.",
    "words": [
     {
      "ar": "أَمَّا",
@@ -337,7 +337,7 @@
    ]
   },
   {
-   "translation": "As for the plural: its condition is that it be on the pattern of the ultimate plural, which is: after the plural alif, two vowelled letters, as in \"masājid\"; or one doubled letter, like \"dawābb\"; or three letters whose middle one is silent, not admitting the tāʾ (hāʾ), as in \"maṣābīḥ\".",
+   "translation": "As for the plural: its condition is that it be on the pattern of the ultimate plural, which is: after the plural alif, two vowelled letters, as in \"masājid\"; or one doubled letter, like \"dawābb\"; or three letters whose middle one is vowelless, not admitting the tāʾ (hāʾ), as in \"maṣābīḥ\".",
    "words": [
     {
      "ar": "أَمَّا",
@@ -571,7 +571,7 @@
     },
     {
      "ar": "سَاكِنٌ",
-     "gloss": "silent",
+     "gloss": "vowelless",
      "irab": "khabar, marfūʿ by ḍamma; the clause أَوْسَطُهَا سَاكِنٌ is naʿt of أَحْرُفٍ, in the position of jarr.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -1323,7 +1323,7 @@
    ]
   },
   {
-   "translation": "And if the two extra letters occur in an adjective, then its condition is that its feminine not be on the pattern «فَعْلَانَةُ», as in «سَكْرَانُ» (drunk) and «عَطْشَانُ» (thirsty). So «نَدْمَانُ» (companion) is fully declinable, because «نَدْمَانَةُ» exists.",
+   "translation": "And if the two added letters occur in an adjective, then its condition is that its feminine not be on the pattern «فَعْلَانَةُ», as in «سَكْرَانُ» (drunk) and «عَطْشَانُ» (thirsty). So «نَدْمَانُ» (companion) is fully declinable, because «نَدْمَانَةُ» exists.",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -1720,7 +1720,7 @@
    ]
   },
   {
-   "translation": "And if it is not specific to it, then it is necessary that one of the letters of the imperfect be at its beginning, and they are «أَتَيْنَ», and that the hāʾ not enter it, as in «أَحْمَدُ», «يَشْكُرُ», «تَغْلِبُ» and «نَرْجِسُ».",
+   "translation": "And if it is not specific to it, then it is necessary that one of the letters of the imperfect be at its beginning, and they are «أَتَيْنَ», and that the hāʾ not be added to it, as in «أَحْمَدُ», «يَشْكُرُ», «تَغْلِبُ» and «نَرْجِسُ».",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -1850,7 +1850,7 @@
     },
     {
      "ar": "يَدْخُلَهُ",
-     "gloss": "enter it",
+     "gloss": "be added to it",
      "irab": "fiʿl muḍāriʿ, manṣūb by fatḥa (أَنْ understood by the ʿaṭf); the hāʾ is mafʿūl bihi muqaddam, in the position of naṣb, referring to الْوَزْنِ.",
      "punct": false
     },
@@ -2651,7 +2651,7 @@
    ]
   },
   {
-   "translation": "Every diptote, when it is made the first term of an iḍāfa or the definite article enters it, then the kasra enters it in the case of genitive, for example: \"I passed by your Aḥmad and by the Aḥmad.\"",
+   "translation": "Every diptote, when it is made the first term of an iḍāfa or the definite article is added to it, then the kasra is added to it in the case of genitive, for example: \"I passed by your Aḥmad and by the Aḥmad.\"",
    "words": [
     {
      "ar": "وَكُلُّ",
@@ -2708,7 +2708,7 @@
     },
     {
      "ar": "دَخَلَهُ",
-     "gloss": "enters it",
+     "gloss": "is added to it",
      "irab": "fiʿl māḍin, mabnī ʿalā al-fatḥ, fiʿl al-sharṭ maʿṭūf on the clause أُضِيفَ; the hāʾ is a pronoun attached, mafʿūl bihi, in the position of naṣb, referring to مَا.",
      "punct": false,
      "sentenceRole": "فعل الشرط"
@@ -2728,7 +2728,7 @@
     },
     {
      "ar": "فَيَدْخُلُهُ",
-     "gloss": "then it enters it",
+     "gloss": "then it is added to it",
      "irab": "fāʾ is ḥarf jazāʾ (rābiṭa li-jawāb al-sharṭ); يَدْخُلُ is fiʿl muḍāriʿ marfūʿ by ḍamma, jawāb al-sharṭ, in the position of jazm; the hāʾ is mafʿūl bihi, in the position of naṣb, referring to مَا.",
      "punct": false,
      "flag": "The verb after a jāzim-less ḥarf sharṭ إِذَا is not itself majzūm in form; the clause is jawāb al-sharṭ in the position of jazm.",

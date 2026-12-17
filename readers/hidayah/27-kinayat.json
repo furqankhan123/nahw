@@ -592,7 +592,7 @@
    ]
   },
   {
-   "translation": "And the preposition \"min\" may enter on both kinds. You say: \"How many a man I have met!\" and \"How many a possession I have spent!\"",
+   "translation": "And the preposition \"min\" may come before both kinds. You say: \"How many a man I have met!\" and \"How many a possession I have spent!\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -603,7 +603,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "comes before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is the word مِنْ that follows.",
      "punct": false
     },
@@ -763,7 +763,7 @@
     },
     {
      "ar": "التَّمْيِيزُ",
-     "gloss": "the specifier",
+     "gloss": "the tamyīz",
      "irab": "nāʾib al-fāʿil (mafʿūl mā lam yusamma fāʿiluh) of يُحْذَفُ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "نائب الفاعل"

@@ -496,7 +496,7 @@
     },
     {
      "ar": "عَمَلَ",
-     "gloss": "the work of",
+     "gloss": "the governing effect of",
      "irab": "mafʿūl muṭlaq (“acts the way of”), manṣūb by fatḥa; muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول مطلق"
@@ -1094,7 +1094,7 @@
     },
     {
      "ar": "فَالْعَمَلُ",
-     "gloss": "then the work",
+     "gloss": "then the governing effect",
      "irab": "fāʾ is ḥarf jazāʾ (rābiṭa) for jawāb al-sharṭ; العَمَلُ is mubtadaʾ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "حرف جزاء"
@@ -1424,7 +1424,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bi- is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- the ḥāl or يَدُلَّ.",
      "punct": false,
      "sentenceRole": "مجرور"
@@ -1759,7 +1759,7 @@
    ]
   },
   {
-   "translation": "It (the active participle) acts like its active verb, if it carries the sense of the present or the future, and relies on a subject, as in \"Zayd's father is standing\"; or on the owner of a ḥāl, as in \"Zayd came to me, his father striking ʿAmr\"; or on a relative noun, as in \"I passed by the one whose father is striking ʿAmr\"; or on a described noun, as in \"I have a man whose father is striking ʿAmr\"; or on the interrogative hamza, as in \"Is Zayd standing?\"; or on a negative particle, as in \"Zayd is not standing.\"",
+   "translation": "It (the active participle) acts like its active verb, if it carries the sense of the present or the future, and relies on a subject, as in \"Zayd's father is standing\"; or on the noun the ḥāl describes, as in \"Zayd came to me, his father striking ʿAmr\"; or on a relative noun, as in \"I passed by the one whose father is striking ʿAmr\"; or on a qualified noun, as in \"I have a man whose father is striking ʿAmr\"; or on the interrogative hamza, as in \"Is Zayd standing?\"; or on a negative particle, as in \"Zayd is not standing.\"",
    "words": [
     {
      "ar": "وَهُوَ",
@@ -1810,7 +1810,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bi- is ḥarf jarr; the noun is muḍāf, majrūr by kasra muqaddara; the jār-majrūr is mutaʿalliq bi- كَائِنًا and is khabar kāna, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1924,7 +1924,7 @@
     },
     {
      "ar": "ذِي",
-     "gloss": "the owner of",
+     "gloss": "the noun it describes",
      "irab": "maʿṭūf on الْمُبْتَدَأِ, majrūr by yāʾ (one of the five nouns), muḍāf.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -2081,7 +2081,7 @@
     },
     {
      "ar": "مَوْصُوفٍ",
-     "gloss": "a described noun",
+     "gloss": "a qualified noun",
      "irab": "maʿṭūf on الْمُبْتَدَأِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -2316,7 +2316,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bi- is ḥarf jarr; the noun is muḍāf, majrūr by kasra muqaddara; the jār-majrūr is mutaʿalliq bi- كَائِنًا and is khabar kāna, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "جار"
@@ -2743,7 +2743,7 @@
    ]
   },
   {
-   "translation": "Its form from the unaugmented triliteral verb is on the pattern \"mafʿūl\", either in the wording, like \"maḍrūb\" (struck), or in the underlying form, like \"maqūl\" (said) and \"marmiyy\" (thrown).",
+   "translation": "Its form from the unaugmented triliteral verb is on the pattern \"mafʿūl\", either in form, like \"maḍrūb\" (struck), or in the underlying form, like \"maqūl\" (said) and \"marmiyy\" (thrown).",
    "words": [
     {
      "ar": "وَصِيغَتُهُ",
@@ -2807,7 +2807,7 @@
     },
     {
      "ar": "لَفْظًا",
-     "gloss": "in wording",
+     "gloss": "in form",
      "irab": "tamyīz, manṣūb by fatḥa.",
      "punct": false,
      "alt": "Or manṣūb ʿalā nazʿ al-khāfiḍ (مِنْ جِهَةِ اللَّفْظِ).",
@@ -2926,7 +2926,7 @@
    ]
   },
   {
-   "translation": "And its form from verbs other than the triliteral is like the active participle of that verb, with a fatḥa on the letter before the last, like \"mudkhal\" (made to enter) and \"mustakhraj\" (extracted).",
+   "translation": "And its form from verbs other than the triliteral is like the active participle of that verb, with a fatḥa on the letter before the last, like \"mudkhal\" (made to go in) and \"mustakhraj\" (extracted).",
    "words": [
     {
      "ar": "وَمِنْ",
@@ -3068,7 +3068,7 @@
     },
     {
      "ar": "عَمَلَ",
-     "gloss": "the work of",
+     "gloss": "the governing effect of",
      "irab": "mafʿūl muṭlaq (nāʾib ʿan al-maṣdar), manṣūb by fatḥa ẓāhira, and muḍāf.",
      "punct": false,
      "sentenceRole": "مفعول مطلق"

@@ -940,7 +940,7 @@
    ]
   },
   {
-   "translation": "The two particles of interrogation are the hamza and \"hal\". They have the right of first place in the sentence, and they enter a sentence, whether it is nominal, as in \"Is Zayd standing?\", or verbal, as in \"Did Zayd stand?\". Their entering a verbal sentence is more frequent, because interrogation with a verb is more fitting.",
+   "translation": "The two particles of interrogation are the hamza and \"hal\". They have the right of first place in the sentence, and they come before a sentence, whether it is nominal, as in \"Is Zayd standing?\", or verbal, as in \"Did Zayd stand?\". Their coming before a verbal sentence is more frequent, because interrogation with a verb is more fitting.",
    "words": [
     {
      "ar": "حَرْفَا",
@@ -1009,7 +1009,7 @@
     },
     {
      "ar": "وَتَدْخُلَانِ",
-     "gloss": "and they enter",
+     "gloss": "and they come before",
      "irab": "wāw is ḥarf ʿaṭf, maʿṭūf on the whole preceding clause; the verb is fiʿl muḍāriʿ marfūʿ by thubūt al-nūn; the alif is the fāʿil, ḍamīr muttaṣil in the position of rafʿ, referring to الْحَرْفَانِ.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -1179,11 +1179,11 @@
    ]
   },
   {
-   "translation": "Their entering a verbal sentence is more frequent, because interrogation with a verb is more fitting.",
+   "translation": "Their coming before a verbal sentence is more frequent, because interrogation with a verb is more fitting.",
    "words": [
     {
      "ar": "وَدُخُولُهُمَا",
-     "gloss": "and their entering",
+     "gloss": "and their coming before",
      "irab": "wāw is ḥarf istiʾnāf; دُخُولُ is mubtadaʾ, marfūʿ by ḍamma, and muḍāf; the pronoun هُمَا is muḍāf ilayhi in the position of jarr.",
      "punct": false,
      "sentenceRole": "مبتدأ"
@@ -1252,7 +1252,7 @@
    ]
   },
   {
-   "translation": "The hamza may sometimes enter places where hal cannot enter, such as: \"Was it Zayd you hit?\", \"Do you hit Zayd when he is your brother?\", \"Is Zayd with you, or ʿAmr?\", \"Is he who was…?\" (the Qurʾānic \"أَوَمَنْ كَانَ\"), \"Is he who was…?\" (\"أَفَمَنْ كَانَ\"), and \"Then, when it has come to pass…?\" (\"أَثُمَّ إِذَا مَا وَقَعَ\").",
+   "translation": "The hamza may sometimes occur in places where hal cannot occur, such as: \"Was it Zayd you hit?\", \"Do you hit Zayd when he is your brother?\", \"Is Zayd with you, or ʿAmr?\", \"Is he who was…?\" (the Qurʾānic \"أَوَمَنْ كَانَ\"), \"Is he who was…?\" (\"أَفَمَنْ كَانَ\"), and \"Then, when it has come to pass…?\" (\"أَثُمَّ إِذَا مَا وَقَعَ\").",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -1263,7 +1263,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "occurs",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; its fāʿil is الْهَمْزَةُ.",
      "punct": false
     },
@@ -1534,7 +1534,7 @@
     },
     {
      "ar": "مَا",
-     "gloss": "(extra)",
+     "gloss": "(redundant)",
      "irab": "no role: ḥarf zāʾid li-taʾkīd al-sharṭ, mabnī ʿalā al-sukūn.",
      "punct": false
     },

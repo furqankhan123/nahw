@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The defective verbs are verbs coined to establish the subject in a state other than the state of their own verbal noun. They are: kāna, ṣāra, aṣbaḥa, amsā, and so on to the end of them.",
+   "translation": "The incomplete verbs are verbs coined to establish the subject in a state other than the state of their own verbal noun. They are: kāna, ṣāra, aṣbaḥa, amsā, and so on to the end of them.",
    "words": [
     {
      "ar": "الْأَفْعَالُ",
@@ -156,11 +156,11 @@
    ]
   },
   {
-   "translation": "They enter the nominal sentence to convey the ascription of the ruling of their meaning to it. So they make the first term marfūʿ and the second manṣūb, and you say: \"Zayd was standing.\"",
+   "translation": "They come before the nominal sentence to convey the ascription of the ruling of their meaning to it. So they make the first term marfūʿ and the second manṣūb, and you say: \"Zayd was standing.\"",
    "words": [
     {
      "ar": "تَدْخُلُ",
-     "gloss": "they enter",
+     "gloss": "they come before",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to الْأَفْعَالُ النَّاقِصَةُ. The clause is khabariyya, istiʾnāf (after a full stop).",
      "punct": false
     },
@@ -574,7 +574,7 @@
    ]
   },
   {
-   "translation": "And the complete [kāna]: it is in the sense of \"to be established and to occur\", like \"There was a fight\", that is, the fight occurred.",
+   "translation": "And the complete [kāna]: it is with the meaning of \"to be established and to occur\", like \"There was a fight\", that is, the fight occurred.",
    "words": [
     {
      "ar": "وَتَامَّةٌ",
@@ -600,7 +600,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara (on the alif) and is muḍāf; the jār-majrūr is mutaʿalliq bi- khabar suppressed, taqdīruhu كَائِنَةٌ.",
      "punct": false,
      "alt": "The jār-majrūr itself is the khabar of هِيَ, in the position of rafʿ.",
@@ -1112,7 +1112,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara and is muḍāf; the jār-majrūr is khabar takūn, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "جار"
@@ -1189,14 +1189,14 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara and is muḍāf; the jār-majrūr is mutaʿalliq bi- the ḥāl تَامَّةً.",
      "punct": false,
      "sentenceRole": "جار"
     },
     {
      "ar": "دَخَلَ",
-     "gloss": "to enter",
+     "gloss": "to reach",
      "irab": "muḍāf ilayhi, majrūr by kasra muqaddara; a fiʿl māḍin mabnī ʿalā al-fatḥa quoted as a word (ḥikāya), its fāʿil a suppressed pronoun, taqdīruhu هُوَ.",
      "punct": false
     },
@@ -1385,7 +1385,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; مَعْنَى is majrūr by kasra muqaddara, muḍāf. The jār-majrūr is mutaʿalliq bi- كَائِنَيْنِ (suppressed), the khabar of يَكُونَانِ, in the position of naṣb.",
      "punct": false,
      "sentenceRole": "جار"
@@ -2602,7 +2602,7 @@
    ]
   },
   {
-   "translation": "Sometimes أَنْ enters it, for example: “Zayd almost stood.”",
+   "translation": "Sometimes أَنْ is added to it, for example: “Zayd almost stood.”",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -2613,7 +2613,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "is added to",
      "irab": "fiʿl muḍāriʿ, marfūʿ by ḍamma; the clause is maʿṭūf on the whole preceding sentence.",
      "punct": false
     },

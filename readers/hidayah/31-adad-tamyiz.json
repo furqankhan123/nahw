@@ -744,7 +744,7 @@
    ]
   },
   {
-   "translation": "Know that the number one and the number two have no specifier, because the word of the specified noun itself makes mention of the number unnecessary in their case. You say: \"I have a man\" and \"two men.\"",
+   "translation": "Know that the number one and the number two have no specifier, because the word of the word it specifies itself makes mention of the number unnecessary in their case. You say: \"I have a man\" and \"two men.\"",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -823,7 +823,7 @@
     },
     {
      "ar": "الْمُمَيِّزِ",
-     "gloss": "the specified noun",
+     "gloss": "the word it specifies",
      "irab": "muḍāf ilayhi, majrūr by kasra.",
      "punct": false
     },
@@ -1124,7 +1124,7 @@
     },
     {
      "ar": "الْمُمَيِّزُ",
-     "gloss": "the specifier",
+     "gloss": "the tamyīz",
      "irab": "ism kāna, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "اسم كان"
@@ -1324,11 +1324,11 @@
    ]
   },
   {
-   "translation": "The specifier of \"eleven\" up to \"ninety-nine\" is accusative and singular. You say: \"eleven men,\" \"eleven women,\" \"ninety-nine men,\" and \"ninety-nine women.\"",
+   "translation": "The tamyīz of \"eleven\" up to \"ninety-nine\" is accusative and singular. You say: \"eleven men,\" \"eleven women,\" \"ninety-nine men,\" and \"ninety-nine women.\"",
    "words": [
     {
      "ar": "وَمُمَيِّزُ",
-     "gloss": "and the specifier of",
+     "gloss": "and the tamyīz of",
      "irab": "wāw is ḥarf istiʾnāf (first word of the passage); the noun is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
      "sentenceRole": "حرف استئناف"
@@ -1582,11 +1582,11 @@
    ]
   },
   {
-   "translation": "The specifier of \"hundred,\" \"thousand,\" their duals, and the plural of \"thousand\" is genitive and singular. You say: \"a hundred men,\" \"a hundred women,\" \"a thousand men,\" \"a thousand women,\" \"two hundred men,\" \"two hundred women,\" \"two thousand men,\" \"two thousand women,\" \"three thousand men,\" and \"three thousand women.\"",
+   "translation": "The tamyīz of \"hundred,\" \"thousand,\" their duals, and the plural of \"thousand\" is genitive and singular. You say: \"a hundred men,\" \"a hundred women,\" \"a thousand men,\" \"a thousand women,\" \"two hundred men,\" \"two hundred women,\" \"two thousand men,\" \"two thousand women,\" \"three thousand men,\" and \"three thousand women.\"",
    "words": [
     {
      "ar": "وَمُمَيِّزُ",
-     "gloss": "and the specifier of",
+     "gloss": "and the tamyīz of",
      "irab": "wāw is ḥarf istiʾnāf (follows a full stop); the noun is mubtadaʾ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
      "sentenceRole": "حرف استئناف"

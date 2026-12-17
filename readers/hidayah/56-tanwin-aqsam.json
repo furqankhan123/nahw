@@ -145,7 +145,7 @@
    ]
   },
   {
-   "translation": "The first is the tanwīn of tamakkun (full declinability), which indicates that the noun is firmly established in its nominal status, that is, that it is munṣarif (able to take the case vowels), as in 'Zayd'.",
+   "translation": "The first is the tanwīn of tamakkun (full declinability), which indicates that the noun is fully declinable in its nominal status, that is, that it is munṣarif (able to take the case vowels), as in 'Zayd'.",
    "words": [
     {
      "ar": "الْأَوَّلُ",
@@ -216,7 +216,7 @@
     },
     {
      "ar": "مُتَمَكِّنٌ",
-     "gloss": "firmly established",
+     "gloss": "fully declinable",
      "irab": "khabar anna, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر أنَّ"

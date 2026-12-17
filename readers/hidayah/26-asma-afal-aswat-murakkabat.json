@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "The fourth type: verb-nouns. A verb-noun is every noun that has the meaning of the imperative or the past tense, such as \"Ruwayda Zayd\" (\"Ruwayda Zaydan\"), i.e. \"give him respite\", and \"Hayhāta Zayd\", i.e. \"he is far away\"; or that is on the pattern \"faʿāl\" with the meaning of the imperative, and this is regular from the triliteral verb, such as \"nazāli\", meaning \"come down\", and \"tarāki\", meaning \"leave\".",
+   "translation": "The fourth type: verb-like nouns. A verb-like noun is every noun that has the meaning of the imperative or the past tense, such as \"Ruwayda Zayd\" (\"Ruwayda Zaydan\"), i.e. \"give him respite\", and \"Hayhāta Zayd\", i.e. \"he is far away\"; or that is on the pattern \"faʿāl\" with the meaning of the imperative, and this is regular from the triliteral verb, such as \"nazāli\", meaning \"come down\", and \"tarāki\", meaning \"leave\".",
    "words": [
     {
      "ar": "النَّوْعُ",
@@ -28,7 +28,7 @@
     },
     {
      "ar": "أَسْمَاءُ",
-     "gloss": "verb-nouns",
+     "gloss": "verb-like nouns",
      "irab": "khabar of the mubtadaʾ النَّوْعُ, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "خبر"
@@ -392,7 +392,7 @@
    ]
   },
   {
-   "translation": "And there is attached to it [the verb-noun] a word on the pattern «فَعَالِ» when it is a definite verbal noun (maṣdar), such as «فَجَارِ» meaning \"immorality\", or an adjective for a feminine, as in \"O wicked woman!\" («يَا فَسَاقِ», meaning «فَاسِقَةٍ») and \"O vile woman!\" («يَا لَكَاعِ», meaning «لَاكِعَةٍ»), or a proper name for feminine individuals, such as «قَطَامِ», «غَلَابِ» and «حَضَارِ».",
+   "translation": "And there is attached to it [the verb-like noun] a word on the pattern «فَعَالِ» when it is a definite verbal noun (maṣdar), such as «فَجَارِ» meaning \"immorality\", or an adjective for a feminine, as in \"O wicked woman!\" («يَا فَسَاقِ», meaning «فَاسِقَةٍ») and \"O vile woman!\" («يَا لَكَاعِ», meaning «لَاكِعَةٍ»), or a proper name for feminine individuals, such as «قَطَامِ», «غَلَابِ» and «حَضَارِ».",
    "words": [
     {
      "ar": "وَيَلْحَقُ",
@@ -751,7 +751,7 @@
    ]
   },
   {
-   "translation": "These three are not among the verb-nouns; they are mentioned here only because of their relatedness to them.",
+   "translation": "These three are not among the verb-like nouns; they are mentioned here only because of their relatedness to them.",
    "words": [
     {
      "ar": "وَهَذِهِ",
@@ -836,7 +836,7 @@
    ]
   },
   {
-   "translation": "The fifth type: sound-words. A sound-word is every expression by which a sound is imitated, such as «غَاقِ» for the cawing of the crow, or by which animals are called, such as «نَخِّ» for making a camel kneel.",
+   "translation": "The fifth type: onomatopoeic words. An onomatopoeic word is every expression by which a sound is imitated, such as «غَاقِ» for the cawing of the crow, or by which animals are called, such as «نَخِّ» for making a camel kneel.",
    "words": [
     {
      "ar": "النَّوْعُ",
@@ -867,7 +867,7 @@
     },
     {
      "ar": "الْأَصْوَاتُ",
-     "gloss": "sound-words",
+     "gloss": "onomatopoeic words",
      "irab": "badal of الْأَسْمَاءُ, marfūʿ by ḍamma.",
      "punct": false,
      "alt": "It could be naʿt of الْأَسْمَاءُ by taʾwīl.",
@@ -1224,7 +1224,7 @@
    ]
   },
   {
-   "translation": "If the second part includes a particle, building both parts on the fatḥa is obligatory, as in \"eleven\" up to \"nineteen\", except \"twelve\", which is declined like the dual.",
+   "translation": "If the second part includes a particle, making both parts indeclinable on the fatḥa is obligatory, as in \"eleven\" up to \"nineteen\", except \"twelve\", which is declined like the dual.",
    "words": [
     {
      "ar": "فَإِنْ",
@@ -1269,7 +1269,7 @@
     },
     {
      "ar": "بِنَاؤُهُمَا",
-     "gloss": "their building",
+     "gloss": "their fixed ending",
      "irab": "fāʿil, marfūʿ by ḍamma; muḍāf. The humā is muḍāf ilayhi, in the position of jarr.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -1507,7 +1507,7 @@
     },
     {
      "ar": "بِنَاءُ",
-     "gloss": "building",
+     "gloss": "fixed ending",
      "irab": "khabar of أَفْصَحُهَا, marfūʿ by ḍamma; muḍāf.",
      "punct": false,
      "sentenceRole": "خبر"

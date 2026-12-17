@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "Triptote (munṣarif) is that which does not contain two causes, or one cause that stands in for both of them, from among the nine causes, as in \"Zayd\". It is also called the fully declinable noun, and its rule is that the three vowels enter it together with tanwīn.",
+   "translation": "Triptote (munṣarif) is that which does not contain two causes, or one cause that stands in for both of them, from among the nine causes, as in \"Zayd\". It is also called the fully declinable noun, and its rule is that the three vowels are added to it together with tanwīn.",
    "words": [
     {
      "ar": "مُنْصَرِفٌ",
@@ -176,7 +176,7 @@
     },
     {
      "ar": "يَدْخُلَهُ",
-     "gloss": "enters it",
+     "gloss": "is added to it",
      "irab": "fiʿl muḍāriʿ manṣūb by fatḥa after أَنْ; the hāʾ is mafʿūl bihi muqaddam, in the position of naṣb.",
      "punct": false
     },
@@ -499,7 +499,7 @@
    ]
   },
   {
-   "translation": "Its rule is that neither kasra nor tanwīn enters it, and that it stays with fatḥa always in the position of genitive.",
+   "translation": "Its rule is that neither kasra nor tanwīn is added to it, and that it stays with fatḥa always in the position of genitive.",
    "words": [
     {
      "ar": "وَحُكْمُهُ",
@@ -530,7 +530,7 @@
     },
     {
      "ar": "يَدْخُلَهُ",
-     "gloss": "enters it",
+     "gloss": "is added to it",
      "irab": "fiʿl muḍāriʿ manṣūb by fatḥa after أَنْ; the hāʾ is mafʿūl bihi muqaddam, in the position of naṣb.",
      "punct": false
     },
@@ -1519,7 +1519,7 @@
    ]
   },
   {
-   "translation": "As for the feminine with the long alif, whether the alif maqṣūra, as in Ḥublā, or the alif mamdūda, as in Ḥamrāʾ, declining either with tanwīn is absolutely impermissible, because the alif stands in the place of the two causes: femininity and its permanence.",
+   "translation": "As for the feminine with the long alif, whether the alif maqṣūra, as in Ḥublā, or the alif mamdūda, as in Ḥamrāʾ, declining either with tanwīn is absolutely impermissible, because the alif takes the place of the two causes: femininity and its permanence.",
    "words": [
     {
      "ar": "وَالتَّأْنِيثُ",

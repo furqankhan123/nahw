@@ -42,7 +42,7 @@
    ]
   },
   {
-   "translation": "And know that for the kasra-vowelled \"inna\", the lām may enter its predicate,",
+   "translation": "And know that for the kasra-vowelled \"inna\", the lām may come before its predicate,",
    "words": [
     {
      "ar": "وَاعْلَمْ",
@@ -133,7 +133,7 @@
    ]
   },
   {
-   "translation": "and it may be lightened, in which case the lām becomes obligatory for it, as in His words, the Exalted: \"And indeed, every one of them, your Lord will surely repay in full.\"",
+   "translation": "and it may be softened, in which case the lām becomes obligatory for it, as in His words, the Exalted: \"And indeed, every one of them, your Lord will surely repay in full.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -144,7 +144,7 @@
     },
     {
      "ar": "تُخَفَّفُ",
-     "gloss": "it is lightened",
+     "gloss": "it is softened",
      "irab": "fiʿl majhūl, muḍāriʿ marfūʿ by ḍamma; the nāʾib al-fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to إِنَّ; the clause is khabar of a suppressed mubtadaʾ (هِيَ), in the position of rafʿ, or maʿṭūf on the previous clause.",
      "punct": false
     },
@@ -342,7 +342,7 @@
    ]
   },
   {
-   "translation": "And it may enter the verbs that come before the subject and predicate, like His words, the Exalted: \"And indeed we found you to be among the heedless\", and likewise: \"And indeed we think you are among the liars.\"",
+   "translation": "And it may come before the verbs that come before the subject and predicate, like His words, the Exalted: \"And indeed we found you to be among the heedless\", and likewise: \"And indeed we think you are among the liars.\"",
    "words": [
     {
      "ar": "وَيَجُوزُ",
@@ -532,7 +532,7 @@
    ]
   },
   {
-   "translation": "Likewise, the maṣdarī 'anna' may be lightened; in that case it must operate on a suppressed pronoun of the affair, and it enters the sentence to explain the mentioned pronoun, whether the sentence is nominal, as in \"It reached me that Zayd is standing,\"",
+   "translation": "Likewise, the maṣdarī 'anna' may be softened; in that case it must operate on a suppressed pronoun of the affair, and it comes before the sentence to explain the mentioned pronoun, whether the sentence is nominal, as in \"It reached me that Zayd is standing,\"",
    "words": [
     {
      "ar": "وَكَذَلِكَ",
@@ -575,7 +575,7 @@
     },
     {
      "ar": "تُخَفَّفُ",
-     "gloss": "is lightened",
+     "gloss": "is softened",
      "irab": "fiʿl muḍāriʿ majhūl, marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to أَنْ; the clause is khabar of the mubtadaʾ, in the position of rafʿ.",
      "punct": false
     },
@@ -640,7 +640,7 @@
     },
     {
      "ar": "فَتَدْخُلُ",
-     "gloss": "and it enters",
+     "gloss": "and it comes before",
      "irab": "fāʾ is ḥarf ʿaṭf; the verb is fiʿl muḍāriʿ, marfūʿ by ḍamma; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to أَنْ; the clause is maʿṭūf on the whole clause يَجِبُ إِعْمَالُهَا.",
      "punct": false,
      "sentenceRole": "حرف العطف"
@@ -1336,7 +1336,7 @@
    ]
   },
   {
-   "translation": "It may be lightened, in which case it is made inoperative, as in \"Ka-an Zayd is a lion.\"",
+   "translation": "It may be softened, in which case it is made inoperative, as in \"Ka-an Zayd is a lion.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -1347,7 +1347,7 @@
     },
     {
      "ar": "تُخَفَّفُ",
-     "gloss": "it is lightened",
+     "gloss": "it is softened",
      "irab": "fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to كَأَنَّ.",
      "punct": false
     },
@@ -1606,7 +1606,7 @@
     },
     {
      "ar": "غَابَ",
-     "gloss": "was absent",
+     "gloss": "was away",
      "irab": "fiʿl māḍin, mabnī ʿalā al-fatḥ; the clause is maʿṭūf on the whole preceding example.",
      "punct": false
     },
@@ -1750,7 +1750,7 @@
    ]
   },
   {
-   "translation": "It too may be lightened and then made inoperative, as in \"Zayd went, but ʿAmr is with us.\"",
+   "translation": "It too may be softened and then made inoperative, as in \"Zayd went, but ʿAmr is with us.\"",
    "words": [
     {
      "ar": "وَقَدْ",
@@ -1761,7 +1761,7 @@
     },
     {
      "ar": "تُخَفَّفُ",
-     "gloss": "it is lightened",
+     "gloss": "it is softened",
      "irab": "fiʿl majhūl, muḍāriʿ, marfūʿ by ḍamma; nāʾib al-fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to لَكِنَّ.",
      "punct": false
     },
@@ -1852,7 +1852,7 @@
    ]
   },
   {
-   "translation": "\"Layta\" is for wishing, as in \"Would that Zayd were standing.\" Al-Farrāʾ allowed \"Layta Zayd qāʾiman\" (with the khabar in the accusative), in the sense of \"I wish.\"",
+   "translation": "\"Layta\" is for wishing, as in \"Would that Zayd were standing.\" Al-Farrāʾ allowed \"Layta Zayd qāʾiman\" (with the khabar in the accusative), with the meaning of \"I wish.\"",
    "words": [
     {
      "ar": "وَ",
@@ -1992,7 +1992,7 @@
     },
     {
      "ar": "بِمَعْنَى",
-     "gloss": "in the sense of",
+     "gloss": "with the meaning of",
      "irab": "bāʾ is ḥarf jarr; the noun is majrūr by kasra muqaddara, muḍāf; the jār-majrūr is mutaʿalliq bi- أَجَازَ.",
      "punct": false,
      "sentenceRole": "جار"

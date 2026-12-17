@@ -4,7 +4,7 @@
  "subtitle": "",
  "sections": [
   {
-   "translation": "On the particles of condition: they are three: in (if), law (if only/had) and ammā (as for). They have the right to the beginning of the sentence, and each one of them enters upon two sentences, whether both are nominal, both verbal, or different from each other.",
+   "translation": "On the particles of condition: they are three: in (if), law (if only/had) and ammā (as for). They have the right to the beginning of the sentence, and each one of them comes before two sentences, whether both are nominal, both verbal, or different from each other.",
    "words": [
     {
      "ar": "فِي",
@@ -107,7 +107,7 @@
     },
     {
      "ar": "وَيَدْخُلُ",
-     "gloss": "and enters",
+     "gloss": "and comes before",
      "irab": "wāw is ḥarf ʿaṭf, maʿṭūf on the whole clause before it; verb is fiʿl muḍāriʿ marfūʿ by ḍamma, fiʿl al-sharṭ not applicable; its fāʿil is كُلُّ.",
      "punct": false,
      "sentenceRole": "معطوف"
@@ -202,7 +202,7 @@
    ]
   },
   {
-   "translation": "And in is for the future even if it enters upon the past, as in: \"If you visit me, I will honour you.\"",
+   "translation": "And in is for the future even if it comes before a past verb, as in: \"If you visit me, I will honour you.\"",
    "words": [
     {
      "ar": "وَإِنْ",
@@ -228,7 +228,7 @@
     },
     {
      "ar": "دَخَلَتْ",
-     "gloss": "it enters",
+     "gloss": "it comes before",
      "irab": "fiʿl māḍī, mabnī ʿalā al-fatḥa; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to إِنْ.",
      "punct": false
     },
@@ -307,7 +307,7 @@
    ]
   },
   {
-   "translation": "And law is for the past even if it enters upon the present tense, as in: \"If you were to visit me, I would honour you.\" And the verb is necessarily required after both of them, either in expression, as already mentioned, or in implication, as in: \"If you are my visitor, I will honour you.\"",
+   "translation": "And law is for the past even if it comes before a present verb, as in: \"If you were to visit me, I would honour you.\" And the verb is necessarily required after both of them, either in expression, as already mentioned, or in implication, as in: \"If you are my visitor, I will honour you.\"",
    "words": [
     {
      "ar": "وَلَوْ",
@@ -332,7 +332,7 @@
     },
     {
      "ar": "دَخَلَتْ",
-     "gloss": "it enters",
+     "gloss": "it comes before",
      "irab": "fiʿl māḍī, mabnī ʿalā al-fatḥa; the fāʿil is a suppressed pronoun, taqdīruhu هِيَ, referring to لَوْ.",
      "punct": false
     },
@@ -1037,7 +1037,7 @@
     },
     {
      "ar": "تَدْخُلُ",
-     "gloss": "enters",
+     "gloss": "comes before",
      "irab": "fiʿl muḍāriʿ marfūʿ by ḍamma; the fāʿil is حَرْفُ. The clause is ṣilat al-mawṣūl, no position.",
      "punct": false
     },
@@ -1219,7 +1219,7 @@
    ]
   },
   {
-   "translation": "And at that point the second sentence, in wording, is the answer to the oath, not the consequent of the condition.",
+   "translation": "And at that point the second sentence, in form, is the answer to the oath, not the consequent of the condition.",
    "words": [
     {
      "ar": "وَحِينَئِذٍ",
@@ -1431,7 +1431,7 @@
    ]
   },
   {
-   "translation": "As for when the oath occurs in the middle of the speech, with the condition or something else placed before it, it is permissible to give the oath consideration, so that the answer belongs to it, for example: \"If you come to me, by God, I will surely come to you.\" And it is permissible to disregard it, for example: \"If you come to me, by God, I will come to you.\"",
+   "translation": "As for when the oath occurs in the middle of the sentence, with the condition or something else placed before it, it is permissible to give the oath consideration, so that the answer belongs to it, for example: \"If you come to me, by God, I will surely come to you.\" And it is permissible to disregard it, for example: \"If you come to me, by God, I will come to you.\"",
    "words": [
     {
      "ar": "أَمَّا",
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "translation": "And since it was not fitting for a conditional particle to enter upon the fāʾ of the answer, they moved the fāʾ to the second part and placed the first part between ammā and the fāʾ, as a compensation for the deleted verb.",
+   "translation": "And since it was not fitting for a conditional particle to come before the fāʾ of the answer, they moved the fāʾ to the second part and placed the first part between ammā and the fāʾ, as a compensation for the deleted verb.",
    "words": [
     {
      "ar": "وَلَمَّا",
@@ -2422,7 +2422,7 @@
     },
     {
      "ar": "دُخُولُ",
-     "gloss": "the entering",
+     "gloss": "the coming before",
      "irab": "fāʿil of يُنَاسِبْ, marfūʿ by ḍamma, muḍāf.",
      "punct": false,
      "sentenceRole": "فاعل"
@@ -2797,7 +2797,7 @@
     },
     {
      "ar": "عَامِلٌ",
-     "gloss": "an operator",
+     "gloss": "a governing word",
      "irab": "khabar of مُنْطَلِقٌ, marfūʿ by ḍamma.",
      "punct": false,
      "sentenceRole": "خبر"

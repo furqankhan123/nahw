@@ -1420,7 +1420,7 @@
    ]
   },
   {
-   "translation": "And [among its marks are] inflection into the past and the present; its being an imperative and a prohibition; the attachment of overt nominative pronouns, as in \"I struck\"; the silent feminine tāʾ, as in \"she struck\"; and the two nūns of emphasis (that is, the heavy and the light), as in \"Strike (emphatically)!\" in both forms. For all of these are among the distinguishing features of the verb.",
+   "translation": "And [among its marks are] inflection into the past and the present; its being an imperative and a prohibition; the attachment of overt nominative pronouns, as in \"I struck\"; the vowelless feminine tāʾ, as in \"she struck\"; and the two nūns of emphasis (that is, the heavy and the light), as in \"Strike (emphatically)!\" in both forms. For all of these are among the distinguishing features of the verb.",
    "words": [
     {
      "ar": "وَالتَّصْرِيفُ",
@@ -1568,7 +1568,7 @@
     },
     {
      "ar": "السَّاكِنَةِ",
-     "gloss": "the silent",
+     "gloss": "the vowelless",
      "irab": "naʿt of تَاءِ, majrūr by kasra.",
      "punct": false,
      "sentenceRole": "صفة"
