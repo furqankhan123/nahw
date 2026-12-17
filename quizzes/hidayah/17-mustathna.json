@@ -102,7 +102,7 @@
     "Indeclinable"
    ],
    "answer": 0,
-   "explanation": "After عَدَا the matn gives naṣb (according to most).",
+   "explanation": "After عَدَا it is naṣb (according to most).",
    "ref": "Bu p.62; Bu p.64 (exercise 1)"
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "type": "short",
-   "q": "The teacher says that when the exception is placed before the noun excepted from, a بَدَل is impossible. Why, and what case results?",
+   "q": "According to the teacher, when the exception is placed before the noun excepted from, a بَدَل is impossible. Why, and what case results?",
    "model_answer": "A substitute cannot come before the word it substitutes, so only naṣb remains: مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ.",
    "explanation": "Without the inversion, the non-positive sentence would allow naṣb or بَدَل; the inversion removes the second option.",
    "ref": "Rec 30 00:11:42"

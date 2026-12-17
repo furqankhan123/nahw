@@ -90,7 +90,7 @@
    "type": "truefalse",
    "q": "In لَقِيتُ عَمْرًا رَاكِبَيْنِ the ḥāl shows the state of both agent and object.",
    "answer": true,
-   "explanation": "The matn gives this example for a ḥāl that is of both.",
+   "explanation": "This is the example of a ḥāl that is of both.",
    "ref": "Bu p.56"
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "type": "mcq",
-   "q": "The teacher explains the difference between an adjective and a ḥāl in رَأَيْتُ رَجُلًا رَاكِبًا. Which is correct?",
+   "q": "According to the teacher, the difference between an adjective and a ḥāl in رَأَيْتُ رَجُلًا رَاكِبًا. Which is correct?",
    "choices": [
     "An adjective names a lasting trait; a ḥāl names a state at the same time as the verb",
     "An adjective is always in rafʿ; a ḥāl is always in jarr",

@@ -12,7 +12,7 @@
     "kasrah"
    ],
    "answer": 1,
-   "explanation": "The matn says: fatḥah if no vowelled subject pronoun and no wāw is with it (ضَرَبَ), sukūn with the vowelled subject pronoun (ضَرَبْتُ), ḍamm with the wāw (ضَرَبُوا).",
+   "explanation": "Fatḥah if no vowelled subject pronoun and no wāw is with it (ضَرَبَ), sukūn with the vowelled subject pronoun (ضَرَبْتُ), ḍamm with the wāw (ضَرَبُوا).",
    "ref": "HN p.84; Bu p.135; Bu p.138 (question 2)"
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn says the original state of the verb is iʿrāb, so the present verb is declinable by its own nature.",
+   "q": "The original state of the verb is iʿrāb, so the present verb is declinable by its own nature.",
    "answer": false,
    "explanation": "The original state of the verb is indeclinability; the present verb is declinable only because it resembles the noun, whose original state is iʿrāb.",
    "ref": "HN p.85; Bu p.136"
@@ -111,7 +111,7 @@
     "sukūn"
    ],
    "answer": 2,
-   "explanation": "The matn says the letters of the present have ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in the others (يَضْرِبُ، يَسْتَخْرِجُ).",
+   "explanation": "The letters of the present have ḍammah in the four-letter verb (يُدَحْرِجُ، يُخْرِجُ) and fatḥah in the others (يَضْرِبُ، يَسْتَخْرِجُ).",
    "ref": "HN p.85; Bu p.136"
   },
   {

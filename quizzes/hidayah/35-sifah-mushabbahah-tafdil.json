@@ -36,7 +36,7 @@
   },
   {
    "type": "mcq",
-   "q": "The matn says the adjective-like noun governs \"in eighteen cases\". How is the number reached?",
+   "q": "The adjective-like noun governs \"in eighteen cases\". How is the number reached?",
    "choices": [
     "Two kinds of ṣifah x three kinds of governed word x three cases",
     "Six kinds x three kinds",
@@ -64,7 +64,7 @@
     "حَسَنٌ الوَجْهُ"
    ],
    "answer": 1,
-   "explanation": "The matn names الحَسَنُ وَجْهِهِ and الحَسَنُ وَجْهٍ as impossible; the ḥāshiyah says the annexation does not serve its purpose here.",
+   "explanation": "الحَسَنُ وَجْهِهِ and الحَسَنُ وَجْهٍ are impossible; the annexation does not serve its purpose here.",
    "ref": "HN p.81; Bu p.130; Ḥ p.105 (note 1)"
   },
   {
@@ -96,7 +96,7 @@
   },
   {
    "type": "mcq",
-   "q": "What does the comparative govern, according to the matn?",
+   "q": "What does the comparative govern?",
    "choices": [
     "Only the implicit pronoun, never an explicit noun (except in the الكُحْل example)",
     "An explicit noun always",
@@ -104,7 +104,7 @@
     "Nothing"
    ],
    "answer": 0,
-   "explanation": "The agent is an implicit pronoun in it, and it governs this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which the book says there is a discussion.",
+   "explanation": "The agent is an implicit pronoun in it, and it governs this pronoun; the exception is «مَا رَأَيْتُ رَجُلًا أَحْسَنَ فِي عَيْنِهِ الكُحْلُ...», on which there is a discussion.",
    "ref": "HN p.84; Bu p.132; Ḥ p.107 (note 3)"
   },
   {
@@ -137,7 +137,7 @@
     "A definite meaning"
    ],
    "answer": 0,
-   "explanation": "The teacher says the eighteen forms all have the same meaning; annexing the governed word only lightens the pronunciation by dropping the tanwīn.",
+   "explanation": "According to the teacher, the eighteen forms all have the same meaning; annexing the governed word only lightens the pronunciation by dropping the tanwīn.",
    "ref": "Rec 47 00:12:47"
   },
   {

@@ -142,7 +142,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The teacher says مَرَرْتُ needs بِ before زَيْدٍ because the verb is too weak to reach زَيْدٍ without it.",
+   "q": "According to the teacher, مَرَرْتُ needs بِ before زَيْدٍ because the verb is too weak to reach زَيْدٍ without it.",
    "answer": true,
    "explanation": "The preposition forces the link between the passing and زَيْدٍ; some verbs, such as a verb of crossing, can take the object directly, but مَرَّ cannot.",
    "ref": "Rec 32 00:02:11"

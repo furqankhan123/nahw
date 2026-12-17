@@ -12,7 +12,7 @@
     "Between two sentences"
    ],
    "answer": 1,
-   "explanation": "The matn: «وَلَهَا صَدْرُ الكَلَامِ»; the ḥāshiyah says the kind of speech must be known from the start.",
+   "explanation": "«وَلَهَا صَدْرُ الكَلَامِ»: the kind of speech must be known from the start.",
    "ref": "HN p.120; Bu p.198; Bu p.199 (question 2); Ḥ p.144 (note 4)"
   },
   {
@@ -74,7 +74,7 @@
     "Neither"
    ],
    "answer": 0,
-   "explanation": "The matn: «تَحْتَاجُ إِلَى الجُمْلَتَيْنِ أَوَّلُهُمَا اسْمِيَّةٌ أَبَدًا»; the ḥāshiyah notes al-Kisāʾī's view that it may be verbal.",
+   "explanation": "«تَحْتَاجُ إِلَى الجُمْلَتَيْنِ أَوَّلُهُمَا اسْمِيَّةٌ أَبَدًا»; according to al-Kisāʾī, it may be verbal.",
    "ref": "HN p.121; Bu p.198; Bu p.199 (question 7); Ḥ p.145 (notes 2 and 3)"
   },
   {
@@ -99,7 +99,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn says each of the urging particles is made of two parts, the second being the particle of negation.",
+   "q": "Each of the urging particles is made of two parts, the second being the particle of negation.",
    "answer": true,
    "explanation": "The matn: «وَجَمِيعُهَا مُرَكَّبَةٌ، جُزْؤُهَا الثَّانِي حَرْفُ النَّفْيِ، وَالأَوَّلُ حَرْفُ الشَّرْطِ، أَوِ الاسْتِفْهَامِ، أَوْ حَرْفُ المَصْدَرِ».",
    "ref": "HN p.121; Bu p.198"

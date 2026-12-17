@@ -30,9 +30,9 @@
 
 **The agent or object in meaning.** The agent or object whose state is shown may be present only in meaning. In زَيْدٌ فِي الدَّارِ قَائِمًا the meaning is «زَيْدٌ اسْتَقَرَّ فِي الدَّارِ قَائِمًا», so the agent is the one understood in «اسْتَقَرَّ». In هَذَا زَيْدٌ قَائِمًا the meaning is «المُشَارُ إِلَيْهِ قَائِمًا هُوَ زَيْدٌ», so the state belongs to the one pointed at.
 
-**The governing word.** What governs the حَال is a verb or the sense of a verb. Naw gives زَيْدٌ مُسَافِرٌ مَاشِيًا as an example of a word resembling a verb (a derived adjective such as the active participle, the passive participle, the مَصْدَر and so on), and يَا زَيْدُ قَائِمًا, where the sense is «أَدْعُو».^[Naw p.130.] In هَذَا زَيْدٌ قَائِمًا the sense is «أُنَبِّهُ وَأُشِيرُ» (I alert and I point). The ḥāshiyah lists other carriers of such a sense, below.
+**The governing word.** What governs the حَال is a verb or the sense of a verb. An example is زَيْدٌ مُسَافِرٌ مَاشِيًا of a word resembling a verb (a derived adjective such as the active participle, the passive participle, the مَصْدَر and so on), and يَا زَيْدُ قَائِمًا, where the sense is «أَدْعُو».^[Naw p.130.] In هَذَا زَيْدٌ قَائِمًا the sense is «أُنَبِّهُ وَأُشِيرُ» (I alert and I point). Other carriers of such a sense are listed below.
 
-**Indefinite and definite.** The حَال is always indefinite, while the noun it describes is usually definite, as in the examples above. If that noun is indefinite, the حَال must come before it: جَاءَنِي رَاكِبًا رَجُلٌ. The book gives the reason: otherwise the حَال would be confused with an adjective in naṣb, as in رَأَيْتُ رَجُلًا رَاكِبًا. Naw adds the reasons. The حَال is in essence a خَبَر, and what is said about something should be indefinite, while the noun it describes is the one spoken about and should be definite. In رَأَيْتُ رَجُلًا رَاكِبًا the word رَاكِبًا could be a حَال or an adjective of رَجُلًا; رَأَيْتُ رَاكِبًا رَجُلًا settles that it is a حَال, because a حَال may come before the noun it describes while an adjective may not come before the noun it describes.^[Naw p.131.]
+**Indefinite and definite.** The حَال is always indefinite, while the noun it describes is usually definite, as in the examples above. If that noun is indefinite, the حَال must come before it: جَاءَنِي رَاكِبًا رَجُلٌ. The reason: otherwise the حَال would be confused with an adjective in naṣb, as in رَأَيْتُ رَجُلًا رَاكِبًا. Further reasons: the حَال is in essence a خَبَر, and what is said about something should be indefinite, while the noun it describes is the one spoken about and should be definite. In رَأَيْتُ رَجُلًا رَاكِبًا the word رَاكِبًا could be a حَال or an adjective of رَجُلًا; رَأَيْتُ رَاكِبًا رَجُلًا settles that it is a حَال, because a حَال may come before the noun it describes while an adjective may not come before the noun it describes.^[Naw p.131.]
 
 **A clause as ḥāl.** The حَال may also be a statement clause: جَاءَنِي زَيْدٌ وَغُلَامُهُ رَاكِبٌ، أَوْ يَرْكَبُ غُلَامُهُ.
 
@@ -52,7 +52,7 @@
 - **The ḥāl is not the khabar.** It is a noun in naṣb that shows a state, not a predicate in rafʿ.
 - **When the noun the ḥāl describes is indefinite, the order changes.** Otherwise رَاكِبًا may be read as an adjective of رَجُلًا.
 - **The governing word is not always a verb.** It may be the sense of a verb, as in هَذَا زَيْدٌ قَائِمًا.
-- **"Always indefinite" is a rule of meaning.** The ḥāshiyah says it holds in meaning, and that كُلًّا in أَخَذْتُ المَالَ كُلًّا is a ḥāl although it looks definite. ^[Ḥ p.54, note 4; the digest marks the reasoning as compressed.]
+- **"Always indefinite" is a rule of meaning.** It holds in meaning, and كُلًّا in أَخَذْتُ المَالَ كُلًّا is a ḥāl although it looks definite. ^[Ḥ p.54, note 4; the digest marks the reasoning as compressed.]
 
 ## From the ḥāshiyah
 - **Why the ḥāl comes here.** It comes after the five basic naṣb nouns and before the تَمْيِيز because it requires naṣb and is closer to the verb. ^[Ḥ p.53, note 6.]

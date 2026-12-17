@@ -82,7 +82,7 @@
     "The negation"
    ],
    "answer": 0,
-   "explanation": "The matn: «أَيْ أَهْلَ القَرْيَةِ، كَأَنَّكَ تُفَسِّرُهُ». The ḥāshiyah adds that أَيْ explains an unclear word, a noun or a sentence.",
+   "explanation": "«أَيْ أَهْلَ القَرْيَةِ، كَأَنَّكَ تُفَسِّرُهُ». أَيْ explains an unclear word, a noun or a sentence.",
    "ref": "HN p.119; Bu p.195; Ḥ p.143 (note 4)"
   },
   {
@@ -109,7 +109,7 @@
    "type": "truefalse",
    "q": "According to the teacher, أَنْ can explain only the verb قَالَ itself.",
    "answer": false,
-   "explanation": "The teacher says any verb with the meaning of saying will do, such as نَادَى، بَشَّرَ، حَدَّثَ، أَخْبَرَ، أَوْحَى; only the word «saying» itself is excluded.",
+   "explanation": "According to the teacher, any verb with the meaning of saying will do, such as نَادَى، بَشَّرَ، حَدَّثَ، أَخْبَرَ، أَوْحَى; only the word «saying» itself is excluded.",
    "ref": "Rec 58 00:15:06"
   },
   {

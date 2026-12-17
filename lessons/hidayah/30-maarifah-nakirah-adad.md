@@ -68,7 +68,7 @@
 - **The order of definiteness.** The note says this is the well-known view of Sībawayh. ^[Ḥ p.91, note 4; the digest marks the last clause as compressed in the image.]
 
 ## From the teacher
-- **Why the khātimah comes last.** The khātimah runs to about HN p.84. The author held back definiteness, gender, number and the rest until the declinable and indeclinable material was finished. The teacher reads this as a sign that these topics matter but are secondary, since they do not decide rafʿ or indeclinability. ^[Rec 42, 00:02:45.]
+- **Why the khātimah comes last.** The khātimah runs to about page 84.^[HN p.84.] The author held back definiteness, gender, number and the rest until the declinable and indeclinable material was finished. The teacher reads this as a sign that these topics matter but are secondary, since they do not decide rafʿ or indeclinability. ^[Rec 42, 00:02:45.]
 - **Definiteness decides the order of two pronoun objects.** When a verb takes two pronoun objects, the more definite comes first: «the dirham you gave me» is الدِّرْهَمُ أَعْطَيْتَنِيهِ, with the speaker's pronoun before the third person's. ^[Rec 42, 00:06:05.]
 - **The number pages are about the gender of the number itself.** The teacher stresses that the passage is not about how to count a thing: for one and two the counted noun already says the quantity. The question is which gender the number takes when it stands alone, for example in answer to «how many men are in the house?». ^[Rec 43, 00:06:30.]
 - **Eleven and twelve agree in both parts.** For eleven and twelve both parts of the number match the gender of the counted noun. From thirteen to nineteen the first part takes the opposite gender and the second part, the one next to the noun, matches. ^[Rec 43, 00:11:36.]

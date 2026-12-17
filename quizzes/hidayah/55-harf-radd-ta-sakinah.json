@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "What is كَلَّا used for, according to the matn?",
+   "q": "What is كَلَّا used for?",
    "choices": [
     "To rebuke the speaker and turn him back from what he said",
     "To ask a question",
@@ -30,7 +30,7 @@
   },
   {
    "type": "truefalse",
-   "q": "When كَلَّا means «truly» (﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾), the matn calls it a particle.",
+   "q": "When كَلَّا means «truly» (﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾), it is a particle.",
    "answer": false,
    "explanation": "The matn: then it is a noun that is indeclinable, because it resembles the particle كَلَّا.",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (الخلاصة and question 3); Ḥ p.150 (note 6)"
@@ -73,7 +73,7 @@
     "The agent is masculine"
    ],
    "answer": 0,
-   "explanation": "The matn: its vowel is accidental, not original, to avoid two vowelless letters, so it does not bring back what was dropped. The ḥāshiyah gives the same reason.",
+   "explanation": "Its vowel is accidental, not original, to avoid two vowelless letters, so it does not bring back what was dropped.",
    "ref": "HN p.126-128; Bu p.209; Bu p.210 (question 7); Ḥ p.151 (note 6)"
   },
   {
@@ -87,7 +87,7 @@
    "type": "truefalse",
    "q": "The matn allows «قَامَا الزَّيْدَانِ» as a good form.",
    "answer": false,
-   "explanation": "The matn calls the adding of the sign of the dual or plural to the verb weak, and gives «قَامَا الزَّيْدَانِ» among what is not said.",
+   "explanation": "Adding the sign of the dual or plural to the verb is weak, and «قَامَا الزَّيْدَانِ» is among what is not said.",
    "ref": "HN p.126-128; Bu p.210"
   },
   {
@@ -146,7 +146,7 @@
    "type": "truefalse",
    "q": "According to the teacher, a verb may take both a stated noun and a pronoun in it as its agent.",
    "answer": false,
-   "explanation": "The teacher says a verb takes one agent only, a noun after it or a pronoun in it, never both; this is the basic rule from the start of the book.",
+   "explanation": "According to the teacher, a verb takes one agent only, a noun after it or a pronoun in it, never both; this is the basic rule from the start of the book.",
    "ref": "Rec 61 00:05:24"
   }
  ]

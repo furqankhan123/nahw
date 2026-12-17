@@ -82,7 +82,7 @@
    "type": "truefalse",
    "q": "The noun joined by حَتَّى must be inside the noun it is joined to.",
    "answer": true,
-   "explanation": "The matn: «وَيُشْتَرَطُ أَنْ يَكُونَ مَعْطُوفُهَا دَاخِلًا فِي المَعْطُوفِ عَلَيْهِ»; the ḥāshiyah says the same of the fact.",
+   "explanation": "«وَيُشْتَرَطُ أَنْ يَكُونَ مَعْطُوفُهَا دَاخِلًا فِي المَعْطُوفِ عَلَيْهِ»; the same holds of the fact.",
    "ref": "HN p.113; Bu p.184; Ḥ p.137 (note 1)"
   },
   {
@@ -109,7 +109,7 @@
    "type": "short",
    "q": "How many conjunctions are there, and what are the four that are for joining? How do they differ in use?",
    "model_answer": "Ten: الوَاو، الفَاء، ثُمَّ، حَتَّى، أَوْ، إِمَّا، أَمْ، لَا، بَلْ، لَكِنْ. The first four are for joining. الوَاو joins without order (جَاءَ زَيْدٌ وَعَمْرٌو); الفَاء gives order with no gap (قَامَ زَيْدٌ فَعَمْرٌو); ثُمَّ gives order with a gap (دَخَلَ زَيْدٌ ثُمَّ عَمْرٌو); حَتَّى gives order with a shorter gap, its coordinated noun being part of the first and showing strength or weakness (مَاتَ النَّاسُ حَتَّى الأَنْبِيَاءُ، قَدِمَ الحَاجُّ حَتَّى المُشَاةُ).",
-   "explanation": "The matn lists the ten and gives the four uses; Nawādir's exercise asks for the same summary.",
+   "explanation": "The ten are listed and the four uses given; the exercise asks for the same summary.",
    "ref": "Naw p.361 (question 16); Naw p.330-332"
   },
   {
@@ -135,7 +135,7 @@
     "It says the prophets did not die"
    ],
    "answer": 1,
-   "explanation": "The teacher says the prophets are part of the people, and the benefit of the sentence is the surprise that even they died, not only the grouping.",
+   "explanation": "According to the teacher, the prophets are part of the people, and the benefit of the sentence is the surprise that even they died, not only the grouping.",
    "ref": "Rec 57 00:03:38"
   }
  ]

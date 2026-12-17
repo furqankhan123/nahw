@@ -1,6 +1,6 @@
 # 51. الحُرُوفُ الزَّائِدَةُ وَحَرْفَا التَّفْسِيرِ وَحُرُوفُ المَصْدَرِ: the redundant particles, the two explanatory particles and the particles of the verbal noun
 
-**Objective:** Learn the seven redundant particles with where the matn says each is added, the two explanatory particles (أَيْ and أَنْ) with the condition on أَنْ, and the three particles that turn a sentence into a verbal noun (مَا، أَنْ، أَنَّ).
+**Objective:** Learn the seven redundant particles with where each is added, the two explanatory particles (أَيْ and أَنْ) with the condition on أَنْ, and the three particles that turn a sentence into a verbal noun (مَا، أَنْ، أَنَّ).
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -25,7 +25,7 @@
 وَأَنْ نَحْوُ: قَوْلِهِ تَعَالَى: ﴿فَمَا كَانَ جَوَابَ قَوْمِهِ إِلَّا أَنْ قَالُوا﴾ (النمل: ٥٦) أَيْ قَوْلُهُمْ. وَأَنَّ لِلْجُمْلَةِ الاسْمِيَّةِ، نَحْوُ: «عَلِمْتُ أَنَّكَ قَائِمٌ» أَيْ قِيَامُكَ.^[Bu p.194-195. In exercise 5 (د), Bu p.197, the image prints «فما إن طبّنا جبن ولكن / منايانا ودولة آخرينا»; it is read here «فَمَا إِنْ طِبُّنَا جُبْنٌ وَلَكِنْ مَنَايَانَا وَدَوْلَةُ آخَرِينَا» by grammar and meaning, the vowels being the editor's. The label of the last item is not legible on the image.]
 
 ## Explanation
-**The redundant particles.** The matn says that some particles may be added to a sentence as extras, so that dropping them leaves the meaning unchanged. There are seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. The last three were met among the prepositions (lessons 43 to 45), so the matn does not repeat them.
+**The redundant particles.** Some particles may be added to a sentence as extras, so that dropping them leaves the meaning unchanged. There are seven: إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. The last three were met among the prepositions (lessons 43 to 45), so they are not repeated here.
 
 **What «redundant» does and does not mean.** Naw adds that such a particle has other benefits in speech even though its absence does not change the meaning: embellishment, balance in the metre of a line, or emphasis. ^[Naw p.339.] It also stresses for مَا that it is redundant after the conditional words only while they are really conditional; if they are not conditional, مَا is not redundant. ^[Naw p.339.] (Naw's heading puts the first example, «لَمَّا إِنْ جَلَسْتَ», under «with لَا»; the matn and Bu put it with لَمَّا, as above.)
 
@@ -77,7 +77,7 @@
 :::question
 Name the seven redundant particles. For which of them does the matn send the reader back to the prepositions? ^[Bu p.196, question 1]
 
-إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. For مِنْ، البَاء، اللَّام the matn says they have already been covered under the prepositions.
+إِنْ، أَنْ، مَا، لَا، مِنْ، البَاء، اللَّام. مِنْ، البَاء، اللَّام have already been covered under the prepositions.
 :::
 
 :::question

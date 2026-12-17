@@ -9,6 +9,7 @@ for lf in sorted((root / "lessons").glob("*/*.md"), key=lambda p: (p.parent.name
         if line.startswith("## "): inside = line.strip() == "## Key terms"; continue
         if not inside or not line.startswith("|"): continue
         c = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(c) >= 3: c[2] = re.sub(r"\^\[(?:[^\[\]]|\[[^\]]*\])*\]", "", c[2]).strip()  # footnotes stay in the lesson, not the tooltip
         if len(c) < 3 or c[0] in ("Arabic",) or set(c[0]) <= set("-: "): continue
         if c[0] in g and g[c[0]]["meaning"] != c[2]:
             conflicts.append((c[0], g[c[0]]["lesson"], g[c[0]]["meaning"], lf.parent.name + "/" + lf.stem, c[2]))

@@ -42,11 +42,11 @@
 | 11 to 99 | in naṣb, singular (أَحَدَ عَشَرَ رَجُلًا، تِسْعٌ وَتِسْعُونَ امْرَأَةً) |
 | مِائَة، أَلْف, their duals and the plural of أَلْف | in jarr, singular (مِائَةُ رَجُلٍ، أَلْفَا رَجُلٍ، ثَلَاثَةُ آلَافِ رَجُلٍ) |
 
-The author notes that the regular form for three hundred would be a plural of مِائَة (مِآت or مِئِين), but the singular is what is actually used.^[Bu p.116-117; Naw p.228.] The same holds for مِائَة and أَلْف, their duals and the plural آلَاف: the tamyīz is singular and in jarr, and other examples can be modelled on these.^[Naw p.228.]
+The regular form for three hundred would be a plural of مِائَة (مِآت or مِئِين), but the singular is what is actually used.^[Bu p.116-117; Naw p.228.] The same holds for مِائَة and أَلْف, their duals and the plural آلَاف: the tamyīz is singular and in jarr, and other examples can be modelled on these.^[Naw p.228.]
 
 **Beyond a hundred.** After مِائَة or أَلْف the smaller number follows with its own rule, and its tamyīz follows that rule too. In Naw's table the same masculine and feminine pairs run on after a hundred: مِائَةٌ وَثَلَاثَةُ رِجَالٍ beside مِائَةٌ وَثَلَاثُ نِسَاءٍ (a plural genitive, as for three), and مِائَةٌ وَتِسْعَةٌ وَتِسْعُونَ رَجُلًا (a singular accusative, as for ninety-nine).^[Naw p.229-230.] The table closes with two large numbers: أَلْفٌ وَمِائَةٌ وَوَاحِدٌ وَعِشْرُونَ رَجُلًا and أَلْفَانِ وَمِائَتَانِ وَاثْنَانِ وَعِشْرُونَ رَجُلًا.^[Naw p.230.]
 
-The book gives these rules without their reasons; the ḥāshiyah supplies some, below.
+These rules come without their reasons; some are supplied below.
 ## Worked examples
 - «عِنْدِي رَجُلٌ وَرَجُلَانِ»: no number word; the tamyīz alone shows one and two. ^[Bu p.116.]
 - «ثَلَاثَةُ رِجَالٍ»: رِجَالٍ is the plural tamyīz in jarr. ^[Bu p.116.]

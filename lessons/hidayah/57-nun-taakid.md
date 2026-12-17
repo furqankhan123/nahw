@@ -34,7 +34,7 @@
 
 **The light nūn.** It is not used with the dual at all, nor with the feminine plural. If the nūn took a vowel it would no longer be light and would not stay in its original form; if it were left vowelless, two vowelless letters would meet in poor style.
 
-**The end of the matn.** This lesson completes the matn of Hidāyat al-Naḥw. Bu ends on printed p.218 with the words «تَمَّتْ بِمَنِّهِ تَعَالَى» (completed by His grace), and the digest of the HN text records the closing words «تمت بالخير» on HN p.132.
+**The end of the matn.** This lesson completes the matn of Hidāyat al-Naḥw. The text ends with «تَمَّتْ بِمَنِّهِ تَعَالَى» (completed by His grace).^[Bu p.218; the digest of the HN text records the closing words «تمت بالخير» on HN p.132.]
 
 ## Worked examples
 - وَاللهِ لَأَفْعَلَنَّ كَذَا: the oath-wāw and the noun in jarr; لَأَفْعَلَنَّ is a present verb with the heavy nūn, the answer of the oath, with a fatḥah before the nūn (a single speaker). ^[Bu p.215; iʿrāb not given in the book.]
@@ -53,7 +53,7 @@
 ## Common confusions
 - **The nūn is for the command and the present verb, not for the past.** The matn pairs it with قَدْ, which emphasizes the past.
 - **Allowed in five places, required in one.** The five are the command, the prohibition, the question, the wish and the offer; the oath requires it.
-- **Light and heavy are not two meanings.** The light is vowelless; the heavy has a shaddah. The ḥāshiyah says the light is named first because it is part of the heavy. ^[Ḥ p.154, note 1.]
+- **Light and heavy are not two meanings.** The light is vowelless; the heavy has a shaddah. The light is named first because it is part of the heavy. ^[Ḥ p.154, note 1.]
 - **The vowel before the nūn follows the form of the verb.** ḍammah for the masculine plural, kasrah for the addressed feminine, fatḥah for the rest.
 - **The light nūn is never used with the dual or the feminine plural.** Its vowel would make it heavy; leaving it vowelless would bring two vowelless letters together.
 

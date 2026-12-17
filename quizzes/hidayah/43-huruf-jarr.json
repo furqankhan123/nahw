@@ -12,7 +12,7 @@
     "To make a verb take naṣb"
    ],
    "answer": 1,
-   "explanation": "The khulāṣah: «حُرُوفٌ وُضِعَتْ لِإِيصَالِ الفِعْلِ وَشِبْهِهِ إِلَى الاسْمِ»; the matn says «لِإِفْضَاءِ الفِعْلِ وَشِبْهِهِ».",
+   "explanation": "They are «حُرُوفٌ وُضِعَتْ لِإِيصَالِ الفِعْلِ وَشِبْهِهِ إِلَى الاسْمِ»: particles used to carry the verb, or what resembles it, to the noun. The matn words it «لِإِفْضَاءِ الفِعْلِ وَشِبْهِهِ».",
    "ref": "HN p.103; Bu p.164; Bu p.166 (الخلاصة, question 2)"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn gives حَتَّى the sense of «with» only rarely, like إِلَى.",
+   "q": "حَتَّى has the sense of «with» only rarely, like إِلَى.",
    "answer": false,
    "explanation": "إِلَى has the sense of «with» rarely, but حَتَّى has it often («بِمَعْنَى مَعَ كَثِيرًا», قَدِمَ الحَاجُّ حَتَّى المُشَاةِ).",
    "ref": "HN p.104-105; Bu p.165; Bu p.166 (الخلاصة)"
@@ -111,7 +111,7 @@
   },
   {
    "type": "mcq",
-   "q": "In «يَنْظُرُونَ مِنْ طَرْفٍ خَفِيٍّ», Nawādir gives مِنْ which sense?",
+   "q": "In «يَنْظُرُونَ مِنْ طَرْفٍ خَفِيٍّ», مِنْ has which sense?",
    "choices": [
     "The starting point",
     "The sense of بِ (with)",
@@ -119,14 +119,14 @@
     "Redundant"
    ],
    "answer": 1,
-   "explanation": "Among the further senses of مِنْ, Nawādir lists the sense of بِ: «يَنْظُرُونَ بِطَرْفٍ خَفِيٍّ».",
+   "explanation": "Among the further senses of مِنْ, the sense of بِ is listed: «يَنْظُرُونَ بِطَرْفٍ خَفِيٍّ».",
    "ref": "Naw p.308"
   },
   {
    "type": "short",
-   "q": "How do the matn and Nawādir explain «قَدْ كَانَ مِنْ مَطَرٍ», which the Kufans cite for a redundant مِنْ in a positive sentence?",
+   "q": "How is «قَدْ كَانَ مِنْ مَطَرٍ», which the Kufans cite for a redundant مِنْ in a positive sentence, explained?",
    "model_answer": "They explain it away: مِنْ is partitive («some rain»), or explaining, or the sentence is the answer to a question such as «هَلْ كَانَ مِنْ مَطَرٍ؟».",
-   "explanation": "The matn says it «has to be explained away»; Nawādir gives these readings.",
+   "explanation": "It «has to be explained away»; these are the readings.",
    "ref": "Naw p.307-308; HN p.104"
   },
   {
@@ -146,7 +146,7 @@
    "type": "truefalse",
    "q": "According to the teacher, in «قَدِمَ الحَاجُّ حَتَّى المُشَاةِ» the sense of «with» means that the walkers are included in the arrival.",
    "answer": true,
-   "explanation": "The teacher says that when an end point is named, one either stops short of it or includes it; «with» means included, so those on foot arrived too (as the elbows are included in the washing).",
+   "explanation": "According to the teacher, when an end point is named, one either stops short of it or includes it; «with» means included, so those on foot arrived too (as the elbows are included in the washing).",
    "ref": "Rec 54 00:21:47"
   }
  ]

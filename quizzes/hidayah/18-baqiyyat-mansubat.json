@@ -48,7 +48,7 @@
      "category": 2
     }
    ],
-   "explanation": "The matn gives these four cases for the noun after the lā that denies the class.",
+   "explanation": "These are the four cases for the noun after the lā that denies the class.",
    "ref": "Bu p.66; Bu p.67 (question 3)"
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "type": "truefalse",
-   "q": "The teacher says the khabar of كَانَ can safely come before a definite ism because its case (naṣb) differs from the ism's (rafʿ), so the roles stay clear.",
+   "q": "According to the teacher, the khabar of كَانَ can safely come before a definite ism because its case (naṣb) differs from the ism's (rafʿ), so the roles stay clear.",
    "answer": true,
    "explanation": "In a nominal sentence both nouns are in rafʿ, so order alone decides which is the mubtadaʾ. After كَانَ the khabar is in naṣb and the ism in rafʿ, so fronting causes no confusion.",
    "ref": "Rec 31 00:03:06"

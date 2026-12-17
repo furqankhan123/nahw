@@ -94,14 +94,14 @@
    "type": "truefalse",
    "q": "The negation particle may be left out before مَا زَالَ without a change in the sense.",
    "answer": false,
-   "explanation": "The matn says the negation is needed; the ḥāshiyah explains that without it the sentence would suggest he was an amīr in childhood.",
+   "explanation": "The negation is needed; without it the sentence would suggest he was an amīr in childhood.",
    "ref": "HN p.99; Bu p.158; Ḥ p.122 (note 5)"
   },
   {
    "type": "short",
    "q": "What do ظَلَّ and بَاتَ tie the sentence to?",
    "model_answer": "ظَلَّ ties the content of the sentence to the day and بَاتَ to the night (ظَلَّ زَيْدٌ كَاتِبًا); both may also mean صَارَ.",
-   "explanation": "The matn gives «وَهُمَا: النَّهَارُ وَاللَّيْلُ».",
+   "explanation": "The wording is «وَهُمَا: النَّهَارُ وَاللَّيْلُ».",
    "ref": "HN p.99; Bu p.158"
   },
   {

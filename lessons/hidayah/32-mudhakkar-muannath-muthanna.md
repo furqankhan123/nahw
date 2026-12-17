@@ -34,7 +34,7 @@
 ## Explanation
 **Masculine and feminine.** Every noun is masculine or feminine. The feminine is what has an explicit or implied sign of the feminine; the masculine is what lacks it. The signs are three: the tāʾ (طَلْحَة), the short alif (حُبْلَى), the long alif (حَمْرَاء). A sign that is only understood can only be the tāʾ, as in أَرْض and دَار, and the proof is their diminutives أُرَيْضَة and دُوَيْرَة, where the tāʾ appears. The diminutive serves as proof because it returns a noun to its origin and brings back all the letters of its original form.^[Naw p.231.] The apparent tāʾ stands at the end of nouns and turns to hāʾ when one stops, as in طَلْحَة.^[Naw p.231.]
 
-**The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which the book calls feminine in form (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The book does not repeat the rules for the verb after a feminine, since they were already given in lesson 8.
+**The two kinds.** The feminine is real when it has a male counterpart among animals (امْرَأَة، نَاقَة) and non-real, which is called feminine in form (لَفْظِيّ), when it does not (ظُلْمَة، عَيْن). The rules for the verb after a feminine are not repeated here, since they were already given in lesson 8.
 
 **The dual.** The dual is a noun with an alif or a yāʾ (with fatḥah before it) and a kasrah nūn added to its end, showing that it has with it another like it, alike in oneness and in kind: رَجُلَانِ, رَجُلَيْنِ. This is for the sound noun.
 

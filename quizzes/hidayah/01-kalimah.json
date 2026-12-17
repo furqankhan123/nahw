@@ -103,9 +103,9 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn says the مُقَدِّمَة contains three فُصُول.",
+   "q": "The مُقَدِّمَة contains three فُصُول.",
    "answer": true,
-   "explanation": "The matn: وَفِيهَا فُصُولٌ ثَلَاثَةٌ (the ḥāshiyah explains the term as borrowed from the army's vanguard).",
+   "explanation": "The wording is وَفِيهَا فُصُولٌ ثَلَاثَةٌ (فُصُول is explained as borrowed from the army's vanguard).",
    "ref": "HN p.7; Ḥ p.7"
   },
   {

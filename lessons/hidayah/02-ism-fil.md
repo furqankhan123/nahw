@@ -90,7 +90,7 @@ The jazm (لَمْ) precedes it; it is conjugated in the present (المضارع
 :::
 
 :::question
-Why is the noun called اسْم according to the matn?
+Why is the noun called اسْم?
 
 Because of its سُمُوّ (loftiness) over its two partners, the verb and the particle; not because it is a وَسْم (mark) on the meaning.
 :::

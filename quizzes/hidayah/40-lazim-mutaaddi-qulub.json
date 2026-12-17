@@ -26,7 +26,7 @@
    "type": "truefalse",
    "q": "You may say «أَعْلَمْتُ زَيْدًا خَيْرَ النَّاسِ», leaving out the second object.",
    "answer": false,
-   "explanation": "The second and the third objects are bound like the two objects of عَلِمْتُ; the matn gives أَعْلَمْتُ زَيْدًا عَمْرًا خَيْرَ النَّاسِ.",
+   "explanation": "The second and the third objects are bound like the two objects of عَلِمْتُ; the example is أَعْلَمْتُ زَيْدًا عَمْرًا خَيْرَ النَّاسِ.",
    "ref": "HN p.96; Bu p.153"
   },
   {

@@ -26,17 +26,17 @@
 **حَرْفَا الاسْتِفْهَامِ:** الهَمْزَةُ وَهَلْ، وَلَهُمَا صَدْرُ الكَلَامِ، وَتَدْخُلَانِ عَلَى الجُمْلَةِ، اسْمِيَّةً كَانَتْ، نَحْوُ: «أَزَيْدٌ قَائِمٌ؟» أَوْ فِعْلِيَّةً، نَحْوُ: «هَلْ قَامَ زَيْدٌ؟».^[The first letter of each of these two examples is partly blurred in the scan and the matn digest lacks them; the Bu digest had them with a ⚑. They are vowelled by grammar.] وَدُخُولُهُمَا عَلَى الفِعْلِيَّةِ أَكْثَرُ؛ لِأَنَّ الاسْتِفْهَامَ بِالفِعْلِ أَوْلَى. وَقَدْ تَدْخُلُ الهَمْزَةُ فِي مَوَاضِعَ لَا يَجُوزُ دُخُولُ هَلْ فِيهَا، نَحْوُ: «أَزَيْدًا ضَرَبْتَ؟» وَ«أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟» وَ«أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟» وَ﴿أَوَمَنْ كَانَ﴾ (الأنعام: ١٢٢) وَ﴿أَفَمَنْ كَانَ﴾ (هود: ١٧)^[The Bu digest had «فَمَنْ» and «أحوك»; the image prints «أَفَمَنْ كَانَ» and «أَخُوكَ».] وَ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾ (يونس: ٥١). وَلَا تُسْتَعْمَلُ هَلْ فِي هَذِهِ المَوَاضِعِ، وَهَهُنَا بَحْثٌ.^[Bu p.201-202. The exercise sentences are printed without vowels.]
 
 ## Explanation
-**The particle of expectation.** With a past verb, قَدْ first of all brings the past near the present. In «قَدْ رَكِبَ الأَمِيرُ» the sense is «a little before now». For this reason it is also called the particle of bringing near, and the matn adds that قَدْ stays with the past verb so that the verb can fall as a حَال.
+**The particle of expectation.** With a past verb, قَدْ first of all brings the past near the present. In «قَدْ رَكِبَ الأَمِيرُ» the sense is «a little before now». For this reason it is also called the particle of bringing near, and قَدْ stays with the past verb so that the verb can fall as a حَال.
 
 **The other meanings.** The matn then lists the other uses in turn. It may serve as emphasis, when it answers someone who asks «هَلْ قَامَ زَيْدٌ؟»: you say «قَدْ قَامَ زَيْدٌ». With a present verb it expresses a small number (rarity), as in «إِنَّ الكَذُوبَ قَدْ يَصْدُقُ» and «إِنَّ الجَوَادَ قَدْ يَبْخَلُ». It may also be for certainty, as in ﴿قَدْ يَعْلَمُ اللَّهُ المُعَوِّقِينَ﴾. The khulāṣah sums it up: قَدْ comes before the past and brings it near the present, comes before the present and expresses rarity, and may also come for certainty.
 
-**Two further points.** An oath may stand between قَدْ and the verb: «قَدْ وَاللهِ أَحْسَنْتَ». And the verb after قَدْ may be dropped when a clue shows it. The matn gives a verse ending «وَكَأَنْ قَدِ» and glosses it «وَكَأَنْ قَدْ زَالَتْ»: the verb زَالَتْ is understood after قَدْ.
+**Two further points.** An oath may stand between قَدْ and the verb: «قَدْ وَاللهِ أَحْسَنْتَ». And the verb after قَدْ may be dropped when a clue shows it. A verse ends «وَكَأَنْ قَدِ», glossed «وَكَأَنْ قَدْ زَالَتْ»: the verb زَالَتْ is understood after قَدْ.
 
 **What Naw adds on قَدْ.** Naw says that قَدْ can come before a past verb only if that verb can be brought near the present; that is why «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» are not said, since a time long past cannot be brought near the present. ^[Naw p.344.]
 
-**The two question particles.** There are two: الهَمْزَة and هَلْ. Both must come first in their sentence, so a question is known from its first word. Both may come before a nominal sentence or a verbal one, but the matn says they are used with the verbal one more often, because a question is better asked with the verb.
+**The two question particles.** There are two: الهَمْزَة and هَلْ. Both must come first in their sentence, so a question is known from its first word. Both may come before a nominal sentence or a verbal one, but they are used with the verbal one more often, because a question is better asked with the verb.
 
-**Where only the hamzah is used.** The matn lists places where الهَمْزَة may be used and هَلْ may not: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Naw adds two places where هَلْ is used and the hamzah is not: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.347.] The matn ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; the ḥāshiyah lists the positions (see below).
+**Where only the hamzah is used.** الهَمْزَة may be used and هَلْ may not in these places: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Two places use هَلْ and not the hamzah: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.347.] The passage ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; see the ḥāshiyah section below for the positions.
 
 ## Worked examples
 - قَدْ رَكِبَ الأَمِيرُ: قَدْ is the particle of expectation; رَكِبَ is a past verb; الأَمِيرُ is the agent in rafʿ. ^[Bu p.201; iʿrāb not given in the book.]
@@ -57,9 +57,9 @@
 
 ## Common confusions
 - **قَدْ is not only for emphasis.** With a past verb it shows the action is recent, with a present verb it expresses rarity, and emphasis is its use as an answer.
-- **قَدْ stays with the past verb for the sake of the حَال.** The matn gives this as the reason; the ḥāshiyah adds that the past verb must be one that can fall as a state. ^[Ḥ p.146, note 1.]
+- **قَدْ stays with the past verb for the sake of the حَال.** This is the reason; the past verb must also be one that can fall as a state. ^[Ḥ p.146, note 1.]
 - **هَلْ cannot replace the hamzah everywhere.** In «أَزَيْدًا ضَرَبْتَ؟» the noun comes before its verb, and هَلْ is not used.
-- **Nominal against verbal.** The matn says the verbal is more frequent; the khulāṣah says the same as «قَلِيلًا» for the nominal and «كَثِيرًا» for the verbal.
+- **Nominal against verbal.** The verbal is more frequent; the khulāṣah puts it as «قَلِيلًا» for the nominal and «كَثِيرًا» for the verbal.
 - **The oath does not cancel قَدْ.** An oath may stand between قَدْ and its verb.
 
 ## From the ḥāshiyah
@@ -81,13 +81,13 @@
 :::question
 In «إِنَّ الجَوَادَ قَدْ يَبْخَلُ» what does قَدْ give, and why? ^[Bu p.202, question 4]
 
-Rarity: قَدْ comes before a present verb, and the matn says that with the present it expresses rarity.
+Rarity: قَدْ comes before a present verb, and with the present it expresses rarity.
 :::
 
 :::question
 Which question particle can be used in «أَزَيْدًا ضَرَبْتَ؟», and what does the matn say of the other? ^[Bu p.202-203, question 8]
 
-Only the hamzah. The matn lists it among the places where the hamzah may be used and هَلْ may not.
+Only the hamzah. It is among the places where the hamzah may be used and هَلْ may not.
 :::
 
 ## Sources

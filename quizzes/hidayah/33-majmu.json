@@ -35,7 +35,7 @@
    "type": "short",
    "q": "How is the sound masculine plural made, and what are its conditions?",
    "model_answer": "A wāw with ḍammah before it and a fatḥah nūn (or a yāʾ with kasrah before it and a nūn) is added to the sound noun. The singular must not be أَفْعَل with feminine فَعْلَاء, nor فَعْلَان with feminine فُعْلَى, nor فَعِيل meaning مَفْعُول, nor فَعُول meaning فَاعِل. The nūn drops in annexation (مُسْلِمُو مِصْرَ).",
-   "explanation": "These are the conditions the matn lists after the anomalous forms سِنُون وَأَرَضُون وَثُبُون وَقُلُون.",
+   "explanation": "These are the conditions listed after the anomalous forms سِنُون وَأَرَضُون وَثُبُون وَقُلُون.",
    "ref": "HN p.76; Bu p.122-123; Bu p.124 (question 3)"
   },
   {
@@ -61,7 +61,7 @@
     "دَنَانِير"
    ],
    "answer": 1,
-   "explanation": "قَوْم and رَهْط point to units but have no singular, so the book says they are not plurals. فُلْك is a plural by assumption.",
+   "explanation": "قَوْم and رَهْط point to units but have no singular, so they are not counted as plurals. فُلْك is a plural by assumption.",
    "ref": "HN p.75; Bu p.122; Ḥ p.98 (note 5)"
   },
   {
@@ -88,7 +88,7 @@
    "type": "short",
    "q": "When is a plural of a small number used in the place of abundance? Give the example of the matn.",
    "model_answer": "When a clue is present; each may stand for the other figuratively, as in ﴿ثَلَاثَةَ قُرُوءٍ﴾ although the plural of a small number أَقْرَاء exists.",
-   "explanation": "The Khulāṣah says it is when a clue exists (قَرِينَة); the matn gives the verse of Baqarah 228.",
+   "explanation": "It is when a clue exists (قَرِينَة); the example is the verse of Baqarah 228.",
    "ref": "HN p.77-78; Bu p.123; Bu p.124; Bu p.125 (question 6)"
   },
   {
@@ -134,7 +134,7 @@
     "That the word is a proper name"
    ],
    "answer": 0,
-   "explanation": "The teacher says to look at the verb: a masculine singular verb marks the singular, and a feminine singular verb marks the plural, because a non-rational plural is treated as a feminine singular.",
+   "explanation": "According to the teacher, look at the verb: a masculine singular verb marks the singular, and a feminine singular verb marks the plural, because a non-rational plural is treated as a feminine singular.",
    "ref": "Rec 45 00:11:32"
   },
   {

@@ -57,7 +57,7 @@ The deviation is of two kinds. In the **actual** kind there is evidence that the
 - فَرِحَتْ بُشْرَى بِنَجَاحِهَا: بُشْرَى ends in the short alif, so ṣarf is always blocked. ^[Bu p.22, exercise 1(هـ); iʿrāb not given in the book.]
 - خَرَجَتْ هِنْدٌ مِنَ المَزْرَعَةِ: هِنْد is a triliteral feminine proper name with a vowelless middle letter, so ṣarf is allowed or not. ^[Bu p.22, exercise 1(و); iʿrāb not given in the book.]
 ## Common confusions
-- **"Two causes" is not "any two".** The book states conditions for each cause (a proper name, being original, etc.), and one cause alone, the feminine alif, stands for two.
+- **"Two causes" is not "any two".** Each cause has its own conditions (a proper name, being original, etc.), and one cause alone, the feminine alif, stands for two.
 - **Adjective and being a proper name never meet.** المَعْرِفَة combines with causes other than the adjective, and the adjective never with being a proper name; so أَسْوَد, though used as a name, stays blocked because the adjective is original in it.
 - **The same word can change status.** أَرْبَع is a triptote in "نِسْوَةٍ أَرْبَعٍ" because the adjective is not original in it.
 - **The diptote's jarr.** It ends with the fatḥah, not the kasrah.

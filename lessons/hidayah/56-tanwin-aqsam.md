@@ -26,7 +26,7 @@
 وَقَدْ يُحْذَفُ (التَّنْوِينُ) مِنَ العَلَمِ إِذَا كَانَ مَوْصُوفًا بِـ«ابْنٍ» أَوْ «ابْنَةٍ» مُضَافًا إِلَى عَلَمٍ آخَرَ، نَحْوُ: «جَاءَنِي زَيْدُ بْنُ عَمْرٍو» وَ«هِنْدُ ابْنَةُ بَكْرٍ».^[Bu p.212-213. The two glosses in brackets are printed in the text of Bu; the matn digest had them as marginal glosses («أَيْ رَاسِخ» and «أَيْ المَحْذُوف») that Bu does not print. In exercise 2 the digest's «حالد» is «خَالِد» on the image. The exercise sentences are printed without vowels, and exercise 3 (ب) is printed with broken spacing.]
 
 ## Explanation
-**The definition.** The matn defines the tanwin as a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. The book then says there are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five.
+**The definition.** The tanwin is a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. There are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five.
 
 **The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ، رِجَالٌ. Naw says it shows the noun is fully noun-like, and that it is also called تَنْوِين الصَّرْف because it tells the declinable noun from the one that is not. ^[Naw p.356.]
 
@@ -34,13 +34,13 @@
 
 **The tanwin of compensation.** It stands in place of the second noun of an annexation, which has been dropped: حِينَئِذٍ، سَاعَتَئِذٍ، يَوْمَئِذٍ, meaning «at the time when such a thing was».
 
-**The tanwin of correspondence.** It is the tanwin of the sound feminine plural, مُسْلِمَاتٌ. The matn says it is set against the nūn of the sound masculine plural, مُسْلِمِينَ.
+**The tanwin of correspondence.** It is the tanwin of the sound feminine plural, مُسْلِمَاتٌ. It is set against the nūn of the sound masculine plural, مُسْلِمِينَ.
 
 **The tanwin of rhyme.** It comes at the end of lines and half-lines of verse. The matn's example is «أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ / وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ».
 
-**Noun only, and the fifth.** The matn says that the first four belong to the noun only, and does not say so of the fifth. The khulāṣah says that the tanwin of rhyme may be added to both nouns and verbs, as poetry requires, and the second line of the verse above ends with أَصَابَنْ, a verb.
+**Noun only, and the fifth.** The first four belong to the noun only; this is not said of the fifth. The khulāṣah says that the tanwin of rhyme may be added to both nouns and verbs, as poetry requires, and the second line of the verse above ends with أَصَابَنْ, a verb.
 
-**Dropping the tanwin.** The matn says the tanwin may be dropped from a proper name described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name: جَاءَنِي زَيْدُ بْنُ عَمْرٍو، هِنْدُ ابْنَةُ بَكْرٍ.
+**Dropping the tanwin.** The tanwin may be dropped from a proper name described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name: جَاءَنِي زَيْدُ بْنُ عَمْرٍو، هِنْدُ ابْنَةُ بَكْرٍ.
 
 ## Worked examples
 - أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ: أَقِلِّي is a command verb and the yāʾ is its agent; اللَّوْمَ is its direct object and العِتَابَ is joined to it; وَقُولِي is a command verb with its agent; إِنْ أَصَبْتُ is the condition and لَقَدْ أَصَابَ the answer, the answer being the thing said by «قُولِي»; Naw calls the whole a vocative sentence of the non-reporting kind (نِدَائِيَّة إِنْشَائِيَّة). The added nūn at the end of العِتَابَنْ and أَصَابَنْ is the tanwin of rhyme. ^[Naw p.356-357; the meaning is «O blamer, lessen the blame and the reproach, and if I do right, say that I have done right».]

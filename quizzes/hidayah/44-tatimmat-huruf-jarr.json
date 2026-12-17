@@ -52,7 +52,7 @@
   },
   {
    "type": "truefalse",
-   "q": "According to the matn, the redundant بِ after a negation is regular, while with a word in rafʿ it is only heard.",
+   "q": "The redundant بِ after a negation is regular, while with a word in rafʿ it is only heard.",
    "answer": true,
    "explanation": "«زَائِدَةٌ قِيَاسًا فِي خَبَرِ النَّفْيِ ... وَسَمَاعًا فِي المَرْفُوعِ».",
    "ref": "HN p.105-106; Bu p.168; Bu p.170 (question 3); Ḥ p.128 (note 4)"
@@ -94,7 +94,7 @@
    "type": "truefalse",
    "q": "«لِلَّهِ مَاذَا فَعَلْتَ» has a lām used like the oath-wāw, expressing wonder.",
    "answer": true,
-   "explanation": "The matn gives the lām «بِمَعْنَى الوَاوِ فِي القَسَمِ لِلتَّعَجُّبِ» (the line of the Hudhalī begins with لِلَّهِ).",
+   "explanation": "The lām has the sense «بِمَعْنَى الوَاوِ فِي القَسَمِ لِلتَّعَجُّبِ» (the line of the Hudhalī begins with لِلَّهِ).",
    "ref": "HN p.106; Bu p.169; Bu p.171 (التمارين 1)"
   },
   {
@@ -107,14 +107,14 @@
     "Dropping it spoils nothing"
    ],
    "answer": 0,
-   "explanation": "Nawādir: if «with» can replace the bāʾ and the meaning stays correct, the bāʾ is for accompaniment.",
+   "explanation": "If «with» can replace the bāʾ and the meaning stays correct, the bāʾ is for accompaniment.",
    "ref": "Naw p.311"
   },
   {
    "type": "short",
    "q": "Why must the verb of رُبَّ be past, and how is «رُبَّمَا يَوَدُّ الَّذِينَ كَفَرُوا» explained?",
    "model_answer": "رُبَّ states a definite small number, which can only be pictured in the past. يَوَدُّ is used as if it were وَدَّ, because a true promise is treated as already fulfilled.",
-   "explanation": "The matn says رُبَّ needs a past verb because it is for a definite small number; Nawādir raises the verse as the problem and gives this answer.",
+   "explanation": "رُبَّ needs a past verb because it is for a definite small number; the verse is raised as the problem, and this is the answer.",
    "ref": "Naw p.316"
   },
   {
@@ -140,7 +140,7 @@
     "A connecting lām that brings the verb to its object"
    ],
    "answer": 3,
-   "explanation": "The teacher says it is none of the first three, and that it simply links the verb to what follows, in line with the book's definition of a preposition as what carries the verb across to the noun.",
+   "explanation": "According to the teacher, it is none of the first three, and that it simply links the verb to what follows, in line with the book's definition of a preposition as what carries the verb across to the noun.",
    "ref": "Rec 54 00:31:20"
   }
  ]

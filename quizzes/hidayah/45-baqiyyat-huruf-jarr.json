@@ -101,7 +101,7 @@
    "type": "short",
    "q": "What are the two senses of مُذْ and مُنْذُ? Give the matn's example of each.",
    "model_answer": "The start of a time in the past (مَا رَأَيْتُهُ مُذْ رَجَبٍ, said in Shaʿbān) and being within a present time (مَا رَأَيْتُهُ مُذْ شَهْرِنَا وَمُنْذُ يَوْمِنَا, meaning «in our month and in our day»).",
-   "explanation": "The matn gives both uses; Nawādir adds that in the second the whole period of not seeing is the present month or day.",
+   "explanation": "Both uses are valid; in the second the whole period of not seeing is the present month or day.",
    "ref": "Naw p.321; HN p.108; Bu p.173"
   },
   {
@@ -114,7 +114,7 @@
     "The oath is in the form of the bāʾ"
    ],
    "answer": 0,
-   "explanation": "Nawādir: the present-tense answer to an oath takes the lām, so its absence shows the sentence is negative and لَا is dropped; the meaning is لَا تَفْتَؤُ.",
+   "explanation": "The present-tense answer to an oath takes the lām, so its absence shows the sentence is negative and لَا is dropped; the meaning is لَا تَفْتَؤُ.",
    "ref": "Naw p.319"
   },
   {
@@ -153,7 +153,7 @@
     "Because the oath is in the middle"
    ],
    "answer": 1,
-   "explanation": "The teacher says the answer must come after the oath, so a sentence placed before it cannot be the answer. It points to an omitted answer, and repeating it would be redundant.",
+   "explanation": "According to the teacher, the answer must come after the oath, so a sentence placed before it cannot be the answer. It points to an omitted answer, and repeating it would be redundant.",
    "ref": "Rec 55 00:14:50"
   }
  ]

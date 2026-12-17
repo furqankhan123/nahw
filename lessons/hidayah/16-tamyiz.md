@@ -31,13 +31,13 @@
 
 **The complete noun.** Naw names the word whose ambiguity is removed المُمَيَّز, and says it must be a "complete noun" (اسْم تَامّ), one that can no longer be annexed to another noun. Just as a verb that has its agent takes an object, a complete noun takes the تَمْيِيز in naṣb. A noun becomes complete in five ways: by a pronounced tanwīn (عِنْدِي رَطْلٌ زَيْتًا), by an implied tanwīn (أَحَدَ عَشَرَ دِرْهَمًا, originally «أَحَدٌ وَعَشَرَ»), by the nūn of the dual (قَفِيزَانِ بُرًّا), by the nūn of the plural (هَلْ أُنَبِّئُكُمْ بِالأَخْسَرِينَ أَعْمَالًا), or by annexation, as مِثْلُهَا in عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا, since it is not annexed again.^[Naw p.133.]
 
-**After a measure.** The book gives these examples: عِنْدِي عِشْرُونَ دِرْهَمًا, وَقَفِيزَانِ بُرًّا (two qafīz of wheat), وَمَنَوَانِ سَمْنًا (two manā of ghee) and وَجَرِيبَانِ قُطْنًا (two jarīb of cotton). In each, the measure alone leaves a question open, and the indefinite noun in naṣb after it answers it. The book also gives مَا فِي السَّمَاءِ قَدْرُ رَاحَةٍ سَحَابًا (in the sky there is not a palm's measure of cloud) and عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا (on the date is its like of butter).
+**After a measure.** Examples: عِنْدِي عِشْرُونَ دِرْهَمًا, وَقَفِيزَانِ بُرًّا (two qafīz of wheat), وَمَنَوَانِ سَمْنًا (two manā of ghee) and وَجَرِيبَانِ قُطْنًا (two jarīb of cotton). In each, the measure alone leaves a question open, and the indefinite noun in naṣb after it answers it. Also مَا فِي السَّمَاءِ قَدْرُ رَاحَةٍ سَحَابًا (in the sky there is not a palm's measure of cloud) and عَلَى التَّمْرَةِ مِثْلُهَا زُبْدًا (on the date is its like of butter).
 
-**After a non-measure.** It may also come where no measure is involved: هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا. The book adds that the jarr form is more common here: خَاتَمُ حَدِيدٍ. Naw explains the ambiguity (is the ring of gold, silver or iron?) and the reason for the jarr: the word specified is annexed here, and the تَمْيِيز is its muḍāf ilayhi.^[Naw p.134.]
+**After a non-measure.** It may also come where no measure is involved: هَذَا خَاتَمٌ حَدِيدًا، وَسِوَارٌ ذَهَبًا. The jarr form is more common here: خَاتَمُ حَدِيدٍ. The ambiguity (is the ring of gold, silver or iron?) and the reason for the jarr: the word specified is annexed here, and the تَمْيِيز is its muḍāf ilayhi.^[Naw p.134.]
 
 **After a clause.** The تَمْيِيز may also follow a whole sentence, to remove the ambiguity about its relation: طَابَ زَيْدٌ نَفْسًا أَوْ عِلْمًا أَوْ أَبًا. The sentence says that Zayd is good; the word after it says in what respect: in himself, in his knowledge, or in his father.^[Naw p.134.]
 
-**Where the ambiguity lies.** According to the ḥāshiyah, the ambiguity is in the counted or weighed item, not in the unit itself (see below).
+**Where the ambiguity lies.** The ambiguity is in the counted or weighed item, not in the unit itself (see below).
 
 ## Worked examples
 - عِنْدِي عِشْرُونَ دِرْهَمًا: عِشْرُونَ is the word it specifies; دِرْهَمًا is the تَمْيِيز in naṣb. ^[Bu p.59; the case of عِشْرُونَ is not given in the book.]
@@ -50,8 +50,8 @@
 - عِنْدِي ثَلَاثُونَ دَفْتَرًا: ثَلَاثُونَ is the word it specifies, دَفْتَرًا is the تَمْيِيز in naṣb. ^[Bu p.60, exercise 6(ب); iʿrāb not given in the book.]
 
 ## Common confusions
-- **The تَمْيِيز is not always after a number.** The matn lists capacity, weight, area, "anything else", and even a clause.
-- **The jarr form is allowed.** After a non-measure the matn says the jarr form is more common: خَاتَمُ حَدِيدٍ.
+- **The تَمْيِيز is not always after a number.** It covers capacity, weight, area, "anything else", and even a clause.
+- **The jarr form is allowed.** After a non-measure the jarr form is more common: خَاتَمُ حَدِيدٍ.
 - **In وَجَدْتُ أَحَدَ عَشَرَ كِتَابًا مُفِيدًا** the تَمْيِيز is كِتَابًا; مُفِيدًا describes it. ^[Bu p.60, exercise 1(هـ); iʿrāb not given in the book.]
 
 ## From the ḥāshiyah

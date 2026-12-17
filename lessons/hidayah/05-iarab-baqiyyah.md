@@ -44,7 +44,7 @@
 
 - **Kind 7** has all three cases implied: rafʿ by an implied ḍammah, naṣb by an implied fatḥah, jarr by an implied kasrah. It belongs to the مَقْصُور (a noun ending in a long alif, such as عَصًا) and to a noun annexed to the speaker's yāʾ, other than the sound masculine plural (غُلَامِي).
 - **Kind 8** has the rafʿ and jarr implied, while the naṣb is a pronounced fatḥah. It belongs to the مَنْقُوص (a noun ending in a yāʾ preceded by a kasrah, such as القَاضِي).
-- **Kind 9** has the rafʿ implied as a wāw, while the naṣb and jarr are shown by a pronounced yāʾ. It belongs to the sound masculine plural annexed to the speaker's yāʾ (مُسْلِمِيَّ). The book gives its underlying form as مُسْلِمُوي: the wāw and yāʾ meet in one word, the wāw turns into a yāʾ and merges into the other yāʾ, and the ḍammah is replaced by a kasrah to suit the yāʾ.
+- **Kind 9** has the rafʿ implied as a wāw, while the naṣb and jarr are shown by a pronounced yāʾ. It belongs to the sound masculine plural annexed to the speaker's yāʾ (مُسْلِمِيَّ). Its underlying form is مُسْلِمُوي: the wāw and yāʾ meet in one word, the wāw turns into a yāʾ and merges into the other yāʾ, and the ḍammah is replaced by a kasrah to suit the yāʾ.
 
 **Summary of the nine.** Kinds 1 to 6 are overt (لَفْظِيّ); kinds 7 to 9 are implied (تَقْدِيرِيّ). In order, with the sign for rafʿ, naṣb and jarr:
 1. sound singular, noun treated as sound, broken plural: ḍammah, fatḥah, kasrah;

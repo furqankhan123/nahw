@@ -62,7 +62,7 @@
 - أَكَلَ الكُمَّثْرَى يَحْيَى: الكُمَّثْرَى is the object and يَحْيَى the agent, even though the object comes first, because meaning shows who eats; both end in a fixed alif, so the endings are understood, not written (rafʿ for يَحْيَى, naṣb for الكُمَّثْرَى). ^[Naw p.71.]
 - أَكَلْتُ التُّفَّاحَةَ becomes أُكِلَتِ التُّفَّاحَةُ: the agent is deleted and the object becomes the passive subject. ^[Bu p.31, exercise 2(أ); the converted sentence is not printed in the book.]
 ## Common confusions
-- **A plural agent does not give a plural verb.** Only a pronoun agent makes the verb dual or plural (الزَّيْدُونَ ضَرَبُوا). This is the rule of the matn; the ḥāshiyah gives the reason below.
+- **A plural agent does not give a plural verb.** Only a pronoun agent makes the verb dual or plural (الزَّيْدُونَ ضَرَبُوا). This is the rule; the reason is given below.
 - **Real versus non-real feminine.** The test is a male counterpart among animals; هِنْدٌ qualifies, الشَّمْسُ does not.
 - **The passive subject is not the agent.** It is still an object by origin; it is only in the agent's place, so the verb is passive.
 - **An agent is not always first in the sentence.** The object may precede it when no confusion arises (ضَرَبَ عَمْرًا زَيْدٌ).

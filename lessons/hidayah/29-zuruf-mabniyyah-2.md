@@ -33,7 +33,7 @@
 
 **Why they are indeclinable.** Naw gives a reason for each. أَيْنَ and أَنَّى include the sense of both the particle of question and the particle of condition, and so does مَتَى; كَيْفَ and أَيَّانَ include the sense of the particle of question, and all question particles are indeclinable.^[Naw p.214-216.] قَطُّ resembles particles in form, and since particles are indeclinable it is too; the form with tashdīd is carried over from it.^[Naw p.217.] عَوْضُ, like the غَايَات, has a dropped second term of annexation that is meant in mind, and a word that needs such a term resembles a particle.^[Naw p.217.] For لَدَى and لَدُنْ, Naw lists seven forms in all.^[Naw p.216.]
 
-**Fixing on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be fixed on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The matn says «may», so fixing the ending is allowed rather than required. Naw's example is ﴿هَذَا يَوْمُ يَنْفَعُ الصَّادِقِينَ صِدْقُهُمْ﴾, where يَوْمُ may be fixed on fatḥ because it is annexed to a sentence. In يَوْمَئِذٍ and حِينَئِذٍ the second term is إِذْ, annexed to a sentence that has been dropped and replaced by tanwīn; the full forms were يَوْمَ إِذْ كَانَ كَذَا and حِينَ إِذْ كَانَ كَذَا.^[Naw p.217-218.]
+**Fixing on the fatḥah.** When an adverb is annexed to a sentence or to إِذْ, it may be fixed on the fatḥah, as in يَوْمَئِذٍ and حِينَئِذٍ. The same is allowed for مِثْلُ and غَيْرُ when ما, أَنْ or أَنَّ follows: ضَرَبْتُهُ مِثْلَ مَا ضَرَبَ زَيْدٌ، غَيْرَ أَنْ ضَرَبَ زَيْدٌ. The wording is «may», so fixing the ending is allowed rather than required. Naw's example is ﴿هَذَا يَوْمُ يَنْفَعُ الصَّادِقِينَ صِدْقُهُمْ﴾, where يَوْمُ may be fixed on fatḥ because it is annexed to a sentence. In يَوْمَئِذٍ and حِينَئِذٍ the second term is إِذْ, annexed to a sentence that has been dropped and replaced by tanwīn; the full forms were يَوْمَ إِذْ كَانَ كَذَا and حِينَ إِذْ كَانَ كَذَا.^[Naw p.217-218.]
 
 **أَمْسِ.** In the Ḥijāzī speech أَمْسِ is indeclinable on kasrah and definite, meaning "the day before"; some others treat it as declinable. By agreement it is declinable when it is annexed (مَضَى أَمْسُنَا), when الـ is added to it (مَضَى الأَمْسُ المُبَارَكُ), or when it becomes indefinite (كُلُّ غَدٍ صَارَ أَمْسًا).^[Naw p.217-218.]
 
@@ -54,7 +54,7 @@
 - **عِنْدَ is not the same as لَدَى.** عِنْدَ does not need the thing to be present; لَدَى and لَدُنْ do.
 - **قَطُّ is not for the future.** It is for the past, with a negation; for the negated future use عَوْضُ.
 - **أَيَّانَ is not conditional.** It is for a question about time only; مَتَى can be both.
-- **Fixing on fatḥ is allowed, not required.** The matn says جَازَ.
+- **Fixing on fatḥ is allowed, not required.** The wording is جَازَ.
 
 ## From the ḥāshiyah
 - **The accusatives «شَرْطًا» and «اسْتِفْهَامًا».** They are either a tamyīz (in respect of the question and the condition) or a ḥāl, as in مَتَى تُسَافِرُ أُسَافِرْ. ^[Ḥ p.88, note 1.]

@@ -95,12 +95,12 @@
     "إِنَّ الجَوَادَ قَدْ يَبْخَلُ"
    ],
    "answer": 0,
-   "explanation": "The matn lists «أَزَيْدًا ضَرَبْتَ؟» among the places where the hamzah may be used and هَلْ may not.",
+   "explanation": "«أَزَيْدًا ضَرَبْتَ؟» is among the places where the hamzah may be used and هَلْ may not.",
    "ref": "HN p.121-123; Bu p.202; Bu p.203 (question 8); Ḥ p.147 (note 2)"
   },
   {
    "type": "truefalse",
-   "q": "The matn says the question particles are used with the nominal sentence more often than with the verbal.",
+   "q": "The question particles are used with the nominal sentence more often than with the verbal.",
    "answer": false,
    "explanation": "The matn: «وَدُخُولُهُمَا عَلَى الفِعْلِيَّةِ أَكْثَرُ؛ لِأَنَّ الاسْتِفْهَامَ بِالفِعْلِ أَوْلَى».",
    "ref": "HN p.121-123; Bu p.202 (the matn and the الخلاصة)"
@@ -114,7 +114,7 @@
   },
   {
    "type": "mcq",
-   "q": "According to the matn, why does قَدْ stay with the past verb?",
+   "q": "Why does قَدْ stay with the past verb?",
    "choices": [
     "So that the verb can fall as a حَال",
     "So that the verb becomes present",
@@ -122,12 +122,12 @@
     "So that the verb is dropped"
    ],
    "answer": 0,
-   "explanation": "The matn: «وَلِهَذَا تَلْزَمُ المَاضِيَ؛ لِيَصْلُحَ أَنْ يَقَعَ حَالًا». The ḥāshiyah adds that the past verb must be one that can fall as a state.",
+   "explanation": "«وَلِهَذَا تَلْزَمُ المَاضِيَ؛ لِيَصْلُحَ أَنْ يَقَعَ حَالًا». The past verb must be one that can fall as a state.",
    "ref": "HN p.121-123; Bu p.201; Ḥ p.146 (note 1)"
   },
   {
    "type": "truefalse",
-   "q": "The ḥāshiyah says that when a verb follows the hamzah, the noun after the hamzah is better taken as an agent of an implied verb than as a مُبْتَدَأ.",
+   "q": "According to the ḥāshiyah, when a verb follows the hamzah, the noun after the hamzah is better taken as an agent of an implied verb than as a مُبْتَدَأ.",
    "answer": true,
    "explanation": "The note on the start of the sentence adds this, with the example «أَزَيْدٌ قَائِمٌ».",
    "ref": "HN p.121-123; Bu p.201; Ḥ p.146 (note 3)"

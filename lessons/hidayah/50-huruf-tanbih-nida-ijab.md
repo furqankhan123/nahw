@@ -28,7 +28,7 @@
 ## Explanation
 **The particles of alert.** These are particles used to alert the person addressed, so that nothing of the speech slips past him. There are three: أَلَا، أَمَا، هَا. أَلَا and أَمَا come only before a sentence, whether nominal or verbal: ﴿أَلَا إِنَّهُمْ هُمُ المُفْسِدُونَ﴾, the line of verse that begins أَمَا وَالَّذِي أَبْكَى, and the verbal examples «أَمَا لَا تَفْعَلْ» and «أَلَا تَضْرِبُ». هَا comes before a nominal sentence (هَا زَيْدٌ قَائِمٌ) and also before a single word such as هَذَا and هَؤُلَاءِ; it is the هَاء التَّنْبِيه of lesson 25.
 
-**The particles of calling.** There are five: يَا، أَيَا، هَيَا، أَيْ and the hamzah with a fatḥah. أَيْ and the hamzah are for someone near, أَيَا and هَيَا for someone far, and يَا for both of these and for the one in the middle. The matn adds only that the rules for the noun called have already been given (lesson 13).
+**The particles of calling.** There are five: يَا، أَيَا، هَيَا، أَيْ and the hamzah with a fatḥah. أَيْ and the hamzah are for someone near, أَيَا and هَيَا for someone far, and يَا for both of these and for the one in the middle. The rules for the noun called have already been given (lesson 13).
 
 **The particles of affirmation.** There are six: نَعَمْ، بَلَى، إِيْ، أَجَلْ، جَيْرِ، إِنَّ.
 - نَعَمْ confirms a statement made before, whether positive or negative. After «أَجَاءَ زَيْدٌ» and after «أَمَا جَاءَ زَيْدٌ» one says نَعَمْ; it confirms the speech as it was put, whichever way it was put.
@@ -38,7 +38,7 @@
 
 **More on the alert and the calling.** Naw adds that the alert also serves to warn the addressee, so that nothing of the speaker's words escapes him; it renders «أَلَا إِنَّهُمْ هُمُ المُفْسِدُونَ» as «beware, they are the corrupters indeed» and the verse أَمَا وَالَّذِي أَبْكَى as «beware, I swear by the One who makes weep and laugh». ^[Naw p.335.] It also says that يَا, besides the near, the far and the middle one, is used for الاسْتِغَاثَة (calling for help) and النُّدْبَة (lament). ^[Naw p.336.] For the affirmation particles it says that نَعَمْ confirms a statement before it, positive or negative, and whether that statement is a question or a report, while أَجَلْ، جَيْرِ، إِنَّ credit a report whether it is positive or negative. ^[Naw p.337-338.] (Naw's own example for them is a reply to «أَجَاءَ زَيْدٌ؟»; the matn puts it after the report «جَاءَ زَيْدٌ», which is the form followed above.)
 
-**The wording of the alert.** The matn says the alert is so that nothing of «الكَلَام» (the speech) escapes the addressee, while the khulāṣah says nothing of «الحُكْم» (the ruling). Both describe the same purpose. For the three alert particles the matn gives examples for أَلَا and أَمَا with a nominal sentence and with a verbal one, and for هَا with a nominal sentence and with a single word.
+**The wording of the alert.** The alert is so that nothing of «الكَلَام» (the speech) escapes the addressee, while the khulāṣah says nothing of «الحُكْم» (the ruling). Both describe the same purpose. The three alert particles have examples: أَلَا and أَمَا with a nominal sentence and with a verbal one, and هَا with a nominal sentence and with a single word.
 
 ## Worked examples
 - أَمَا وَالَّذِي أَبْكَى وَأَضْحَكَ: أَمَا is a particle of alert; the wāw is for the oath; الَّذِي is a relative noun; أَبْكَى is a verb joined with أَضْحَكَ by the wāw of joining; the relative noun with its clause is in jarr, and the jār-majrūr is attached to the omitted «أُقْسِمُ». ^[Naw p.335-336.]
@@ -59,7 +59,7 @@
 - **بَلَى is not the same as نَعَمْ.** نَعَمْ confirms whatever was said; بَلَى is for affirming what was negated.
 - **إِيْ needs an oath.** It is not used alone.
 - **يَا is the shared particle of calling.** It is for the near, the far and the middle one; أَيْ and the hamzah are for the near only, and أَيَا and هَيَا for the far only.
-- **أَجَلْ، جَيْرِ، إِنَّ are for accepting a report as true.** The matn uses them after a statement such as «جَاءَ زَيْدٌ», not after a question.
+- **أَجَلْ، جَيْرِ، إِنَّ are for accepting a report as true.** They are used after a statement such as «جَاءَ زَيْدٌ», not after a question.
 
 ## From the ḥāshiyah
 - **Why أَلَا and أَمَا come only before a sentence.** They were meant to confirm the content of the sentence and they open the speech, so they come only before a sentence and are not used before a single noun. ^[Ḥ p.140, note 4.]

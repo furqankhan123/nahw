@@ -6,7 +6,7 @@
    "type": "short",
    "q": "What is an appositive (تَابِع), and how many kinds are there?",
    "model_answer": "A noun whose case follows the case of what precedes it. Five kinds: النَّعْت، العَطْف بِالحُرُوف، عَطْف البَيَان، التَّأْكِيد، البَدَل.",
-   "explanation": "The khulāṣah: التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ; the matn lists five.",
+   "explanation": "التَّابِعُ: اسْمٌ يُعْرَبُ تَبَعًا لِإِعْرَابِ مَا قَبْلَهُ; there are five kinds.",
    "ref": "Bu p.73-74; Bu p.75 (questions 1-2)"
   },
   {
@@ -131,7 +131,7 @@
    "type": "truefalse",
    "q": "According to the teacher, several nouns in naṣb in a row are appositives of one another because they share the same case.",
    "answer": false,
-   "explanation": "The teacher says each must be in naṣb for the same cause. After one verb a cognate object, an adverb and a manner word are each in naṣb for a different reason, so none of them is an appositive of another.",
+   "explanation": "Each must be in naṣb for the same cause. After one verb a cognate object, an adverb and a manner word are each in naṣb for a different reason, so none of them is an appositive of another.",
    "ref": "Rec 34 00:06:04"
   }
  ]

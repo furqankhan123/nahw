@@ -35,7 +35,7 @@
 
 **Two different governing words.** The matn allows joining to the two governed words of two different governing words when the first is in jarr and placed before the one in rafʿ, and the joined pair is the same: فِي الدَّارِ زَيْدٌ وَالحُجْرَةِ عَمْرٌو. It names two other views: Farrāʾ allows it with no condition, and Sībawayh does not allow it at all.
 
-**The particles.** The matn does not list them here and refers to the third section; the ḥāshiyah lists them below.
+**The particles.** They are not listed here but in the third section; the list is below.
 
 ## Worked examples
 - قَامَ زَيْدٌ وَعَمْرٌو: زَيْدٌ is the fāʿil (agent) in rafʿ; وَ is the conjunction; عَمْرٌو is joined to زَيْدٌ and takes its rafʿ.^[Bu p.77.]
@@ -52,7 +52,7 @@
 ## Common confusions
 - **A particle is required.** If there is no particle between the two words, it is not العَطْف بِالحَرْف.
 - **No independent pronoun, no joining to the attached rafʿ pronoun.** Unless something separates them.
-- **Repeat the preposition for a pronoun in jarr.** The matn states this rule for the pronoun in jarr.
+- **Repeat the preposition for a pronoun in jarr.** This rule applies to the pronoun in jarr.
 - **Both are intended.** This separates it from the substitute (البَدَل), where only the substitute is intended.^[Ḥ p.69, note 3; the substitute is taken in the lesson after next.]
 
 ## From the ḥāshiyah

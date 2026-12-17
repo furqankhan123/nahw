@@ -24,9 +24,9 @@
 **تَاءُ التَّأْنِيثِ السَّاكِنَةُ:** تَلْحَقُ المَاضِيَ؛ لِتَدُلَّ عَلَى تَأْنِيثِ مَا أُسْنِدَ إِلَيْهِ الفِعْلُ، نَحْوُ: «ضُرِبَتْ هِنْدٌ»^[The Bu image prints «ضربت هند» without vowels; «ضُرِبَتْ» follows the matn digest (from HN).] وَقَدْ عَرَفْتَ مَوَاضِعَ وُجُوبِ إِلْحَاقِهَا. وَإِذَا لَقِيَهَا سَاكِنٌ بَعْدَهَا، وَجَبَ تَحْرِيكُهَا بِالكَسْرِ؛ لِأَنَّ السَّاكِنَ إِذَا حُرِّكَ، حُرِّكَ بِالكَسْرِ، نَحْوُ: «قَدْ قَامَتِ الصَّلَاةُ». وَحَرَكَتُهَا لَا تُوجِبُ رَدَّ مَا حُذِفَ لِأَجْلِ سُكُونِهَا، فَلَا يُقَالُ: «رَمَاتِ المَرْأَةُ»^[«رَمَاتِ» is a wrong form that the book shows as a model of what is not said.]؛ لِأَنَّ حَرَكَتَهَا عَارِضِيَّةٌ (لَا أَصْلِيَّةٌ) وَاقِعَةٌ لِدَفْعِ التِقَاءِ السَّاكِنَيْنِ، فَقَوْلُهُمْ: «المَرْأَتَانِ رَمَاتَا» ضَعِيفٌ. وَأَمَّا إِلْحَاقُ عَلَامَةِ التَّثْنِيَةِ وَجَمْعِ المُذَكَّرِ وَجَمْعِ المُؤَنَّثِ، فَضَعِيفٌ، فَلَا يُقَالُ: «قَامَا الزَّيْدَانِ» وَ«قَامُوا الزَّيْدُونَ» وَ«قَمْنَ النِّسَاءُ». وَبِتَقْدِيرِ الإِلْحَاقِ لَا تَكُونُ الضَّمَائِرُ؛ لِئَلَّا يَلْزَمَ الإِضْمَارُ قَبْلَ الذِّكْرِ، بَلْ عَلَامَاتٌ دَالَّةٌ عَلَى أَحْوَالِ الفَاعِلِ، كَتَاءِ التَّأْنِيثِ.^[Bu p.209-210. The scan pages of Bu are in the order printed 209, 210, 211; the matn continues from p.209 onto p.210 at «وَأَمَّا إِلْحَاقُ عَلَامَةِ التَّثْنِيَةِ». The matn digest keeps marginals on «لَا حَرْفًا» that Bu does not print; Bu prints «لَا أَصْلِيَّةٌ» in brackets. In exercise 2 the word after «بِتَاءِ التَّأْنِيثِ السَّاكِنَةِ،» is printed joined, «فيجمل», read «فِي جُمَلٍ مَعَ ضَبْطِ الشَّكْلِ» by the sense. The exercise sentences are printed without vowels.]
 
 ## Explanation
-**The particle of deterrence.** كَلَّا is used to rebuke the speaker and turn him back from what he said. In ﴿فَيَقُولُ رَبِّي أَهَانَنِ كَلَّا﴾ the sense is «let him not say this, for it is not so»; the matn adds that this is the use after a statement. It may also come after a command: if someone says «اضْرِبْ زَيْدًا» and you answer «كَلَّا», you mean «I will never do this». The khulāṣah adds that with this meaning it also gives denial and points out the mistake.
+**The particle of deterrence.** كَلَّا is used to rebuke the speaker and turn him back from what he said. In ﴿فَيَقُولُ رَبِّي أَهَانَنِ كَلَّا﴾ the sense is «let him not say this, for it is not so»; this is the use after a statement. It may also come after a command: if someone says «اضْرِبْ زَيْدًا» and you answer «كَلَّا», you mean «I will never do this». The khulāṣah adds that with this meaning it also gives denial and points out the mistake.
 
-**The other uses.** كَلَّا may mean «truly», as in ﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾. Then, the matn says, it is a noun and is indeclinable, because it resembles the particle كَلَّا. The matn also reports a saying (marked by «وَقِيلَ», it is said) that it can be a particle meaning إِنَّ, confirming the sentence: ﴿كَلَّا إِنَّ الإِنْسَانَ لَيَطْغَى﴾. The matn does not choose between the two.
+**The other uses.** كَلَّا may mean «truly», as in ﴿كَلَّا سَوْفَ تَعْلَمُونَ﴾. Then it is a noun and is indeclinable, because it resembles the particle كَلَّا. It is also said («وَقِيلَ») that it can be a particle meaning إِنَّ, confirming the sentence: ﴿كَلَّا إِنَّ الإِنْسَانَ لَيَطْغَى﴾. No choice between the two is made.
 
 **Two points from Naw on كَلَّا.** It explains that the noun كَلَّا resembles the particle in form (and so is indeclinable) and also in meaning, because the noun too can carry deterrence and prohibition. ^[Naw p.352.] It also calls the view that كَلَّا is a particle meaning إِنَّ weak, which is why the book introduces it with «it is said». ^[Naw p.352.]
 
@@ -50,11 +50,11 @@
 - ﴿قَالَتْ يَا أَيُّهَا المَلَأُ أَفْتُونِي فِي أَمْرِي﴾: the tā' stays vowelless before يَا. ^[Bu p.211, exercise 4; the book prints no answer.]
 
 ## Common confusions
-- **كَلَّا with the meaning of «truly» is not a particle.** The matn calls it a noun, indeclinable because it resembles the particle.
+- **كَلَّا with the meaning of «truly» is not a particle.** It is a noun, indeclinable because it resembles the particle.
 - **The saying that it can be a particle meaning إِنَّ is only reported.** The matn marks it with «وَقِيلَ» and does not adopt it.
 - **The tā' takes a vowel only to avoid two vowelless letters.** Its kasrah is accidental, so it does not bring back a dropped letter (one does not say رَمَاتِ المَرْأَةُ). ^[The correct form رَمَتِ المَرْأَةُ is not printed in the book.]
 - **The tā' is not a pronoun.** It is a letter on the past verb that shows the agent is feminine. ^[Ḥ p.151, note 7.]
-- **The sign of the dual or plural on the verb is weak.** The book gives «قَامَا الزَّيْدَانِ» as an example of what is not said.
+- **The sign of the dual or plural on the verb is weak.** «قَامَا الزَّيْدَانِ» is an example of what is not said.
 
 ## From the ḥāshiyah
 - **A simple word or a joined one.** The note says that for most grammarians كَلَّا is a simple particle; Ibn Yaʿīsh holds that it is made of the kāf of comparison and لَا, and its lām was doubled to take it away from comparison. ^[Ḥ p.150, note 1.]
@@ -75,7 +75,7 @@
 :::question
 What does كَلَّا give in «اضْرِبْ زَيْدًا» answered by «كَلَّا»? ^[Bu p.210, question 4]
 
-Deterrence: the matn says it may come after a command and means «I will never do this».
+Deterrence: it may come after a command and means «I will never do this».
 :::
 
 :::question

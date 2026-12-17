@@ -74,14 +74,14 @@
   },
   {
    "type": "truefalse",
-   "q": "The matn says that «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا» is correct.",
+   "q": "«أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا» is correct.",
    "answer": false,
    "explanation": "The matn: «فَلَا يُقَالُ: أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا»; a verb follows the hamzah, but a noun follows أَمْ.",
    "ref": "HN p.115; Bu p.187; Ḥ p.138 (note 4)"
   },
   {
    "type": "mcq",
-   "q": "What does «مَا جَاءَنِي بَكْرٌ بَلْ خَالِدٌ» mean, according to the matn?",
+   "q": "What does «مَا جَاءَنِي بَكْرٌ بَلْ خَالِدٌ» mean?",
    "choices": [
     "بَلْ جَاءَنِي خَالِدٌ",
     "بَلْ مَا جَاءَنِي خَالِدٌ",
@@ -122,7 +122,7 @@
     "The answer must repeat the question"
    ],
    "answer": 0,
-   "explanation": "Nawādir: with أَوْ and إِمَّا the question is whether one of them came at all, so yes or no answers it; with the equative أَمْ the asker knows one holds and asks which, so the answer must name one.",
+   "explanation": "With أَوْ and إِمَّا the question is whether one of them came at all, so yes or no answers it; with the equative أَمْ the asker knows one holds and asks which, so the answer must name one.",
    "ref": "Naw p.333-334"
   },
   {
@@ -148,7 +148,7 @@
     "هَلْ زَيْدٌ فِي الدَّارِ أَمْ فِي السُّوقِ؟"
    ],
    "answer": 1,
-   "explanation": "The same kind of phrase must follow the hamzah and أَمْ: here a prepositional phrase after both. In the first a noun follows the hamzah and a prepositional phrase follows أَمْ, which the teacher calls a mistake.",
+   "explanation": "The same kind of phrase must follow the hamzah and أَمْ: here a prepositional phrase after both. In the first a noun follows the hamzah and a prepositional phrase follows أَمْ, which, according to the teacher, is a mistake.",
    "ref": "Rec 57 00:08:38"
   }
  ]

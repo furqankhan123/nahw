@@ -60,7 +60,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which is the most definite of the definites, according to the book?",
+   "q": "Which is the most definite of the definites?",
    "choices": [
     "The proper name",
     "The speaker's pronoun (أَنَا، نَحْنُ)",
@@ -128,7 +128,7 @@
     "The nouns with الـ"
    ],
    "answer": 1,
-   "explanation": "The book says: المُبْهَمَات، أَعْنِي أَسْمَاءَ الإِشَارَاتِ وَالمَوْصُولَاتِ.",
+   "explanation": "The wording is: المُبْهَمَات، أَعْنِي أَسْمَاءَ الإِشَارَاتِ وَالمَوْصُولَاتِ.",
    "ref": "HN p.69; Bu p.112; lesson 25 (Bu p.93-98)"
   },
   {

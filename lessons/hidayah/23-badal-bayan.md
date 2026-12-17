@@ -30,9 +30,10 @@
 أَنَا ابْنُ التَّارِكِ البَكْرِيِّ بِشْرٍ ... عَلَيْهِ الطَّيْرُ تَرْقُبُهُ وُقُوعًا^[Bu p.85-86. The verse (top of Bu p.86) agrees with the digest; the image shows it vowelled and that is followed.]
 
 ## Explanation
-**The substitute.** The fourth appositive is the البَدَل. The matn defines it as an appositive that takes what is said of the word before it, and it alone, not the word it follows, is the one meant. The khulāṣah calls it an appositive that makes the word it follows clear and takes what is said of it.^[Matn, Bu p.85; khulāṣah, Bu p.86.]
+**The substitute.** The fourth appositive is the البَدَل. It is an appositive that takes what is said of the word before it, and it alone, not the word it follows, is the one meant. In short, it is an appositive that makes the word it follows clear and takes what is said of it.^[Matn, Bu p.85; khulāṣah, Bu p.86.]
 
 **Four kinds.**
+
 1. *The whole for the whole.* Its meaning is the meaning of the first word: جَاءَنِي زَيْدٌ أَخُوكَ.
 2. *A part for the whole.* Its meaning is a part of the first word's meaning: ضَرَبْتُ زَيْدًا رَأْسَهُ.
 3. *Inclusion.* Its meaning is something that belongs to the first word: سُلِبَ زَيْدٌ ثَوْبُهُ، أَعْجَبَنِي عَمْرٌو عِلْمُهُ.
@@ -40,7 +41,7 @@
 
 **An indefinite for a definite.** When an indefinite noun is a substitute for a definite one, it must be described, as in بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ. The reverse does not require this, and neither does a substitute between two of the same kind. Naw sets out the four possible pairings and notes that the matn names only the third: both definite (جَاءَنِي زَيْدٌ أَخُوكَ), both indefinite (جَاءَنِي رَجُلٌ أَخٌ لَكَ), an indefinite noun for a definite one (needs the description), and a definite noun for an indefinite one (جَاءَنِي رَجُلٌ أَخُوكَ). The reason for the description is that the substitute is the word meant, and a bare indefinite would leave the meaning unclear; the description narrows it and brings it near the definite (كَاذِبَةٍ in the verse).^[Naw p.178-179.] The khulāṣah puts it as a condition: the indefinite noun must be described.^[Bu p.85-86.]
 
-**The explicative apposition.** The fifth appositive, عَطْف البَيَان, is an appositive that is not an adjective and makes the word it follows clear. It is the better known of the two names of one thing: قَامَ أَبُو حَفْصٍ عُمَرُ (أَبُو حَفْصٍ is the nickname of ʿUmar), قَامَ عَبْدُ اللَّهِ ابْنُ عُمَرَ. The matn adds that it is not confused in form with a substitute in a verse such as أَنَا ابْنُ التَّارِكِ البَكْرِيِّ بِشْرٍ.^[Bu p.85-86.]
+**The explicative apposition.** The fifth appositive, عَطْف البَيَان, is an appositive that is not an adjective and makes the word it follows clear. It is the better known of the two names of one thing: قَامَ أَبُو حَفْصٍ عُمَرُ (أَبُو حَفْصٍ is the nickname of ʿUmar), قَامَ عَبْدُ اللَّهِ ابْنُ عُمَرَ. It is not confused in form with a substitute in a verse such as أَنَا ابْنُ التَّارِكِ البَكْرِيِّ بِشْرٍ.^[Bu p.85-86.]
 
 **A difference in form.** Naw adds that some grammarians count only four appositives, treating the explicative apposition as a substitute, but there is a difference in form as well as in meaning. In أَنَا الضَّارِبُ الرَّجُلِ زَيْدٍ the word زَيْدٍ must be an explicative apposition and cannot be a substitute: a substitute stands as if the governing word were repeated (أَنَا الضَّارِبُ زَيْدٍ), and that is not allowed here, because an adjective with the article is annexed only to a noun with the article. In the verse, بِشْرٍ is likewise an explicative apposition of البَكْرِيِّ, since a substitute would make it «التَّارِكُ بِشْرٍ».^[Naw p.180.]
 
@@ -61,7 +62,7 @@
 ## Common confusions
 - **Part of a whole is not inclusion.** In the part kind the meaning is a part (رَأْسَهُ of زَيْدًا); in inclusion it is something that belongs to him (ثَوْبُهُ، عِلْمُهُ).
 - **Where the pronoun goes.** In the book's examples of the part and of inclusion, the substitute carries a pronoun that returns to the first noun (رَأْسَهُ، ثَوْبُهُ، عِلْمُهُ).
-- **The explicative apposition is not an adjective.** The matn says «غَيْرُ صِفَةٍ».
+- **The explicative apposition is not an adjective.** The wording is «غَيْرُ صِفَةٍ».
 - **Describe the indefinite substitute.** The rule is for an indefinite substitute of a definite noun only.^[Bu p.86.]
 
 ## From the ḥāshiyah

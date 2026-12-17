@@ -64,7 +64,7 @@
    "type": "truefalse",
    "q": "With a real feminine agent separated from the verb (ضَرَبَ اليَوْمَ هِنْدٌ), both the masculine and the feminine verb are allowed.",
    "answer": true,
-   "explanation": "The matn gives the choice after a separator: ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ. Al-Mubarrad disagrees.",
+   "explanation": "The choice is allowed after a separator: ضَرَبَ اليَوْمَ هِنْدٌ or ضَرَبَتِ اليَوْمَ هِنْدٌ. Al-Mubarrad disagrees.",
    "ref": "Bu p.28; Bu p.30 (question 6); Ḥ p.32"
   },
   {
@@ -131,7 +131,7 @@
    "type": "short",
    "q": "In زَيْدٌ قَامَ, the verb has an agent even though no noun follows it. Why, according to the teacher?",
    "model_answer": "Once a verb is used, an agent must follow it, either overt or implied; here it is an implicit pronoun inside the verb.",
-   "explanation": "The teacher stresses that every verb brings an agent, so word order alone does not decide the grammar.",
+   "explanation": "According to the teacher, every verb brings an agent, so word order alone does not decide the grammar.",
    "ref": "Rec 17 00:12:55"
   }
  ]

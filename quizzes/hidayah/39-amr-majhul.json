@@ -115,7 +115,7 @@
   },
   {
    "type": "mcq",
-   "q": "Which is a form of the past passive of the hollow verb بَاعَ, according to the matn?",
+   "q": "Which is a form of the past passive of the hollow verb بَاعَ?",
    "choices": [
     "بِيعَ",
     "بَيَعَ",
@@ -123,14 +123,14 @@
     "بَاعِ"
    ],
    "answer": 0,
-   "explanation": "The matn gives three forms: kasrah on the first letter (قِيلَ، بِيعَ), the ishmām (قُيلَ، بُيعَ), and the wāw (قُولَ، بُوعَ).",
+   "explanation": "There are three forms: kasrah on the first letter (قِيلَ، بِيعَ), the ishmām (قُيلَ، بُيعَ), and the wāw (قُولَ، بُوعَ).",
    "ref": "HN p.95; Bu p.150; Bu p.151 (question 13)"
   },
   {
    "type": "truefalse",
    "q": "The passive verb is made from every verb, whether transitive or not.",
    "answer": false,
-   "explanation": "The matn says the passive verb is restricted to the transitive verb («وَيَخْتَصُّ بِالمُتَعَدِّي»).",
+   "explanation": "The passive verb is restricted to the transitive verb («وَيَخْتَصُّ بِالمُتَعَدِّي»).",
    "ref": "HN p.94; Bu p.149"
   },
   {

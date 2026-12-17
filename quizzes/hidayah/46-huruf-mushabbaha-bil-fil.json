@@ -98,12 +98,12 @@
    "type": "short",
    "q": "Name the six verb-like particles, say what they do, and give one reason why they are called verb-like.",
    "model_answer": "إِنَّ، أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ. They come before the nominal sentence, putting the noun in naṣb and the predicate in rafʿ (إِنَّ زَيْدًا قَائِمٌ). They resemble the verb in form (إِنَّ and أَنَّ are of three letters, لَكِنَّ and لَعَلَّ of four) and in meaning (affirming, likeness, correction, wishing, hoping).",
-   "explanation": "Nawādir gives the likeness in form and in meaning; the matn and khulāṣah give the list and what they govern.",
+   "explanation": "The likeness is in form and in meaning; the list and what the particles govern are in the khulāṣah.",
    "ref": "Naw p.323-324; Naw p.360 (question 15)"
   },
   {
    "type": "mcq",
-   "q": "Which of these is a place where إِنَّ takes kasrah according to Nawādir, though the matn does not list it?",
+   "q": "Which of these is a place where إِنَّ takes kasrah though it is not among the four places listed in this lesson?",
    "choices": [
     "After لَوْ",
     "After the vocative particle (يَا بَنِيَّ إِنَّ اللهَ اصْطَفَى لَكُمُ الدِّينَ)",
@@ -111,7 +111,7 @@
     "When it is a noun in jarr"
    ],
    "answer": 1,
-   "explanation": "Nawādir counts eight places for the kasrah; the matn gives four. After the vocative is one of the other four. After لَوْ and the agent and jarr places are fatḥah places.",
+   "explanation": "The kasrah has eight places; four are in the passage. After the vocative is one of the other four. After لَوْ and the agent and jarr places are fatḥah places.",
    "ref": "Naw p.324"
   },
   {
@@ -137,7 +137,7 @@
     "Nothing changes; it only stops the governing"
    ],
    "answer": 0,
-   "explanation": "The teacher calls إِنَّمَا a word of restriction: إِنَّ زَيْدًا قَائِمٌ is «indeed Zayd is standing», but with مَا it is «Zayd is only standing».",
+   "explanation": "According to the teacher, إِنَّمَا is a word of restriction: إِنَّ زَيْدًا قَائِمٌ is «indeed Zayd is standing», but with مَا it is «Zayd is only standing».",
    "ref": "Rec 56 00:01:13"
   }
  ]

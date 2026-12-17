@@ -56,7 +56,7 @@
      "category": 3
     }
    ],
-   "explanation": "The matn gives these four examples in this order: number, capacity, weight, area; the ḥāshiyah names the four kinds.",
+   "explanation": "The four examples come in this order: number, capacity, weight, area; the four kinds are named in the ḥāshiyah.",
    "ref": "Bu p.59; Bu p.59 (question 4); Ḥ p.55 (note 5)"
   },
   {
@@ -87,9 +87,9 @@
   },
   {
    "type": "truefalse",
-   "q": "After a non-measure such as خَاتَم, the matn says the naṣb form (خَاتَمٌ حَدِيدًا) is commoner than the jarr form (خَاتَمُ حَدِيدٍ).",
+   "q": "After a non-measure such as خَاتَم, the naṣb form (خَاتَمٌ حَدِيدًا) is commoner than the jarr form (خَاتَمُ حَدِيدٍ).",
    "answer": false,
-   "explanation": "The matn says the opposite: وَالخَفْضُ فِيهِ أَكْثَرُ، نَحْوُ: خَاتَمُ حَدِيدٍ.",
+   "explanation": "It is the opposite: وَالخَفْضُ فِيهِ أَكْثَرُ، نَحْوُ: خَاتَمُ حَدِيدٍ.",
    "ref": "Bu p.59; Bu p.60 (exercise 6)"
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "type": "mcq",
-   "q": "The teacher says the «مِنْ» in the matn's phrase «مِنْ عَدَدٍ» is which kind?",
+   "q": "According to the teacher, the «مِنْ» in the matn's phrase «مِنْ عَدَدٍ» is which kind?",
    "choices": [
     "The explanatory «مِنْ», introducing the kind of quantity being specified",
     "The «مِنْ» that marks the starting point of a journey",

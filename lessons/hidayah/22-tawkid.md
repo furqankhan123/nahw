@@ -21,9 +21,10 @@
 وَكُلٌّ وَأَجْمَعُ وَأَكْتَعُ وَأَبْتَعُ وَأَبْصَعُ لِغَيْرِ المُثَنَّى، بِاخْتِلَافِ الضَّمِيرِ فِي كُلٍّ وَالصِّيغَةِ فِي البَوَاقِي، تَقُولُ: «جَاءَنِي القَوْمُ كُلُّهُمْ أَجْمَعُونَ، أَكْتَعُونَ، أَبْتَعُونَ، أَبْصَعُونَ» وَ«قَامَتِ النِّسَاءُ كُلُّهُنَّ جُمَعُ، كُتَعُ، بُتَعُ، بُصَعُ»^[The matn digest marks this series ⚑ (OCR «كنع تع»); the image (Bu p.82) shows four words with a ḍammah on the first letter and the ʿayn, which is followed.]. وَإِذَا أَرَدْتَ تَأْكِيدَ الضَّمِيرِ المَرْفُوعِ المُتَّصِلِ بِالنَّفْسِ وَالعَيْنِ، يَجِبُ تَأْكِيدُهُ بِالضَّمِيرِ المُنْفَصِلِ، نَحْوُ: «ضَرَبْتَ أَنْتَ نَفْسُكَ»^[The digest marks this ⚑ («نفسَّك»); the image (Bu p.82) has a clean نَفْسُكَ, and the tāʾ with fatḥah as the example for the second person.]. وَلَا يُؤَكَّدُ بِكُلٍّ وَأَجْمَعَ إِلَّا مَا لَهُ أَجْزَاءٌ وَأَبْعَاضٌ يَصِحُّ افْتِرَاقُهَا حِسًّا، كَالقَوْمِ أَوْ حُكْمًا، كَمَا تَقُولُ: «اشْتَرَيْتُ العَبْدَ كُلَّهُ» وَلَا تَقُولُ: «أَكْرَمْتُ العَبْدَ كُلَّهُ». وَاعْلَمْ: أَنَّ أَكْتَعَ وَأَبْتَعَ وَأَبْصَعَ أَتْبَاعٌ لِأَجْمَعَ؛ إِذْ لَيْسَ لَهَا مَعْنًى بِدُونِهِ، فَلَا يَجُوزُ تَقْدِيمُهَا عَلَى أَجْمَعَ وَلَا ذِكْرُهَا بِدُونِهِ.^[Bu p.81-82.]
 
 ## Explanation
-**What it is.** The third appositive is التَّأْكِيد, confirmation. According to the matn it does one of two things: it reinforces what is said of the word it follows (جَاءَنِي زَيْدٌ نَفْسُهُ), or it shows that the ruling covers every individual of the word it follows (فَسَجَدَ المَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ). The khulāṣah defines it as fixing the meaning in the mind of the addressee and removing error from the understanding of what is meant.^[Matn, Bu p.81; khulāṣah, Bu p.82.]
+**What it is.** The third appositive is التَّأْكِيد, confirmation. It does one of two things: it reinforces what is said of the word it follows (جَاءَنِي زَيْدٌ نَفْسُهُ), or it shows that the ruling covers every individual of the word it follows (فَسَجَدَ المَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ). In short, it is fixing the meaning in the mind of the addressee and removing error from the understanding of what is meant.^[Matn, Bu p.81; khulāṣah, Bu p.82.]
 
 **Two kinds.**
+
 1. *By wording.* The first word itself is repeated: جَاءَنِي زَيْدٌ زَيْدٌ، جَاءَ جَاءَ زَيْدٌ. Particles may be repeated too: إِنَّ إِنَّ زَيْدًا قَائِمٌ.
 2. *By meaning.* This is done with a fixed list of words:
    - نَفْس and عَيْن, for the singular, the dual and the plural, with the form and the pronoun changing: نَفْسُهُ، أَنْفُسُهُمَا أَوْ نَفْسَاهُمَا، أَنْفُسُهُمْ; and for the feminine نَفْسُهَا، أَنْفُسُهُنَّ.
@@ -33,6 +34,7 @@
 **How the words change.** Naw draws the contrast between كُلّ and the rest. كُلّ keeps one form whatever it confirms, and only its pronoun agrees with the confirmed word: قَرَأْتُ الكِتَابَ كُلَّهُ، قَرَأْتُ الصَّحِيفَةَ كُلَّهَا، جَاءَنِي القَوْمُ كُلُّهُمْ، قَامَتِ النِّسَاءُ كُلُّهُنَّ. The other four change their form with the confirmed word and have no pronoun: for the singular feminine جَمْعَاءُ، كَتْعَاءُ، بَتْعَاءُ، بَصْعَاءُ, for the masculine plural أَجْمَعُونَ، أَكْتَعُونَ، أَبْتَعُونَ، أَبْصَعُونَ.^[Naw p.174-175.] With نَفْس and عَيْن it is the other way round: a feminine noun does not change their form, only the pronoun, as in جَاءَتْنِي هِنْدُ نَفْسُهَا. A dual may be confirmed with the plural form (أَنْفُسُهُمَا) or the dual form (نَفْسَاهُمَا, originally نَفْسَانِ with the nūn dropped by annexation).^[Naw p.174.]
 
 **Conditions.**
+
 - To confirm an attached pronoun in rafʿ with نَفْس or عَيْن, the independent pronoun must come first: ضَرَبْتَ أَنْتَ نَفْسُكَ. Naw's reason is to avoid doubt: in زَيْدٌ أَكْرَمَنِي نَفْسُهُ one cannot tell whether نَفْسُهُ is the agent or a confirmation of an implicit pronoun, so one says زَيْدٌ ضَرَبَ هُوَ نَفْسُهُ.^[Naw p.176.]
 - كُلّ and أَجْمَع confirm only what has parts that can really be separated, whether in fact (القَوْم) or in ruling. One says اشْتَرَيْتُ العَبْدَ كُلَّهُ, but not أَكْرَمْتُ العَبْدَ كُلَّهُ.
 - أَكْتَع، أَبْتَع، أَبْصَع follow أَجْمَع and have no meaning without it, so they are not put before it and are not mentioned without it.
@@ -51,7 +53,7 @@
 ## Common confusions
 - **Wording and meaning.** Repeating the word is the verbal emphasis; the fixed list of words is the semantic emphasis.
 - **Not every noun takes كُلّ.** The thing confirmed must have parts that can be separated (القَوْم, or a thing that can be bought in parts).
-- **كِلَا is for the dual only.** For what is not dual the matn gives كُلّ and أَجْمَع with its sisters.
+- **كِلَا is for the dual only.** For what is not dual use كُلّ and أَجْمَع with its sisters.
 - **The attached pronoun needs the independent one first.** The matn example is ضَرَبْتَ أَنْتَ نَفْسُكَ.
 
 ## From the ḥāshiyah

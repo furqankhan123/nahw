@@ -36,7 +36,7 @@
 
 *If the second verb governs (the Basran view):* look at the first verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَانِي وَأَكْرَمَنِي الزَّيْدَانِ). If it needs an object, you delete the object from it (ضَرَبْتُ وَأَكْرَمْتُ زَيْدًا), unless both verbs are verbs of the heart.
 
-*If the first verb governs (the Kufan view):* look at the second verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ), because naming the agent again would repeat it and deleting it is forbidden.^[Naw p.81; the heading printed above this section on that page says «Basran», but the section itself is the Kufan view, as the page text and the next section show.] If it needs an object, you may either delete the object or use a pronoun; the book says the pronoun is the one chosen, so that what is said matches what is meant.
+*If the first verb governs (the Kufan view):* look at the second verb. If it needs an agent, you put a pronoun agent in it (ضَرَبَنِي وَأَكْرَمَانِي الزَّيْدَانِ), because naming the agent again would repeat it and deleting it is forbidden.^[Naw p.81; the heading printed above this section on that page says «Basran», but the section itself is the Kufan view, as the page text and the next section show.] If it needs an object, you may either delete the object or use a pronoun; the pronoun is the one chosen, so that what is said matches what is meant.
 
 **Verbs of the heart.** When both verbs are verbs of the heart, the object must be shown with the first verb: حَسِبَنِي مُنْطَلِقًا وَحَسِبْتُ زَيْدًا مُنْطَلِقًا. The reason is that the object of a verb of the heart may be neither deleted nor replaced by a pronoun placed before its noun.^[Bu p.34-35.]
 
