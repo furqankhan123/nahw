@@ -52,7 +52,7 @@
 ## Common confusions
 - **A particle is required.** If there is no particle between the two words, it is not العَطْف بِالحَرْف.
 - **No independent pronoun, no joining to the attached rafʿ pronoun.** Unless something separates them.
-- **Repeat the preposition for a pronoun in jarr.** When the noun is joined to a pronoun in jarr, the preposition is said again (مَرَرْتُ بِكَ وَبِزَيْدٍ).^[Bu p.77-78.]
+- **Repeat the preposition for a pronoun in jarr.** When the noun is joined to a pronoun in jarr, the preposition is said again (مَرَرْتُ بِكَ وَبِزَيْدٍ).^[Bu p.77.]
 - **Both are intended.** This separates it from the substitute (البَدَل), where only the substitute is intended.^[Ḥ p.69, note 3; the substitute is taken in the lesson after next.]
 
 ## From the ḥāshiyah

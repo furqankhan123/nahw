@@ -47,7 +47,7 @@
 
 **Nine kinds, or sixteen.** Those who count the kinds of declinable noun, as the author of Nahw Mīr does, reach sixteen. The Hidāyah counts the kinds of إِعْرَاب instead, and reaches nine.^[Naw p.37.]
 
-**The nine kinds.** There are nine kinds (أَصْنَاف) of noun إِعْرَاب.^[HN p.11-14.] This lesson gives the first four:
+**The nine kinds.** There are nine kinds (أَصْنَاف) of noun إِعْرَاب.^[HN p.13.] This lesson gives the first four:
 
 1. **ḍammah, fatḥah, kasrah.** For the sound singular that takes full declension (a noun that is neither dual nor plural and has no weak letter at its end), for the noun treated as sound (ending in a wāw or yāʾ preceded by a vowelless letter, such as دَلْو and ظَبْي), and for the broken plural that takes full declension (such as رِجَال, where the singular's form is no longer kept intact).^[Naw p.38.]
 2. **ḍammah for rafʿ, kasrah for naṣb and jarr.** For the sound feminine plural.

@@ -56,7 +56,7 @@
 - **Indeclinable is not the same as naṣb.** يَا زَيْدُ ends with ḍammah, yet the ḍammah is the sign of indeclinability here, not of rafʿ.
 - **وَا is not a particle of calling.** It belongs only to the lamented noun.
 - **Not every name can be shortened.** The khulāṣah requires a proper name, not annexed, with more than three letters, or a feminine noun ending in the feminine tāʾ.
-- **A noun with الـ.** One says يَا أَيُّهَا الرَّجُلُ, not يَا الرَّجُلُ.^[HN p.37-39.]
+- **A noun with الـ.** One says يَا أَيُّهَا الرَّجُلُ, not يَا الرَّجُلُ.^[HN p.38.]
 
 ## From the ḥāshiyah
 - **What «مَدْعُوّ» means.** It refers to the person by metonymy; calling mountains, land or the sky (يَا جِبَالًا، يَا أَرْضُ، يَا سَمَاءُ) is metaphor. ^[Ḥ p.49, note 2.]
