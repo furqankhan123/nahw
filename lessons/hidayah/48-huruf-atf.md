@@ -29,7 +29,7 @@
 
 **أَوْ، إِمَّا، أَمْ.** These three are for a ruling that holds for one of two things, left unspecified and not tied to a particular one: مَرَرْتُ بِرَجُلٍ أَوِ امْرَأَةٍ. It is a choice between two things that are not fixed in the speaker's mind.^[Naw p.332.] أَمْ is left for the next lesson. إِمَّا counts as a conjunction only when another إِمَّا has come before it, as in العَدَدُ إِمَّا زَوْجٌ وَإِمَّا فَرْدٌ. The first إِمَّا is there to mark, from the very start, that the ruling belongs to one of the two.^[Naw p.332.] إِمَّا may also come before أَوْ, as in زَيْدٌ إِمَّا كَاتِبٌ أَوْ أُمِّيٌّ.
 
-**Summing up.** The khulāṣah lists the ten particles and repeats the senses just described: الوَاو for joining without condition, الفَاء for joining with order and no gap, ثُمَّ for order with a gap, حَتَّى like ثُمَّ with a shorter gap, and أَوْ، إِمَّا، أَمْ for a ruling holding for one of two things, unspecified. It leaves أَمْ، لَا، بَلْ and لَكِنْ for the next lesson.
+**Summing up.** The ten particles are listed with the senses just described: الوَاو for joining without condition, الفَاء for joining with order and no gap, ثُمَّ for order with a gap, حَتَّى like ثُمَّ with a shorter gap, and أَوْ، إِمَّا، أَمْ for a ruling holding for one of two things, unspecified. It leaves أَمْ، لَا، بَلْ and لَكِنْ for the next lesson.
 
 ## Worked examples
 - جَاءَنِي زَيْدٌ وَعَمْرٌو: زَيْدٌ is the fāʿil (agent) in rafʿ; الوَاو is a conjunction; عَمْرٌو is joined to زَيْدٌ and takes its rafʿ. ^[Bu p.184; iʿrāb not given in the book.]
@@ -45,7 +45,7 @@
 - **حَتَّى is not just ثُمَّ.** Its gap is shorter, its coordinated noun must be part of the first noun, and it adds strength or weakness.
 - **إِمَّا is not always a conjunction.** It is so only when another إِمَّا has come before it (it may also come before أَوْ). ^[Bu p.185; Ḥ p.138, note 1.]
 - **الوَاو gives no order.** It does not tell who came first; that is the point of «absolutely».
-- **أَوْ means «one of two», not «both».** The author wrote «لِأَحَدِ الأَمْرَيْنِ», using the least wording needed. ^[Ḥ p.137, note 2.] In «وَلَا تُطِعْ مِنْهُمْ آثِمًا أَوْ كَفُورًا» it seems to mean each of the two; the note answers that أَوْ keeps its sense of one-of-two and the generality comes from the indefinite falling under a negation. ^[Ḥ p.137, note 3.]
+- **أَوْ means «one of two», not «both».** The author wrote «لِأَحَدِ الأَمْرَيْنِ», using the least wording needed. ^[Ḥ p.137, note 2.] In «وَلَا تُطِعْ مِنْهُمْ آثِمًا أَوْ كَفُورًا» it seems to mean each of the two; the answer is that أَوْ keeps its sense of one-of-two and the generality comes from the indefinite falling under a negation. ^[Ḥ p.137, note 3.]
 
 ## From the ḥāshiyah
 - **What «for joining» means.** The first four, from الوَاو to حَتَّى, are for joining the coordinated noun and the noun it follows in the ruling that came to the second one. ^[Ḥ p.136, note 5; the digest marks the bracketed source as partly read.]

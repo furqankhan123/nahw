@@ -32,7 +32,7 @@
 
 **Two further points.** An oath may stand between قَدْ and the verb: «قَدْ وَاللهِ أَحْسَنْتَ». And the verb after قَدْ may be dropped when a clue shows it. A verse ends «وَكَأَنْ قَدِ», glossed «وَكَأَنْ قَدْ زَالَتْ»: the verb زَالَتْ is understood after قَدْ. ^[Bu p.201.]
 
-**What Naw adds on قَدْ.** Naw says that قَدْ can come before a past verb only if that verb can be brought near the present; that is why «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» are not said, since a time long past cannot be brought near the present. ^[Naw p.344.]
+**More on قَدْ.** قَدْ can come before a past verb only if that verb can be brought near the present; that is why «قَدْ مَاتَ الشَّيْخُ» and «قَدْ وُلِدَ فِي يَوْمِ كَذَا» are not said, since a time long past cannot be brought near the present. ^[Naw p.344.]
 
 **The two question particles.** There are two: الهَمْزَة and هَلْ. Both must come first in their sentence, so a question is known from its first word. Both may come before a nominal sentence or a verbal one, but they are used with the verbal one more often, because a question is better asked with the verb. ^[Bu p.201-202; Ḥ p.146, note 3.]
 
@@ -59,7 +59,7 @@
 - **قَدْ is not only for emphasis.** With a past verb it shows the action is recent, with a present verb it expresses rarity, and emphasis is its use as an answer.
 - **قَدْ stays with the past verb for the sake of the حَال.** This is the reason; the past verb must also be one that can fall as a state. ^[Ḥ p.146, note 1.]
 - **هَلْ cannot replace the hamzah everywhere.** In «أَزَيْدًا ضَرَبْتَ؟» the noun comes before its verb, and هَلْ is not used.
-- **Nominal against verbal.** The verbal is more frequent, since a question is better asked with the verb; the khulāṣah says «قَلِيلًا» for the nominal and «كَثِيرًا» for the verbal. ^[Bu p.202.]
+- **Nominal against verbal.** The verbal is more frequent, since a question is better asked with the verb; the nominal is called «قَلِيلًا» and the verbal «كَثِيرًا». ^[Bu p.202.]
 - **The oath does not cancel قَدْ.** An oath may stand between قَدْ and its verb.
 
 ## From the ḥāshiyah

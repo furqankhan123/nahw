@@ -66,7 +66,7 @@
 
 ## From the teacher
 - **Why a verb may front the khabar and a particle may not.** A verb is a stronger governing word than a particle, so it can keep its effect without the normal order. ^[Rec 22, 00:09:27.]
-- **Eleven, not nine.** The teacher says the author slipped: the verbs that allow the khabar before the verb itself number eleven (كَانَ through رَاحَ in the matn's list), all those before the ones beginning with مَا, not nine. This is the teacher's view, matching the Naw note above. ^[Rec 22, 00:10:01.]
+- **Eleven, not nine.** The teacher says the author slipped: the verbs that allow the khabar before the verb itself number eleven (كَانَ through رَاحَ in the matn's list), all those before the ones beginning with مَا, not nine. This is the teacher's view, matching the note above. ^[Rec 22, 00:10:01.]
 - **The reason for the ban on the مَا verbs.** The teacher explains that the first مَا is a relative word and the clause after it is its relative clause, so the khabar cannot come before the ism. ^[Rec 22, 00:10:39.]
 - **A trap in the khabar of إِنَّ rule.** Students misread the sentence saying its ruling matches the مُبْتَدَأ's (definite or indefinite, single word or clause): the word "is" there is not a predicate of its own. ^[Rec 22, 00:03:13.]
 

@@ -114,7 +114,7 @@
   },
   {
    "type": "classify",
-   "q": "Naw tamrin: classify the case of the exception in each sentence.",
+   "q": "Classify the case of the exception in each sentence.",
    "categories": [
     "Fixed naṣb (positive sentence, genuine exception)",
     "Mufarragh (case given by the governing word)"

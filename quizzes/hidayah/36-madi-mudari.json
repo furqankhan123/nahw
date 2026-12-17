@@ -52,7 +52,7 @@
    "type": "short",
    "q": "Why is the present verb called مُضَارِع?",
    "model_answer": "Because it resembles the noun by one of the letters أَتَيْنَ at its start, in form (agreement of vowels and vowelless letters, the lām of emphasis, the same number of letters) and in meaning (it is shared between the present and the future, as the active participle is).",
-   "explanation": "The Bu khulāṣah says the same in short: it resembles the noun by one of the letters أَتَيْنَ, and so it is called مُضَارِع.",
+   "explanation": "In short: it resembles the noun by one of the letters أَتَيْنَ, and so it is called مُضَارِع.",
    "ref": "HN p.84-85; Bu p.135; Bu p.137 (الخلاصة); Bu p.138 (question 5)"
   },
   {
@@ -175,7 +175,7 @@
    "type": "short",
    "q": "Why does the past verb take sukūn when a vowelled subject pronoun is attached, as in ضَرَبْتُ?",
    "model_answer": "The pronoun is the agent and is tied so closely to the verb that the two are like one word; four vowelled letters cannot come together in one word, so the last letter of the verb is read with sukūn.",
-   "explanation": "This is the reason Naw gives on p.265 for the sukūn.",
+   "explanation": "This is the reason for the sukūn.",
    "ref": "Naw p.265"
   }
  ]

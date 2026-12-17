@@ -26,9 +26,9 @@
 وَقَدْ يُحْذَفُ (التَّنْوِينُ) مِنَ العَلَمِ إِذَا كَانَ مَوْصُوفًا بِـ«ابْنٍ» أَوْ «ابْنَةٍ» مُضَافًا إِلَى عَلَمٍ آخَرَ، نَحْوُ: «جَاءَنِي زَيْدُ بْنُ عَمْرٍو» وَ«هِنْدُ ابْنَةُ بَكْرٍ».^[Bu p.212-213. The two glosses in brackets are printed in the text of Bu; the matn digest had them as marginal glosses («أَيْ رَاسِخ» and «أَيْ المَحْذُوف») that Bu does not print. In exercise 2 the digest's «حالد» is «خَالِد» on the image. The exercise sentences are printed without vowels, and exercise 3 (ب) is printed with broken spacing.]
 
 ## Explanation
-**The definition.** The tanwin is a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. There are five kinds. The khulāṣah lists four by number and adds a fifth; this is the same five. ^[Bu p.212 (matn); Bu p.213 (khulāṣah).]
+**The definition.** The tanwin is a vowelless nūn that follows the vowel of the last letter of a word and is not there to emphasize a verb. The last clause sets aside the emphatic nūn, which is the next lesson. There are five kinds. Counted in the summary, they are four by number plus a fifth added; this is the same five. ^[Bu p.212 (matn); Bu p.213 (khulāṣah).]
 
-**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ، رِجَالٌ. Naw says it shows the noun is fully noun-like, and that it is also called تَنْوِين الصَّرْف because it tells the declinable noun from the one that is not. ^[Naw p.356.]
+**The tanwin of full declension.** It shows that the noun is fully declinable, that is, a triptote, a noun that takes the case vowels: زَيْدٌ، رِجَالٌ. It shows the noun is fully noun-like, and is also called تَنْوِين الصَّرْف because it tells the declinable noun from the one that is not. ^[Naw p.356.]
 
 **The tanwin of indefiniteness.** It shows that the noun is indefinite. The matn's example is صَهٍ, which means «be silent at some time or other». With a sukūn, صَهْ means «be silent now». So the tanwin changes what the word means.
 
@@ -38,12 +38,12 @@
 
 **The tanwin of rhyme.** It comes at the end of lines and half-lines of verse. The matn's example is «أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ / وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ».
 
-**Noun only, and the fifth.** The first four belong to the noun only; this is not said of the fifth. The khulāṣah says that the tanwin of rhyme may be added to both nouns and verbs, as poetry requires, and the second line of the verse above ends with أَصَابَنْ, a verb. ^[Bu p.212 (matn); Bu p.213 (khulāṣah).]
+**Noun only, and the fifth.** The first four belong to the noun only; this is not said of the fifth. In the summary, the tanwin of rhyme may be added to both nouns and verbs, as poetry requires, and the second line of the verse above ends with أَصَابَنْ, a verb. ^[Bu p.212 (matn); Bu p.213 (khulāṣah).]
 
 **Dropping the tanwin.** The tanwin may be dropped from a proper name described by «ابْنٍ» or «ابْنَةٍ» joined to another proper name: جَاءَنِي زَيْدُ بْنُ عَمْرٍو، هِنْدُ ابْنَةُ بَكْرٍ. ^[Bu p.213.]
 
 ## Worked examples
-- أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ: أَقِلِّي is a command verb and the yāʾ is its agent; اللَّوْمَ is its direct object and العِتَابَ is joined to it; وَقُولِي is a command verb with its agent; إِنْ أَصَبْتُ is the condition and لَقَدْ أَصَابَ the answer, the answer being the thing said by «قُولِي»; Naw calls the whole a vocative sentence of the non-reporting kind (نِدَائِيَّة إِنْشَائِيَّة). The added nūn at the end of العِتَابَنْ and أَصَابَنْ is the tanwin of rhyme. ^[Naw p.356-357; the meaning is «O blamer, lessen the blame and the reproach, and if I do right, say that I have done right».]
+- أَقِلِّي اللَّوْمَ عَاذِلَ وَالعِتَابَنْ وَقُولِي إِنْ أَصَبْتُ لَقَدْ أَصَابَنْ: أَقِلِّي is a command verb and the yāʾ is its agent; اللَّوْمَ is its direct object and العِتَابَ is joined to it; وَقُولِي is a command verb with its agent; إِنْ أَصَبْتُ is the condition and لَقَدْ أَصَابَ the answer, the answer being the thing said by «قُولِي»; the whole is called a vocative sentence of the non-reporting kind (نِدَائِيَّة إِنْشَائِيَّة). The added nūn at the end of العِتَابَنْ and أَصَابَنْ is the tanwin of rhyme. ^[Naw p.356-357; the meaning is «O blamer, lessen the blame and the reproach, and if I do right, say that I have done right».]
 - هَذَا زَيْدٌ أَخُوكَ: زَيْدٌ takes the tanwin of full declension; it is a triptote. ^[Bu p.214, exercise 1 (ب); the book asks and prints no answer.]
 - إِذَا وَصَلْتَ إِلَى البَيْتِ مَاذَا تَعْمَلُ حِينَئِذٍ؟: حِينَئِذٍ takes the tanwin of compensation. ^[Bu p.214, exercise 1 (أ); the book asks and prints no answer.]
 - هُنَّ مُسْلِمَاتٌ مُؤْمِنَاتٌ: مُسْلِمَاتٌ and مُؤْمِنَاتٌ take the tanwin of correspondence. ^[Bu p.214, exercise 1 (ج); the book asks and prints no answer.]

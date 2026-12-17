@@ -114,7 +114,7 @@
   },
   {
    "type": "classify",
-   "q": "Naw (question 10): classify the تَمْيِيز by what it removes ambiguity from.",
+   "q": "Classify the تَمْيِيز by what it removes ambiguity from.",
    "categories": [
     "A measure (number, capacity, weight, area, comparison)",
     "A non-measure",

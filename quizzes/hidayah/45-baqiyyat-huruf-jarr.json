@@ -92,9 +92,9 @@
   },
   {
    "type": "truefalse",
-   "q": "In the matn the three words of exception are given as «خَلَا وَعَدَا وَحَاشَا», and the khulāṣah lists them in the same order.",
+   "q": "In the matn the three words of exception are given as «خَلَا وَعَدَا وَحَاشَا», and the summary lists them in the same order.",
    "answer": false,
-   "explanation": "The khulāṣah lists them as «حَاشَا وَعَدَا وَخَلَا», the reverse order.",
+   "explanation": "The summary lists them as «حَاشَا وَعَدَا وَخَلَا», the reverse order.",
    "ref": "HN p.109; Bu p.173; Bu p.174 (الخلاصة)"
   },
   {

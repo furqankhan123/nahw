@@ -71,7 +71,7 @@
    "type": "short",
    "q": "What is التَّرْخِيم and when is the vocative shortened?",
    "model_answer": "Dropping the end of the vocative for lightness (مَالِكٌ to يَا مَالِ); allowed for a proper name not annexed, with more than three letters, or a feminine ending in the feminine tāʾ.",
-   "explanation": "The matn: حَذْفٌ فِي آخِرِهِ لِلتَّخْفِيفِ; the condition is from the Bu khulāṣah.",
+   "explanation": "It is حَذْفٌ فِي آخِرِهِ لِلتَّخْفِيفِ (dropping from its end to lighten it), as in يَا مَالِ for مَالِك. The vocative is shortened when it is a proper name, not annexed, and longer than three letters, or when it is feminine and ends in the tāʾ of the feminine.",
    "ref": "Bu p.48; Bu p.49 (khulāṣah); Bu p.50 (question 6)"
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "type": "classify",
-   "q": "Naw tamrin: how is the vocative treated in each sentence?",
+   "q": "How is the vocative treated in each sentence?",
    "categories": [
     "Fixed on the sign of rafʿ (single definite)",
     "In naṣb",

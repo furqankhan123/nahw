@@ -134,7 +134,7 @@
   },
   {
    "type": "mcq",
-   "q": "In نِعْمَ رَجُلًا زَيْدٌ, how does Naw explain the meaning?",
+   "q": "In نِعْمَ رَجُلًا زَيْدٌ, what is the meaning?",
    "choices": [
     "Zayd is good in that he is a man",
     "Zayd is a bad man",
@@ -142,7 +142,7 @@
     "Zayd praised a man"
    ],
    "answer": 0,
-   "explanation": "The agent is an implicit pronoun and رَجُلًا specifies it; Naw glosses it as «Zayd is good in that he is a man». With the article, نِعْمَ الرَّجُلُ زَيْدٌ means «Zayd is a good man».",
+   "explanation": "The agent is an implicit pronoun and رَجُلًا specifies it; it is glossed as «Zayd is good in that he is a man». With the article, نِعْمَ الرَّجُلُ زَيْدٌ means «Zayd is a good man».",
    "ref": "Naw p.300"
   },
   {

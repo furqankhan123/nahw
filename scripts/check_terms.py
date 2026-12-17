@@ -15,8 +15,8 @@ tm = json.loads((root / "scripts" / "term_map.json").read_text(encoding="utf-8")
 allow = re.compile(tm.get("allow") or r"(?!x)x", re.I)  # everyday-English uses of a banned word
 bans = [(t["ar"], re.compile(t["ban"], re.I)) for t in tm["terms"] if t["ban"]]
 FN = re.compile(r"\^\[(?:[^\[\]]|\[[^\]]*\])*\]")  # ^[...] footnotes, same pattern as web/app.js
-BOOKS = re.compile(r"\b(?:al-)?Bushra\b|\bNaw[āa]dir\b|\b(?:Bu|Naw|HN) ?pp?\. ?\d|Ḥ ?pp?\. ?\d|\bRec \d")
-ATTRIB = re.compile(r"\b[Tt]he (?:matn|ḥāshiyah|books?|author|commentar(?:y|ies)|teacher)(?:'s)? "
+BOOKS = re.compile(r"\b(?:al-)?Bushra\b|\bNaw[āa]dir\b|\b(?:Bu|Naw|HN)\b|Ḥ ?pp?\. ?\d|\bRec \d")
+ATTRIB = re.compile(r"\b[Tt]he (?:matn|ḥāshiyah|khulāṣah|notes?|books?|author|commentar(?:y|ies)|teacher)(?:'s)? "
                     r"(?:says|answers|adds|gives|explains|states|notes|lists|defines|mentions|counts|calls|uses|"
                     r"describes|prefers|holds|points out|stresses|insists|warns|remarks|clarifies|offers|cites|quotes)\b"
                     r"|\b[Aa]ccording to the (?:matn|ḥāshiyah|book|author|teacher)\b")

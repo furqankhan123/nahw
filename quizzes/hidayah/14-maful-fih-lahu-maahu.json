@@ -122,7 +122,7 @@
   },
   {
    "type": "classify",
-   "q": "Naw tamrin: classify the underlined noun (time or place; unbounded or limited).",
+   "q": "Classify the underlined noun (time or place; unbounded or limited).",
    "categories": [
     "Unbounded time or place",
     "Limited time or place"

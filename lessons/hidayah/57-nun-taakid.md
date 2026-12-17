@@ -30,7 +30,7 @@
 
 **The vowel before the nūn.** The letter before it takes a ḍammah in the masculine plural, to point to the wāw that was dropped: اضْرِبُنَّ. It takes a kasrah for the addressed feminine, to point to the yāʾ that was dropped: اضْرِبِنَّ. In all other forms it takes a fatḥah. For the singular the reason is that a ḍammah would be taken for the masculine plural and a kasrah for the addressed feminine. For the dual and the feminine plural, an alif already comes before the nūn.
 
-**The alif in the feminine plural.** The alif is added before the nūn in the feminine plural to avoid three nūns coming together: the nūn of the pronoun and the two emphatic nūns. Naw explains that the heavy nūn, being doubled, counts as two nūns, and that the alif is put between them because it is the lightest letter. ^[Naw p.359.]
+**The alif in the feminine plural.** The alif is added before the nūn in the feminine plural to avoid three nūns coming together: the nūn of the pronoun and the two emphatic nūns. The heavy nūn, being doubled, counts as two nūns, and the alif is put between them because it is the lightest letter. ^[Naw p.359.]
 
 **The light nūn.** It is not used with the dual at all, nor with the feminine plural. If the nūn took a vowel it would no longer be light and would not stay in its original form; if it were left vowelless, two vowelless letters would meet in poor style.
 

@@ -95,7 +95,7 @@
   },
   {
    "type": "mcq",
-   "q": "Naw tamrin: in أَقْبَلَ ضَاحِكًا صَبِيٌّ, why does the حَال come before the noun it describes?",
+   "q": "In أَقْبَلَ ضَاحِكًا صَبِيٌّ, why does the حَال come before the noun it describes?",
    "choices": [
     "Because the noun described (صَبِيٌّ) is indefinite, and putting the حَال after it would risk confusion with an adjective",
     "Because the حَال is a clause",
@@ -103,7 +103,7 @@
     "Because the governing word is dropped"
    ],
    "answer": 0,
-   "explanation": "The noun described is indefinite, so the حَال is put first. Naw's reason: a حَال may precede the noun it describes while an adjective may not precede the noun it describes, so the order removes the doubt.",
+   "explanation": "The noun described is indefinite, so the حَال is put first. The reason: a حَال may precede the noun it describes while an adjective may not precede the noun it describes, so the order removes the doubt.",
    "ref": "Naw p.159 (tamrin 5); Naw p.131"
   },
   {
