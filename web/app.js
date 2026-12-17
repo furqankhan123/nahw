@@ -8,10 +8,24 @@ const quizCache = {};
 const BOOKS = { hidayah: "Hidāyat al-Naḥw" };
 let mmSeq = 0;
 // Turn ```mermaid code blocks into rendered diagrams (theme-aware).
+// Labels use the body font, Arabic runs .mm-ar (Amiri, larger); fonts load before layout so labels are not clipped.
+const MM_FONT = "Roboto,sans-serif";
+function mmInit(dark) {
+  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose",
+    fontFamily: MM_FONT, themeVariables: { fontFamily: MM_FONT, fontSize: "16px" },
+    flowchart: { useMaxWidth: false, htmlLabels: true, wrappingWidth: 180 } });
+}
+// "translit — عربي" labels -> two lines (nodes about half as wide); Arabic set larger.
+const mmSrc = s => s.replace(/\["([^"]*)"\]/g, (m, t) => '["' +
+  t.replace(/\s+—\s+/g, "<br>").replace(AR, a => "<span class='mm-ar'>" + a + "</span>") + '"]');
+const TD = /^(\s*(?:flowchart|graph)\s+)(TD|TB)\b/m;
+async function mmDraw(d, src) {
+  const { svg } = await mermaid.render("mm" + (++mmSeq), src); d.innerHTML = svg;
+  return d.querySelector("svg").getBoundingClientRect().width;
+}
 async function renderDiagrams(root, dark) {
   const blocks = [...root.querySelectorAll("pre > code.language-mermaid")];
   if (!blocks.length || !window.mermaid) return;
-  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose" });
   for (const code of blocks) {
     const pre = code.parentElement, div = document.createElement("div");
     div.className = "diagram"; div.dataset.src = code.textContent;
@@ -20,9 +34,22 @@ async function renderDiagrams(root, dark) {
   await drawAll(root, dark);
 }
 async function drawAll(root, dark) {
-  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose" });
+  try { await document.fonts.load('16px "Amiri"', "ا"); await document.fonts.ready; } catch {}
+  mmInit(dark);
   for (const d of root.querySelectorAll(".diagram[data-src]")) {
-    try { const { svg } = await mermaid.render("mm" + (++mmSeq), d.dataset.src); d.innerHTML = svg; }
+    // Keep top-down if it fits after a slight shrink; otherwise try left-to-right and keep the narrower.
+    try {
+      const src = mmSrc(d.dataset.src), avail = d.clientWidth, MAXS = 1.2;
+      const w = await mmDraw(d, src);
+      if (w > avail * MAXS && TD.test(src)) {
+        const tdSvg = d.querySelector("svg");
+        if ((await mmDraw(d, src.replace(TD, "$1LR"))) > w) d.replaceChildren(tdSvg);
+      }
+      // Slightly too wide: shrink a little (text stays readable). Much too wide: scroll.
+      const svgEl = d.querySelector("svg"), fw = svgEl.getBoundingClientRect().width;
+      if (fw > avail && fw <= avail * MAXS) svgEl.style.width = avail + "px";
+      d.classList.toggle("wide", fw > avail * MAXS);
+    }
     catch (e) { d.textContent = "Diagram error: " + e.message; console.error("mermaid", e); }
   }
 }
@@ -111,7 +138,7 @@ function ltr(f, t, rtl) {
 }
 function styleArabic(root) {
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n =>
-    n.parentElement.closest(".ar,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    n.parentElement.closest(".ar,.diagram,svg,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
   for (const n of nodes) {
     AR.lastIndex = 0; const rtl = !!n.parentElement.closest(".rtl-block");
@@ -185,7 +212,17 @@ createApp({
         }
         quiz.value = items;
       } else title.value = "Nahw Made Easy";
-      await nextTick(); const el = document.querySelector(".lesson"); if (el) { await renderDiagrams(el, dark.value); styleArabic(el); } await styleRd(); scrollTo(0, 0);
+      await nextTick(); const el = document.querySelector(".lesson");
+      if (el) { if (kind.value === "lesson" && cur.value) fixLinks(el, cur.value.lesson); await renderDiagrams(el, dark.value); styleArabic(el); }
+      await styleRd(); scrollTo(0, 0);
+    }
+    // Relative links to other lessons' .md files -> in-app routes
+    function fixLinks(root, base) {
+      for (const a of root.querySelectorAll('a[href$=".md"]')) {
+        const path = new URL(a.getAttribute("href"), "http://x/" + base).pathname.slice(1);
+        const l = manifest.value.find(x => x.lesson === path);
+        if (l) a.setAttribute("href", "#/lesson/" + l.id);
+      }
     }
     async function styleRd() { await nextTick(); document.querySelectorAll(".rd-style").forEach(styleArabic); }
     watch([rdFull, sel], styleRd, { flush: "post" });

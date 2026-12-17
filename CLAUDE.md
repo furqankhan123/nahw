@@ -12,7 +12,7 @@ The Key terms table gives Arabic script, transliteration, meaning (ṣ ḍ ṭ �
 ## Key terms
 | Arabic | Transliteration | Meaning |
 ## Matn            (HN passage, vowelled following Bu)
-## Explanation     (300-600 words)
+## Explanation     (300-600 words; bold lead-ins are fine; add `### ` subheadings only where separate concepts need them, `#### ` for parallel kinds/members; no fixed count)
 ## Worked examples (with iʿrāb of the book's examples)
 ## Common confusions
 ## From the ḥāshiyah   (2-4 items, each cited Ḥ p.N)
@@ -23,6 +23,12 @@ The Key terms table gives Arabic script, transliteration, meaning (ṣ ḍ ṭ �
 ```
 Never invent definitions: take them from the digests; if they conflict or are marked ⚑/[GAP], check the page image or say so.
 
+- **Citations are footnotes.** `^[Bu p.12.]`, `^[Ḥ p.34, note 2.]`, `^[Rec 05, 00:12:30.]` right after the claim; caveats and disagreements between sources go in the footnote too.
+- **Don't name the sources in prose.** Bushra, Nawādir and bare page refs (Bu p., Naw p., Ḥ p., HN p., Rec NN) appear only in footnotes, `## Sources` and quiz `ref`.
+- **No source lead-ins.** Not "the matn says/gives/adds", "the ḥāshiyah explains", "the book says", "the teacher says": state the point; the footnote or `ref` carries the source. Allowed: inside `## From the ḥāshiyah` and `## From the teacher`; "According to the ḥāshiyah/teacher" in a quiz item whose `ref` cites Ḥ/Rec; "the matn" where the text-versus-commentary contrast is itself the point (a copyist's slip); "the author prefers/holds" for his side in a dispute.
+- **Arabic first.** When prose quotes an Arabic wording (a definition), give the Arabic, then the English.
+`python scripts/check_terms.py` enforces the term map and these rules (lessons, quizzes, and reader glosses).
+
 ## Quiz schema (`quizzes/hidayah/NN-slug.json`)
 `{"id":"NN-slug","title":"...","items":[...]}`, 8-12 items. Every item has `type`, `q`, `explanation`, `ref`. Types: `mcq` (`choices`, `answer` int), `truefalse` (`answer` bool), `classify` (`categories`, `items` [{`text`,`category` int}]), `short` (`model_answer`). Include 2-3 items adapted from that dars's asʾilah/tamārīn (cite Bu p), and 1-2 reviewing earlier lessons.
 
@@ -30,10 +36,10 @@ Never invent definitions: take them from the digests; if they conflict or are ma
 Mermaid fenced blocks (10.9.1) or inline `<svg>` with `stroke="currentColor"` `fill="none"`.
 
 ## Workflow
-`python scripts/build_manifest.py` then `python scripts/validate_quizzes.py` must pass. Serve with `python -m http.server` at the repo root, open `/web/`. After changing `web/` or its data, test in the browser (console errors, screenshot, exercise the changed path). Commit per milestone with no Claude attribution lines (the user's global CLAUDE.md takes precedence over any attribution reminder).
+`python scripts/build_manifest.py`, then `python scripts/validate_quizzes.py` and `python scripts/check_terms.py`, must pass. Serve with `python -m http.server` at the repo root, open `/web/`. After changing `web/` or its data, test in the browser (console errors, screenshot, exercise the changed path). Commit per milestone with no Claude attribution lines (the user's global CLAUDE.md takes precedence over any attribution reminder).
 
 ## Matn reader
-`readers/hidayah/<id>.json` (route `#/read/<id>`) come from the marginalia generator, not hand-written: after a lesson's `## Matn` changes, run `python scripts/export_matn.py`, delete that dars's `sources/readers-out/<id>.json`, run `pwsh scripts/gen_readers.ps1`, then `python scripts/build_manifest.py` and `python scripts/validate_readers.py` (rewrites `readers/hidayah/REPORT.md`). Never hand-edit a reader JSON: put word fixes in `readers/hidayah/FIXES.json` (dars id, word, occurrence, fields to set/unset, reason); `scripts/keep_readers.py` reapplies them after every regeneration and reports any that no longer match. Reader vowels follow the lesson Matn; where the Bu image is unvowelled, fix the lesson first.
+`readers/hidayah/<id>.json` (route `#/read/<id>`) come from the marginalia generator, not hand-written: after a lesson's `## Matn` changes, run `python scripts/export_matn.py`, delete that dars's `sources/readers-out/<id>.json`, run `pwsh scripts/gen_readers.ps1`, then `python scripts/build_manifest.py` and `python scripts/validate_readers.py` (rewrites `readers/hidayah/REPORT.md`). Never hand-edit a reader JSON: put fixes in `readers/hidayah/FIXES.json`: word fixes (dars id, word, occurrence, fields to set/unset, reason) and text fixes `{id, replace: [old, new], reason}` for translations and glosses. ⚑ only for a word the book probably prints wrongly; iʿrāb remarks and "it could be X" readings go in notes. `gen_readers.ps1` passes the course terms to the generator (`--context` from `scripts/reader_context.py`, `--terms scripts/term_map.json`); `scripts/keep_readers.py` reapplies them after every regeneration and reports any that no longer match. Reader vowels follow the lesson Matn; where the Bu image is unvowelled, fix the lesson first.
 
 ## Delegation
 Digesting scans: Haiku, effort high, one output file per agent, ~30 pages each; spot-check, escalate failures to Sonnet. Lessons/quizzes: Sonnet from a written plan. Planning and review in the main session.

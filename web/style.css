@@ -5,6 +5,12 @@ td .ar,th .ar{font-size:1.45em}
 .lesson{max-width:780px;margin:0 auto;padding:8px 4px 40px}
 .lesson h1{font-size:1.9rem;margin:8px 0 12px}.lesson h2{font-size:1.35rem;margin:28px 0 8px;color:#6200EE}
 .v-theme--dark .lesson h2{color:#BB86FC}
+.lesson h3{font-size:1.1rem;font-weight:600;margin:22px 0 6px;padding-left:10px;border-left:3px solid rgba(98,0,238,.45)}
+.v-theme--dark .lesson h3{border-left-color:rgba(187,134,252,.55)}
+.lesson h2+h3{margin-top:10px}
+.lesson h4{font-size:1rem;font-weight:600;margin:16px 0 4px;color:rgba(0,0,0,.72)}
+.v-theme--dark .lesson h4{color:rgba(255,255,255,.78)}
+.lesson h3+h4{margin-top:8px}
 .lesson p,.lesson li{line-height:1.75;margin-bottom:8px}.lesson ul,.lesson ol{padding-left:24px}
 .lesson table{border-collapse:collapse;width:100%;margin:12px 0}
 .lesson td,.lesson th{border:1px solid rgba(128,128,128,.35);padding:6px 10px;text-align:start}
@@ -17,11 +23,11 @@ td .ar,th .ar{font-size:1.45em}
 .tip .ar{color:#fff;font-size:1.3em}
 @media(max-width:400px){.app-title{font-size:1.05rem!important}}
 .lesson details.reveal{border:0;padding:0;margin:4px 0}
-.diagram{overflow-x:auto;margin:14px 0;text-align:center}
-.diagram svg{max-width:100%;height:auto}
-.lesson svg[stroke="currentColor"],.diagram svg{color:inherit}
-.diagram text,.diagram .ar{font-family:"Amiri","Noto Naskh Arabic",serif}
-.rtl-block{text-align:right;font-size:1.1em}
+.diagram{overflow-x:auto;margin:14px 0;padding-bottom:6px;text-align:center}
+.diagram svg{height:auto}
+.diagram foreignObject{overflow:visible}
+.mm-ar{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:1.35em;line-height:1.5;unicode-bidi:isolate}
+.lesson svg[stroke="currentColor"],.diagram svg{color:inherit}.rtl-block{text-align:right;font-size:1.1em}
 .rtl-block p,.rtl-block li{line-height:2.1}
 .rtl-block .ar{font-size:1.2em}
 .rtl-block .lt{unicode-bidi:isolate;font-size:.8em;opacity:.8}
