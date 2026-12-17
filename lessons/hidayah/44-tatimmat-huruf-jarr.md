@@ -31,7 +31,7 @@
 
 The redundant بِ is regular in the predicate after a negation (مَا زَيْدٌ بِقَائِمٍ) and after a question (هَلْ زَيْدٌ بِقَائِمٍ؟). Beyond these it is only heard from the Arabs, not regular: with a word in rafʿ (بِحَسْبِكَ زَيْدٌ, meaning حَسْبُكَ زَيْدٌ; كَفَى بِاللهِ شَهِيدًا, meaning كَفَى اللهُ) and with a word in naṣb (أَلْقَى بِيَدِهِ, meaning أَلْقَى يَدَهُ).
 
-**The lām.** لِ has five uses. It is for specification (الجُلُّ لِلفَرَسِ، وَالمَالُ لِزَيْدٍ) and for the reason (ضَرَبْتُهُ لِلتَّأْدِيبِ). It can be redundant, as in رَدِفَ لَكُمْ, meaning رَدِفَكُمْ. It has the sense of «about» when used with saying or what is derived from it, as in the verse where those who disbelieved speak of the believers, though this view invites discussion. And it has the sense of the oath-wāw for wonder, as in the line of the Hudhalī that begins with لِلَّهِ.
+**The lām.** لِ has five uses. It is for specification (الجُلُّ لِلفَرَسِ، وَالمَالُ لِزَيْدٍ) and for the reason (ضَرَبْتُهُ لِلتَّأْدِيبِ). It can be redundant, as in رَدِفَ لَكُمْ, meaning رَدِفَكُمْ. It has the sense of «about» when used with saying or what is derived from it, as in the verse where those who disbelieved speak of the believers, though this view invites discussion. And it has the sense of the oath-wāw for wonder, as in the line of the Hudhalī that begins with لِلَّهِ.^[Bu p.168-169.]
 
 **رُبَّ.** It expresses a small number, just as the reporting كَمْ expresses a large number. It must come first in its sentence. It is used only with an indefinite noun that is described (رُبَّ رَجُلٍ كَرِيمٍ لَقِيتُهُ), or an implicit pronoun that is vague, single and always masculine, which is specified by an indefinite noun in naṣb (رُبَّهُ رَجُلًا، رُبَّهُ رَجُلَيْنِ، رُبَّهُ رِجَالًا، رُبَّهُ امْرَأَةً، رُبَّهُ امْرَأَتَيْنِ). The Kufans, by contrast, require the pronoun to agree with what it stands for (رُبَّهُمَا رَجُلَيْنِ، رُبَّهُمْ رِجَالًا، رُبَّهَا امْرَأَةً).
 
@@ -53,7 +53,7 @@ The restraining مَا may attach to it, and it then holds رُبَّ back from 
 ## Common confusions
 - **The redundant بِ is regular only in two places.** After a negation and after a question; elsewhere it is only heard.
 - **Adhesion in fact against adhesion in figure.** «بِهِ دَاءٌ» is real; «مَرَرْتُ بِزَيْدٍ» is figurative.
-- **The khulāṣah is shorter than the matn.** بِ has a use for the reason that the khulāṣah leaves out; the question lists in the exercises follow the khulāṣah.
+- **The khulāṣah is shorter than the matn.** بِ also has a use for the reason (التَّعْلِيل), which the khulāṣah leaves out; the question lists in the exercises follow the khulāṣah.^[Bu p.168, 170.]
 - **رُبَّ does not express a large number.** It expresses a small number; the reporting كَمْ expresses a large number.
 - **رُبَّ and the sentence.** Alone it comes before a noun; with the restraining مَا it comes before a sentence.
 

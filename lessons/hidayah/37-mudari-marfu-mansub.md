@@ -42,7 +42,7 @@
 
 **أَنْ after verbs of knowing and thinking.** The أَنْ that comes after a verb of knowing is not the one that puts the present verb in naṣb. It is the softened form of the heavy أَنَّ, as in ﴿عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَى﴾, whose original is عَلِمَ أَنَّهُ سَيَكُونُ; Naw says this holds after any verb of knowledge or certainty.^[Naw p.273.] After a verb of thinking, either reading is allowed: you may treat it as the one that puts naṣb, or as the one after a verb of knowing (ظَنَنْتُ أَنْ سَيَقُومُ).
 
-**The governing words of jazm.** The present verb is put in jazm by لَمْ، لَمَّا، لَام الأَمْر، لَا of prohibition, the conditional words, and the understood إِنْ. The conditional words are إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى. Examples: لَمْ يَضْرِبْ، وَلَمَّا يَضْرِبْ، وَلِيَضْرِبْ، وَلَا تَضْرِبْ، وَإِنْ تَضْرِبْ أَضْرِبْ.
+**The governing words of jazm.** The present verb is put in jazm by لَمْ، لَمَّا، لَام الأَمْر، لَا of prohibition, the conditional words, and the understood إِنْ. The conditional words are إِنْ، مَهْمَا، إِذْمَا، حَيْثُمَا، أَيْنَ، مَتَى، مَا، مَنْ، أَيُّ، أَنَّى. Examples: لَمْ يَضْرِبْ، وَلَمَّا يَضْرِبْ، وَلِيَضْرِبْ، وَلَا تَضْرِبْ، وَإِنْ تَضْرِبْ أَضْرِبْ.^[Bu p.141.]
 
 **لَمْ against لَمَّا.** Both turn the present verb into a negated past. The difference is that لَمَّا also carries an expectation of what follows and a continuing state before it, as in قَامَ الأَمِيرُ لَمَّا يَرْكَبْ. The verb may also be dropped after لَمَّا alone: one may say نَدِمَ زَيْدٌ وَلَمَّا, meaning «and the regret had not yet profited him», but not نَدِمَ زَيْدٌ وَلَمْ.
 

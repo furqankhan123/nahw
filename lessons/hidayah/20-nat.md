@@ -52,7 +52,7 @@
 - **The naʿt is not the khabar.** In جَاءَنِي رَجُلٌ عَالِمٌ the word عَالِمٌ is an appositive inside one phrase; in زَيْدٌ عَالِمٌ it is a predicate.
 - **"Ten things" is not "ten cases".** The ten are 3 + 2 + 3 + 2: case, definiteness, number and gender.
 - **The second kind does not agree in everything.** When the naʿt describes what belongs to the noun, it agrees only in case and definiteness; in the example it stays masculine and singular beside a feminine noun.
-- **A pronoun cannot be described or describe.** It is neither described nor used to describe.
+- **A pronoun cannot be described or describe.** A pronoun takes no naʿt, and it cannot serve as a naʿt for another noun.^[Bu p.74.]
 
 ## From the ḥāshiyah
 - **The "one respect".** The first note says the phrase مِنْ جِهَةٍ وَاحِدَةٍ excludes the predicate of كَانَ and إِنَّ and the predicate of the subject, which also follow in case.^[Ḥ p.66, notes 6-7; the digest marks the gloss as compressed (⚑).]

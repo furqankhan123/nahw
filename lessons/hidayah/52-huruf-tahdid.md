@@ -22,13 +22,13 @@
 ## Explanation
 **The four particles.** The urging particles are four: هَلَّا، أَلَّا، لَوْلَا، لَوْمَا. They must come first in their sentence, and they come only before a verb.
 
-**What they mean.** With a present verb they urge the doing of the act: هَلَّا تَأْكُلُ (will you not eat?). With a past verb they are a reproach: هَلَّا ضَرَبْتَ زَيْدًا. With a past verb they count as urging only in view of what has been missed, so the sense is blame for what was missed. The khulāṣah puts it in one sentence: they give urging with a present verb, and reproach and blame with a past one.
+**What they mean.** With a present verb they urge the doing of the act: هَلَّا تَأْكُلُ (will you not eat?). With a past verb they are a reproach: هَلَّا ضَرَبْتَ زَيْدًا. With a past verb they count as urging only in view of what has been missed, so the sense is blame for what was missed. The khulāṣah puts it in one sentence: they give urging with a present verb, and reproach and blame with a past one. ^[Bu p.198.]
 
 **A noun after them.** If a noun follows, a verb is understood before it. The example is said to a man who struck some people: هَلَّا زَيْدًا means هَلَّا ضَرَبْتَ زَيْدًا, so زَيْدًا is the object of the implied verb and is in naṣb.
 
 **Why the name, and the meaning of urging.** Naw explains that التَّحْضِيض means encouraging or urging another person. It renders «هَلَّا تَأْكُلُ» as «why do you not eat?» and «هَلَّا ضَرَبْتَ زَيْدًا» as «why did you not strike Zayd?». ^[Naw p.342-343.] The particles come before a verb because the urging or reproach relates to the verb, whether the act has happened or is only supposed to happen. ^[Naw p.343.]
 
-**How they are made.** All of them are compounds of two parts. The second part is the particle of negation, and the first is the particle of condition, or of asking, or the particle of the verbal noun. It is not said which part belongs to which particle.
+**How they are made.** All of them are compounds of two parts. The second part is the particle of negation, and the first is the particle of condition, or of asking, or the particle of the verbal noun. The matn does not say which part belongs to which of the four particles. ^[Bu p.198.]
 
 **The other meaning of لَوْلَا and لَوْمَا.** These two have another meaning: the second sentence is ruled out because the first holds, as in لَوْلَا عَلِيٌّ لَهَلَكَ عُمَرُ. In this meaning they need two sentences, and the first is always nominal. The ḥāshiyah glosses the example as «لَوْلَا عَلِيٌّ مَوْجُودٌ» (had Ali not been there); Naw says the same in other words: the existence of Ali is what prevented the death of Umar. It adds that the second sentence may be nominal or verbal, and calls this use لَوْلَا الامْتِنَاعِيَّة and the urging use لَوْلَا التَّحْضِيضِيَّة. ^[Naw p.343; the digest flagged the naming and the image confirms it.]
 
@@ -49,7 +49,7 @@
 ## Common confusions
 - **لَوْلَا has two meanings.** Before a verb it is urging or reproach; before a nominal sentence it means that the second sentence is ruled out because the first holds.
 - **Urging particles come only before a verb.** A noun after them means an implied verb; they do not come before the noun itself.
-- **A past verb gives reproach, not urging.** The sense of urging holds only in view of what has been missed.
+- **A past verb gives reproach, not urging.** The sense of urging holds only in view of what has been missed. ^[Bu p.198.]
 - **أَلَّا with a shaddah is not the alert أَلَا.** The alert particle of lesson 50 is printed without a shaddah and comes before a sentence to alert; the urging one is printed with a shaddah and comes before a verb.
 
 ## From the ḥāshiyah

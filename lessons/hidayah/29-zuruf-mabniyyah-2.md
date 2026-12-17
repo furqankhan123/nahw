@@ -54,7 +54,7 @@
 - **عِنْدَ is not the same as لَدَى.** عِنْدَ does not need the thing to be present; لَدَى and لَدُنْ do.
 - **قَطُّ is not for the future.** It is for the past, with a negation; for the negated future use عَوْضُ.
 - **أَيَّانَ is not conditional.** It is for a question about time only; مَتَى can be both.
-- **Fixing on fatḥ is allowed, not required.** The wording is جَازَ.
+- **Fixing on fatḥ is allowed, not required.** The rule says only that fixing on fatḥ is permitted (جَازَ), not that it must happen.^[Bu p.109.]
 
 ## From the ḥāshiyah
 - **The accusatives «شَرْطًا» and «اسْتِفْهَامًا».** They are either a tamyīz (in respect of the question and the condition) or a ḥāl, as in مَتَى تُسَافِرُ أُسَافِرْ. ^[Ḥ p.88, note 1.]

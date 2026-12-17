@@ -62,7 +62,7 @@
 ## Common confusions
 - **Part of a whole is not inclusion.** In the part kind the meaning is a part (رَأْسَهُ of زَيْدًا); in inclusion it is something that belongs to him (ثَوْبُهُ، عِلْمُهُ).
 - **Where the pronoun goes.** In the book's examples of the part and of inclusion, the substitute carries a pronoun that returns to the first noun (رَأْسَهُ، ثَوْبُهُ، عِلْمُهُ).
-- **The explicative apposition is not an adjective.** The wording is «غَيْرُ صِفَةٍ».
+- **The explicative apposition is not an adjective.** It clarifies the word before it by being the better known of two names for one thing (قَامَ أَبُو حَفْصٍ عُمَرُ), not by describing it.^[Bu p.85.]
 - **Describe the indefinite substitute.** The rule is for an indefinite substitute of a definite noun only.^[Bu p.86.]
 
 ## From the ḥāshiyah

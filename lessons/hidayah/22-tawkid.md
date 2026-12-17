@@ -53,7 +53,7 @@
 ## Common confusions
 - **Wording and meaning.** Repeating the word is the verbal emphasis; the fixed list of words is the semantic emphasis.
 - **Not every noun takes كُلّ.** The thing confirmed must have parts that can be separated (القَوْم, or a thing that can be bought in parts).
-- **كِلَا is for the dual only.** For what is not dual use كُلّ and أَجْمَع with its sisters.
+- **كِلَا is for the dual only.** For what is not dual use كُلّ and أَجْمَع with its sisters.^[Bu p.81-82.]
 - **The attached pronoun needs the independent one first.** The matn example is ضَرَبْتَ أَنْتَ نَفْسُكَ.
 
 ## From the ḥāshiyah

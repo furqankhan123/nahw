@@ -41,7 +41,7 @@
 
 **لَيْتَ.** It is for the wish (لَيْتَ زَيْدًا قَائِمٌ). Al-Farrāʾ also allowed لَيْتَ زَيْدًا قَائِمًا, meaning «I wish»: he treats لَيْتَ as a verb meaning أَتَمَنَّى, so that both words are its objects. The wish is for something one loves.^[Naw p.328.]
 
-**لَعَلَّ.** It is for hope, as in the verse أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا. Governing in jarr with it is irregular (لَعَلَّ زَيْدٍ قَائِمٌ). The word has several forms: عَلَّ، عَنَّ، أَنَّ، لَأَنَّ، لَعَنَّ. According to al-Mubarrad the origin is عَلَّ with a lām added, and the rest are branches of it.
+**لَعَلَّ.** It is for hope, as in the verse أُحِبُّ الصَّالِحِينَ وَلَسْتُ مِنْهُمْ / لَعَلَّ اللهَ يَرْزُقُنِي صَلَاحَا. Governing in jarr with it is irregular (لَعَلَّ زَيْدٍ قَائِمٌ). The word has several forms: عَلَّ، عَنَّ، أَنَّ، لَأَنَّ، لَعَنَّ. According to al-Mubarrad the origin is عَلَّ with a lām added, and the rest are branches of it. ^[Bu p.181.]
 
 **Summing up.** The khulāṣah restates all of this in order: the lām in the predicate of the softened إِنْ, which may then be cancelled or come before verbs; the softened أَنْ governing an implicit pronoun of the fact, with the markers before a verb; كَأَنَّ for comparison, لَكِنَّ for correction between two differing sentences, لَيْتَ for the wish and لَعَلَّ for hope, with the softened كَأَنْ and لَكِنْ cancelled and the jarr after لَعَلَّ irregular.
 
@@ -60,7 +60,7 @@
 - **The softened أَنْ before a verb needs a marker.** The سِينُ, سَوْفَ, قَدْ or a negation must come before the verb.
 - **كَأَنَّ has fatḥah though it is made of the kasrah إِنَّ.** The kāf before it is the reason.
 - **لَكِنَّ is not a conjunction here.** It stands between two sentences that differ, to correct the first, even when the wāw comes with it.
-- **لَيْتَ is for what is wished, لَعَلَّ for what is hoped.** There is no further difference.
+- **لَيْتَ is for what is wished, لَعَلَّ for what is hoped.** لَيْتَ gives the wish (التَّمَنِّي) and لَعَلَّ gives hope (التَّرَجِّي); the book's example of the second is the verse أُحِبُّ الصَّالِحِينَ... ^[Bu p.181.]
 
 ## From the ḥāshiyah
 - **The lām after the lightening.** Once the particle is softened, the lām is required to tell it from the negative إِنْ; the note gives «إِنَّ زَيْدًا لَقَائِمٌ» as the model. ^[Ḥ p.134, note 6; the digest marks the exact wording of the reason as partly read.]
