@@ -2,6 +2,8 @@
 .ar-short{white-space:nowrap}
 td .ar,th .ar{font-size:1.45em}
 .ar.gl{cursor:help;border-bottom:1px dotted #6200EE}
+.v-card-title{overflow:visible;line-height:1.6}
+.v-card-title .ar{line-height:2.1}
 .lesson{max-width:780px;margin:0 auto;padding:8px 4px 40px}
 .lesson h1{font-size:1.9rem;margin:8px 0 12px}.lesson h2{font-size:1.35rem;margin:28px 0 8px;color:#6200EE}
 .v-theme--dark .lesson h2{color:#BB86FC}
