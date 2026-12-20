@@ -73,6 +73,34 @@ function tokens(words) {
   return t;
 }
 let glossary = {}, glossByPlain = {};
+// Glossary lookup for an Arabic run. Terms that differ only in vowels (مُعَرِّف / مُعَرَّف, عِلْم / عَلَم) share a
+// stripped key, so pick the entry whose vowels the text agrees with: every mark the text puts on a letter must be on
+// that letter in the entry (end-of-word case vowels are ignored). Unvowelled ambiguous text gets no tooltip.
+const MARK = /[\u064B-\u0670\u065F\u06D6-\u06ED]/;
+function marksOf(s) {
+  const out = []; // [{marks: Set, end: bool}] per base letter
+  for (const c of s.replace(/ـ/g, "").replace(/\s+/g, " ").trim()) {
+    if (MARK.test(c)) { out.length && out[out.length - 1].m.add(c); continue; }
+    if (c === " ") { if (out.length) out[out.length - 1].end = true; continue; }
+    out.push({ m: new Set(), end: false });
+  }
+  if (out.length) out[out.length - 1].end = true;
+  return out;
+}
+const CASE = new Set(["\u064B", "\u064C", "\u064D", "\u064E", "\u064F", "\u0650", "\u0652"]);
+function vowelsFit(txt, term) {
+  const a = marksOf(txt), b = marksOf(term);
+  if (a.length !== b.length) return false;
+  return a.every((x, i) => [...x.m].every(c => b[i].m.has(c) || (x.end && CASE.has(c))));
+}
+function glossFor(txt) {
+  const c = glossByPlain[strip(txt)]; if (!c) return null;
+  if (c.length === 1) return c[0];
+  const norm = s => s.replace(/ـ/g, "").replace(/\s+/g, " ").trim();
+  const exact = c.find(g => norm(g.arabic) === norm(txt)); if (exact) return exact;
+  const fit = c.filter(g => vowelsFit(txt, g.arabic));
+  return fit.length && fit.every(g => g.translit === fit[0].translit) ? fit[0] : null; // spelling variants of one term are fine
+}
 
 // :::note / :::rule / :::question / :::summary callouts -> alert-style boxes
 const CALL = { note: ["#009688", "mdi-information"], rule: ["#6200EE", "mdi-head-snowflake"], question: ["#795548", "mdi-head-question"], summary: ["#1976D2", "mdi-text-box-check"] };
@@ -153,7 +181,7 @@ function styleArabic(root) {
           if (i) f.append("، ");
           const s = document.createElement("span"); s.className = "ar"; s.lang = "ar"; s.dir = "rtl"; s.textContent = txt;
           if (!rtl && txt.split(/\s+/).length <= 4) s.classList.add("ar-short");
-          const g = glossByPlain[strip(txt)]; if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
+          const g = glossFor(txt); if (g) { s.classList.add("gl"); s.dataset.g = g.arabic; }
           f.append(s);
         });
       }
@@ -279,7 +307,7 @@ createApp({
     watch(route, go);
     onMounted(async () => {
       manifest.value = (await (await fetch("../quizzes/manifest.json", NC)).json()).lessons;
-      try { glossary = await (await fetch("../glossary.json", NC)).json(); Object.values(glossary).forEach(g => glossByPlain[strip(g.arabic)] ??= g); } catch {}
+      try { glossary = await (await fetch("../glossary.json", NC)).json(); Object.values(glossary).forEach(g => (glossByPlain[strip(g.arabic)] ??= []).push(g)); } catch {}
       go();
     });
     watch(dark, async v => { save("nahw.dark", v); await nextTick(); const el = document.querySelector(".lesson"); if (el && window.mermaid) { await drawAll(el, v); styleArabic(el); } });
