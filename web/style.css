@@ -82,3 +82,20 @@ a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
 
 /* long Arabic titles must wrap on narrow screens */
 @media (max-width: 600px) { .ar-short { white-space: normal; } }
+/* Search */
+mark.hl{background:rgba(255,193,7,.45);color:inherit;border-radius:2px;padding:0}
+.hl-cur,mark.hl.hl-cur{outline:2px solid #ff6f00;outline-offset:1px;border-radius:3px}
+.rd-w.hit{background:rgba(255,193,7,.35);border-radius:4px}
+.rd-tbl tr.hit td{background:rgba(255,193,7,.18)}
+.hl-bar{position:fixed;z-index:1005;left:50%;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;background:rgb(var(--v-theme-surface));color:rgb(var(--v-theme-on-surface));border:1px solid rgba(128,128,128,.35);border-radius:24px;padding:2px 6px 2px 14px;max-width:calc(100vw - 24px)}
+.hl-q{font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:4px}
+.s-hit{display:block;padding:8px 6px;border-top:1px solid rgba(128,128,128,.2);color:inherit;text-decoration:none;line-height:1.7;border-radius:4px}
+.s-hit:hover{background:rgba(128,128,128,.08)}
+.s-head{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;opacity:.65;margin-right:8px}
+.s-head .ar{font-size:1.2em;text-transform:none}
+.s-mar{display:block;font-family:"Amiri","Noto Naskh Arabic",serif;font-size:1.35rem;line-height:2}
+.s-blk{display:block}
+.s-gl{display:block;color:inherit;text-decoration:none;padding:2px 0}
+a.s-gl:hover{text-decoration:underline}
+.s-title{color:inherit;text-decoration:none}
+.s-more{display:block;font-size:.85rem;padding:6px 6px 0}

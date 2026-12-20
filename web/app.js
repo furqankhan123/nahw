@@ -1,4 +1,4 @@
-const { createApp, ref, reactive, computed, watch, onMounted, nextTick } = Vue;
+const { createApp, ref, reactive, computed, watch, onMounted, nextTick, markRaw } = Vue;
 const load = (k, d) => JSON.parse(localStorage.getItem(k) || JSON.stringify(d));
 const save = (k, v) => localStorage.setItem(k, JSON.stringify(v));
 const strip = s => s.replace(/[ً-ٰٟۖ-ۭـ]/g, "").replace(/\s+/g, " ").trim();
@@ -174,6 +174,34 @@ createApp({
     const parts = computed(() => route.value.split("/")), kind = computed(() => parts.value[1] || "home"), id = computed(() => parts.value[2]);
     const cur = computed(() => manifest.value.find(x => x.id === id.value));
     const missedCount = computed(() => Object.keys(missed.value).length);
+    // Search (web/search.js): #/search/<q>; results link to #/lesson/<id>/<q> and #/read/<id>/<q>, which highlight q.
+    const dec = s => { try { return decodeURIComponent(s || ""); } catch { return s || ""; } };
+    const sq = ref(""), sqD = ref(""), sKind = ref("all"), sIdx = ref(null), sProg = ref(0), hlN = ref(0), hlI = ref(0);
+    const sRes = computed(() => sIdx.value && SEARCH.run(sIdx.value, sqD.value, sKind.value));
+    const qEnc = computed(() => encodeURIComponent(sqD.value.trim()));
+    const hlQ = computed(() => (kind.value === "lesson" || kind.value === "read") ? dec(parts.value[3]) : "");
+    const hlTs = computed(() => SEARCH.terms(hlQ.value));
+    const hasReaders = computed(() => manifest.value.some(l => l.reader));
+    const hlt = t => SEARCH.hl(t, hlTs.value);
+    let sTimer;
+    watch(sq, v => {
+      clearTimeout(sTimer);
+      sTimer = setTimeout(() => {
+        sqD.value = v || "";
+        const h = "#/search/" + encodeURIComponent((v || "").trim());
+        if (kind.value === "search" && location.hash !== h) { history.replaceState(null, "", h); }
+      }, 200);
+    });
+    async function ensureIdx() {
+      if (!sIdx.value) sIdx.value = markRaw(await SEARCH.index(manifest.value, glossary, (d, t) => { sProg.value = Math.round(100 * d / t); }));
+    }
+    function hlGo(d) {
+      const els = [...document.querySelectorAll(".hl-t")]; hlN.value = els.length; if (!els.length) return;
+      hlI.value = d === null ? 0 : (hlI.value + d + els.length) % els.length;
+      els.forEach(e => e.classList.remove("hl-cur")); const e = els[hlI.value]; e.classList.add("hl-cur");
+      e.scrollIntoView({ block: "center", behavior: d === null ? "auto" : "smooth" });
+    }
+    const hlClear = () => { location.hash = "#/" + kind.value + "/" + id.value; };
     const groups = computed(() => { const g = {}; manifest.value.forEach(l => (g[l.lesson.split("/")[1]] ??= []).push(l)); return g; });
     const bookName = b => BOOKS[b] || b;
     const bookDone = ls => ls.filter(l => progress.value[l.id]).length;
@@ -199,11 +227,17 @@ createApp({
       } else if (kind.value === "read" && cur.value && cur.value.reader) {
         title.value = "Matn: " + cur.value.title; sel.value = null; rdFull.value = false;
         const d = await (await fetch("../" + cur.value.reader, NC)).json();
-        d.sections.forEach(sc => sc.toks = tokens(sc.words));
+        d.sections.forEach(sc => { sc.toks = tokens(sc.words); sc.words.forEach(w => w._hit = SEARCH.wordHit(w, hlTs.value)); });
         rd.value = d;
       } else if (kind.value === "quiz" && cur.value) {
         title.value = "Quiz: " + cur.value.title;
         quiz.value = (await getQuiz(cur.value)).items.map((it, i) => ({ ...it, _id: cur.value.id, _i: i }));
+      } else if (kind.value === "search") {
+        title.value = "Search";
+        const q = dec(parts.value[2]);
+        if (q) { if (q !== sq.value) { sq.value = q; sqD.value = q; } }
+        else if (sq.value) history.replaceState(null, "", "#/search/" + encodeURIComponent(sq.value.trim()));
+        ensureIdx();
       } else if (kind.value === "review") {
         title.value = "Review missed"; const items = [];
         for (const k of Object.keys(missed.value)) {
@@ -213,8 +247,10 @@ createApp({
         quiz.value = items;
       } else title.value = "Nahw Made Easy";
       await nextTick(); const el = document.querySelector(".lesson");
-      if (el) { if (kind.value === "lesson" && cur.value) fixLinks(el, cur.value.lesson); await renderDiagrams(el, dark.value); styleArabic(el); }
+      if (el && kind.value !== "search") { if (kind.value === "lesson" && cur.value) fixLinks(el, cur.value.lesson); await renderDiagrams(el, dark.value); styleArabic(el); }
+      if (el && kind.value === "lesson" && hlTs.value.length) SEARCH.mark(el, hlTs.value);
       await styleRd(); scrollTo(0, 0);
+      hlN.value = 0; if (hlTs.value.length) hlGo(null);
     }
     // Relative links to other lessons' .md files -> in-app routes
     function fixLinks(root, base) {
@@ -226,11 +262,20 @@ createApp({
     }
     async function styleRd() { await nextTick(); document.querySelectorAll(".rd-style").forEach(styleArabic); }
     watch([rdFull, sel], styleRd, { flush: "post" });
+    watch(rdFull, async () => { await styleRd(); if (hlTs.value.length) hlGo(null); });
+    // Style Arabic first, then highlight inside the styled spans (marks must not split an Arabic run).
+    watch(sRes, async v => { await nextTick(); document.querySelectorAll(".s-res .s-html").forEach(e => { styleArabic(e); if (v) SEARCH.mark(e, v.ts); }); }, { flush: "post" });
     const readers = computed(() => manifest.value.filter(l => l.reader));
     const rdNav = computed(() => { const i = readers.value.findIndex(l => l.id === id.value); return { prev: readers.value[i - 1], next: readers.value[i + 1] }; });
     const rdFlags = computed(() => rd.value ? rd.value.sections.reduce((n, s) => n + s.words.filter(w => w.flag).length, 0) : 0);
     const rdOpen = computed({ get: () => !!sel.value, set: v => { if (!v) sel.value = null; } });
     addEventListener("hashchange", () => { route.value = location.hash; });
+    // "/" opens search (or focuses its box) unless typing somewhere.
+    addEventListener("keydown", e => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) return;
+      e.preventDefault();
+      if (kind.value === "search") document.querySelector(".search-page input")?.focus(); else location.hash = "#/search/";
+    });
     watch(route, go);
     onMounted(async () => {
       manifest.value = (await (await fetch("../quizzes/manifest.json", NC)).json()).lessons;
@@ -255,7 +300,7 @@ createApp({
       const t = e.target.closest?.(".gl"); if (!t) { tip.show = false; return; }
       const r = t.getBoundingClientRect(); tip.g = glossary[t.dataset.g]; tip.x = Math.min(r.left, innerWidth - 280); tip.y = r.bottom + 6; tip.show = !!tip.g;
     }
-    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, rd, rdFull, sel, rdOpen, rdNav, rdFlags, marks, arCell, markerBoxes, bidiWrap, noteHtml, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick };
+    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, rd, rdFull, sel, rdOpen, rdNav, rdFlags, marks, arCell, markerBoxes, bidiWrap, noteHtml, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick, sq, sqD, sKind, sIdx, sProg, sRes, qEnc, hlTs, hlQ, hlN, hlI, hlGo, hlClear, hlt, hasReaders };
   },
   template: `
 <v-app :theme="dark ? 'dark' : 'light'">
@@ -263,11 +308,13 @@ createApp({
     <v-app-bar-nav-icon @click="drawer = !drawer"></v-app-bar-nav-icon>
     <v-app-bar-title class="app-title"><a href="#/" style="color:inherit;text-decoration:none">Nahw Made Easy</a></v-app-bar-title>
     <v-chip v-if="missedCount" size="small" class="mr-2" href="#/review" prepend-icon="mdi-history">{{ missedCount }}<span class="d-none d-sm-inline">&nbsp;to review</span></v-chip>
+    <v-btn icon href="#/search/" title="Search (/)"><v-icon>mdi-magnify</v-icon></v-btn>
     <v-btn icon @click="dark = !dark"><v-icon>{{ dark ? 'mdi-weather-sunny' : 'mdi-weather-night' }}</v-icon></v-btn>
   </v-app-bar>
   <v-navigation-drawer v-model="drawer" width="320">
     <v-list density="compact" nav>
       <v-list-item prepend-icon="mdi-home" title="Home" href="#/"></v-list-item>
+      <v-list-item prepend-icon="mdi-magnify" title="Search" href="#/search/" :active="kind === 'search'"></v-list-item>
       <v-list-item prepend-icon="mdi-history" :title="'Review missed (' + missedCount + ')'" href="#/review" :disabled="!missedCount"></v-list-item>
       <template v-for="(ls, book) in groups" :key="book">
         <v-list-subheader class="text-uppercase">{{ bookName(book) }}</v-list-subheader>
@@ -306,6 +353,39 @@ createApp({
           </v-card>
         </section>
       </div>
+      <div v-else-if="kind === 'search'" class="lesson search-page">
+        <h1>Search</h1>
+        <v-text-field v-model="sq" autofocus clearable prepend-inner-icon="mdi-magnify" variant="outlined" density="comfortable" hide-details
+          placeholder="Arabic or English, e.g. كلمة, iʿrāb, predicate" class="mb-2" @click:clear="sq = ''"></v-text-field>
+        <v-chip-group v-model="sKind" mandatory selected-class="text-primary" class="mb-1">
+          <v-chip value="all" filter variant="outlined">All</v-chip><v-chip value="lesson" filter variant="outlined">Lessons</v-chip>
+          <v-chip v-if="hasReaders" value="matn" filter variant="outlined">Matn</v-chip>
+        </v-chip-group>
+        <template v-if="!sIdx"><v-progress-linear :model-value="sProg" color="primary" rounded class="my-2"></v-progress-linear><p class="text-medium-emphasis">Loading lessons…</p></template>
+        <p v-else-if="!sRes" class="text-medium-emphasis text-body-2">Type a word of two letters or more. Ḥarakāt, hamza seats and transliteration marks are ignored (كلمة finds الكَلِمَةُ, irab finds iʿrāb). With several words, a section must contain all of them.</p>
+        <div v-else class="s-res" :key="sRes.ts.join(' ') + '|' + sKind">
+          <p class="text-medium-emphasis mb-3">{{ sRes.n ? sRes.n + ' matching section' + (sRes.n > 1 ? 's' : '') + ' in ' + sRes.m + ' lesson' + (sRes.m > 1 ? 's' : '') : (sRes.gloss.length ? 'No matches in lessons.' : 'No matches.') }}</p>
+          <v-card v-if="sRes.gloss.length" variant="tonal" class="mb-4">
+            <v-card-title class="text-subtitle-1">Glossary</v-card-title>
+            <v-card-text><component :is="x.lid ? 'a' : 'div'" v-for="x in sRes.gloss" :key="x.g.arabic" class="s-gl s-html" :href="x.lid ? '#/lesson/' + x.lid + '/' + qEnc : undefined" v-html="x.html"></component></v-card-text>
+          </v-card>
+          <v-card v-for="r in sRes.lessons" :key="r.l.id" variant="outlined" class="mb-3">
+            <v-card-item>
+              <v-card-title class="text-wrap"><a :href="'#/lesson/' + r.l.id + '/' + qEnc" class="s-title s-html" v-html="r.title"></a></v-card-title>
+              <v-card-subtitle>{{ bookName(r.l.book) }}<template v-if="r.nl"> · {{ r.nl }} in lesson</template><template v-if="r.nm"> · {{ r.nm }} in matn</template></v-card-subtitle>
+            </v-card-item>
+            <v-card-text class="pt-0">
+              <a v-for="(s, i) in r.lesson" :key="'l' + i" class="s-hit" :href="'#/lesson/' + r.l.id + '/' + qEnc"><span class="s-head s-html" v-html="s.head"></span><span class="s-html" v-html="s.html"></span></a>
+              <a v-for="(s, i) in r.matn" :key="'m' + i" class="s-hit" :href="'#/read/' + r.l.id + '/' + qEnc"><span class="s-head">Matn</span>
+                <span v-if="s.ar" class="s-html s-mar rtl-block notranslate" translate="no" dir="rtl" lang="ar" v-html="s.ar"></span>
+                <span v-if="s.tr" class="s-html s-blk" v-html="s.tr"></span>
+                <span v-for="(w, j) in s.words" :key="j" class="s-html s-blk" v-html="w.ar + ' — ' + w.gloss"></span></a>
+              <a v-if="r.nl > r.lesson.length" class="s-more" :href="'#/lesson/' + r.l.id + '/' + qEnc">+{{ r.nl - r.lesson.length }} more in the lesson</a>
+              <a v-if="r.nm > r.matn.length" class="s-more" :href="'#/read/' + r.l.id + '/' + qEnc">+{{ r.nm - r.matn.length }} more in the matn</a>
+            </v-card-text>
+          </v-card>
+        </div>
+      </div>
       <div v-else-if="kind === 'lesson'" class="lesson">
         <div v-html="lessonHtml" @click="fnClick"></div>
         <v-btn v-if="cur" :href="'#/quiz/' + cur.id" color="primary" size="large" class="mt-6" prepend-icon="mdi-pencil">Test yourself</v-btn>
@@ -326,15 +406,15 @@ createApp({
           <div v-if="!rdFull" class="rd-ms">
             <p class="text-medium-emphasis text-body-2">Tap a word for its meaning and iʿrāb.</p>
             <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
-              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j"><span class="rd-w" :class="{ active: sel === t.w }" @click="sel = t.w">{{ t.lead + t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup>{{ t.p }}</span>{{ ' ' }}</template></div>
-              <div class="rd-tr text-medium-emphasis">{{ sc.translation }}</div>
+              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j"><span class="rd-w" :class="{ active: sel === t.w, 'hit hl-t': t.w._hit }" @click="sel = t.w">{{ t.lead + t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup>{{ t.p }}</span>{{ ' ' }}</template></div>
+              <div class="rd-tr text-medium-emphasis" v-html="hlt(sc.translation)"></div>
             </div>
           </div>
           <div v-else class="rd-full rd-style">
             <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
-              <div class="rd-tr text-medium-emphasis mb-2">{{ sc.translation }}</div>
+              <div class="rd-tr text-medium-emphasis mb-2" v-html="hlt(sc.translation)"></div>
               <table class="rd-tbl"><thead><tr><th>Word</th><th>Gloss</th><th>Iʿrāb</th></tr></thead><tbody>
-                <tr v-for="(w, j) in sc.words.filter(x => !x.punct)" :key="j">
+                <tr v-for="(w, j) in sc.words.filter(x => !x.punct)" :key="j" :class="{ 'hit hl-t': w._hit }">
                   <td class="rd-ar-cell notranslate" translate="no"><span class="ar-raw" v-html="arCell(w)"></span></td>
                   <td class="rd-gl" v-html="bidiWrap(w.gloss || '—')"></td>
                   <td class="rd-ir" v-html="bidiWrap(w.irab || '') + markerBoxes(w)"></td>
@@ -391,6 +471,13 @@ createApp({
         <v-btn v-if="cur && kind === 'quiz'" :href="'#/lesson/' + cur.id" variant="text" class="ml-2">Back to lesson</v-btn>
       </div>
     </v-container>
+    <div v-if="hlTs.length && (kind === 'lesson' || kind === 'read')" class="hl-bar elevation-4">
+      <span class="hl-q">{{ hlN ? (hlI + 1) + ' / ' + hlN : 'No matches' }}: <b dir="auto">{{ hlQ }}</b></span>
+      <v-btn icon="mdi-chevron-up" size="small" variant="text" :disabled="!hlN" @click="hlGo(-1)" title="Previous"></v-btn>
+      <v-btn icon="mdi-chevron-down" size="small" variant="text" :disabled="!hlN" @click="hlGo(1)" title="Next"></v-btn>
+      <v-btn icon="mdi-format-list-bulleted" size="small" variant="text" :href="'#/search/' + encodeURIComponent(hlQ)" title="Back to results"></v-btn>
+      <v-btn icon="mdi-close" size="small" variant="text" @click="hlClear" title="Clear highlights"></v-btn>
+    </div>
     <div v-if="tip.show" class="tip" :style="{left: tip.x + 'px', top: tip.y + 'px'}"><span class="ar">{{ tip.g.arabic }}</span><br><b>{{ tip.g.translit }}</b>: {{ tip.g.meaning }}</div>
   </v-main>
 </v-app>`
