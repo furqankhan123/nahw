@@ -15,6 +15,7 @@ tm = json.loads((root / "scripts" / "term_map.json").read_text(encoding="utf-8")
 allow = re.compile(tm.get("allow") or r"(?!x)x", re.I)  # everyday-English uses of a banned word
 bans = [(t["ar"], re.compile(t["ban"], re.I)) for t in tm["terms"] if t["ban"]]
 FN = re.compile(r"\^\[(?:[^\[\]]|\[[^\]]*\])*\]")  # ^[...] footnotes, same pattern as web/app.js
+EXLABEL = re.compile(r"\b(?:(?:Exercise|Ex\.|Tamr[iī]n|Su[ʾ']?[āa]l|Question)(?: item)?|Item) ?[A-Z]?\d+[a-z]?\s*:", re.I)  # labels the footnote already carries
 BOOKS = re.compile(r"\b(?:al-)?Bushra\b|\bNaw[āa]dir\b|\b(?:Bu|Naw|HN)\b|Ḥ ?pp?\. ?\d|\bRec \d")
 ATTRIB = re.compile(r"\b[Tt]he (?:matn|ḥāshiyah|khulāṣah|notes?|books?|author|commentar(?:y|ies)|teacher)(?:'s)? "
                     r"(?:says|answers|adds|gives|explains|states|notes|lists|defines|mentions|counts|calls|uses|"
@@ -38,6 +39,7 @@ def check(where, text, lead_ok=None):
     for ar, rx in bans:
         for m in rx.finditer(allow.sub("", text)): report(where, m, ar)
     for m in BOOKS.finditer(text): report(where, m, "source named in prose; cite it in a footnote")
+    for m in EXLABEL.finditer(text): report(where, m, "exercise label in prose; the footnote names the exercise")
     if lead_ok != "all":
         for m in ATTRIB.finditer(text):
             if POSITION.fullmatch(m.group(0)): continue
