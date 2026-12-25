@@ -69,7 +69,12 @@ const noteHtml = t => bidiWrap(t).replace(/&lt;i&gt;/g, "<i>").replace(/&lt;\/i&
 // punctuation tokens attach to the previous word
 function tokens(words) {
   const t = []; let lead = "";
-  for (const w of words) { if (w.punct) { t.length ? t[t.length - 1].p += w.ar : lead += w.ar; } else { t.push({ w, p: "", lead }); lead = ""; } }
+  const OPEN = /^[(\[{«﴿“]+$/;
+  for (const w of words) {
+    if (w.punct) { if (OPEN.test(w.ar) || !t.length) lead += w.ar; else t[t.length - 1].p += w.ar; }
+    else { t.push({ w, p: "", lead }); lead = ""; }
+  }
+  if (lead && t.length) t[t.length - 1].p += lead;
   return t;
 }
 let glossary = {}, glossByPlain = {};
@@ -434,7 +439,7 @@ createApp({
           <div v-if="!rdFull" class="rd-ms">
             <p class="text-medium-emphasis text-body-2">Tap a word for its meaning and iʿrāb.</p>
             <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
-              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j"><span class="rd-w" :class="{ active: sel === t.w, 'hit hl-t': t.w._hit }" @click="sel = t.w">{{ t.lead + t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup>{{ t.p }}</span>{{ ' ' }}</template></div>
+              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j">{{ t.lead }}<span class="rd-w" :class="{ active: sel === t.w, 'hit hl-t': t.w._hit }" @click="sel = t.w">{{ t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup></span>{{ t.p }}{{ ' ' }}</template></div>
               <div class="rd-tr text-medium-emphasis" v-html="hlt(sc.translation)"></div>
             </div>
           </div>
