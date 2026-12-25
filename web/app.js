@@ -251,20 +251,24 @@ createApp({
 
     const getQuiz = async l => quizCache[l.id] ??= await (await fetch("../" + l.quiz, NC)).json();
     function reset() { Object.keys(ans).forEach(k => delete ans[k]); Object.keys(shortSelf).forEach(k => delete shortSelf[k]); checked.value = false; }
+    let goSeq = 0;
     async function go() {
+      const seq = ++goSeq, stale = () => seq !== goSeq; // a slower fetch from an earlier route must not overwrite this one
       reset(); quiz.value = null; rd.value = null; lessonHtml.value = "";
       if (!manifest.value.length) return;
       if (kind.value === "lesson" && cur.value) {
         title.value = cur.value.title;
-        lessonHtml.value = renderLesson((await (await fetch("../" + cur.value.lesson, NC)).text()).replace(/\r\n/g, "\n"));
+        const md = await (await fetch("../" + cur.value.lesson, NC)).text(); if (stale()) return;
+        lessonHtml.value = renderLesson(md.replace(/\r\n/g, "\n"));
       } else if (kind.value === "read" && cur.value && cur.value.reader) {
-        title.value = "Matn: " + cur.value.title; sel.value = null; rdFull.value = false;
-        const d = await (await fetch("../" + cur.value.reader, NC)).json();
+        title.value = "Matn: " + cur.value.title; sel.value = null; rdFoc.value = null;
+        const d = await (await fetch("../" + cur.value.reader, NC)).json(); if (stale()) return;
         d.sections.forEach(sc => { sc.toks = tokens(sc.words); sc.words.forEach(w => w._hit = SEARCH.wordHit(w, hlTs.value)); });
         rd.value = d;
       } else if (kind.value === "quiz" && cur.value) {
         title.value = "Quiz: " + cur.value.title;
-        quiz.value = (await getQuiz(cur.value)).items.map((it, i) => ({ ...it, _id: cur.value.id, _i: i }));
+        const l = cur.value, q = await getQuiz(l); if (stale()) return;
+        quiz.value = q.items.map((it, i) => ({ ...it, _id: l.id, _i: i }));
       } else if (kind.value === "search") {
         title.value = "Search";
         const q = dec(parts.value[2]);
@@ -277,10 +281,12 @@ createApp({
           const [lid, i] = k.split("|"), l = manifest.value.find(x => x.id === lid);
           if (l) { const q = await getQuiz(l); if (q.items[i]) items.push({ ...q.items[i], _id: lid, _i: +i }); }
         }
+        if (stale()) return;
         quiz.value = items;
       } else title.value = "Nahw Made Easy";
-      await nextTick(); const el = document.querySelector(".lesson");
-      if (el && kind.value !== "search") { if (kind.value === "lesson" && cur.value) fixLinks(el, cur.value.lesson); await renderDiagrams(el, dark.value); styleArabic(el); }
+      await nextTick(); if (stale()) return;
+      const el = document.querySelector(".lesson");
+      if (el && kind.value !== "search") { if (kind.value === "lesson" && cur.value) fixLinks(el, cur.value.lesson); await renderDiagrams(el, dark.value); if (stale()) return; styleArabic(el); }
       if (el && kind.value === "lesson" && hlTs.value.length) SEARCH.mark(el, hlTs.value);
       await styleRd(); scrollTo(0, 0);
       hlN.value = 0; if (hlTs.value.length) hlGo(null);
@@ -302,6 +308,21 @@ createApp({
     const rdNav = computed(() => { const i = readers.value.findIndex(l => l.id === id.value); return { prev: readers.value[i - 1], next: readers.value[i + 1] }; });
     const rdFlags = computed(() => rd.value ? rd.value.sections.reduce((n, s) => n + s.words.filter(w => w.flag).length, 0) : 0);
     const rdOpen = computed({ get: () => !!sel.value, set: v => { if (!v) sel.value = null; } });
+    // Reader words by keyboard: one Tab stop, arrows move (left = next, the text is right to left), Enter/Space open, Esc closes.
+    const rdFoc = ref(null), rdTab = computed(() => rdFoc.value || rd.value?.sections.find(sc => sc.toks.length)?.toks[0].w);
+    function rdPick(w) { rdFoc.value = w; sel.value = w; }
+    function rdKey(e, w) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const step = { ArrowLeft: 1, ArrowRight: -1 }[e.key];
+      if (step) {
+        const els = [...document.querySelectorAll(".rd-w")], ws = rd.value.sections.flatMap(sc => sc.toks.map(t => t.w));
+        const i = els.indexOf(e.currentTarget) + step;
+        if (els[i]) { rdFoc.value = ws[i]; if (sel.value) sel.value = ws[i]; els[i].focus(); }
+      } else if (e.key === "Enter" || e.key === " ") rdPick(w);
+      else if (e.key === "Escape") sel.value = null;
+      else return;
+      e.preventDefault();
+    }
     addEventListener("hashchange", () => { route.value = location.hash; });
     // "/" opens search (or focuses its box) unless typing somewhere.
     addEventListener("keydown", e => {
@@ -333,7 +354,7 @@ createApp({
       const t = e.target.closest?.(".gl"); if (!t) { tip.show = false; return; }
       const r = t.getBoundingClientRect(); tip.g = glossary[t.dataset.g]; tip.x = Math.min(r.left, innerWidth - 280); tip.y = r.bottom + 6; tip.show = !!tip.g;
     }
-    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, rd, rdFull, sel, rdOpen, rdNav, rdFlags, marks, arCell, markerBoxes, bidiWrap, noteHtml, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick, sq, sqD, sKind, sIdx, sProg, sRes, qEnc, hlTs, hlQ, hlN, hlI, hlGo, hlClear, hlt, hasReaders };
+    return { manifest, drawer, progress, missedCount, lessonHtml, quiz, title, ans, checked, shortSelf, tip, dark, kind, id, cur, groups, score, rd, rdFull, sel, rdOpen, rdTab, rdPick, rdKey, rdNav, rdFlags, marks, arCell, markerBoxes, bidiWrap, noteHtml, check, selfGrade, isOk, key, hover, bookName, bookDone, fnClick, sq, sqD, sKind, sIdx, sProg, sRes, qEnc, hlTs, hlQ, hlN, hlI, hlGo, hlClear, hlt, hasReaders };
   },
   template: `
 <v-app :theme="dark ? 'dark' : 'light'">
@@ -436,10 +457,10 @@ createApp({
             </v-btn-toggle>
             <v-btn :href="'#/lesson/' + id" variant="text" size="small" prepend-icon="mdi-arrow-left">Lesson</v-btn>
           </div>
-          <div v-if="!rdFull" class="rd-ms">
-            <p class="text-medium-emphasis text-body-2">Tap a word for its meaning and iʿrāb.</p>
+          <div v-if="!rdFull" class="rd-ms rd-style">
+            <p class="text-medium-emphasis text-body-2">Tap a word for its meaning and iʿrāb. Keyboard: Tab to the text, ← → to move, Enter to open.</p>
             <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
-              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j">{{ t.lead }}<span class="rd-w" :class="{ active: sel === t.w, 'hit hl-t': t.w._hit }" @click="sel = t.w">{{ t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup></span>{{ t.p }}{{ ' ' }}</template></div>
+              <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j">{{ t.lead }}<span class="rd-w" :class="{ active: sel === t.w, 'hit hl-t': t.w._hit }" role="button" :tabindex="rdTab === t.w ? 0 : -1" @click="rdPick(t.w)" @keydown="rdKey($event, t.w)">{{ t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup></span>{{ t.p }}{{ ' ' }}</template></div>
               <div class="rd-tr text-medium-emphasis" v-html="hlt(sc.translation)"></div>
             </div>
           </div>

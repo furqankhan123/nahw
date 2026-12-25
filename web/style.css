@@ -50,6 +50,7 @@ a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
 .rd-tr{margin-top:6px;font-size:.95rem}
 .rd-w{cursor:pointer;border-radius:4px;padding:0 2px}
 .rd-w:hover{background:rgba(var(--v-theme-primary),.12)}
+.rd-w:focus-visible{outline:2px solid rgb(var(--v-theme-primary));outline-offset:1px}
 .rd-w.active{background:rgba(var(--v-theme-primary),.28)}
 .mk{font-size:.55em;margin:0 1px;font-family:system-ui,sans-serif;vertical-align:super;line-height:0}
 .mk-flag{color:rgb(var(--v-theme-error))}.mk-alt{color:rgb(var(--v-theme-info))}.mk-note{color:rgb(var(--v-theme-warning))}
@@ -67,10 +68,13 @@ a.fnback{cursor:pointer;text-decoration:none;margin-left:.3em}
 @media (max-width: 600px) { .rd-navrow { flex-direction: column; } .rd-navbtn { max-width: 100%; } }
 
 /* reader on mobile: bottom sheet for word panel, stacked cards for full irab */
-@media (max-width: 600px) {
+/* (the panel sits at the bottom below 960px, Vuetify's smAndDown) */
+@media (max-width: 959.98px) {
   .rd-sheet { height: auto !important; max-height: 55vh; border-top: 2px solid rgb(var(--v-theme-primary)); box-shadow: 0 -4px 16px rgba(0,0,0,.25); }
   .rd-sheet .rd-drawer { padding: 8px 16px 16px !important; }
   .rd-sheet .rd-big { font-size: 1.9rem; line-height: 1.6; }
+}
+@media (max-width: 600px) {
   .rd-tbl, .rd-tbl tbody { display: block; width: 100%; }
   .rd-tbl thead { display: none; }
   .rd-tbl tr { display: block; border: 1px solid rgba(128,128,128,.35); border-radius: 8px; padding: 8px 10px; margin: 0 0 10px; }
