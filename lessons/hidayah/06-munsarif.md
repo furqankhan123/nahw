@@ -52,7 +52,7 @@ The deviation is of two kinds. In the **actual** kind there is evidence that the
 - أَحْمَدُ: a diptote; no tanwīn, and the jarr shows the fatḥah. ^[Bu p.20.]
 - عُمَرُ: being a proper name plus understood deviation; ثُلَاثُ: deviation plus the adjective. ^[HN p.18.]
 - أَسْوَدُ: an adjective from the start, so it is blocked even as a name for the snake. ^[HN p.18.]
-- طَلْحَةُ: feminine by the tā and a proper name. زَيْنَبُ: understood feminine and a proper name, and it must be a diptote. هِنْدٌ: may be fully declined or not. ^[HN p.18-19.]
+- طَلْحَةُ: feminine by the tā and a proper name. زَيْنَبُ: understood feminine and a proper name, and it must be a diptote. هِنْدٌ: may be fully declined or not. ^[HN p.19.]
 - البَيْدَاءُ خَضْرَاءُ وَحَمْرَاءُ: the three end in the long alif, so all three are diptote. ^[Bu p.22, exercise 1(أ); iʿrāb not given in the book.]
 - فَرِحَتْ بُشْرَى بِنَجَاحِهَا: بُشْرَى ends in the short alif, so ṣarf is always blocked. ^[Bu p.22, exercise 1(هـ); iʿrāb not given in the book.]
 - خَرَجَتْ هِنْدٌ مِنَ المَزْرَعَةِ: هِنْد is a triliteral feminine proper name with a vowelless middle letter, so ṣarf is allowed or not. ^[Bu p.22, exercise 1(و); iʿrāb not given in the book.]

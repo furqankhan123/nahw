@@ -57,7 +57,7 @@
 The other five kinds are in the next lesson.
 
 ## Worked examples
-- قَامَ زَيْدٌ: قَامَ is a past verb and the governing word; زَيْدٌ is a declinable noun in rafʿ, with the ḍammah as its sign (kind 1). ^[HN p.11; iʿrāb not given in the book.]
+- قَامَ زَيْدٌ: قَامَ is a past verb and the governing word; زَيْدٌ is a declinable noun in rafʿ, with the ḍammah as its sign (kind 1). ^[HN p.12; iʿrāb not given in the book.]
 - جَاءَنِي زَيْدٌ، وَرَأَيْتُ زَيْدًا، وَمَرَرْتُ بِزَيْدٍ: the same noun in rafʿ (ḍammah), naṣb (fatḥah) and jarr (kasrah), each pronounced. ^[HN p.12.]
 - جَاءَنِي دَلْوٌ، وَرَأَيْتُ دَلْوًا، وَمَرَرْتُ بِدَلْوٍ: a noun treated as sound, since its wāw is preceded by a vowelless letter; the three signs are pronounced like those of زَيْدٌ. ^[Naw p.38; the book gives no iʿrāb here.]
 - جَاءَنِي مُوسَى، وَرَأَيْتُ مُوسَى، وَمَرَرْتُ بِمُوسَى: rafʿ, naṣb and jarr are all implied. ^[HN p.12.]

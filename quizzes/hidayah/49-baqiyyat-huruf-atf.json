@@ -90,14 +90,14 @@
    ],
    "answer": 1,
    "explanation": "The matn glosses it «بَلْ مَا جَاءَنِي خَالِدٌ», so the negation passes to خَالِدٌ.",
-   "ref": "HN p.116-117; Bu p.188"
+   "ref": "HN p.116; Bu p.188"
   },
   {
    "type": "truefalse",
    "q": "لَكِنْ as a conjunction needs a negation before it or after it.",
    "answer": true,
    "explanation": "The matn: «وَيَلْزَمُهَا النَّفْيُ قَبْلَهَا ... أَوْ بَعْدَهَا»; the ḥāshiyah repeats that the negation is required.",
-   "ref": "HN p.117; Bu p.188; Bu p.190 (التمارين 3(د)); Ḥ p.140 (note 2)"
+   "ref": "HN p.116-117; Bu p.188; Bu p.190 (التمارين 3(د)); Ḥ p.140 (note 2)"
   },
   {
    "type": "mcq",
@@ -110,7 +110,7 @@
    ],
    "answer": 0,
    "explanation": "The matn: «أَمَّا لَا فَلِنَفْيِ مَا وَجَبَ لِلْأَوَّلِ عَنِ الثَّانِي»; بَلْ turns away and affirms the second; لَكِنْ corrects.",
-   "ref": "HN p.117; Bu p.188"
+   "ref": "HN p.116; Bu p.188"
   },
   {
    "type": "mcq",

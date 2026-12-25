@@ -75,7 +75,7 @@ It governs like its verb when it is not an absolute object: it puts the agent in
 :::
 
 :::question
-How is the active participle formed from a verb of more than three letters, and how does the passive participle differ? ^[Bu p.128, questions 6 and 10]
+How is the active participle formed from a verb of more than three letters, and how does the passive participle differ? ^[Bu p.128-129, questions 6 and 10]
 
 It follows the form of the present verb, with a ḍammah mīm in place of the letter of the present and a kasrah on the letter before the last (مُسْتَخْرِج). The passive is the same with a fatḥah on the letter before the last (مُسْتَخْرَج).
 :::

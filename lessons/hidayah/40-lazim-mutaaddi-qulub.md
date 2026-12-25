@@ -76,7 +76,7 @@ Cancellation stops the governing effect in both form and meaning; it is allowed 
 :::
 
 :::question
-Name the seven verbs of the heart, and say in which cases they take only one object and are no longer verbs of the heart. ^[Bu p.155, questions 5 and 9]
+Name the seven verbs of the heart, and say in which cases they take only one object and are no longer verbs of the heart. ^[Bu p.155-156, questions 5 and 9]
 
 عَلِمْتُ، ظَنَنْتُ، حَسِبْتُ، خِلْتُ، رَأَيْتُ، زَعَمْتُ، وَجَدْتُ. They take one object when ظَنَنْتُ means «I accused», عَلِمْتُ means «I knew», رَأَيْتُ means «I saw with the eye» and وَجَدْتُ means «I found a lost animal».
 :::

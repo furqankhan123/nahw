@@ -28,7 +28,7 @@
 وَالكَافُ لِلتَّشْبِيهِ، نَحْوُ: «زَيْدٌ كَعَمْرٍو». وَزَائِدَةٌ، كَقَوْلِهِ تَعَالَى: ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ﴾ (الشورى: ١١). وَقَدْ تَكُونُ اسْمًا، كَقَوْلِ الشَّاعِرِ:
 بِيضٌ ثَلَاثٌ كَنِعَاجٍ جُمِّ ^[The print shows only «بيض ثلاث كنعاج جمّ» for the first half, without final vowels, and the HN digest has only the second half; the first half is vowelled by grammar.] / يَضْحَكْنَ عَنْ كَالبَرَدِ المُنْهَمِّ
 
-وَ«مُذْ» وَ«مُنْذُ» لِلزَّمَانِ، إِمَّا لِلِابْتِدَاءِ فِي المَاضِي، كَمَا تَقُولُ فِي شَعْبَانَ: «مَا رَأَيْتُهُ مُذْ رَجَبٍ». وَلِلظَّرْفِيَّةِ فِي الحَاضِرِ، نَحْوُ: «مَا رَأَيْتُهُ مُذْ شَهْرِنَا وَمُنْذُ يَوْمِنَا» أَيْ: فِي شَهْرِنَا وَفِي يَوْمِنَا. وَ«خَلَا وَعَدَا وَحَاشَا ^[The matn prints them in this order (the dot of the first letter is faint), but the khulāṣah prints «وَحَاشَا وَعَدَا وَخَلَا» and question 14 names only حَاشَا and عَدَا; given as printed.]» لِلاسْتِثْنَاءِ، نَحْوُ: «جَاءَنِي القَوْمُ خَلَا زَيْدٍ، وَحَاشَا عَمْرٍو، وَعَدَا بَكْرٍ». ^[Bu p.172-173.]
+وَ«مُذْ» وَ«مُنْذُ» لِلزَّمَانِ، إِمَّا لِلِابْتِدَاءِ فِي المَاضِي، كَمَا تَقُولُ فِي شَعْبَانَ: «مَا رَأَيْتُهُ مُذْ رَجَبٍ». وَلِلظَّرْفِيَّةِ فِي الحَاضِرِ، نَحْوُ: «مَا رَأَيْتُهُ مُذْ شَهْرِنَا وَمُنْذُ يَوْمِنَا» أَيْ: فِي شَهْرِنَا وَفِي يَوْمِنَا. وَ«خَلَا وَعَدَا وَحَاشَا ^[The matn prints them in this order (the dot of the first letter is faint), but the khulāṣah prints «وَحَاشَا وَعَدَا وَخَلَا» and question 14 names only حَاشَا and عَدَا; given as printed.]» لِلاسْتِثْنَاءِ، نَحْوُ: «جَاءَنِي القَوْمُ خَلَا زَيْدٍ، وَحَاشَا عَمْرٍو، وَعَدَا بَكْرٍ». ^[Bu p.173.]
 
 ## Explanation
 **The wāw of رُبَّ.** This is the wāw with which a verse or a speech opens, and it carries the sense of رُبَّ: وَبَلْدَةٍ means «many a land». The noun after it is in jarr. The line goes on «ليس بها أنيس إلا اليعافير وإلا العيس» («no friend in it but gazelles and white camels»), a traveller's boast that he crossed many empty lands.^[Naw p.317.]
@@ -67,7 +67,7 @@
 - **Why the wāw is confined to the overt noun.** «وَكَ لَأَفْعَلَنَّ كَذَا» is not said because the wāw would then be used below its usual rank; the author chose the overt noun because it is the original form. ^[Ḥ p.130, note 5.]
 - **«وَحْدَهُ» in the oath-tāʾ.** It means the divine name exclusively. The note answers the objection of al-Akhfash that «تَرَبِّ الكَعْبَةِ» shows the restriction is not absolute: the form is irregular and nothing else is modelled on it. ^[Ḥ p.131, note 1.]
 - **The parts of a comparison.** In «زَيْدٌ كَعَمْرٍو» the note finds four parts: the compared (زَيْدٌ), the one compared to (عَمْرٌو), the likeness that joins them, and the particle of comparison, the كَاف. ^[Ḥ p.132, note 3; the digest marks the count as unconfirmed.]
-- **The words of exception and their governing.** They carry the sense of exception when they put the following noun in jarr, and then they are particles of jarr; when they put it in naṣb they are verbs. ^[Ḥ p.133, note 7; the digest marks the note's remark on other particles as partly read and does not summarize it.]
+- **The words of exception and their governing.** They carry the sense of exception when they put the following noun in jarr, and then they are particles of jarr; when they put it in naṣb they are verbs. ^[Ḥ p.132, note 7; the digest marks the note's remark on other particles as partly read and does not summarize it.]
 
 ## From the teacher
 - **Nineteen or seventeen.** The author reaches nineteen prepositions because he lists the wāw of رُبَّ and the oath-wāw separately, and the oath-bāʾ apart from the bāʾ. Other scholars treat each pair as one preposition with two senses, which gives the usual count of seventeen. ^[Rec 55, 00:11:00.]
@@ -86,7 +86,7 @@ The wāw is used only with the overt noun (وَاللهِ). The tāʾ is used on
 :::
 
 :::question
-What must the answer to the oath contain, positive and negative? ^[Bu p.174, questions 6 and 7]
+What must the answer to the oath contain, positive and negative? ^[Bu p.175, questions 6 and 7]
 
 A positive answer needs the lām (وَاللهِ لَزَيْدٌ قَائِمٌ، وَاللهِ لَأَفْعَلَنَّ كَذَا), and إِنَّ in a nominal sentence (وَاللهِ إِنَّ زَيْدًا لَقَائِمٌ). A negative answer needs مَا or لَا (وَاللهِ مَا زَيْدٌ بِقَائِمٍ، وَاللهِ لَا يَقُومُ زَيْدٌ).
 :::

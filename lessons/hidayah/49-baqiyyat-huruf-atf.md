@@ -44,7 +44,7 @@
 ## Common confusions
 - **أَمْ with a hamzah is not the same as أَوْ.** With أَمْ the asker knows that one of the two holds and asks which; with أَوْ or إِمَّا he does not know. The answer shows it: naming one for أَمْ, «yes» or «no» for the others.
 - **The same kind of word after the hamzah and after أَمْ.** The matn rejects «أَرَأَيْتَ زَيْدًا أَمْ عَمْرًا», because a verb follows the hamzah and a noun follows أَمْ. ^[HN p.115; the reason is from Ḥ p.138, note 4.]
-- **بَلْ after a negation carries the negation over.** After «مَا جَاءَنِي بَكْرٌ» it turns away to «مَا جَاءَنِي خَالِدٌ», so the second noun is also under the negation, as the matn's gloss shows. ^[HN p.116-117.]
+- **بَلْ after a negation carries the negation over.** After «مَا جَاءَنِي بَكْرٌ» it turns away to «مَا جَاءَنِي خَالِدٌ», so the second noun is also under the negation, as the matn's gloss shows. ^[HN p.116.]
 - **لَكِنْ without a negation is not allowed by the matn.** It needs a negation before or after.
 - **The disjunctive أَمْ is not a choice between two.** It turns away from the first sentence and begins a new one.
 

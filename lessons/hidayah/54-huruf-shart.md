@@ -38,13 +38,13 @@
 - إِنْ زُرْتَنِي أَكْرَمْتُكَ: إِنْ is a conditional particle for the future; زُرْتَنِي is the condition-clause; أَكْرَمْتُكَ is the result. ^[Bu p.204; iʿrāb not given in the book.]
 - أَمَّا زَيْدٌ فَمُنْطَلِقٌ: أَمَّا is for detail; زَيْدٌ is the first part and can begin a sentence, so it is a مُبْتَدَأ; فَمُنْطَلِقٌ is its خَبَر with the fā'. ^[Bu p.205; iʿrāb not given in the book, but follows the matn's rule.]
 - أَمَّا يَوْمَ الجُمْعَةِ فَزَيْدٌ مُنْطَلِقٌ: يَوْمَ الجُمْعَةِ cannot begin a sentence; مُنْطَلِقٌ is its governing word, as an adverbial of time. ^[Bu p.205.]
-- إِنْ أَسَأْتَ فَأُعَاقِبُكَ: condition أَسَأْتَ, result فَأُعَاقِبُكَ with the fā'; إِنْ is for the future. ^[Bu p.207-208, exercise 1 (أ); iʿrāb not given in the book.]
-- إِنْ سَافَرْتَ أُسَافِرْ: condition سَافَرْتَ, result أُسَافِرْ; for the future. ^[Bu p.207-208, exercise 1 (ب); iʿrāb not given in the book.]
-- تَاللهِ إِنْ جِئْتَنِي لَأَكْرَمْتُكَ: the oath comes first, so the second sentence is the answer to the oath and has the lām. ^[Bu p.207-208, exercise 1 (ج); iʿrāb not given in the book.]
-- إِنْ جِئْتَ وَاللهِ لَأَعْطَيْتُكَ الهَدِيَّةَ: the oath is in the middle, and the lām shows that it is counted. ^[Bu p.207-208, exercise 1 (د); iʿrāb not given in the book.]
-- ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾: لَوْ, for the past, with the second sentence ruled out. ^[Bu p.207-208, exercise 1 (هـ); iʿrāb not given in the book.]
-- لَوْ جِئْتَنَا لَوَجَدْتَنَا: لَوْ, for the past, with the second sentence ruled out. ^[Bu p.207-208, exercise 1 (و); iʿrāb not given in the book.]
-- إِنْ لَمْ يَكُنْ لَكُمْ دِينٌ، فَكُونُوا أَحْرَارًا فِي دُنْيَاكُمْ: condition and result with the fā'. ^[Bu p.207-208, exercise 1 (ز); the book asks and prints no answer.]
+- إِنْ أَسَأْتَ فَأُعَاقِبُكَ: condition أَسَأْتَ, result فَأُعَاقِبُكَ with the fā'; إِنْ is for the future. ^[Bu p.207, exercise 1 (أ); iʿrāb not given in the book.]
+- إِنْ سَافَرْتَ أُسَافِرْ: condition سَافَرْتَ, result أُسَافِرْ; for the future. ^[Bu p.207, exercise 1 (ب); iʿrāb not given in the book.]
+- تَاللهِ إِنْ جِئْتَنِي لَأَكْرَمْتُكَ: the oath comes first, so the second sentence is the answer to the oath and has the lām. ^[Bu p.207, exercise 1 (ج); iʿrāb not given in the book.]
+- إِنْ جِئْتَ وَاللهِ لَأَعْطَيْتُكَ الهَدِيَّةَ: the oath is in the middle, and the lām shows that it is counted. ^[Bu p.208, exercise 1 (د); iʿrāb not given in the book.]
+- ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾: لَوْ, for the past, with the second sentence ruled out. ^[Bu p.208, exercise 1 (هـ); iʿrāb not given in the book.]
+- لَوْ جِئْتَنَا لَوَجَدْتَنَا: لَوْ, for the past, with the second sentence ruled out. ^[Bu p.208, exercise 1 (و); iʿrāb not given in the book.]
+- إِنْ لَمْ يَكُنْ لَكُمْ دِينٌ، فَكُونُوا أَحْرَارًا فِي دُنْيَاكُمْ: condition and result with the fā'. ^[Bu p.208, exercise 1 (ز); the book asks and prints no answer.]
 
 ## Common confusions
 - **إِنْ for the future, لَوْ for the past.** Each keeps its time whatever the verb that follows: إِنْ with a past verb is still future, لَوْ with a present verb is still past.

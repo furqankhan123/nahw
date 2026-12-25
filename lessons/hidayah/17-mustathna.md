@@ -35,10 +35,10 @@
 
 وَاعْلَمْ أَنَّ إِعْرَابَ «غَيْرِ» كَإِعْرَابِ المُسْتَثْنَى بِـ«إِلَّا»، تَقُولُ: «جَاءَنِي القَوْمُ غَيْرَ زَيْدٍ، وَغَيْرَ حِمَارٍ، وَمَا جَاءَنِي غَيْرَ زَيْدٍ القَوْمُ، وَمَا جَاءَنِي أَحَدٌ غَيْرُ زَيْدٍ، وَمَا جَاءَنِي غَيْرُ زَيْدٍ، وَمَا رَأَيْتُ غَيْرَ زَيْدٍ، وَمَا مَرَرْتُ بِغَيْرِ زَيْدٍ».^[The image prints غير without vowels. غَيْر takes the iʿrāb of the noun after إِلَّا, so it is vowelled with naṣb in the first, fronted and object examples and in case (4); the matn digest's «غَيْرِ زَيْدٍ» after «جَاءَنِي القَوْمُ» is not followed. Bu p.62.]
 
-وَاعْلَمْ: أَنَّ لَفْظَةَ «غَيْرِ» مَوْضُوعَةٌ لِلصِّفَةِ، وَقَدْ تُسْتَعْمَلُ لِلِاسْتِثْنَاءِ، كَمَا أَنَّ لَفْظَةَ «إِلَّا» مَوْضُوعَةٌ لِلِاسْتِثْنَاءِ، وَقَدْ تُسْتَعْمَلُ لِلصِّفَةِ، كَمَا فِي قَوْلِهِ تَعَالَى: ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾ (الأنبياء: ٢٢) أَيْ غَيْرُ اللَّهِ، وَكَذَلِكَ قَوْلُكَ: «لَا إِلَهَ إِلَّا اللَّهُ».^[Bu p.61-62.]
+وَاعْلَمْ: أَنَّ لَفْظَةَ «غَيْرِ» مَوْضُوعَةٌ لِلصِّفَةِ، وَقَدْ تُسْتَعْمَلُ لِلِاسْتِثْنَاءِ، كَمَا أَنَّ لَفْظَةَ «إِلَّا» مَوْضُوعَةٌ لِلِاسْتِثْنَاءِ، وَقَدْ تُسْتَعْمَلُ لِلصِّفَةِ، كَمَا فِي قَوْلِهِ تَعَالَى: ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾ (الأنبياء: ٢٢) أَيْ غَيْرُ اللَّهِ، وَكَذَلِكَ قَوْلُكَ: «لَا إِلَهَ إِلَّا اللَّهُ».^[Bu p.62.]
 
 ## Explanation
-**What it is.** The مُسْتَثْنَى is a word mentioned after إِلَّا or one of its sisters, to show that what was said of the earlier words does not apply to it. In جَاءَنِي القَوْمُ إِلَّا زَيْدًا the coming is stated of the people, and Zayd is taken out of it. This is the اسْتِثْنَاء: taking what follows إِلَّا (or a sister) out of the ruling that governs what precedes. The one taken out is the مُسْتَثْنَى, and the one it is taken from is the مُسْتَثْنَى مِنْهُ.^[Matn, Bu p.61; khulāṣah, Bu p.62-63.]
+**What it is.** The مُسْتَثْنَى is a word mentioned after إِلَّا or one of its sisters, to show that what was said of the earlier words does not apply to it. In جَاءَنِي القَوْمُ إِلَّا زَيْدًا the coming is stated of the people, and Zayd is taken out of it. This is the اسْتِثْنَاء: taking what follows إِلَّا (or a sister) out of the ruling that governs what precedes. The one taken out is the مُسْتَثْنَى, and the one it is taken from is the مُسْتَثْنَى مِنْهُ.^[Matn, Bu p.61; khulāṣah, Bu p.62.]
 
 **Two kinds.** The exception is مُتَّصِل when the word is taken out of a group (Zayd out of the people), and مُنْقَطِع when what follows إِلَّا was never inside the group, as in إِلَّا حِمَارًا.^[Bu p.61.]
 
@@ -47,7 +47,7 @@
 1. *Naṣb.* This applies to the genuine exception after إِلَّا in a positive sentence (one with no negation, prohibition or question at its start); to the exception of a different kind; to an exception placed before the noun excepted from (مَا جَاءَنِي إِلَّا زَيْدًا أَحَدٌ); to the noun after خَلَا and عَدَا (according to most); and to the noun after مَا خَلَا، مَا عَدَا، لَيْسَ، لَا يَكُونُ.
 2. *Naṣb or badal.* After إِلَّا in a non-positive sentence (with negation, prohibition or a question) when the noun excepted from is mentioned, both forms are allowed: مَا جَاءَنِي أَحَدٌ إِلَّا زَيْدًا or إِلَّا زَيْدٌ.
 3. *By the governing words.* This is the mufarragh (المُفَرَّغ): a non-positive sentence in which the noun excepted from is not mentioned. The noun after إِلَّا takes whatever case its governing word gives: مَا جَاءَنِي إِلَّا زَيْدٌ (fāʿil (agent), rafʿ), مَا رَأَيْتُ إِلَّا زَيْدًا (object, naṣb), مَا مَرَرْتُ إِلَّا بِزَيْدٍ (jarr, by the preposition).
-4. *Jarr.* The noun after غَيْر، سِوَى، سَوَاء and حَاشَا (according to most) is in jarr.^[Matn, Bu p.61-62.]
+4. *Jarr.* The noun after غَيْر، سِوَى، سَوَاء and حَاشَا (according to most) is in jarr.^[Matn, Bu p.62.]
 
 **Why naṣb.** The reason: in the cases of naṣb the exception resembles a direct object, being a mere complement (فَضْلَة), and cannot be a badal. After عَدَا and خَلَا it is in naṣb because most grammarians take them as verbs (from عَدَا يَعْدُو and خَلَا يَخْلُو) with a ضَمِير مُسْتَتِر (a pronoun implicit in the verb) that returns to the verbal noun, so the word after them is a direct object.^[Naw p.137.]
 

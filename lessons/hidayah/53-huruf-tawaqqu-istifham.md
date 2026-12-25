@@ -36,7 +36,7 @@
 
 **The two question particles.** There are two: الهَمْزَة and هَلْ. Both must come first in their sentence, so a question is known from its first word. Both may come before a nominal sentence or a verbal one, but they are used with the verbal one more often, because a question is better asked with the verb. ^[Bu p.201-202; Ḥ p.146, note 3.]
 
-**Where only the hamzah is used.** الهَمْزَة may be used and هَلْ may not in these places: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Two places use هَلْ and not the hamzah: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.347.] The passage ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; see the ḥāshiyah section below for the positions.
+**Where only the hamzah is used.** الهَمْزَة may be used and هَلْ may not in these places: «أَزَيْدًا ضَرَبْتَ؟»، «أَتَضْرِبُ زَيْدًا وَهُوَ أَخُوكَ؟»، «أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟»، ﴿أَوَمَنْ كَانَ﴾، ﴿أَفَمَنْ كَانَ﴾، ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾. Two places use هَلْ and not the hamzah: a conjunction stands before هَلْ (﴿فَهَلْ أَنْتُمْ مُنْتَهُونَ﴾), whereas with the hamzah the conjunction comes after it; and هَلْ carries a sense of negation, so that when إِلَّا follows it the sentence turns to affirmation (هَلْ جَزَاءُ الإِحْسَانِ إِلَّا الإِحْسَانُ). ^[Naw p.346-347.] The passage ends with «وَهَهُنَا بَحْثٌ» (here there is a discussion) and gives none; see the ḥāshiyah section below for the positions.
 
 ## Worked examples
 - قَدْ رَكِبَ الأَمِيرُ: قَدْ is the particle of expectation; رَكِبَ is a past verb; الأَمِيرُ is the agent in rafʿ. ^[Bu p.201; iʿrāb not given in the book.]
@@ -85,7 +85,7 @@ Rarity: قَدْ comes before a present verb, and with the present it expresses 
 :::
 
 :::question
-Which question particle can be used in «أَزَيْدًا ضَرَبْتَ؟», and what does the matn say of the other? ^[Bu p.202-203, question 8]
+Which question particle can be used in «أَزَيْدًا ضَرَبْتَ؟», and what does the matn say of the other? ^[Bu p.203, question 8]
 
 Only the hamzah. It is among the places where the hamzah may be used and هَلْ may not.
 :::

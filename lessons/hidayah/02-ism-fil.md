@@ -61,7 +61,7 @@ To be used to say something means to be the statement itself, like a predicate. 
 - غُلَامُ زَيْدٍ: غُلَامُ takes الإِضَافَة, so it is a noun; زَيْدٍ carries الجَرّ.
 - بِزَيْدٍ: the kasrah and tanwīn on زَيْدٍ show a noun.
 - قَدْ ضَرَبَ، سَيَضْرِبُ، سَوْفَ يَضْرِبُ، لَمْ يَضْرِبْ: each verb is marked by the particle before it.
-- ضَرَبْتُ، ضَرَبَتْ، اِضْرِبَنَّ: the pronoun, the vowelless tā and the nūn of emphasis show a verb. ^[HN pp.8-10; the book gives no iʿrāb for these examples.]
+- ضَرَبْتُ، ضَرَبَتْ، اِضْرِبَنَّ: the pronoun, the vowelless tā and the nūn of emphasis show a verb. ^[HN pp.8-9; the book gives no iʿrāb for these examples.]
 ## Common confusions
 - **"About" versus "with".** A noun can be both; a verb is only ever the thing said (with). A particle is neither.
 - **A mark need not appear on every noun.** The marks are checks: one is enough to show the kind.
