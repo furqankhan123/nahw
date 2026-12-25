@@ -458,7 +458,7 @@ createApp({
             <v-btn :href="'#/lesson/' + id" variant="text" size="small" prepend-icon="mdi-arrow-left">Lesson</v-btn>
           </div>
           <div v-if="!rdFull" class="rd-ms rd-style">
-            <p class="text-medium-emphasis text-body-2">Tap a word for its meaning and iʿrāb. Keyboard: Tab to the text, ← → to move, Enter to open.</p>
+            <p class="text-medium-emphasis text-body-2"><span class="rd-hint-touch">Tap a word for its meaning and iʿrāb.</span><span class="rd-hint-mouse">Click a word for its meaning and iʿrāb. Keyboard: Tab to the text, ← → to move, Enter to open.</span></p>
             <div v-for="(sc, i) in rd.sections" :key="i" class="rd-sec">
               <div class="rd-line notranslate" translate="no" dir="rtl" lang="ar"><template v-for="(t, j) in sc.toks" :key="j">{{ t.lead }}<span class="rd-w" :class="{ active: sel === t.w, 'hit hl-t': t.w._hit }" role="button" :tabindex="rdTab === t.w ? 0 : -1" @click="rdPick(t.w)" @keydown="rdKey($event, t.w)">{{ t.w.ar }}<sup v-for="m in marks(t.w)" :key="m.key" class="mk" :class="m.cls">{{ m.sym }}</sup></span>{{ t.p }}{{ ' ' }}</template></div>
               <div class="rd-tr text-medium-emphasis" v-html="hlt(sc.translation)"></div>

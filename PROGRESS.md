@@ -69,3 +69,11 @@ Whole-matn Marginalia Reader (tap a word for tashkīl, gloss, iʿrāb), route `#
 | committed | [x] |
 
 Review (2026-12-06): 13.2k words, 0 errors; ~75 word fixes in `readers/hidayah/FIXES.json` (self-correcting notes, generator overriding source vowels, note/sign slips). Bu image check also corrected lesson Matn vowels in 02-07 (نَحْوُ), 06, 17, 26, 29, 37, 38, 41, 55, 57. Generator fixes for these went into marginalia-reader master e2008fd (after this run).
+
+## Web app
+
+Features are described in README.md > The app.
+
+- [x] 2026-12-12: reader on mobile: bottom word panel, stacked cards for Full iʿrāb.
+- [x] 2026-12-20: search across lessons, matn readers and glossary (`web/search.js`); tooltips tell apart terms that differ only in vowels.
+- [x] 2026-12-25: reader: punctuation outside the word highlight; keyboard access; compact bottom panel below 960px; view kept between lessons; Arabic styling kept after switching views; late loads ignored; separate instructions for touch and mouse/keyboard.
